@@ -2,14 +2,14 @@
 code: "legea-31-1990"
 title: "Legea societăților"
 act: "Legea nr. 31/1990"
-consolidation: "2001-05-31"
-document_id: 35955
-source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
+consolidation: "2002-11-04"
+document_id: 38830
+source: "https://legislatie.just.ro/Public/DetaliiDocument/38830"
 ---
 
 # Legea societăților
 
-Legea nr. 31/1990, consolidated form in force from 2001-05-31. Source: https://legislatie.just.ro/Public/DetaliiDocument/35955
+Legea nr. 31/1990, consolidated form in force from 2002-11-04. Source: https://legislatie.just.ro/Public/DetaliiDocument/38830
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
@@ -44,7 +44,7 @@ Legea nr. 31/1990, consolidated form in force from 2001-05-31. Source: https://l
 - [Articolul 31](art-31.md)
 - [Articolul 32](art-32.md)
 - [Articolul 33](art-33.md)
-- [Articolul 34](art-34.md)
+- [Articolul 34 - Societățile comerciale pe acțiuni constituite prin subscripție publică vor fi considerate societăți deschise în sensul art. 2 lit. k) din Legea nr. 52/1994*) privind valorile mobiliare și bursele de valori, care se completează cu dispozițiile prezentei legi în ceea ce privește înmatricularea în registrul comerțului.](art-34.md)
 - [Articolul 35](art-35.md)
 - [Articolul 36](art-36.md)
 - [Articolul 37](art-37.md)
@@ -118,7 +118,7 @@ Legea nr. 31/1990, consolidated form in force from 2001-05-31. Source: https://l
 - [Articolul 105](art-105.md)
 - [Articolul 106](art-106.md)
 - [Articolul 107](art-107.md)
-- [Articolul 108](art-108.md)
+- [Articolul 108 - Actionarii care oferă spre vânzare acțiunile lor prin oferta publică vor trebui sa întocmească un prospect de oferta, în conformitate cu prevederile Legii nr. 52/1994*).](art-108.md)
 - [Articolul 109](art-109.md)
 - [Articolul 110](art-110.md)
 - [Articolul 111](art-111.md)
@@ -176,7 +176,7 @@ Legea nr. 31/1990, consolidated form in force from 2001-05-31. Source: https://l
 - [Articolul 161*)](art-161.md)
 - [Articolul 162](art-162.md)
 - [Articolul 163](art-163.md)
-- [Articolul 164](art-164.md)
+- [Articolul 164 - În cazul în care obligațiunile fac obiectul unei oferte publice definite ca atare de Legea nr. 52/1994*), emiterea și tranzacționarea lor sunt supuse acelei legi.](art-164.md)
 - [Articolul 165](art-165.md)
 - [Articolul 166](art-166.md)
 - [Articolul 167](art-167.md)
@@ -220,7 +220,7 @@ Legea nr. 31/1990, consolidated form in force from 2001-05-31. Source: https://l
 - [Articolul 205](art-205.md)
 - [Articolul 206](art-206.md)
 - [Articolul 207](art-207.md)
-- [Articolul 208](art-208.md)
+- [Articolul 208 - Majorarea capitalului social al unei societăți prin oferta publică de valori mobiliare, definită ca atare prin Legea nr. 52/1994*), este supusă acelei legi.](art-208.md)
 - [Articolul 209](art-209.md)
 - [Articolul 210](art-210.md)
 - [Articolul 211](art-211.md)
@@ -299,4 +299,4 @@ Legea nr. 31/1990, consolidated form in force from 2001-05-31. Source: https://l
 - [Articolul 284](art-284.md)
 - [Articolul 285](art-285.md)
 - [Articolul 286](art-286.md)
-- [Articolul 287 - Pe data intrării în vigoare a prezentei legi se abroga prevederile art. 77-220 și 236 din Codul comercial**), prevederile referitoare la întreprinderile mici și la asociațiile cu scop lucrativ, cu personalitate juridică, din Decretul-lege nr. 54/1990 privind organizarea și desfășurarea unor activități economice pe baza liberei inițiative, Decretul nr. 424/1972 privind constituirea și funcționarea societăților mixte în România, cu excepția art. 15, 28 alin. 1, art. 33 și 35 alin. 2 și 3, Decretul-lege nr. 96/1990 privind unele măsuri pentru atragerea investiției de capital străin în România.](art-287.md)
+- [Articolul 287 - Pe data intrării în vigoare a prezentei legi se abroga prevederile art. 77-220 și 236 din Codul comercial**), prevederile referitoare la întreprinderile mici și la asociațiile cu scop lucrativ, cu personalitate juridică, din Decretul-lege nr. 54/1990***) privind organizarea și desfășurarea unor activități economice pe baza liberei inițiative, Decretul nr. 424/1972****) privind constituirea și funcționarea societăților mixte în România, cu excepția art. 15, 28 alin. 1, art. 33 și 35 alin. 2 și 3, Decretul-lege nr. 96/1990 privind unele măsuri pentru atragerea investiției de capital străin în România.](art-287.md)
