@@ -3,14 +3,14 @@ code: "legea-31-1990"
 kind: "article"
 article: "8"
 path: ["Titlul II","Capitolul 1"]
-since: "2001-05-31"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
+since: "2003-04-21"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/43429"
 ---
 
 # Articolul 8
 
 Actul constitutiv al societății pe acțiuni sau în comandită pe acțiuni va cuprinde:
-a) numele și prenumele, locul și data nașterii, domiciliul și cetățenia asociaților, persoane fizice; denumirea, sediul și naționalitatea asociaților, persoane juridice. La societatea în comandită pe acțiuni se vor arata asociații comanditari și asociații comanditati;
+a) numele și prenumele, codul numeric personal, locul și data nașterii, domiciliul și cetățenia asociaților persoane fizice; denumirea, sediul și naționalitatea asociaților persoane juridice, numărul de înregistrare în registrul comerțului sau codul unic de înregistrare, potrivit legii naționale; la societatea în comandită pe acțiuni se vor arata asociații comanditari și asociații comanditati, precum și reprezentantul fiscal, dacă este cazul;
 b) forma, denumirea, sediul și, dacă este cazul, emblema societății;
 c) obiectul de activitate al societății, cu precizarea domeniului și a activității principale;
 d) capitalul social subscris și cel vărsat. La constituire, capitalul social subscris, vărsat de fiecare acționar, nu va putea fi mai mic de 30% din cel subscris, dacă prin lege nu se prevede altfel. Restul de capital social va trebui vărsat în termen de 12 luni de la înmatriculare;
@@ -28,3 +28,4 @@ o) operațiunile încheiate de asociați în contul societății ce se constitui
 p) modul de dizolvare și de lichidare a societății.
 ---------------
 Lit. i) a art. 8 a fost modificată de art. 8 din LEGEA nr. 99 din 26 mai 1999 publicată în MONITORUL OFICIAL nr. 236 din 27 mai 1999.
+Litera a) a art. 8 a fost modificată de LEGEA nr. 161 din 19 aprilie 2003 publicată în MONITORUL OFICIAL nr. 279 din 21 aprilie 2003.
