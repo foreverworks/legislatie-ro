@@ -3,11 +3,11 @@ code: "legea-31-1990"
 kind: "article"
 article: "28"
 path: ["Titlul II","Capitolul 2"]
-since: "2001-05-31"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
+since: "2004-07-29"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/54591"
 ---
 
 # Articolul 28
 
-(1) Vărsămintele efectuate, potrivit art. 20, pentru constituirea societății prin subscripție publică vor fi predate persoanelor însărcinate cu încasarea lor, prin actul constitutiv, iar în lipsa unei dispoziții, persoanelor desemnate prin decizia consiliului de administrație, după prezentarea certificatului la oficiul registrului comerțului, din care rezultă înmatricularea societății.
-(2) Dacă constituirea societății nu a avut loc, restituirea vărsămintelor se va face direct acceptanților.
+(1) Varsamintele efectuate, potrivit art. 20, pentru constituirea societatii prin subscriptie publică vor fi predate persoanelor insarcinate cu incasarea lor, prin actul constitutiv, iar în lipsa unei dispozitii, persoanelor desemnate prin decizia consiliului de administratie, după prezentarea certificatului la oficiul registrului comerțului, din care rezultă inmatricularea societatii.
+(2) Dacă constituirea societatii nu a avut loc, restituirea varsamintelor se va face direct acceptantilor.
