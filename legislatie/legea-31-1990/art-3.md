@@ -2,20 +2,13 @@
 code: "legea-31-1990"
 kind: "article"
 article: "3"
-path: ["Titlul II","Capitolul I"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul I"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
 # Articolul 3
 
-Societatea în nume colectiv sau în comandită simpla se constituie prin contract de societate, încheiat în forma autentică. Contractul trebuie să cuprindă:
-- numele și prenumele sau denumirea asociaților, domiciliul ori sediul și cetățenia sau naționalitatea acestora;
-- forma, denumirea și sediul societății;
-- obiectul societății;
-- capitalul social subscris și vărsat cu menționarea aportului fiecărui asociat, în numerar sau alte bunuri, valoarea lor și modul evaluării, precum și data la care se va vărsa integral capitalul social subscris;
-- asociații care administrează și reprezintă societatea, cu stabilirea limitei puterilor lor;
-- partea fiecărui asociat la beneficii și pierderi;
-- localitățile din țara sau străinătate unde societatea înființează sucursale ori filiale;
-- durata societății;
-- modul de dizolvare și lichidare a societății.
+(1) Obligațiile sociale sunt garantate cu patrimoniul social.
+(2) Asociații în societatea în nume colectiv și asociații comanditati în societatea în comandită simpla sau în comandită pe acțiuni răspund nelimitat și solidar pentru obligațiile sociale. Creditorii societății se vor indrepta mai întâi împotriva acesteia pentru obligațiile ei și, numai dacă societatea nu le plătește în termen de cel mult 15 zile de la data punerii în întârziere, se vor putea indrepta împotriva acestor asociați.
+(3) Actionarii, asociații comanditari, precum și asociații în societatea cu răspundere limitată răspund numai până la concurenta capitalului social subscris.

@@ -2,11 +2,11 @@
 code: "legea-31-1990"
 kind: "article"
 article: "88"
-path: ["Titlul III","Capitolul IV","Secțiunea II"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul III","Capitolul 3"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
-# Articolul 88 - Hotărîrile adunărilor se iau prin vot deschis.
+# Articolul 88
 
-Oricare ar fi prevederile contractului de societate și statutului, votul secret este obligatoriu pentru alegerea membrilor consiliului de administrație și a cenzorilor, pentru revocarea lor și pentru luarea hotărîrilor referitoare la răspunderea administratorilor.
+Administrația societății în comandită simpla se va incredinta unuia sau mai multor asociați comanditati.

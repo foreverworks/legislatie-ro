@@ -2,11 +2,13 @@
 code: "legea-31-1990"
 kind: "article"
 article: "36"
-path: ["Titlul III","Capitolul I"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul II","Capitolul 3"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
-# Articolul 36 - Pe durata societății, creditorii asociatului pot să-și exercite drepturile lor numai asupra părții din beneficiile cuvenite asociatului după bilanțul social, iar după dizolvarea societății, asupra părții ce i s-ar cuveni prin lichidare.
+# Articolul 36
 
-Creditorii prevăzuți la alin. 1 pot totuși popri, în timpul duratei societății, părțile ce s-ar cuveni asociaților prin lichidare sau sechestru și vinde acțiunile debitorului lor.
+(1) Controlul legalității actelor sau faptelor care, potrivit legii, se înregistrează în registrul comerțului se exercită de justiție printr-un judecător delegat.
+(2) La începutul fiecărui an judecătoresc, președintele tribunalului va delega, la oficiul registrului comerțului, unul sau mai mulți judecători ai tribunalului.
+(3) Judecătorul delegat va putea dispune efectuarea unei expertize, în contul părților, precum și administrarea altor dovezi.

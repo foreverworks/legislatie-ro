@@ -2,13 +2,16 @@
 code: "legea-31-1990"
 kind: "article"
 article: "30"
-path: ["Titlul II","Capitolul II"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul II","Capitolul 2"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
-# Articolul 30 - Adunarea constitutivă va hotărî asupra cotei de participare din beneficiul net ce revine fondatorilor unei societăți constituite prin subscripție publică.
+# Articolul 30
 
-Cota prevăzută la alin. 1 nu poate depăși 6% din beneficiul net și nu poate fi acordată pentru o perioadă mai mare de cinci ani de la data constituirii societății.
-În cazul maririi capitalului social, dreptul fondatorilor va putea fi exercitat numai asupra beneficiului corespunzător capitalului inițial.
-Pot beneficia de dispozițiile acestui articol numai persoanele fizice cărora li s-a recunoscut calitatea de fondatori prin contractul de societate.
+(1) Fondatorii și primii administratori sunt solidar răspunzători, din momentul constituirii societății, față de societate și de terți pentru:
+- subscrierea integrală a capitalului social și efectuarea vărsămintelor stabilite de lege sau de actul constitutiv;
+- existenta aporturilor în natura;
+- veridicitatea publicațiilor făcute în vederea constituirii societății.
+(2) Fondatorii sunt răspunzători, de asemenea, de valabilitatea operațiunilor încheiate în contul societății înainte de constituire și luate de aceasta asupra sa.
+(3) Adunarea generală nu va putea da descărcare fondatorilor și primilor administratori, pentru răspunderea ce le revine în temeiul acestui articol și al art. 49 și 53, timp de 5 ani.

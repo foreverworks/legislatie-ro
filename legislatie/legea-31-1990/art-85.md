@@ -2,11 +2,12 @@
 code: "legea-31-1990"
 kind: "article"
 article: "85"
-path: ["Titlul III","Capitolul IV","Secțiunea II"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul III","Capitolul 2"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
-# Articolul 85 - Acționarul care, într-o anumită operație, are fie personal, fie ca mandatar al unei alte persoane, un interes contrar aceluia al societății, va trebui să se abțină de la deliberările privind acea operație.
+# Articolul 85
 
-Acționarul care contravine acestei dispoziții este răspunzător de daunele produse societății, dacă, fără votul sau, nu s-ar fi obținut majoritatea cerută.
+(1) Asociații sunt obligați nelimitat și solidar pentru operațiunile îndeplinite în numele societății de persoanele care o reprezintă.
+(2) Hotărârea judecătorească obținută împotriva societății este opozabilă fiecărui asociat.

@@ -2,13 +2,11 @@
 code: "legea-31-1990"
 kind: "article"
 article: "19"
-path: ["Titlul II","Capitolul II"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul II","Capitolul 2"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
 # Articolul 19
 
-Nu vor putea fi numiți experți;
-- rudele sau afinii, pînă la gradul al patrulea inclusiv, ori sotii acelora care au constituit aporturi în natura sau ai fondatorilor;
-- persoanele care primesc, sub orice formă, pentru funcțiile pe care le îndeplinesc, altele decît aceea de expert, un salariu sau o remunerație de la fondatori sau de la cei ce au constituit aporturi în natură.
+Cel mai târziu în termen de 15 zile de la data închiderii subscrierii, fondatorii vor convoca adunarea constitutivă, printr-o înștiințare publicată în Monitorul Oficial al României, Partea a IV-a, și în doua ziare cu larga răspândire, cu 15 zile înainte de data fixată pentru adunare. Înștiințarea va cuprinde locul și data adunării, care nu poate depăși doua luni de la data închiderii subscrierii, și precizarea problemelor care vor face obiectul discuțiilor.

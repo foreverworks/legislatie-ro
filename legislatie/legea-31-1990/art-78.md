@@ -2,12 +2,13 @@
 code: "legea-31-1990"
 kind: "article"
 article: "78"
-path: ["Titlul III","Capitolul IV","Secțiunea II"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul III","Capitolul 2"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
-# Articolul 78 - În înștiințarea pentru prima adunare generală se va putea fixa ziua și ora pentru cea de-a doua adunare, cînd cea dinții nu s-ar putea tine.
+# Articolul 78
 
-A doua adunare nu se poate întruni în chiar ziua fixată pentru prima adunare.
-Dacă ziua pentru a doua adunare nu este arătată în înștiințarea publicată pentru prima adunare, termenul prevăzut în art. 77 va putea fi redus la 8 zile.
+(1) Dacă un administrator ia inițiativa unei operațiuni ce depășește limitele operațiunilor obișnuite comerțului pe care îl exercita societatea, acesta trebuie să înștiințeze pe ceilalți administratori, înainte de a o încheia, sub acțiunea suportării pierderilor ce ar rezultă din aceasta.
+(2) În caz de opoziție a vreunuia dintre ei, vor decide asociații care reprezintă majoritatea absolută a capitalului social.
+(3) Operațiunea încheiată în contra opoziției făcute este valabilă față de terții cărora nu li se va fi comunicat aceasta opoziție.

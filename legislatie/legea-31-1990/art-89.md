@@ -2,14 +2,13 @@
 code: "legea-31-1990"
 kind: "article"
 article: "89"
-path: ["Titlul III","Capitolul IV","Secțiunea II"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul III","Capitolul 3"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
-# Articolul 89 - Un proces-verbal, semnat de președinte și secretar, va constata îndeplinirea formalităților de convocare, data și locul adunării, acționarii prezenți, numărul acțiunilor, dezbaterile în rezumat, hotărîrile luate, iar la cererea acționarilor, declarațiile făcute de ei în ședința.
+# Articolul 89
 
-La procesul-verbal se vor anexa actele referitoare la convocare, precum și listele de prezenta a acționarilor.
-Procesul-verbal va fi trecut în registrul adunărilor generale.
-Pentru a fi opozabile terților, hotărîrile adunării vor fi depuse în termen de 15 zile la registrul comerțului, pentru a fi menționate în extras în registru și publicate în Monitorul Oficial.
-Ele nu vor putea fi executate mai înainte de aducerea la îndeplinire a acestor formalități.
+(1) Comanditarul poate încheia operațiuni în contul societății numai pe baza unei procuri speciale pentru operațiuni determinate, data de reprezentanții societății și înscrisă în registrul comerțului. În caz contrar, comanditarul devine răspunzător față de terți nelimitat și solidar, pentru toate obligațiunile societății contractate de la data operațiunii încheiate de el.
+(2) Comanditarul poate îndeplini servicii în administrația interna a societății, poate face acte de supraveghere, poate participa la numirea și la revocarea administratorilor, în cazurile prevăzute de lege, sau poate acorda, în limitele actului constitutiv, autorizarea administratorilor pentru operațiunile ce depășesc puterile lor.
+(3) Comanditarul are, de asemenea, dreptul de a cere copie de pe bilanțul contabil și de pe contul de profit și pierderi și de a controla exactitatea lor prin cercetarea registrelor comerciale și a celorlalte documente justificative.

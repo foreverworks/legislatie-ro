@@ -2,11 +2,12 @@
 code: "legea-31-1990"
 kind: "article"
 article: "54"
-path: ["Titlul III","Capitolul II"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul II","Capitolul 4"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
-# Articolul 54 - Asociatul care a depus ca aport una sau mai multe creanțe nu este liberat cît timp societatea nu a obținut plata sumei pentru care au fost aduse.
+# Articolul 54
 
-Dacă plata nu s-a putut obține prin urmărirea debitorului cedat, asociatul, în afară de daune, răspunde de suma datorată, cu dobînda legală din ziua scadentei creanțelor.
+(1) Nici societatea și nici terții nu pot opune, pentru a se sustrage de la obligațiile asumate, o neregularitate în numirea reprezentanților, administratorilor sau a altor persoane care fac parte din organele societății, atunci când aceasta numire a fost publicată în conformitate cu legea.
+(2) Societatea nu poate invoca față de terți numirile în funcțiile menționate în alineatul precedent sau încetarea acestor funcții, dacă ele nu au fost publicate în conformitate cu legea.

@@ -2,13 +2,11 @@
 code: "legea-31-1990"
 kind: "article"
 article: "57"
-path: ["Titlul III","Capitolul II"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul II","Capitolul 4"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
-# Articolul 57 - Cesiunea aportului de capital social este posibila dacă a fost permisă prin contractul de societate.
+# Articolul 57
 
-Cesiunea nu liberează pe asociatul cedent de ceea ce mai datorează societății din aportul sau de capital.
-Fața de terți, cedentul rămîne răspunzător potrivit art. 168.
-Cînd contractul prevede cazurile de retragere a unui asociat, se vor aplica dispozițiile art. 168 și 170.
+Nulitatea nu poate fi declarata în cazul în care cauza ei, invocată în cererea de anulare, a fost înlăturată înainte de a se pune concluzii în fond la tribunal.

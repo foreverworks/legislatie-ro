@@ -2,11 +2,11 @@
 code: "legea-31-1990"
 kind: "article"
 article: "53"
-path: ["Titlul III","Capitolul II"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul II","Capitolul 4"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
 # Articolul 53
 
-Cînd aportul la capitalul social aparține mai multor persoane, acestea sînt obligate solidar față de societate și trebuie să desemneze un reprezentant comun pentru exercitarea drepturilor decurgînd din acest aport.
+Fondatorii, reprezentanții și alte persoane, care au lucrat în numele unei societăți în curs de constituire, răspund solidar și nelimitat față de terți pentru actele juridice încheiate cu aceștia în contul societății, în afară de cazul în care societatea, după ce a dobândit personalitate juridică, le-a preluat asupra sa. Actele astfel preluate sunt considerate a fi fost ale societății încă de la data încheierii lor.

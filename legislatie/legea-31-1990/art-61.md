@@ -2,14 +2,12 @@
 code: "legea-31-1990"
 kind: "article"
 article: "61"
-path: ["Titlul III","Capitolul IV","Secțiunea I"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul II","Capitolul 5"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
-# Articolul 61 - În societatea pe acțiuni, capitalul social este reprezentat prin acțiuni emise de societate, care pot fi nominative sau la purtător.
+# Articolul 61
 
-Felul acțiunilor va fi determinat prin contractul de societate și statut; în caz contrar, ele vor fi la purtător.
-Acțiunile nu vor putea fi emise pentru o sumă mai mica decît valoarea nominală.
-Acțiunile neplătite în întregime sînt întotdeauna nominative.
-Capitalul social nu va putea fi majorat și nu se vor putea emite noi acțiuni pînă nu vor fi complet achitate cele din emisiunea precedenta.
+(1) Hotărârile asociaților privitoare la modificarea actului constitutiv pot fi atacate cu opoziție de către creditorii sociali și de către alte persoane prejudiciate prin aceste hotărâri.
+(2) În sensul prezentei legi, prin hotărârea asociaților se înțelege și hotărârea organelor statutare ale societății, iar termenul asociați include și actionarii, în afară de cazul în care din context rezultă altfel.

@@ -2,11 +2,11 @@
 code: "legea-31-1990"
 kind: "article"
 article: "97"
-path: ["Titlul III","Capitolul IV","Secțiunea III"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul III","Capitolul 4","Secțiunea I"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
-# Articolul 97 - Pentru valabilitatea deciziilor consiliului de administrație, este necesară prezenta personală a cel puțin jumătate din numărul administratorilor, dacă prin contractul de societate sau statut nu se prevede un număr mai mare.
+# Articolul 97
 
-Deciziile se iau cu majoritatea absolută a membrilor prezenți.
+În cazul în care nu a emis și nu a eliberat acțiuni în forma materială, societatea, din oficiu sau la cererea acționarilor, le va elibera câte un certificat de acționar cuprinzând datele prevăzute la art. 93 alin. (2) și (3) și, în plus, numărul, categoria și valoarea nominală a acțiunilor, proprietate a acționarului, poziția la care acesta este înscris în registrul acționarilor și, după caz, numărul de ordine al acțiunilor.

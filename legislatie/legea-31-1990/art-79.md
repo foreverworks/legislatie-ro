@@ -2,12 +2,12 @@
 code: "legea-31-1990"
 kind: "article"
 article: "79"
-path: ["Titlul III","Capitolul IV","Secțiunea II"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul III","Capitolul 2"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
-# Articolul 79 - Administratorii sînt obligați sa convoace de îndată adunarea generală, la cererea acționarilor reprezentind a zecea parte din capitalul social sau o cota mai mica, dacă în contractul de societate se prevede astfel și dacă cererea cuprinde dispoziții ce intră în atribuțiile adunării.
+# Articolul 79
 
-Adunarea va avea loc în termen de o luna de la cerere.
-Dacă administratorii nu convoacă adunarea, instanța de la sediul societății, cu audierea părților, va putea ordona convocarea, desemnînd dintre acționari persoana care o va prezida.
+(1) Asociatul care, într-o operațiune determinata, are, pe cont propriu sau pe contul altuia, interese contrare acelora ale societății, nu poate lua parte la nici o deliberare sau decizie privind aceasta operațiune.
+(2) Asociatul care contravine dispozițiilor alin. (1) este răspunzător de daunele cauzate societății, dacă, fără votul sau, nu s-ar fi obținut majoritatea cerută.

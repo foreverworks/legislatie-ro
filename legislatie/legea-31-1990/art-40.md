@@ -2,11 +2,12 @@
 code: "legea-31-1990"
 kind: "article"
 article: "40"
-path: ["Titlul III","Capitolul I"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul II","Capitolul 3"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
-# Articolul 40 - Administratorii pot face toate operațiile cerute pentru aducerea la îndeplinire a obiectului societății, afară de restricțiile arătate în contractul de societate.
+# Articolul 40
 
-Ei sînt obligați sa ia parte la toate adunările societății, la consiliile de administrație și organele de conducere similare acestora.
+(1) Societatea comercială este persoana juridică de la data înmatriculării în registrul comerțului.
+(2) Înmatricularea se efectuează în termen de 24 de ore de la data la care încheierea judecătorului delegat a devenit irevocabilă.

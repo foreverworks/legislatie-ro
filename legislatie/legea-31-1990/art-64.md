@@ -2,11 +2,11 @@
 code: "legea-31-1990"
 kind: "article"
 article: "64"
-path: ["Titlul III","Capitolul IV","Secțiunea I"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul II","Capitolul 5"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
-# Articolul 64 - Dreptul de proprietate asupra acțiunilor nominative se transmite prin declarația făcuta în registrul de acțiuni al emitentului, subscrisă de cedent și de cesionar sau de mandatarii lor, și prin mențiunea făcuta pe acțiune.
+# Articolul 64
 
-Subscriitorii și cesionarii ulteriori sînt răspunzători solidar de plată integrală a acțiunilor timp de 3 ani, socotiți de la data cînd s-a făcut mențiunea de transmitere în registrul societății.
+Citarea părților în fața judecătorului delegat și comunicarea actelor sale se fac, de către oficiul registrului comerțului, prin posta, cu scrisoare recomandată, atașându-se recipisa la dosar, sau prin agenți ai oficiului registrului comerțului, ori în condițiile Codului de procedura civilă.

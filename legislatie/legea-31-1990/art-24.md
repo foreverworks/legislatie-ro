@@ -2,16 +2,14 @@
 code: "legea-31-1990"
 kind: "article"
 article: "24"
-path: ["Titlul II","Capitolul II"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul II","Capitolul 2"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
-# Articolul 24 - Sentința va fi depusă în termen de 15 zile de la data cînd a rămas definitivă, împreună cu contractul, la registrul comerțului sediului social, pentru a fi înscrise, și la administrația financiară. Sentința va fi publicată în Monitorul Oficial. Contractul de societate și statutul se publică, la cererea părților, integral sau în extras.
+# Articolul 24
 
-Societatea este persoana juridică din ziua înmatriculării în registrul comerțului. Înmatricularea se face numai cu respectarea art. 4 alin. ultim.
-Dispozițiile art. 5 și 6 se vor aplica atît societăților pe acțiuni, cît și celor în comandită pe acțiuni.
-
-## Note
-
-> (la 04-06-1991, Articolul 24 din Capitolul 2 , Titlul II a fost modificat de Articolul UNIC din LEGEA nr. 41 din 1 iunie 1991, publicată în MONITORUL OFICIAL nr. 120 din 04 iunie 1991 )
+(1) În adunarea constitutivă, fiecare acceptant are dreptul la un vot, indiferent de acțiunile subscrise. El poate fi reprezentat și prin procura specială.
+(2) Nimeni nu poate reprezenta mai mult de 5 acceptanți.
+(3) Acceptanții care au constituit aporturi în natura nu au drept de vot în deliberările referitoare la aporturile lor, chiar dacă ei sunt și subscriitori de acțiuni în numerar ori se prezintă ca mandatari ai altor acceptanți.
+(4) Adunarea constitutivă este legală dacă sunt prezenți jumătate plus unu din numărul acceptanților și ia hotărâri cu votul majorității simple a celor prezenți.

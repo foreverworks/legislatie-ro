@@ -2,12 +2,16 @@
 code: "legea-31-1990"
 kind: "article"
 article: "48"
-path: ["Titlul III","Capitolul II"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul II","Capitolul 4"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
-# Articolul 48 - Dacă un administrator ia inițiativa unei operații ce depășește limitele operațiilor obișnuite comerțului pe care îl exercita societatea, trebuie să înștiințeze pe ceilalți administratori, înainte de a o încheia, sub sancțiunea suportării pierderilor ce ar rezultă din aceasta.
+# Articolul 48
 
-În caz de opoziție a vreunuia dintre ei, vor decide asociații care reprezintă majoritatea absolută a capitalului social.
-Operația încheiată în contra opoziției făcute este valabilă față de terții cărora nu li se va fi comunicat aceasta opoziție.
+(1) În cazul unor neregularități constatate după înmatriculare, societatea este obligată sa ia măsuri pentru înlăturarea lor, în cel mult 8 zile de la data constatării acelor neregularități.
+(2) Dacă societatea nu se conformează, orice persoană interesată poate cere tribunalului sa oblige organele societății, sub sancțiunea plății de daune cominatorii, să le regularizeze.
+(3) Dreptul la acțiunea de regularizare se prescrie prin trecerea unui termen de un an de la data înmatriculării societății**).
+-------------
+**) Potrivit art. VIII din Ordonanța de urgenta a Guvernului nr. 32/1997, dispozițiile legale referitoare la taxa de timbru și la timbrul judiciar pentru cererile în contencios administrativ privind anularea unui act administrativ se aplică în mod corespunzător recursului, opoziției și acțiunii de regularizare.
+Cererile introduse de camerele de comerț și industrie teritoriale, în temeiul ordonanței de urgenta, nu sunt supuse taxei de timbru și nici timbrului judiciar.

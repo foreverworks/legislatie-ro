@@ -2,11 +2,11 @@
 code: "legea-31-1990"
 kind: "article"
 article: "16"
-path: ["Titlul II","Capitolul II"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul II","Capitolul 1"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
-# Articolul 16 - Adunarea alege un președinte și doi sau mai mulți secretari. Participarea acceptanților se va constata prin liste de prezenta, semnate de fiecare dintre ei și vizate de președinte și secretar.
+# Articolul 16
 
-Oricare acceptant are dreptul să facă observații asupra listei afișate de fondatori, înainte de a se intră în ordinea de zi a adunării, care va decide.
+La autentificarea actului constitutiv se va prezenta dovada eliberata de oficiul registrului comerțului privind disponibilitatea firmei și a emblemei.

@@ -2,14 +2,16 @@
 code: "legea-31-1990"
 kind: "article"
 article: "95"
-path: ["Titlul III","Capitolul IV","Secțiunea III"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul III","Capitolul 4","Secțiunea I"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
-# Articolul 95 - Fiecare administrator va trebui să depună o garanție pentru administrația sa prevăzută în contractul de societate sau în statut ori, în lipsa unei prevederi în acestea, aprobată de adunarea generală a acționarilor. Garanția nu poate fi mai mica decît valoarea a 10 acțiuni sau dublul remunerației lunare.
+# Articolul 95
 
-Dacă administratorul este acționar, garanția se poate constitui, la cererea acestuia, prin depunerea a 10 acțiuni, care, pe perioada mandatului, sînt inalienabile și se păstrează la societate.
-Garanția se va depune înainte de intrarea în funcțiune a administratorului; ea poate fi depusa și de un terț.
-Dacă garanția nu va fi depusa înainte de data la care trebuie să între în funcțiune, administratorul este considerat demisionat.
-Garanția rămîne în casa societății și nu va putea fi restituită administratorului decît după ce adunarea generală a aprobat bilanțul ultimului exercițiu, în care administratorul a funcționat, și i-a dat descărcare.
+(1) Se pot emite acțiuni preferențiale cu dividend prioritar fără drept de vot, ce conferă titularului:
+a) dreptul la un dividend prioritar prelevat asupra beneficiului distribuibil al exercițiului financiar, înaintea oricărei alte prelevări;
+b) drepturile recunoscute acționarilor cu acțiuni ordinare, cu excepția dreptului de a participa și de a vota, în temeiul acestor acțiuni, în adunările generale ale acționarilor.
+(2) Acțiunile cu dividend prioritar, fără drept de vot, nu pot depăși o pătrime din capitalul social și vor avea aceeași valoare nominală ca și acțiunile ordinare.
+(3) Reprezentanții, administratorii și cenzorii societății nu pot fi titulari de acțiuni cu dividend prioritar fără drept de vot.
+(4) Acțiunile preferențiale și acțiunile ordinare vor putea fi convertite dintr-o categorie în cealaltă prin hotărârea adunării generale extraordinare a acționarilor, luată în condițiile art. 115.

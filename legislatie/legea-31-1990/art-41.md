@@ -2,12 +2,13 @@
 code: "legea-31-1990"
 kind: "article"
 article: "41"
-path: ["Titlul III","Capitolul I"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul II","Capitolul 3"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
-# Articolul 41 - Administratorii care au dreptul de a reprezenta societatea nu-l pot transmite decît dacă aceasta facultate li s-a acordat în mod expres.
+# Articolul 41 - Abrogat.
 
-În cazul încălcării prevederilor alin. 1, societatea nu este obligată față de terți, dar poate pretinde de la cel substituit beneficiile rezultate din operație.
-Administratorul care, fără drept, își substituie altă persoană răspunde solidar cu aceasta pentru eventualele pagube produse societății.
+--------------
+Art. 41 a fost abrogat de art. 18 din ORDONANȚA DE URGENȚĂ nr. 76 din 24 mai 2001
+publicată în MONITORUL OFICIAL nr. 283 din 31 mai 2001.

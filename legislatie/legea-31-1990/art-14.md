@@ -2,11 +2,14 @@
 code: "legea-31-1990"
 kind: "article"
 article: "14"
-path: ["Titlul II","Capitolul II"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul II","Capitolul 1"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
 # Articolul 14
 
-Dacă subscrierile publice depășesc capitalul social prevăzut în prospectul de emisiune sau sînt mai mici decît acesta, fondatorii sînt obligați sa supună aprobării adunării constitutive mărirea sau, după caz, micșorarea capitalului social la nivelul subscripției.
+(1) O persoana fizica sau o persoană juridică nu poate fi asociat unic decât într-o singura societate cu răspundere limitată.
+(2) O societate cu răspundere limitată nu poate avea ca asociat unic o alta societate cu răspundere limitată, alcătuită dintr-o singura persoana.
+(3) În caz de încălcare a prevederilor alin. (1) și (2), statul, prin Ministerul Finanțelor, va cere dizolvarea pe cale judecătorească a unei societăți astfel constituită. De asemenea, camera de comerț și industrie teritorială sau oricare persoana interesată poate cere dizolvarea pe cale judecătorească a unei societăți constituite cu încălcarea prevederilor de mai sus.
+(4) Pe baza hotărârii de dizolvare, lichidarea se va face în condițiile prevăzute de prezenta lege pentru societățile cu răspundere limitată.

@@ -2,12 +2,12 @@
 code: "legea-31-1990"
 kind: "article"
 article: "20"
-path: ["Titlul II","Capitolul II"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul II","Capitolul 2"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
-# Articolul 20 - După ce experții au depus raportul, fondatorii convoacă din nou adunarea constitutivă, conform dispozițiilor art. 12.
+# Articolul 20
 
-Dacă valoarea aporturilor în natura, stabilită de experți, este inferioară cu o cincime aceleia arătate de fondatori în prospectul de emisiune, oricare acceptant se poate retrage anuntind pe fondatori, pînă la ziua fixată pentru adunarea constitutivă.
-Acțiunile revenind acceptanților care s-au retras pot fi preluate de fondatori sau alte persoane, pe cale de subscripție publică, în termen de 30 de zile.
+(1) Societatea se poate constitui numai dacă întregul capital social a fost subscris și fiecare acceptant a vărsat în numerar jumătate din valoarea acțiunilor subscrise la Casa de Economii și Consemnațiuni ori la o societate bancară sau la una dintre unitățile acestora. Restul din capitalul social subscris va trebui vărsat în termen de 12 luni de la înmatriculare.
+(2) Acțiunile ce reprezintă aporturi în natura vor trebui acoperite integral.

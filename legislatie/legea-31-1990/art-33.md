@@ -2,11 +2,11 @@
 code: "legea-31-1990"
 kind: "article"
 article: "33"
-path: ["Titlul II","Capitolul III"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul II","Capitolul 2"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
 # Articolul 33
 
-Dacă, în afară de părți sociale, asociații sau vreunul dintre ei se obligă față de societate și la prestații periodice în natura, contractul de societate va determina conținutul, durata și modalitățile prestațiilor, remunerația cuvenită și sancțiunile împotriva asociaților care nu vor îndeplini obligațiile asumate.
+Dreptul la acțiune în daune se prescrie prin trecerea a 6 luni de la data adunării generale a acționarilor care a hotărât dizolvarea anticipata.

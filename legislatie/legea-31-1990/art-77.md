@@ -2,14 +2,12 @@
 code: "legea-31-1990"
 kind: "article"
 article: "77"
-path: ["Titlul III","Capitolul IV","Secțiunea II"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul III","Capitolul 2"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
-# Articolul 77 - Adunarea generală va fi convocată de administratori de cîte ori va fi nevoie, în conformitate cu dispozițiile din statut.
+# Articolul 77
 
-Termenul de întrunire în nici un caz nu poate fi mai mic de 15 zile de la publicarea convocării.
-Convocarea va fi publicată în Monitorul Oficial și într-unul dintre ziarele raspindite din localitatea în care se afla sediul societății sau din cea mai apropiată localitate.
-Convocarea va cuprinde locul și data ținerii adunării, precum și ordinea de zi, cu arătarea explicita a tuturor problemelor care vor face obiectul dezbaterilor adunării.
-Cînd în ordinea de zi figurează propuneri pentru modificarea statutului, convocarea va trebui sa cuprindă textul integral al propunerilor.
+(1) Asociații care reprezintă majoritatea absolută a capitalului social pot alege unul sau mai mulți administratori dintre ei, fixându-le puterile, durata însărcinării și eventuala lor remunerație, afară numai dacă prin actul constitutiv nu se dispune altfel.
+(2) Cu aceeași majoritate asociații pot decide asupra revocării administratorilor sau asupra limitării puterilor lor, afară de cazul în care administratorii au fost numiți prin actul constitutiv.

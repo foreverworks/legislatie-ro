@@ -2,11 +2,11 @@
 code: "legea-31-1990"
 kind: "article"
 article: "44"
-path: ["Titlul III","Capitolul I"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul II","Capitolul 3"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
-# Articolul 44 - În orice act, scrisoare sau publicație emanind de la societate, pe lîngă denumire și numărul de ordine din registrul comerțului, trebuie să se arate forma juridică și sediul societății.
+# Articolul 44
 
-Pentru societatea cu răspundere limitată, va trebui arătat și capitalul social, iar pentru societatea pe acțiuni și în comandită pe acțiuni se va arata și capitalul social, din care cel efectiv vărsat, potrivit ultimului bilanț aprobat.
+Societățile comerciale străine pot înființa în România, cu respectarea legii române, filiale, precum și sucursale, agenții, reprezentante sau alte sedii secundare, dacă acest drept le este recunoscut de legea statutului lor organic.

@@ -2,16 +2,18 @@
 code: "legea-31-1990"
 kind: "article"
 article: "93"
-path: ["Titlul III","Capitolul IV","Secțiunea III"]
-since: "1991-06-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/221405"
+path: ["Titlul III","Capitolul 4","Secțiunea I"]
+since: "2001-05-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35955"
 ---
 
-# Articolul 93 - Societatea pe acțiuni este administrată de unu sau mai mulți administratori, temporari și revocabili.
+# Articolul 93
 
-Cînd sînt mai mulți administratori, ei constituie un consiliul de administrație.
-Unicul administrator sau președintele consiliului de administrație și cel puțin jumătate din numărul administratorilor vor fi cetățeni români, dacă prin contractul de societate sau statut nu se prevede altfel.
-Numirea și înlocuirea administratorilor se fac exclusiv de către adunarea generală.
-Primii administratori pot fi numiți prin contractul de societate, însă termenul mandatului lor nu poate fi mai mare de patru ani.
-Dacă nu s-a stabilit durata mandatului prin contractul de societate sau statut, el este pentru doi ani.
-Administratorii sînt reeligibili cînd prin contractul de societate sau statut nu se prevede altfel.
+(1) Valoarea nominală a unei acțiuni nu va putea fi mai mica de 1.000 lei.
+(2) Acțiunile vor cuprinde:
+a) denumirea și durata societății;
+b) data actului constitutiv, numărul din registrul comerțului sub care este înmatriculată societatea și numărul Monitorului Oficial al României, Partea a IV-a, în care s-a făcut publicarea;
+c) capitalul social, numărul acțiunilor și numărul lor de ordine, valoarea nominală a acțiunilor și vărsămintele efectuate;
+d) avantajele acordate fondatorilor.
+(3) Pentru acțiunile nominative se vor mai menționa: numele, prenumele și domiciliul acționarului, persoana fizica; denumirea, sediul și numărul de înmatriculare ale acționarului, persoana juridică.
+(4) Acțiunile trebuie să poarte semnatura a doi administratori, când sunt mai mulți, sau a unicului administrator.
