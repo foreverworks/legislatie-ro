@@ -2,14 +2,14 @@
 code: "cod-muncii"
 title: "Codul muncii"
 act: "Legea nr. 53/2003"
-consolidation: "2003-12-22"
-document_id: 49193
-source: "https://legislatie.just.ro/Public/DetaliiDocument/49193"
+consolidation: "2005-07-05"
+document_id: 62924
+source: "https://legislatie.just.ro/Public/DetaliiDocument/62924"
 ---
 
 # Codul muncii
 
-Legea nr. 53/2003, consolidated form in force from 2003-12-22. Source: https://legislatie.just.ro/Public/DetaliiDocument/49193
+Legea nr. 53/2003, consolidated form in force from 2005-07-05. Source: https://legislatie.just.ro/Public/DetaliiDocument/62924
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
@@ -29,7 +29,7 @@ Legea nr. 53/2003, consolidated form in force from 2003-12-22. Source: https://l
 - [Articolul 16](art-16.md)
 - [Articolul 17](art-17.md)
 - [Articolul 18](art-18.md)
-- [Articolul 19](art-19.md)
+- [Articolul 19 - În situația în care angajatorul nu își executa obligația de informare prevăzută la art. 17 și 18, salariatul este în drept sa sesizeze, în termen de 30 de zile de la data neîndeplinirii acestei obligații, instanța judecătorească competența și să solicite despăgubiri corespunzătoare prejudiciului pe care l-a suferit ca urmare a neexecutării de către angajator a obligației de informare.](art-19.md)
 - [Articolul 20](art-20.md)
 - [Articolul 21](art-21.md)
 - [Articolul 22](art-22.md)
@@ -177,11 +177,10 @@ Legea nr. 53/2003, consolidated form in force from 2003-12-22. Source: https://l
 - [Articolul 164](art-164.md)
 - [Articolul 165](art-165.md)
 - [Articolul 166](art-166.md)
-- [Articolul 167](art-167.md)
-- [Articolul 168](art-168.md)
+- [Articolul 167 - Constituirea și utilizarea fondului de garantare pentru plata creanțelor salariale se vor reglementa prin lege specială.](art-167.md)
 - [Articolul 169](art-169.md)
 - [Articolul 170](art-170.md)
-- [Articolul 171](art-171.md)
+- [Articolul 171 - ----------------](art-171.md)
 - [Articolul 172](art-172.md)
 - [Articolul 173](art-173.md)
 - [Articolul 174](art-174.md)
@@ -202,7 +201,6 @@ Legea nr. 53/2003, consolidated form in force from 2003-12-22. Source: https://l
 - [Articolul 189](art-189.md)
 - [Articolul 190](art-190.md)
 - [Articolul 191](art-191.md)
-- [Articolul 192](art-192.md)
 - [Articolul 193](art-193.md)
 - [Articolul 194](art-194.md)
 - [Articolul 195](art-195.md)
@@ -216,14 +214,8 @@ Legea nr. 53/2003, consolidated form in force from 2003-12-22. Source: https://l
 - [Articolul 203](art-203.md)
 - [Articolul 204](art-204.md)
 - [Articolul 205](art-205.md)
-- [Articolul 206](art-206.md)
 - [Articolul 207](art-207.md)
-- [Articolul 208](art-208.md)
-- [Articolul 209](art-209.md)
-- [Articolul 210](art-210.md)
-- [Articolul 211](art-211.md)
-- [Articolul 212](art-212.md)
-- [Articolul 213](art-213.md)
+- [Articolul 213 - Organizarea, desfășurarea și controlul activității de ucenicie se reglementează prin lege specială.](art-213.md)
 - [Articolul 214](art-214.md)
 - [Articolul 215](art-215.md)
 - [Articolul 216](art-216.md)
@@ -291,6 +283,7 @@ Legea nr. 53/2003, consolidated form in force from 2003-12-22. Source: https://l
 - [Articolul 278](art-278.md)
 - [Articolul 279](art-279.md)
 - [Articolul 280](art-280.md)
+- [Articolul 280^1 - Încadrarea în munca a minorilor cu nerespectarea condițiilor legale de vârsta sau folosirea acestora pentru prestarea unor activități cu încălcarea prevederilor legale referitoare la regimul de muncă al minorilor constituie infracțiune și se pedepsește cu închisoare de la 1 la 3 ani.](art-280_1.md)
 - [Articolul 281](art-281.md)
 - [Articolul 282](art-282.md)
 - [Articolul 283](art-283.md)

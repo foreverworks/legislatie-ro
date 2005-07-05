@@ -3,13 +3,15 @@ code: "cod-muncii"
 kind: "article"
 article: "21"
 path: ["Titlul II","Capitolul I"]
-since: "2003-12-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/49193"
+since: "2005-07-05"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/62924"
 ---
 
 # Articolul 21
 
-(1) Clauza de neconcurenta îl obliga pe salariat sa nu presteze, în interesul propriu sau al unui terț, o activitate care se afla în concurenta cu cea prestată la angajatorul sau ori sa nu presteze o activitate în favoarea unui terț care se afla în relații de concurenta cu angajatorul sau și îl obliga pe angajator sa îi plătească salariatului o indemnizație lunară.
-(2) Clauza de neconcurenta își produce efectele numai dacă în cuprinsul contractului individual de muncă sunt prevăzute în mod concret activitățile ce sunt interzise salariatului pe durata contractului.
-(3) Indemnizația datorată salariatului se negociaza și este de cel puțin 25% din salariu. Indemnizația trebuie plătită întocmai și la timp.
-(4) Clauza de neconcurenta nu poate fi stabilită pe durata perioadei de proba.
+(1) La încheierea contractului individual de muncă sau pe parcursul executării acestuia, părțile pot negocia și cuprinde în contract o clauza de neconcurenta prin care salariatul să fie obligat ca după încetarea contractului sa nu presteze, în interesul sau propriu sau al unui terț, o activitate care se afla în concurenta cu cea prestată la angajatorul sau, în schimbul unei indemnizații de neconcurenta lunare pe care angajatorul se obliga sa o plătească pe toată perioada de neconcurenta.
+(2) Clauza de neconcurenta își produce efectele numai dacă în cuprinsul contractului individual de muncă sunt prevăzute în mod concret activitățile ce sunt interzise salariatului la data încetării contractului, cuantumul indemnizației de neconcurenta lunare, perioada pentru care își produce efectele clauza de neconcurenta, terții în favoarea cărora se interzice prestarea activității, precum și aria geografică unde salariatul poate fi în reală competiție cu angajatorul.
+(3) Indemnizația de neconcurenta lunară datorată salariatului nu este de natura salariala, se negociaza și este de cel puțin 50% din media veniturilor salariale brute ale salariatului din ultimele 6 luni anterioare datei încetării contractului individual de muncă sau, în cazul în care durata contractului individual de muncă a fost mai mica de 6 luni, din media veniturilor salariale lunare brute cuvenite acestuia pe durata contractului.
+(4) Indemnizația de neconcurenta reprezintă o cheltuiala efectuată de angajator, este deductibilă la calculul profitului impozabil și se impozitează la persoana fizica beneficiara, potrivit legii.
+-------------
+Art. 21 a fost modificat de pct. 12 al art. I din ORDONANȚA DE URGENȚĂ nr. 65 din 29 iunie 2005, publicată în MONITORUL OFICIAL nr. 576 din 5 iulie 2005.

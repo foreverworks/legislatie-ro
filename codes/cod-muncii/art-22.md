@@ -3,12 +3,13 @@ code: "cod-muncii"
 kind: "article"
 article: "22"
 path: ["Titlul II","Capitolul I"]
-since: "2003-12-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/49193"
+since: "2005-07-05"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/62924"
 ---
 
 # Articolul 22
 
-(1) Clauza de neconcurenta nu își mai produce efectele la data încetării contractului individual de muncă.
-(2) Prin excepție de la prevederile alin. (1), clauza de neconcurenta își poate produce efectele și după încetarea contractului individual de muncă, pentru o perioadă de maximum 6 luni, în cazul funcțiilor de execuție, și de maximum 2 ani pentru cei care au ocupat funcții de conducere, dacă o astfel de perioada a fost convenită expres prin contractul individual de muncă.
-(3) Prevederile alin. (2) nu sunt aplicabile în cazurile în care încetarea contractului individual de muncă s-a produs de drept ori a intervenit din inițiativa angajatorului pentru motive neimputabile salariatului.
+(1) Clauza de neconcurenta își poate produce efectele pentru o perioadă de maximum 2 ani de la data încetării contractului individual de muncă.
+(2) Prevederile alin. (1) nu sunt aplicabile în cazurile în care încetarea contractului individual de muncă s-a produs de drept, cu excepția cazurilor prevăzute la art. 56 lit. d), f), g), h) și j), ori a intervenit din inițiativa angajatorului pentru motive care nu țin de persoana salariatului.
+-------------
+Art. 22 a fost modificat de pct. 13 al art. I din ORDONANȚA DE URGENȚĂ nr. 65 din 29 iunie 2005, publicată în MONITORUL OFICIAL nr. 576 din 5 iulie 2005.
