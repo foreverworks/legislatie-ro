@@ -2,14 +2,14 @@
 code: "cod-muncii"
 title: "Codul muncii"
 act: "Legea nr. 53/2003"
-consolidation: "2005-07-05"
-document_id: 62924
-source: "https://legislatie.just.ro/Public/DetaliiDocument/62924"
+consolidation: "2005-08-26"
+document_id: 64477
+source: "https://legislatie.just.ro/Public/DetaliiDocument/64477"
 ---
 
 # Codul muncii
 
-Legea nr. 53/2003, consolidated form in force from 2005-07-05. Source: https://legislatie.just.ro/Public/DetaliiDocument/62924
+Legea nr. 53/2003, consolidated form in force from 2005-08-26. Source: https://legislatie.just.ro/Public/DetaliiDocument/64477
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
@@ -282,7 +282,6 @@ Legea nr. 53/2003, consolidated form in force from 2005-07-05. Source: https://l
 - [Articolul 277](art-277.md)
 - [Articolul 278](art-278.md)
 - [Articolul 279](art-279.md)
-- [Articolul 280](art-280.md)
 - [Articolul 280^1 - Încadrarea în munca a minorilor cu nerespectarea condițiilor legale de vârsta sau folosirea acestora pentru prestarea unor activități cu încălcarea prevederilor legale referitoare la regimul de muncă al minorilor constituie infracțiune și se pedepsește cu închisoare de la 1 la 3 ani.](art-280_1.md)
 - [Articolul 281](art-281.md)
 - [Articolul 282](art-282.md)
