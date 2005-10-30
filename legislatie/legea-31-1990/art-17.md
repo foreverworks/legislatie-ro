@@ -2,14 +2,13 @@
 code: "legea-31-1990"
 kind: "article"
 article: "17"
-path: ["Titlul II","Capitolul 2"]
-since: "2004-07-29"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/54591"
+path: ["Titlul II","Capitolul I"]
+since: "2005-10-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35041"
 ---
 
 # Articolul 17
 
-(1) Când societatea pe acțiuni se constituie prin subscriptie publică, fondatorii vor întocmi un prospect de emisiune, care va cuprinde datele prevăzute la art. 8, cu excepția celor privind pe administratori și cenzori, și în care se va stabili data inchiderii subscriptiei.
-(2) Prospectul de emisiune semnat de fondatori în forma autentica va trebui depus, înainte de publicare, la oficiul registrului comerțului din județul în care se va stabili sediul societatii.
-(3) Judecatorul delegat la oficiul registrului comerțului, constatand indeplinirea condițiilor de la alin. (1) și (2), va autoriza publicarea prospectului de emisiune.
-(4) Prospectele de emisiune care nu cuprind toate mențiunile sunt nule. Subscriitorul nu va putea invoca aceasta nulitate, dacă a luat parte la adunarea constitutiva sau dacă a exercitat drepturile și indatoririle de acționar.
+(1) La autentificarea actului constitutiv în cazurile prevăzute la art. 5 sau, după caz, la darea de dată certă a acestuia, se va prezenta dovada eliberată de oficiul registrului comerțului privind disponibilitatea firmei și declarația pe propria răspundere privind deținerea calității de asociat unic într-o singură societate cu răspundere limitată.
+(2) La același sediu vor putea funcționa mai multe societăți, dacă cel puțin o persoană este, în condițiile legii, asociat în fiecare dintre aceste societăți.
+(3) Notarul public va refuza autentificarea actului constitutiv sau, după caz, persoana care dă dată certă va refuza operațiunile solicitate, dacă din documentația prezentată rezultă că nu sunt îndeplinite condițiile prevăzute la alin. (1).

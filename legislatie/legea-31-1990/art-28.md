@@ -2,12 +2,15 @@
 code: "legea-31-1990"
 kind: "article"
 article: "28"
-path: ["Titlul II","Capitolul 2"]
-since: "2004-07-29"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/54591"
+path: ["Titlul II","Capitolul II"]
+since: "2005-10-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35041"
 ---
 
 # Articolul 28
 
-(1) Varsamintele efectuate, potrivit art. 20, pentru constituirea societatii prin subscriptie publică vor fi predate persoanelor insarcinate cu incasarea lor, prin actul constitutiv, iar în lipsa unei dispozitii, persoanelor desemnate prin decizia consiliului de administratie, după prezentarea certificatului la oficiul registrului comerțului, din care rezultă inmatricularea societatii.
-(2) Dacă constituirea societatii nu a avut loc, restituirea varsamintelor se va face direct acceptantilor.
+Adunarea constitutivă are următoarele obligații:
+- verifică existența vărsămintelor;
+- examinează și validează raportul experților de evaluare a aporturilor în natură; aprobă participările la beneficii ale fondatorilor și operațiunile încheiate în contul societății;
+- discută și aprobă actul constitutiv al societății, membrii prezenți reprezentând, în acest scop, și pe cei absenți, și desemnează pe aceia care se vor prezenta pentru autentificarea actului și îndeplinirea formalităților cerute pentru constituirea societății;
+- numește pe administratori și cenzori.

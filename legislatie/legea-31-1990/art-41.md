@@ -2,13 +2,12 @@
 code: "legea-31-1990"
 kind: "article"
 article: "41"
-path: ["Titlul II","Capitolul 3"]
-since: "2002-11-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/38830"
+path: ["Titlul II","Capitolul III"]
+since: "2005-10-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35041"
 ---
 
-# Articolul 41 - Abrogat.
+# Articolul 41
 
---------------
-Art. 41 a fost abrogat de art. 18 din ORDONANȚA DE URGENȚĂ nr. 76 din 24 mai 2001
-publicată în MONITORUL OFICIAL nr. 283 din 31 mai 2001, abrogat de art. 19 din ORDONANȚA DE URGENȚĂ nr. 76 din 24 mai 2001 republicată în MONITORUL OFICIAL nr. 413 din 14 iunie 2002.
+(1) Societatea comercială este persoană juridică de la data înmatriculării în registrul comerțului.
+(2) Înmatricularea se efectuează în termen de 24 de ore de la data pronunțării încheierii judecătorului delegat prin care se autorizează înmatricularea societății comerciale.

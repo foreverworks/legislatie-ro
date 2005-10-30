@@ -2,12 +2,12 @@
 code: "legea-31-1990"
 kind: "article"
 article: "29"
-path: ["Titlul II","Capitolul 2"]
-since: "2004-07-29"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/54591"
+path: ["Titlul II","Capitolul II"]
+since: "2005-10-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35041"
 ---
 
 # Articolul 29
 
-(1) Fondatorii iau asupra lor consecintele actelor și ale cheltuielilor necesare constituirii societatii, iar dacă, din orice cauza, aceasta nu se va constitui, ei nu se pot indrepta împotriva acceptantilor.
-(2) Fondatorii sunt obligati sa predea administratorilor documentele și corespondenta referitoare la constituirea societatii.
+(1) Vărsămintele efectuate, potrivit art. 21, pentru constituirea societății prin subscripție publică vor fi predate persoanelor însărcinate cu încasarea lor, prin actul constitutiv, iar în lipsa unei dispoziții, persoanelor desemnate prin decizia consiliului de administrație, după prezentarea certificatului la oficiul registrului comerțului, din care rezultă înmatricularea societății.
+(2) Dacă constituirea societății nu a avut loc, restituirea vărsămintelor se va face direct acceptanților.

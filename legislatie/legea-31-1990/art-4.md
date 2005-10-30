@@ -3,10 +3,10 @@ code: "legea-31-1990"
 kind: "article"
 article: "4"
 path: ["Titlul I"]
-since: "2004-07-29"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/54591"
+since: "2005-10-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35041"
 ---
 
 # Articolul 4
 
-Societatea comerciala va avea cel puțin doi asociați, în afară de cazul când legea prevede altfel.
+Societatea comercială va avea cel puțin doi asociați, în afară de cazul când legea prevede altfel.

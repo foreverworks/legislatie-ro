@@ -2,15 +2,15 @@
 code: "legea-31-1990"
 kind: "article"
 article: "16"
-path: ["Titlul II","Capitolul 1"]
-since: "2004-07-29"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/54591"
+path: ["Titlul II","Capitolul I"]
+since: "2005-10-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/35041"
 ---
 
 # Articolul 16
 
-(1) La autentificarea actului constitutiv în cazurile prevăzute la art. 5 sau, după caz, la darea de data certa a acestuia, se va prezenta dovada eliberata de oficiul registrului comerțului privind disponibilitatea firmei și declaratia pe propria raspundere privind detinerea calității de asociat unic intr-o singura societate cu raspundere limitata.
-(2) La acelasi sediu vor putea functiona mai multe societăți, dacă cel puțin o persoană este, în condițiile legii, asociat în fiecare dintre aceste societăți.
-(3) Notarul public va refuza autentificarea actului constitutiv sau, după caz, persoana care da data certa va refuza operațiunile solicitate, dacă din documentația prezentată rezultă că nu sunt indeplinite condițiile prevăzute la alin. (1).
-------------
-Art. 16 a fost modificat de LEGEA nr. 161 din 19 aprilie 2003 publicată în MONITORUL OFICIAL nr. 279 din 21 aprilie 2003.
+(1) Aporturile în numerar sunt obligatorii la constituirea oricărei forme de societate.
+(2) Aporturile în natură sunt admise la toate formele de societate. Aceste aporturi se realizează prin transferarea drepturilor corespunzătoare și prin predarea efectivă către societate a bunurilor aflate în stare de utilizare.
+(3) Aporturile în creanțe sunt liberate potrivit art. 84. Asemenea aporturi nu sunt admise la societățile pe acțiuni care se constituie prin subscripție publică și nici la societățile în comandită pe acțiuni sau cu răspundere limitată.
+(4) Prestațiile în muncă nu pot constitui aport la formarea sau majorarea capitalului social.
+(5) Asociații în societatea în nume colectiv și asociații comanditați se pot obliga la prestații în muncă cu titlu de aport social, dar care nu pot constitui aport la formarea sau la majorarea capitalului social. În schimbul acestui aport, asociații au dreptul să participe, potrivit actului constitutiv, la împărțirea beneficiilor și a activului social, rămânând, totodată, obligați să participe la pierderi.
