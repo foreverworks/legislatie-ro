@@ -2,14 +2,14 @@
 code: "cod-muncii"
 title: "Codul muncii"
 act: "Legea nr. 53/2003"
-consolidation: "2005-08-26"
-document_id: 64477
-source: "https://legislatie.just.ro/Public/DetaliiDocument/64477"
+consolidation: "2005-12-22"
+document_id: 67078
+source: "https://legislatie.just.ro/Public/DetaliiDocument/67078"
 ---
 
 # Codul muncii
 
-Legea nr. 53/2003, consolidated form in force from 2005-08-26. Source: https://legislatie.just.ro/Public/DetaliiDocument/64477
+Legea nr. 53/2003, consolidated form in force from 2005-12-22. Source: https://legislatie.just.ro/Public/DetaliiDocument/67078
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
@@ -29,7 +29,7 @@ Legea nr. 53/2003, consolidated form in force from 2005-08-26. Source: https://l
 - [Articolul 16](art-16.md)
 - [Articolul 17](art-17.md)
 - [Articolul 18](art-18.md)
-- [Articolul 19 - În situația în care angajatorul nu își executa obligația de informare prevăzută la art. 17 și 18, salariatul este în drept sa sesizeze, în termen de 30 de zile de la data neîndeplinirii acestei obligații, instanța judecătorească competența și să solicite despăgubiri corespunzătoare prejudiciului pe care l-a suferit ca urmare a neexecutării de către angajator a obligației de informare.](art-19.md)
+- [Articolul 19 - În situația în care angajatorul nu își executa obligația de informare prevăzută la art. 17 și 18, persoana selectata în vederea angajării ori salariatul, după caz, are dreptul sa sesizeze, în termen de 30 de zile de la data neîndeplinirii acestei obligații, instanța judecătorească competența și să solicite despăgubiri corespunzătoare prejudiciului pe care l-a suferit ca urmare a neexecutării de către angajator a obligației de informare.](art-19.md)
 - [Articolul 20](art-20.md)
 - [Articolul 21](art-21.md)
 - [Articolul 22](art-22.md)
