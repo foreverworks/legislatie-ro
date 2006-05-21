@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "98"
 path: ["Titlul III","Capitolul IV","Secțiunea I"]
-since: "2005-10-30"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/35041"
+since: "2006-05-21"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/71910"
 ---
 
 # Articolul 98
@@ -15,4 +15,6 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/35041"
 
 ## Note
 
+> ──────────
 > *) A se vedea nota de la art. 35.
+> ──────────

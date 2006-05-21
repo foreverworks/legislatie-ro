@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "43"
 path: ["Titlul II","Capitolul III"]
-since: "2005-10-30"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/35041"
+since: "2006-05-21"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/71910"
 ---
 
 # Articolul 43
@@ -17,5 +17,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/35041"
 
 ## Note
 
+> ──────────
 > *) Potrivit art. V din Ordonanța de urgență a Guvernului nr. 32/1997 pentru modificarea și completarea Legii nr. 31/1990 privind societățile comerciale, aprobată și modificată prin Legea nr. 195/1997, dispozițiile acestui alineat nu se aplică filialelor fără personalitate juridică înființate până la data intrării în vigoare a ordonanței de urgență.
 > Se recomandă societăților care au înființat unități fără personalitate juridică să modifice denumirea de filială dată acestora.
+> ──────────

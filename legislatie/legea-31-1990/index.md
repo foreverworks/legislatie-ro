@@ -2,14 +2,14 @@
 code: "legea-31-1990"
 title: "Legea societăților"
 act: "Legea nr. 31/1990"
-consolidation: "2005-10-30"
-document_id: 35041
-source: "https://legislatie.just.ro/Public/DetaliiDocument/35041"
+consolidation: "2006-05-21"
+document_id: 71910
+source: "https://legislatie.just.ro/Public/DetaliiDocument/71910"
 ---
 
 # Legea societăților
 
-Legea nr. 31/1990, consolidated form in force from 2005-10-30. Source: https://legislatie.just.ro/Public/DetaliiDocument/35041
+Legea nr. 31/1990, consolidated form in force from 2006-05-21. Source: https://legislatie.just.ro/Public/DetaliiDocument/71910
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
@@ -38,7 +38,7 @@ Legea nr. 31/1990, consolidated form in force from 2005-10-30. Source: https://l
 - [Articolul 25](art-25.md)
 - [Articolul 26](art-26.md)
 - [Articolul 27](art-27.md)
-- [Articolul 28](art-28.md)
+- [Articolul 28 - Adunarea constitutivă are următoarele obligații:](art-28.md)
 - [Articolul 29](art-29.md)
 - [Articolul 30](art-30.md)
 - [Articolul 31](art-31.md)
@@ -49,7 +49,7 @@ Legea nr. 31/1990, consolidated form in force from 2005-10-30. Source: https://l
 - [Articolul 36](art-36.md)
 - [Articolul 37](art-37.md)
 - [Articolul 38](art-38.md)
-- [Articolul 39](art-39.md)
+- [Articolul 39 - Nu pot fi numiți experți:](art-39.md)
 - [Articolul 40](art-40.md)
 - [Articolul 41](art-41.md)
 - [Articolul 42](art-42.md)
@@ -125,7 +125,7 @@ Legea nr. 31/1990, consolidated form in force from 2005-10-30. Source: https://l
 - [Articolul 112](art-112.md)
 - [Articolul 113](art-113.md)
 - [Articolul 114](art-114.md)
-- [Articolul 115](art-115.md)
+- [Articolul 115 - Pentru validitatea deliberărilor adunării generale extraordinare, când actul constitutiv nu dispune altfel, sunt necesare:](art-115.md)
 - [Articolul 116](art-116.md)
 - [Articolul 117](art-117.md)
 - [Articolul 118](art-118.md)
@@ -281,10 +281,10 @@ Legea nr. 31/1990, consolidated form in force from 2005-10-30. Source: https://l
 - [Articolul 268](art-268.md)
 - [Articolul 269](art-269.md)
 - [Articolul 270](art-270.md)
-- [Articolul 271](art-271.md)
-- [Articolul 272](art-272.md)
-- [Articolul 273](art-273.md)
-- [Articolul 274](art-274.md)
+- [Articolul 271 - Se pedepsește cu închisoare de la unu la 5 ani fondatorul, administratorul, directorul, directorul executiv sau reprezentantul legal al societății, care:](art-271.md)
+- [Articolul 272 - Se pedepsește cu închisoare de la unu la 3 ani fondatorul, administratorul, directorul, directorul executiv sau reprezentantul legal al societății, care:](art-272.md)
+- [Articolul 273 - Se pedepsește cu închisoare de la 6 luni la 5 ani administratorul, directorul, directorul executiv sau reprezentantul legal al societății, care:](art-273.md)
+- [Articolul 274 - Se pedepsește cu închisoare de la o lună la un an sau cu amendă administratorul, directorul, directorul executiv sau reprezentantul legal al societății, care:](art-274.md)
 - [Articolul 275](art-275.md)
 - [Articolul 276](art-276.md)
 - [Articolul 277](art-277.md)
@@ -303,5 +303,5 @@ Legea nr. 31/1990, consolidated form in force from 2005-10-30. Source: https://l
 - [Articolul 290](art-290.md)
 - [Articolul 291](art-291.md)
 - [Articolul 292](art-292.md)
-- [Articolul 293](art-293.md)
+- [Articolul 293 - Abrogat.](art-293.md)
 - [Articolul 294](art-294.md)
