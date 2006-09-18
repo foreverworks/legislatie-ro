@@ -2,14 +2,14 @@
 code: "cod-muncii"
 title: "Codul muncii"
 act: "Legea nr. 53/2003"
-consolidation: "2005-12-22"
-document_id: 67078
-source: "https://legislatie.just.ro/Public/DetaliiDocument/67078"
+consolidation: "2006-09-18"
+document_id: 75204
+source: "https://legislatie.just.ro/Public/DetaliiDocument/75204"
 ---
 
 # Codul muncii
 
-Legea nr. 53/2003, consolidated form in force from 2005-12-22. Source: https://legislatie.just.ro/Public/DetaliiDocument/67078
+Legea nr. 53/2003, consolidated form in force from 2006-09-18. Source: https://legislatie.just.ro/Public/DetaliiDocument/75204
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
@@ -80,8 +80,10 @@ Legea nr. 53/2003, consolidated form in force from 2005-12-22. Source: https://l
 - [Articolul 67](art-67.md)
 - [Articolul 68](art-68.md)
 - [Articolul 69](art-69.md)
-- [Articolul 70](art-70.md)
+- [Articolul 70 - Angajatorul are obligația sa comunice o copie a notificării prevăzute la art. 69 alin. (2) inspectoratului teritorial de muncă și agenției teritoriale de ocupare a forței de muncă la aceeași dată la care a comunicat-o sindicatului sau, după caz, reprezentanților salariaților.](art-70.md)
 - [Articolul 71](art-71.md)
+- [Articolul 71^1](art-71_1.md)
+- [Articolul 71^2](art-71_2.md)
 - [Articolul 72](art-72.md)
 - [Articolul 73](art-73.md)
 - [Articolul 74](art-74.md)
@@ -111,14 +113,15 @@ Legea nr. 53/2003, consolidated form in force from 2005-12-22. Source: https://l
 - [Articolul 98](art-98.md)
 - [Articolul 99](art-99.md)
 - [Articolul 100](art-100.md)
-- [Articolul 101](art-101.md)
+- [Articolul 101 - Salariatul cu fracțiune de norma este salariatul al cărui număr de ore normale de lucru, calculate săptămânal sau ca medie lunară, este inferior numărului de ore normale de lucru al unui salariat cu norma întreaga comparabil.](art-101.md)
+- [Articolul 101^1](art-101_1.md)
 - [Articolul 102](art-102.md)
 - [Articolul 103](art-103.md)
 - [Articolul 104](art-104.md)
 - [Articolul 105](art-105.md)
 - [Articolul 106](art-106.md)
 - [Articolul 107](art-107.md)
-- [Articolul 108](art-108.md)
+- [Articolul 108 - Timpul de muncă reprezintă orice perioada în care salariatul prestează munca, se afla la dispoziția angajatorului și îndeplinește sarcinile și atribuțiile sale, conform prevederilor contractului individual de muncă, contractului colectiv de muncă aplicabil și/sau ale legislației în vigoare.](art-108.md)
 - [Articolul 109](art-109.md)
 - [Articolul 110](art-110.md)
 - [Articolul 111](art-111.md)
@@ -140,8 +143,10 @@ Legea nr. 53/2003, consolidated form in force from 2005-12-22. Source: https://l
 - [Articolul 127](art-127.md)
 - [Articolul 128](art-128.md)
 - [Articolul 129](art-129.md)
+- [Articolul 129^1 - Perioada de repaus reprezintă orice perioada care nu este timp de muncă.](art-129_1.md)
 - [Articolul 130](art-130.md)
 - [Articolul 131](art-131.md)
+- [Articolul 131^1](art-131_1.md)
 - [Articolul 132](art-132.md)
 - [Articolul 133](art-133.md)
 - [Articolul 134](art-134.md)

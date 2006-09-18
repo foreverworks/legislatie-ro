@@ -3,15 +3,15 @@ code: "cod-muncii"
 kind: "article"
 article: "17"
 path: ["Titlul II","Capitolul I"]
-since: "2005-12-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/67078"
+since: "2006-09-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/75204"
 ---
 
 # Articolul 17
 
-(1) Anterior încheierii sau modificării contractului individual de muncă, angajatorul are obligația de a informa persoana selectata în vederea angajării ori, după caz, salariatul, cu privire la clauzele generale pe care intenționează să le înscrie în contract sau să le modifice.
+(1) Anterior încheierii sau modificării contractului individual de muncă, angajatorul are obligația de a informa persoana selectata în vederea angajării ori, după caz, salariatul, cu privire la clauzele esențiale pe care intenționează să le înscrie în contract sau să le modifice.
 -------------
-Alin. (1) al art. 17 a fost modificat de pct. 1 al articolului unic din LEGEA nr. 371 din 13 decembrie 2005, publicată în MONITORUL OFICIAL nr. 1.147 din 19 decembrie 2005.
+Alin. (1) al art. 17 a fost modificat de pct. 3 al art. I din ORDONANȚA DE URGENȚĂ nr. 55 din 30 august 2006, publicată în MONITORUL OFICIAL nr. 788 din 18 septembrie 2006.
 (1^1) Obligația de informare a persoanei selectate în vederea angajării sau a salariatului se considera îndeplinită de către angajator la momentul semnării contractului individual de muncă sau a actului adițional, după caz.
 -------------
 Alin. (1^1) al art. 17 a fost modificat de pct. 2 al articolului unic din LEGEA nr. 371 din 13 decembrie 2005, publicată în MONITORUL OFICIAL nr. 1.147 din 19 decembrie 2005.

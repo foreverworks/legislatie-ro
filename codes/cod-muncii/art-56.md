@@ -3,16 +3,21 @@ code: "cod-muncii"
 kind: "article"
 article: "56"
 path: ["Titlul II","Capitolul V","Secțiunea 1"]
-since: "2005-12-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/67078"
+since: "2006-09-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/75204"
 ---
 
 # Articolul 56
 
 Contractul individual de muncă încetează de drept:
-a) la data decesului salariatului sau angajatorului persoana fizica;
-b) la data rămânerii irevocabile a hotărârii judecătorești de declarare a morții sau a punerii sub interdicție a salariatului ori a angajatorului persoana fizica, dacă aceasta antreneaza lichidarea afacerii;
-c) ca urmare a dizolvării angajatorului persoana juridică, de la data la care persoana juridică își încetează existenta;
+a) la data decesului salariatului;
+--------------
+Litera a) a art. 56 a fost modificată de pct. 7 al art. I din ORDONANȚA DE URGENȚĂ nr. 55 din 30 august 2006, publicată în MONITORUL OFICIAL nr. 788 din 18 septembrie 2006.
+b) la data rămânerii irevocabile a hotărârii judecătorești de declarare a morții sau a punerii sub interdicție a salariatului;
+--------------
+Litera b) a art. 56 a fost modificată de pct. 7 al art. I din ORDONANȚA DE URGENȚĂ nr. 55 din 30 august 2006, publicată în MONITORUL OFICIAL nr. 788 din 18 septembrie 2006.
+--------------
+Litera c) a art. 56 a fost abrogată de pct. 8 al art. I din ORDONANȚA DE URGENȚĂ nr. 55 din 30 august 2006, publicată în MONITORUL OFICIAL nr. 788 din 18 septembrie 2006.
 d) la data comunicării deciziei de pensionare pentru limita de vârsta, pensionare anticipata, pensionare anticipata parțială sau pensionare pentru invaliditate a salariatului, potrivit legii;
 ----------------
 Litera d) a art. 56 a fost modificată de pct. 24 al art. I din ORDONANȚA DE URGENȚĂ nr. 65 din 29 iunie 2005, publicată în MONITORUL OFICIAL nr. 576 din 5 iulie 2005.
