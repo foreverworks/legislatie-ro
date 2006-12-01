@@ -3,26 +3,60 @@ code: "legea-31-1990"
 kind: "article"
 article: "8"
 path: ["Titlul II","Capitolul I"]
-since: "2005-10-30"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/35041"
+since: "2006-12-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/77356"
 ---
 
 # Articolul 8
 
 Actul constitutiv al societății pe acțiuni sau în comandită pe acțiuni va cuprinde:
-a) numele și prenumele, codul numeric personal, locul și data nașterii, domiciliul și cetățenia asociaților persoane fizice; denumirea, sediul și naționalitatea asociaților persoane juridice, numărul de înregistrare în registrul comerțului sau codul unic de înregistrare, potrivit legii naționale; la societatea în comandită pe acțiuni se vor arăta asociații comanditari și asociații comanditați, precum și reprezentantul fiscal, dacă este cazul;
-b) forma, denumirea, sediul și, dacă este cazul, emblema societății;
+a) datele de identificare a fondatorilor; la societatea în comandită pe acțiuni vor fi menționați și asociații comanditați;
+----------
+Lit. a) a art. 8 a fost modificată de pct. 4 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
+b) forma, denumirea și sediul social;
+----------
+Lit. b) a art. 8 a fost modificată de pct. 4 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
 c) obiectul de activitate al societății, cu precizarea domeniului și a activității principale;
-d) capitalul social subscris și cel vărsat. La constituire, capitalul social subscris, vărsat de fiecare acționar, nu va putea fi mai mic de 30% din cel subscris, dacă prin lege nu se prevede altfel. Restul de capital social va trebui vărsat în termen de 12 luni de la înmatriculare;
-e) valoarea bunurilor constituite ca aport în natură în societate, modul de evaluare și numărul acțiunilor acordate pentru acestea;
-f) numărul și valoarea nominală a acțiunilor, cu specificarea dacă sunt nominative sau la purtător. Dacă sunt mai multe categorii de acțiuni, se vor arăta numărul, valoarea nominală și drepturile conferite fiecărei categorii de acțiuni;
-g) numele și prenumele, locul și data nașterii, domiciliul și cetățenia administratorilor, persoane fizice; denumirea, sediul și naționalitatea administratorilor, persoane juridice; garanția pe care administratorii sunt obligați să o depună, puterile ce li se conferă și dacă ei urmează să le exercite împreună sau separat; drepturile speciale de reprezentare și de administrare acordate unora dintre ei. Pentru societățile în comandită pe acțiuni se vor indica comanditații care reprezintă și administrează societatea;
-h) numele și prenumele, locul și data nașterii, domiciliul și cetățenia cenzorilor, persoane fizice; denumirea, sediul și naționalitatea cenzorilor, persoane juridice;
-i) clauze privind conducerea, administrarea, funcționarea și controlul gestiunii societății de către organele statutare, controlul acesteia de către acționari, precum și documentele la care aceștia vor putea să aibă acces pentru a se informa și a-și exercita controlul;
+d) capitalul social subscris și cel vărsat și, în cazul în care societatea are un capital autorizat, cuantumul acestuia;
+----------
+Lit. d) a art. 8 a fost modificată de pct. 4 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
+e) natura și valoarea bunurilor constituite ca aport în natură, numărul de acțiuni acordate pentru acestea și numele sau, după caz, denumirea persoanei care le-a adus ca aport;
+----------
+Lit. e) a art. 8 a fost modificată de pct. 4 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
+f) numărul și valoarea nominală a acțiunilor, cu specificarea dacă sunt nominative sau la purtător;
+----------
+Lit. f) a art. 8 a fost modificată de pct. 4 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
+f^1) dacă sunt mai multe categorii de acțiuni, numărul, valoarea nominală și drepturile conferite fiecărei categorii de acțiuni;
+----------
+Lit. f^1) a art. 8 a fost introdusă de pct. 5 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
+f^2) orice restricție cu privire la transferul de acțiuni;
+----------
+Lit. f^2) a art. 8 a fost introdusă de pct. 5 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
+g) datele de identificare a primilor membri ai consiliului de administrație, respectiv a primilor membri ai consiliului de supraveghere;
+----------
+Lit. g) a art. 8 a fost modificată de pct. 4 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
+g^1) puterile conferite administratorilor și, după caz, directorilor, și dacă ei urmează să le exercite împreună sau separat;
+----------
+Lit. g^1) a art. 8 a fost introdusă de pct. 6 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
+h) datele de identificare a primilor cenzori sau a primului auditor financiar;
+----------
+Lit. h) a art. 8 a fost modificată de pct. 4 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
+i) clauze privind conducerea, administrarea, funcționarea și controlul gestiunii societății de către organele statutare, numărul membrilor consiliului de administrație sau modul de stabilire a acestui număr;
+----------
+Lit. i) a art. 8 a fost modificată de pct. 4 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
+i^1) puterile de reprezentare conferite administratorilor și, după caz, directorilor, respectiv membrilor directoratului, și dacă ei urmează să le exercite împreună sau separat;
+----------
+Lit. i^1) a art. 8 a fost introdusă de pct. 7 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
 j) durata societății;
 k) modul de distribuire a beneficiilor și de suportare a pierderilor;
 l) sediile secundare - sucursale, agenții, reprezentanțe sau alte asemenea unități fără personalitate juridică -, atunci când se înființează o dată cu societatea, sau condițiile pentru înființarea lor ulterioară, dacă se are în vedere o atare înființare;
-m) avantajele rezervate fondatorilor;
-n) acțiunile comanditarilor în societatea în comandită pe acțiuni;
-o) operațiunile încheiate de asociați în contul societății ce se constituie și pe care aceasta urmează să le preia, precum și sumele ce trebuie plătite pentru acele operațiuni;
+m) orice avantaj special acordat, în momentul înființării societății sau până în momentul în care societatea este autorizată să își înceapă activitatea, oricărei persoane care a participat la constituirea societății ori la tranzacții conducând la acordarea autorizației în cauză, precum și identitatea beneficiarilor unor astfel de avantaje;
+----------
+Lit. m) a art. 8 a fost modificată de pct. 4 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
+n) numărul acțiunilor comanditarilor în societatea în comandită pe acțiuni;
+----------
+Lit. n) a art. 8 a fost modificată de pct. 4 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
+o) cuantumul total sau cel puțin estimativ al tuturor cheltuielilor pentru constituire;
+----------
+Lit. o) a art. 8 a fost modificată de pct. 4 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
 p) modul de dizolvare și de lichidare a societății.

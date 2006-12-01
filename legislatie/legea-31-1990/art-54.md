@@ -3,11 +3,13 @@ code: "legea-31-1990"
 kind: "article"
 article: "54"
 path: ["Titlul II","Capitolul IV"]
-since: "2005-10-30"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/35041"
+since: "2006-12-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/77356"
 ---
 
 # Articolul 54
 
-(1) Nici societatea și nici terții nu pot opune, pentru a se sustrage de la obligațiile asumate, o neregularitate în numirea reprezentanților, administratorilor sau a altor persoane care fac parte din organele societății, atunci când această numire a fost publicată în conformitate cu legea.
-(2) Societatea nu poate invoca față de terți numirile în funcțiile menționate în alineatul precedent sau încetarea acestor funcții, dacă ele nu au fost publicate în conformitate cu legea.
+(1) După efectuarea formalităților de publicitate în legătură cu persoanele care, ca organe ale societății, sunt autorizate să o reprezinte, societatea nu poate opune terților nicio neregularitate la numirea acestora, cu excepția cazului în care societatea face dovada că terții respectivi aveau cunoștință de această neregularitate.
+(2) Societatea nu poate invoca față de terți numirile în funcțiile prevăzute la alin. (1) sau încetarea acestor funcții, dacă ele nu au fost publicate în conformitate cu legea.
+----------
+Art. 54 a fost modificat de pct. 33 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
