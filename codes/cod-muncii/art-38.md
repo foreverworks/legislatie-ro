@@ -3,10 +3,10 @@ code: "cod-muncii"
 kind: "article"
 article: "38"
 path: ["Titlul II","Capitolul II"]
-since: "2003-12-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/49193"
+since: "2007-04-22"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/81322"
 ---
 
 # Articolul 38
 
-Salariații nu pot renunța la drepturile ce le sunt recunoscute prin lege. Orice tranzacție prin care se urmărește renunțarea la drepturile recunoscute de lege salariaților sau limitarea acestor drepturi este lovită de nulitate.
+Salariații nu pot renunta la drepturile ce le sunt recunoscute prin lege. Orice tranzactie prin care se urmareste renuntarea la drepturile recunoscute de lege salariatilor sau limitarea acestor drepturi este lovita de nulitate.

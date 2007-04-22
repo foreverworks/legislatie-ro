@@ -2,14 +2,14 @@
 code: "cod-muncii"
 title: "Codul muncii"
 act: "Legea nr. 53/2003"
-consolidation: "2006-09-18"
-document_id: 75204
-source: "https://legislatie.just.ro/Public/DetaliiDocument/75204"
+consolidation: "2007-04-22"
+document_id: 81322
+source: "https://legislatie.just.ro/Public/DetaliiDocument/81322"
 ---
 
 # Codul muncii
 
-Legea nr. 53/2003, consolidated form in force from 2006-09-18. Source: https://legislatie.just.ro/Public/DetaliiDocument/75204
+Legea nr. 53/2003, consolidated form in force from 2007-04-22. Source: https://legislatie.just.ro/Public/DetaliiDocument/81322
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
@@ -29,7 +29,7 @@ Legea nr. 53/2003, consolidated form in force from 2006-09-18. Source: https://l
 - [Articolul 16](art-16.md)
 - [Articolul 17](art-17.md)
 - [Articolul 18](art-18.md)
-- [Articolul 19 - În situația în care angajatorul nu își executa obligația de informare prevăzută la art. 17 și 18, persoana selectata în vederea angajării ori salariatul, după caz, are dreptul sa sesizeze, în termen de 30 de zile de la data neîndeplinirii acestei obligații, instanța judecătorească competența și să solicite despăgubiri corespunzătoare prejudiciului pe care l-a suferit ca urmare a neexecutării de către angajator a obligației de informare.](art-19.md)
+- [Articolul 19 - În situația în care angajatorul nu își executa obligația de informare prevăzută la art. 17 și 18, persoana selectata în vederea angajarii ori salariatul, după caz, are dreptul sa sesizeze, în termen de 30 de zile de la data neindeplinirii acestei obligații, instanța judecătorească competența și să solicite despăgubiri corespunzătoare prejudiciului pe care l-a suferit ca urmare a neexecutarii de către angajator a obligației de informare.](art-19.md)
 - [Articolul 20](art-20.md)
 - [Articolul 21](art-21.md)
 - [Articolul 22](art-22.md)
@@ -80,7 +80,7 @@ Legea nr. 53/2003, consolidated form in force from 2006-09-18. Source: https://l
 - [Articolul 67](art-67.md)
 - [Articolul 68](art-68.md)
 - [Articolul 69](art-69.md)
-- [Articolul 70 - Angajatorul are obligația sa comunice o copie a notificării prevăzute la art. 69 alin. (2) inspectoratului teritorial de muncă și agenției teritoriale de ocupare a forței de muncă la aceeași dată la care a comunicat-o sindicatului sau, după caz, reprezentanților salariaților.](art-70.md)
+- [Articolul 70 - Angajatorul are obligația sa comunice o copie a notificarii prevăzute la art. 69 alin. (2) inspectoratului teritorial de muncă și agentiei teritoriale de ocupare a forței de muncă la aceeasi data la care a comunicat-o sindicatului sau, după caz, reprezentantilor salariatilor.](art-70.md)
 - [Articolul 71](art-71.md)
 - [Articolul 71^1](art-71_1.md)
 - [Articolul 71^2](art-71_2.md)
@@ -113,7 +113,7 @@ Legea nr. 53/2003, consolidated form in force from 2006-09-18. Source: https://l
 - [Articolul 98](art-98.md)
 - [Articolul 99](art-99.md)
 - [Articolul 100](art-100.md)
-- [Articolul 101 - Salariatul cu fracțiune de norma este salariatul al cărui număr de ore normale de lucru, calculate săptămânal sau ca medie lunară, este inferior numărului de ore normale de lucru al unui salariat cu norma întreaga comparabil.](art-101.md)
+- [Articolul 101 - Salariatul cu fractiune de norma este salariatul al cărui numar de ore normale de lucru, calculate saptamanal sau ca medie lunara, este inferior numarului de ore normale de lucru al unui salariat cu norma întreaga comparabil.](art-101.md)
 - [Articolul 101^1](art-101_1.md)
 - [Articolul 102](art-102.md)
 - [Articolul 103](art-103.md)
@@ -121,7 +121,7 @@ Legea nr. 53/2003, consolidated form in force from 2006-09-18. Source: https://l
 - [Articolul 105](art-105.md)
 - [Articolul 106](art-106.md)
 - [Articolul 107](art-107.md)
-- [Articolul 108 - Timpul de muncă reprezintă orice perioada în care salariatul prestează munca, se afla la dispoziția angajatorului și îndeplinește sarcinile și atribuțiile sale, conform prevederilor contractului individual de muncă, contractului colectiv de muncă aplicabil și/sau ale legislației în vigoare.](art-108.md)
+- [Articolul 108 - Timpul de muncă reprezinta orice perioada în care salariatul presteaza munca, se afla la dispoziția angajatorului și indeplineste sarcinile și atribuțiile sale, conform prevederilor contractului individual de muncă, contractului colectiv de muncă aplicabil și/sau ale legislației în vigoare.](art-108.md)
 - [Articolul 109](art-109.md)
 - [Articolul 110](art-110.md)
 - [Articolul 111](art-111.md)
@@ -143,7 +143,7 @@ Legea nr. 53/2003, consolidated form in force from 2006-09-18. Source: https://l
 - [Articolul 127](art-127.md)
 - [Articolul 128](art-128.md)
 - [Articolul 129](art-129.md)
-- [Articolul 129^1 - Perioada de repaus reprezintă orice perioada care nu este timp de muncă.](art-129_1.md)
+- [Articolul 129^1 - Perioada de repaus reprezinta orice perioada care nu este timp de muncă.](art-129_1.md)
 - [Articolul 130](art-130.md)
 - [Articolul 131](art-131.md)
 - [Articolul 131^1](art-131_1.md)
@@ -182,7 +182,7 @@ Legea nr. 53/2003, consolidated form in force from 2006-09-18. Source: https://l
 - [Articolul 164](art-164.md)
 - [Articolul 165](art-165.md)
 - [Articolul 166](art-166.md)
-- [Articolul 167 - Constituirea și utilizarea fondului de garantare pentru plata creanțelor salariale se vor reglementa prin lege specială.](art-167.md)
+- [Articolul 167 - Constituirea și utilizarea fondului de garantare pentru plata creanțelor salariale se vor reglementa prin lege speciala.](art-167.md)
 - [Articolul 169](art-169.md)
 - [Articolul 170](art-170.md)
 - [Articolul 171 - ----------------](art-171.md)
@@ -195,7 +195,7 @@ Legea nr. 53/2003, consolidated form in force from 2006-09-18. Source: https://l
 - [Articolul 178](art-178.md)
 - [Articolul 179](art-179.md)
 - [Articolul 180](art-180.md)
-- [Articolul 181](art-181.md)
+- [Articolul 181 - Componenta, atribuțiile specifice și functionarea comitetului de securitate și sănătate în munca sunt reglementate prin hotărâre a Guvernului.](art-181.md)
 - [Articolul 182](art-182.md)
 - [Articolul 183](art-183.md)
 - [Articolul 184](art-184.md)
@@ -220,7 +220,7 @@ Legea nr. 53/2003, consolidated form in force from 2006-09-18. Source: https://l
 - [Articolul 204](art-204.md)
 - [Articolul 205](art-205.md)
 - [Articolul 207](art-207.md)
-- [Articolul 213 - Organizarea, desfășurarea și controlul activității de ucenicie se reglementează prin lege specială.](art-213.md)
+- [Articolul 213 - Organizarea, desfășurarea și controlul activității de ucenicie se reglementeaza prin lege speciala.](art-213.md)
 - [Articolul 214](art-214.md)
 - [Articolul 215](art-215.md)
 - [Articolul 216](art-216.md)
@@ -287,7 +287,7 @@ Legea nr. 53/2003, consolidated form in force from 2006-09-18. Source: https://l
 - [Articolul 277](art-277.md)
 - [Articolul 278](art-278.md)
 - [Articolul 279](art-279.md)
-- [Articolul 280^1 - Încadrarea în munca a minorilor cu nerespectarea condițiilor legale de vârsta sau folosirea acestora pentru prestarea unor activități cu încălcarea prevederilor legale referitoare la regimul de muncă al minorilor constituie infracțiune și se pedepsește cu închisoare de la 1 la 3 ani.](art-280_1.md)
+- [Articolul 280^1 - Incadrarea în munca a minorilor cu nerespectarea condițiilor legale de vârsta sau folosirea acestora pentru prestarea unor activități cu incalcarea prevederilor legale referitoare la regimul de muncă al minorilor constituie infractiune și se pedepseste cu inchisoare de la 1 la 3 ani.](art-280_1.md)
 - [Articolul 281](art-281.md)
 - [Articolul 282](art-282.md)
 - [Articolul 283](art-283.md)
