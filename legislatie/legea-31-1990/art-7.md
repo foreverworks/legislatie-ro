@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "7"
 path: ["Titlul II","Capitolul I"]
-since: "2006-12-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/77356"
+since: "2007-06-29"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/83293"
 ---
 
 # Articolul 7
@@ -23,9 +23,9 @@ Lit. d) a art. 7 a fost modificată de pct. 2 al art. I din LEGE nr. 441 din 27 
 e) asociații care reprezintă și administrează societatea sau administratorii neasociați, datele lor de identificare, puterile ce li s-au conferit și dacă ei urmează să le exercite împreună sau separat;
 ----------
 Lit. e) a art. 7 a fost modificată de pct. 2 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
-e^1) în cazul societăților cu răspundere limitată, dacă au fost desemnați cenzorii sau auditorul financiar, datele acestora de identificare;
+e^1) în cazul societăților cu răspundere limitată, dacă sunt numiți cenzori sau auditor financiar, datele de identificare ale primilor cenzori, respectiv ale primului auditor financiar;
 ----------
-Lit. e^1) a art. 7 a fost introdusă de pct. 3 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
+Lit. e^1) a art. 7 a fost modificată de pct. 2 al art. I din ORDONANȚA DE URGENȚĂ nr. 82 din 28 iunie 2007, publicată în MONITORUL OFICIAL nr. 446 din 29 iunie 2007.
 f) partea fiecărui asociat la beneficii și la pierderi;
 g) sediile secundare - sucursale, agenții, reprezentanțe sau alte asemenea unități fără personalitate juridică -, atunci când se înființează o dată cu societatea, sau condițiile pentru înființarea lor ulterioară, dacă se are în vedere o atare înființare;
 h) durata societății;

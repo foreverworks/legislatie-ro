@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "36"
 path: ["Titlul II","Capitolul III"]
-since: "2006-12-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/77356"
+since: "2007-06-29"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/83293"
 ---
 
 # Articolul 36
@@ -20,9 +20,9 @@ d) în cazul aporturilor în natură subscrise și vărsate la constituire, acte
 ----------
 Lit. d) a alin. (2) al art. 36 a fost modificată de pct. 24 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
 e) actele constatatoare ale operațiunilor încheiate în contul societății și aprobate de asociați;
-f) declarația pe propria răspundere a fondatorilor, a primilor administratori, respectiv a primilor membri ai directoratului și ai consiliului de supraveghere, și, dacă este cazul, a cenzorilor, că îndeplinesc condițiile prevăzute de prezenta lege;
+f) declarația pe propria răspundere a fondatorilor, a primilor administratori și, după caz, a primilor directori, respectiv a primilor membri ai directoratului și ai consiliului de supraveghere și, dacă este cazul, a primilor cenzori, că îndeplinesc condițiile prevăzute de prezenta lege;
 ----------
-Lit. f) a alin. (2) al art. 36 a fost modificată de pct. 24 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
+Lit. f) a alin. (2) al art. 36 a fost modificată de pct. 3 al art. I din ORDONANȚA DE URGENȚĂ nr. 82 din 28 iunie 2007, publicată în MONITORUL OFICIAL nr. 446 din 29 iunie 2007.
 g) alte acte sau avize prevăzute de legi speciale în vederea constituirii.
 ----------
 Lit. g) a alin. (2) al art. 36 a fost introdusă de pct. 25 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.

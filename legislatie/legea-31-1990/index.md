@@ -2,14 +2,14 @@
 code: "legea-31-1990"
 title: "Legea societăților"
 act: "Legea nr. 31/1990"
-consolidation: "2007-01-12"
-document_id: 80896
-source: "https://legislatie.just.ro/Public/DetaliiDocument/80896"
+consolidation: "2007-06-29"
+document_id: 83293
+source: "https://legislatie.just.ro/Public/DetaliiDocument/83293"
 ---
 
 # Legea societăților
 
-Legea nr. 31/1990, consolidated form in force from 2007-01-12. Source: https://legislatie.just.ro/Public/DetaliiDocument/80896
+Legea nr. 31/1990, consolidated form in force from 2007-06-29. Source: https://legislatie.just.ro/Public/DetaliiDocument/83293
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
@@ -65,7 +65,7 @@ Legea nr. 31/1990, consolidated form in force from 2007-01-12. Source: https://l
 - [Articolul 49](art-49.md)
 - [Articolul 50](art-50.md)
 - [Articolul 51](art-51.md)
-- [Articolul 52 - În caz de neconcordanță între textul depus la oficiul registrului comerțului și cel publicat în Monitorul Oficial al României, Partea a IV-a, sau în presă, societatea nu poate opune terților textul publicat. Terții pot opune societății textul publicat, cu excepția situației în care societatea face dovada că ei cunoșteau textul depus la oficiul registrului comerțului.](art-52.md)
+- [Articolul 52](art-52.md)
 - [Articolul 53](art-53.md)
 - [Articolul 54](art-54.md)
 - [Articolul 55](art-55.md)
@@ -87,7 +87,7 @@ Legea nr. 31/1990, consolidated form in force from 2007-01-12. Source: https://l
 - [Articolul 71](art-71.md)
 - [Articolul 72](art-72.md)
 - [Articolul 73](art-73.md)
-- [Articolul 73^1 - Administratorul, managerul, directorul, auditorul financiar sau cenzorul societății debitoare, vinovat de oricare dintre faptele penale prevăzute de prezenta lege sau de Legea nr. 85/2006](art-73_1.md)
+- [Articolul 73^1 - Persoanele care, potrivit art. 6 alin. (2), nu pot fi fondatori nu pot fi nici administratori, directori, membri ai consiliului de supraveghere și ai directoratului, cenzori sau auditori financiari, iar dacă au fost alese, sunt decăzute din drepturi.](art-73_1.md)
 - [Articolul 74](art-74.md)
 - [Articolul 75](art-75.md)
 - [Articolul 76](art-76.md)
@@ -127,7 +127,7 @@ Legea nr. 31/1990, consolidated form in force from 2007-01-12. Source: https://l
 - [Articolul 106](art-106.md)
 - [Articolul 107](art-107.md)
 - [Articolul 107^1](art-107_1.md)
-- [Articolul 108](art-108.md)
+- [Articolul 108 - Acționarii care oferă spre vânzare acțiunile lor prin ofertă publică vor proceda conform legislației pieței de capital.](art-108.md)
 - [Articolul 109](art-109.md)
 - [Articolul 110](art-110.md)
 - [Articolul 111](art-111.md)
@@ -187,7 +187,7 @@ Legea nr. 31/1990, consolidated form in force from 2007-01-12. Source: https://l
 - [Articolul 149 - Abrogat.](art-149.md)
 - [Articolul 150](art-150.md)
 - [Articolul 151 - Abrogat.](art-151.md)
-- [Articolul 152 - Directorii sunt răspunzători pentru neîndeplinirea îndatoririlor lor. Prevederile art. 137^1 alin. (3), ale art. 144^1, 144^2, 144^3, 144^4, 150 și ale art. 153^12 alin. (4) se aplică directorilor, în aceleași condiții ca și administratorilor.](art-152.md)
+- [Articolul 152](art-152.md)
 - [Articolul 152^1 - Microîntreprinderile și întreprinderile mici, în sensul art. 4 alin. (1) lit. a) și b) din Legea nr. 346/2004](art-152_1.md)
 - [Articolul 153](art-153.md)
 - [Articolul 153^1](art-153_1.md)
@@ -203,10 +203,10 @@ Legea nr. 31/1990, consolidated form in force from 2007-01-12. Source: https://l
 - [Articolul 153^11](art-153_11.md)
 - [Articolul 153^12](art-153_12.md)
 - [Articolul 153^13](art-153_13.md)
-- [Articolul 153^14 - Persoanele care, potrivit prezentei legi, nu pot fi fondatori nu pot fi nici administratori, directori, membri ai directoratului sau ai consiliului de supraveghere.](art-153_14.md)
+- [Articolul 153^14 - Abrogat.](art-153_14.md)
 - [Articolul 153^15 - Directorii unei societăți pe acțiuni, în sistemul unitar, și membrii directoratului, în sistemul dualist, nu vor putea fi, fără autorizarea consiliului de administrație, respectiv a consiliului de supraveghere, directori, administratori, membri ai directoratului ori ai consiliului de supraveghere, cenzori sau, după caz, auditori interni ori asociați cu răspundere nelimitată, în alte societăți concurente sau având același obiect de activitate, nici nu pot exercita același comerț sau altul concurent, pe cont propriu sau al altei persoane, sub pedeapsa revocării și răspunderii pentru daune.](art-153_15.md)
 - [Articolul 153^16](art-153_16.md)
-- [Articolul 153^17 - Înainte de a fi numită director sau administrator, respectiv membru al directoratului sau al consiliului de supraveghere într-o societate pe acțiuni, persoana nominalizată va aduce la cunoștință organului societății însărcinat cu numirea sa cu privire la aspecte relevante prevăzute la art. 153^15 și 153^16.](art-153_17.md)
+- [Articolul 153^17 - Înainte de a fi numită director sau administrator, respectiv membru al directoratului sau al consiliului de supraveghere într-o societate pe acțiuni, persoana nominalizată va informa organul societății însărcinat cu numirea sa cu privire la orice aspecte relevante din perspectiva prevederilor art. 153^15 și 153^16.](art-153_17.md)
 - [Articolul 153^18](art-153_18.md)
 - [Articolul 153^19 - Consiliul de administrație va solicita oficiului registrului comerțului înregistrarea numirii directorilor, precum și a oricărei schimbări în persoana administratorilor sau directorilor și publicarea acestor date în Monitorul Oficial al României, Partea a IV-a. Aceeași obligație revine directoratului cu privire la înregistrarea primilor membri ai directoratului și a oricărei schimbări în persoana membrilor directoratului sau a membrilor consiliului de supraveghere.](art-153_19.md)
 - [Articolul 153^20](art-153_20.md)
@@ -222,7 +222,7 @@ Legea nr. 31/1990, consolidated form in force from 2007-01-12. Source: https://l
 - [Articolul 158 - Abrogat.](art-158.md)
 - [Articolul 159](art-159.md)
 - [Articolul 160](art-160.md)
-- [Articolul 160^1 - Consiliul de administrație, respectiv directoratul, înregistrează la registrul comerțului orice schimbare a persoanelor cenzorilor, respectiv a auditorului intern și auditorului financiar.](art-160_1.md)
+- [Articolul 160^1 - Consiliul de administrație, respectiv directoratul, înregistrează la registrul comerțului orice schimbare a cenzorilor, respectiv auditorilor financiari.](art-160_1.md)
 - [Articolul 161](art-161.md)
 - [Articolul 162](art-162.md)
 - [Articolul 163](art-163.md)
@@ -250,7 +250,7 @@ Legea nr. 31/1990, consolidated form in force from 2007-01-12. Source: https://l
 - [Articolul 184](art-184.md)
 - [Articolul 185](art-185.md)
 - [Articolul 186 - Aprobarea situațiilor financiare anuale de către adunarea generală nu împiedică exercitarea acțiunii în răspundere, în conformitate cu prevederile art. 155.](art-186.md)
-- [Articolul 187 - Societatea în comandită pe acțiuni este reglementată de dispozițiile referitoare la societățile pe acțiuni, cu excepția art. 153-155^1 și a dispozițiilor prezentului capitol.](art-187.md)
+- [Articolul 187 - Dispozițiile prezentului capitol se completează cu normele privind societățile pe acțiuni, cu excepția celor referitoare la sistemul dualist de administrare.](art-187.md)
 - [Articolul 188](art-188.md)
 - [Articolul 189](art-189.md)
 - [Articolul 190 - Asociații comanditați, care sunt administratori, nu pot lua parte la deliberările adunărilor generale pentru alegerea cenzorilor sau, după caz, a auditorului financiar, chiar dacă posedă acțiuni ale societății.](art-190.md)
@@ -275,10 +275,10 @@ Legea nr. 31/1990, consolidated form in force from 2007-01-12. Source: https://l
 - [Articolul 208](art-208.md)
 - [Articolul 209](art-209.md)
 - [Articolul 210](art-210.md)
-- [Articolul 211 - Hotărârea adunării generale pentru majorarea capitalului social se va publica în Monitorul Oficial al României, Partea a IV-a, acordându-se pentru exercițiul dreptului de preferință un termen de cel puțin o lună, cu începere din ziua publicării.](art-211.md)
+- [Articolul 211 - Abrogat.](art-211.md)
 - [Articolul 212](art-212.md)
 - [Articolul 213 - Majorarea capitalului social al unei societăți prin ofertă publică de valori mobiliare și/sau prin acordarea posibilității acționarilor de a-și tranzacționa drepturile de preferință pe piața de capital este supusă prevederilor legislației specifice pieței de capital.](art-213.md)
-- [Articolul 214 - În caz de majorare a capitalului social prin ofertă publică, administratorii sunt solidar răspunzători de exactitatea celor arătate în prospectul de emisiune, în publicațiile făcute de societate sau în cererile adresate oficiului registrului comerțului, în conformitate cu prevederile legislației privind piața de capital.](art-214.md)
+- [Articolul 214 - În caz de majorare a capitalului social prin ofertă publică, administratorii, respectiv membrii directoratului, sunt solidar răspunzători pentru exactitatea celor arătate în prospectul de emisiune, în publicațiile făcute de societate sau în cererile adresate oficiului registrului comerțului, în conformitate cu prevederile legislației privind piața de capital.](art-214.md)
 - [Articolul 215](art-215.md)
 - [Articolul 216](art-216.md)
 - [Articolul 216^1 - Acționarii au un drept de preferință și atunci când societatea emite obligațiuni convertibile în acțiuni. Dispozițiile art. 216 se aplică în mod corespunzător.](art-216_1.md)
@@ -287,7 +287,7 @@ Legea nr. 31/1990, consolidated form in force from 2007-01-12. Source: https://l
 - [Articolul 219](art-219.md)
 - [Articolul 220](art-220.md)
 - [Articolul 220^1](art-220_1.md)
-- [Articolul 221](art-221.md)
+- [Articolul 221 - Societatea cu răspundere limitată își poate majora capitalul social, în modalitățile și din sursele prevăzute de art. 210.](art-221.md)
 - [Articolul 222](art-222.md)
 - [Articolul 223](art-223.md)
 - [Articolul 224](art-224.md)
@@ -304,6 +304,7 @@ Legea nr. 31/1990, consolidated form in force from 2007-01-12. Source: https://l
 - [Articolul 235](art-235.md)
 - [Articolul 236 - Abrogat.](art-236.md)
 - [Articolul 237](art-237.md)
+- [Articolul 237^1](art-237_1.md)
 - [Articolul 238](art-238.md)
 - [Articolul 239](art-239.md)
 - [Articolul 240 - Abrogat.](art-240.md)
@@ -326,7 +327,7 @@ Legea nr. 31/1990, consolidated form in force from 2007-01-12. Source: https://l
 - [Articolul 251](art-251.md)
 - [Articolul 251^1 - În cazul societăților organizate potrivit sistemului dualist, obligațiile administratorilor prevăzute la art. 241 și 243^2, respectiv la art. 245, revin directoratului, respectiv membrilor acestuia.](art-251_1.md)
 - [Articolul 252](art-252.md)
-- [Articolul 252^1](art-252_1.md)
+- [Articolul 252^1 - Abrogat.](art-252_1.md)
 - [Articolul 253](art-253.md)
 - [Articolul 254](art-254.md)
 - [Articolul 255](art-255.md)
@@ -349,7 +350,7 @@ Legea nr. 31/1990, consolidated form in force from 2007-01-12. Source: https://l
 - [Articolul 270^2 - Constatând îndeplinirea condițiilor prevăzute de legea insolvenței, judecătorul-sindic va dispune deschiderea procedurii simplificate a insolvenței.](art-270_2.md)
 - [Articolul 270^3](art-270_3.md)
 - [Articolul 271 - Se pedepsește cu închisoare de la unu la 5 ani fondatorul, administratorul, directorul, directorul executiv sau reprezentantul legal al societății, care:](art-271.md)
-- [Articolul 272 - Se pedepsește cu închisoare de la 1 la 3 ani fondatorul, administratorul, directorul sau reprezentantul legal al societății, care:](art-272.md)
+- [Articolul 272](art-272.md)
 - [Articolul 272^1 - Se pedepsește cu închisoare de la 2 la 8 ani fondatorul, administratorul, directorul sau reprezentantul legal al societății, care:](art-272_1.md)
 - [Articolul 273 - Se pedepsește cu închisoare de la 6 luni la 5 ani administratorul, directorul, directorul executiv sau reprezentantul legal al societății, care:](art-273.md)
 - [Articolul 274 - Se pedepsește cu închisoare de la o lună la un an sau cu amendă administratorul, directorul, directorul executiv sau reprezentantul legal al societății, care:](art-274.md)
@@ -376,4 +377,4 @@ Legea nr. 31/1990, consolidated form in force from 2007-01-12. Source: https://l
 - [Articolul 291](art-291.md)
 - [Articolul 292](art-292.md)
 - [Articolul 293 - Abrogat.](art-293.md)
-- [Articolul 294 - Pe data întrării în vigoare a prezentei legi se abrogă prevederile art. 77 - 220 și 236 din Codul comercial**), prevederile referitoare la întreprinderile mici și la asociațiile cu scop lucrativ, cu personalitate juridică, din Decretul-lege nr. 54/1990 privind organizarea și desfășurarea unor activități economice pe baza liberei inițiative, Decretul nr. 424/1972 privind constituirea și funcționarea societăților mixte în România, cu excepția art. 15, art. 28 alin. 1, art. 33 și art. 35 alin. 2 și 3, Decretul-lege nr. 96/1990 privind unele măsuri pentru atragerea investiției de capital străin în România.](art-294.md)
+- [Articolul 294](art-294.md)
