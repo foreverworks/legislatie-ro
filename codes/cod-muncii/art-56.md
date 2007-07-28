@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "56"
 path: ["Titlul II","Capitolul V","Secțiunea 1"]
-since: "2007-04-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/81322"
+since: "2007-07-28"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/83866"
 ---
 
 # Articolul 56
@@ -25,7 +25,7 @@ e) ca urmare a constatarii nulitatii absolute a contractului individual de munc�
 f) ca urmare a admiterii cererii de reintegrare în functia ocupata de salariat a unei persoane concediate nelegal sau pentru motive neintemeiate, de la data ramanerii definitive a hotărârii judecătorești de reintegrare;
 g) ca urmare a condamnarii la executarea unei pedepse privative de libertate, de la data ramanerii definitive a hotărârii judecătorești;
 ----------------
-Litera g) a art. 56 a fost modificata de pct. 14 al articolului unic din Legea nr. 371 din 13 decembrie 2005, publicată în MONITORUL OFICIAL nr. 1.147 din 19 decembrie 2005.
+Litera g) a art. 56 a fost modificata de pct. 14 al articolului unic din LEGEA nr. 371 din 13 decembrie 2005, publicată în MONITORUL OFICIAL nr. 1.147 din 19 decembrie 2005.
 h) de la data retragerii de către autoritățile sau organismele competente a avizelor, autorizațiilor ori atestarilor necesare pentru exercitarea profesiei;
 i) ca urmare a interzicerii exercitarii unei profesii sau a unei functii, ca măsura de siguranță ori pedeapsa complementara, de la data ramanerii definitive a hotărârii judecătorești prin care s-a dispus interdictia;
 j) la data expirarii termenului contractului individual de muncă incheiat pe durata determinata;
