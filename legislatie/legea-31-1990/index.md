@@ -2,14 +2,14 @@
 code: "legea-31-1990"
 title: "Legea societăților"
 act: "Legea nr. 31/1990"
-consolidation: "2007-06-29"
-document_id: 83293
-source: "https://legislatie.just.ro/Public/DetaliiDocument/83293"
+consolidation: "2008-04-30"
+document_id: 92050
+source: "https://legislatie.just.ro/Public/DetaliiDocument/92050"
 ---
 
 # Legea societăților
 
-Legea nr. 31/1990, consolidated form in force from 2007-06-29. Source: https://legislatie.just.ro/Public/DetaliiDocument/83293
+Legea nr. 31/1990, consolidated form in force from 2008-04-30. Source: https://legislatie.just.ro/Public/DetaliiDocument/92050
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
@@ -82,8 +82,9 @@ Legea nr. 31/1990, consolidated form in force from 2007-06-29. Source: https://l
 - [Articolul 66](art-66.md)
 - [Articolul 67](art-67.md)
 - [Articolul 68](art-68.md)
-- [Articolul 69](art-69.md)
+- [Articolul 69 - Dacă se constată o pierdere a activului net, capitalul social subscris va trebui reîntregit sau redus înainte de a se putea face vreo repartizare sau distribuire de profit.](art-69.md)
 - [Articolul 70](art-70.md)
+- [Articolul 70^1 - Actele de dispoziție asupra bunurilor unei societăți comerciale pot fi încheiate în temeiul puterilor conferite reprezentanților legali ai societății, după caz, prin lege, actul constitutiv sau hotărârile organelor statutare ale societății adoptate în conformitate cu prevederile prezentei legi și ale actului constitutiv al societății, nefiind necesară o procură specială și în formă autentică în acest scop, chiar dacă actele de dispoziție trebuie încheiate în formă autentică.](art-70_1.md)
 - [Articolul 71](art-71.md)
 - [Articolul 72](art-72.md)
 - [Articolul 73](art-73.md)
@@ -326,6 +327,24 @@ Legea nr. 31/1990, consolidated form in force from 2007-06-29. Source: https://l
 - [Articolul 250^1](art-250_1.md)
 - [Articolul 251](art-251.md)
 - [Articolul 251^1 - În cazul societăților organizate potrivit sistemului dualist, obligațiile administratorilor prevăzute la art. 241 și 243^2, respectiv la art. 245, revin directoratului, respectiv membrilor acestuia.](art-251_1.md)
+- [Articolul 251^2](art-251_2.md)
+- [Articolul 251^3 - Competența de verificare a legalității fuziunii, sub aspectul procedurii pe care o urmează societățile participante la fuziune - persoane juridice române sau societățile europene cu sediul social în România - și, dacă este cazul, societatea nou-înființată - persoană juridică română sau societate europeană cu sediul social în România -, aparține judecătorului delegat la oficiul registrului comerțului unde sunt înmatriculate societățile persoane juridice române sau societățile europene cu sediul social în România participante la fuziune, inclusiv societatea absorbantă, ori, dacă este cazul, societatea nou-înființată.](art-251_3.md)
+- [Articolul 251^4](art-251_4.md)
+- [Articolul 251^5](art-251_5.md)
+- [Articolul 251^6](art-251_6.md)
+- [Articolul 251^7](art-251_7.md)
+- [Articolul 251^8](art-251_8.md)
+- [Articolul 251^9](art-251_9.md)
+- [Articolul 251^10](art-251_10.md)
+- [Articolul 251^11](art-251_11.md)
+- [Articolul 251^12](art-251_12.md)
+- [Articolul 251^13](art-251_13.md)
+- [Articolul 251^14](art-251_14.md)
+- [Articolul 251^15](art-251_15.md)
+- [Articolul 251^16](art-251_16.md)
+- [Articolul 251^17 - În cazul unei fuziuni prin absorbție, prin care una sau mai multe societăți sunt dizolvate fără a intra în lichidare și transferă toate activele și pasivele lor unei alte societăți care deține toate acțiunile lor sau alte titluri conferind drepturi de vot în adunarea generală, nu se aplică prevederile art. 251^5 alin. (1) lit. c), d) și e), art. 251^8, art. 251^15 alin. (1) lit. b) și ale art. 251^16.](art-251_17.md)
+- [Articolul 251^18](art-251_18.md)
+- [Articolul 251^19](art-251_19.md)
 - [Articolul 252](art-252.md)
 - [Articolul 252^1 - Abrogat.](art-252_1.md)
 - [Articolul 253](art-253.md)
@@ -342,12 +361,17 @@ Legea nr. 31/1990, consolidated form in force from 2007-06-29. Source: https://l
 - [Articolul 264](art-264.md)
 - [Articolul 265](art-265.md)
 - [Articolul 266](art-266.md)
-- [Articolul 267](art-267.md)
+- [Articolul 267 - Abrogat.](art-267.md)
 - [Articolul 268](art-268.md)
 - [Articolul 269](art-269.md)
 - [Articolul 270](art-270.md)
 - [Articolul 270^1 - În cazul în care societatea aflată în lichidare este în stare de insolvență, lichidatorul este obligat să ceară deschiderea procedurii insolvenței. În condițiile legislației insolvenței, creditorii vor putea cere deschiderea procedurii insolvenței față de societatea aflată în curs de lichidare.](art-270_1.md)
 - [Articolul 270^2 - Constatând îndeplinirea condițiilor prevăzute de legea insolvenței, judecătorul-sindic va dispune deschiderea procedurii simplificate a insolvenței.](art-270_2.md)
+- [Articolul 270^2 a) - Societăților europene cu sediul în România le sunt aplicabile prevederile Regulamentului Consiliului (CE) nr. 2.157/2001 din 8 octombrie 2001 privind statutul societății europene, cele ale prezentului capitol, precum și cele privitoare la societățile pe acțiuni, în măsura compatibilității lor cu dispozițiile regulamentului comunitar.](art-270_2a.md)
+- [Articolul 270^2 b)](art-270_2b.md)
+- [Articolul 270^2 c)](art-270_2c.md)
+- [Articolul 270^2 d)](art-270_2d.md)
+- [Articolul 270^2 e)](art-270_2e.md)
 - [Articolul 270^3](art-270_3.md)
 - [Articolul 271 - Se pedepsește cu închisoare de la unu la 5 ani fondatorul, administratorul, directorul, directorul executiv sau reprezentantul legal al societății, care:](art-271.md)
 - [Articolul 272](art-272.md)
