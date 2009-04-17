@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "8"
 path: ["Titlul II","Capitolul I"]
-since: "2006-12-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/77356"
+since: "2009-04-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/104814"
 ---
 
 # Articolul 8
@@ -35,18 +35,18 @@ Lit. f^2) a art. 8 a fost introdusă de pct. 5 al art. I din LEGE nr. 441 din 27
 g) datele de identificare a primilor membri ai consiliului de administrație, respectiv a primilor membri ai consiliului de supraveghere;
 ----------
 Lit. g) a art. 8 a fost modificată de pct. 4 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
-g^1) puterile conferite administratorilor și, după caz, directorilor, și dacă ei urmează să le exercite împreună sau separat;
+g^1) puterile conferite administratorilor și, după caz, directorilor, respectiv membrilor directoratului, și dacă ei urmează să le exercite împreună sau separat;
 ----------
-Lit. g^1) a art. 8 a fost introdusă de pct. 6 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
+Lit. g^1) a art. 8 a fost modificată de pct. 1 al art. unic din LEGEA nr. 88 din 8 aprilie 2009, publicată în MONITORUL OFICIAL nr. 246 din 14 aprilie 2009, care completează art. I din ORDONANȚA DE URGENȚĂ nr. 82 din 28 iunie 2007, publicată în MONITORUL OFICIAL nr. 446 din 29 iunie 2007, cu pct. 2^1.
 h) datele de identificare a primilor cenzori sau a primului auditor financiar;
 ----------
 Lit. h) a art. 8 a fost modificată de pct. 4 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
 i) clauze privind conducerea, administrarea, funcționarea și controlul gestiunii societății de către organele statutare, numărul membrilor consiliului de administrație sau modul de stabilire a acestui număr;
 ----------
 Lit. i) a art. 8 a fost modificată de pct. 4 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
-i^1) puterile de reprezentare conferite administratorilor și, după caz, directorilor, respectiv membrilor directoratului, și dacă ei urmează să le exercite împreună sau separat;
+i^1) abrogată;
 ----------
-Lit. i^1) a art. 8 a fost introdusă de pct. 7 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
+Lit. i^1) a art. 8 a fost abrogată de pct. 1 al art. unic din LEGEA nr. 88 din 8 aprilie 2009, publicată în MONITORUL OFICIAL nr. 246 din 14 aprilie 2009, care completează art. I din ORDONANȚA DE URGENȚĂ nr. 82 din 28 iunie 2007, publicată în MONITORUL OFICIAL nr. 446 din 29 iunie 2007, cu pct. 2^2.
 j) durata societății;
 k) modul de distribuire a beneficiilor și de suportare a pierderilor;
 l) sediile secundare - sucursale, agenții, reprezentanțe sau alte asemenea unități fără personalitate juridică -, atunci când se înființează o dată cu societatea, sau condițiile pentru înființarea lor ulterioară, dacă se are în vedere o atare înființare;
