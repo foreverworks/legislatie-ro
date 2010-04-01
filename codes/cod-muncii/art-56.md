@@ -3,13 +3,14 @@ code: "cod-muncii"
 kind: "article"
 article: "56"
 path: ["Titlul II","Capitolul V","Secțiunea 1"]
-since: "2007-07-28"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/83866"
+since: "2010-04-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/117546"
 ---
 
-# Articolul 56
+# Articolul 56 - Contractul individual de muncă existent încetează de drept:
 
-Contractul individual de muncă inceteaza de drept:
+-------------
+Partea introductivă a art. 56 a fost modificată de pct. 1 al art. IV din LEGEA nr. 49 din 19 martie 2010, publicată în MONITORUL OFICIAL nr. 195 din 29 martie 2010.
 a) la data decesului salariatului;
 --------------
 Litera a) a art. 56 a fost modificata de pct. 7 al art. I din ORDONANȚA DE URGENȚĂ nr. 55 din 30 august 2006, publicată în MONITORUL OFICIAL nr. 788 din 18 septembrie 2006.
@@ -18,9 +19,9 @@ b) la data ramanerii irevocabile a hotărârii judecătorești de declarare a mo
 Litera b) a art. 56 a fost modificata de pct. 7 al art. I din ORDONANȚA DE URGENȚĂ nr. 55 din 30 august 2006, publicată în MONITORUL OFICIAL nr. 788 din 18 septembrie 2006.
 --------------
 Litera c) a art. 56 a fost abrogata de pct. 8 al art. I din ORDONANȚA DE URGENȚĂ nr. 55 din 30 august 2006, publicată în MONITORUL OFICIAL nr. 788 din 18 septembrie 2006.
-d) la data comunicarii deciziei de pensionare pentru limita de vârsta, pensionare anticipata, pensionare anticipata parțială sau pensionare pentru invaliditate a salariatului, potrivit legii;
-----------------
-Litera d) a art. 56 a fost modificata de pct. 24 al art. I din ORDONANȚA DE URGENȚĂ nr. 65 din 29 iunie 2005, publicată în MONITORUL OFICIAL nr. 576 din 5 iulie 2005.
+d) la data îndeplinirii cumulative a condițiilor de vârstă standard și a stagiului minim de cotizare pentru pensionare;
+-------------
+Litera d) a art. 56 a fost modificată de pct. 1 al art. IV din LEGEA nr. 49 din 19 martie 2010, publicată în MONITORUL OFICIAL nr. 195 din 29 martie 2010.
 e) ca urmare a constatarii nulitatii absolute a contractului individual de muncă, de la data la care nulitatea a fost constatata prin acordul părților sau prin hotărâre judecătorească definitivă;
 f) ca urmare a admiterii cererii de reintegrare în functia ocupata de salariat a unei persoane concediate nelegal sau pentru motive neintemeiate, de la data ramanerii definitive a hotărârii judecătorești de reintegrare;
 g) ca urmare a condamnarii la executarea unei pedepse privative de libertate, de la data ramanerii definitive a hotărârii judecătorești;
@@ -30,3 +31,6 @@ h) de la data retragerii de către autoritățile sau organismele competente a a
 i) ca urmare a interzicerii exercitarii unei profesii sau a unei functii, ca măsura de siguranță ori pedeapsa complementara, de la data ramanerii definitive a hotărârii judecătorești prin care s-a dispus interdictia;
 j) la data expirarii termenului contractului individual de muncă incheiat pe durata determinata;
 k) retragerea acordului parintilor sau al reprezentantilor legali, în cazul salariatilor cu vârsta cuprinsa între 15 și 16 ani.
+(2) Pentru situațiile prevăzute la alin. (1) lit. d)-k), constatarea cazului de încetare de drept a contractului individual de muncă se face în termen de 5 zile lucrătoare de la intervenirea acestuia, în scris, prin decizie a angajatorului, și se comunică persoanelor aflate în situațiile respective în termen de 5 zile lucrătoare.
+-------------
+Alin. (2) al art. 56 a fost introdus de pct. 2 al art. IV din LEGEA nr. 49 din 19 martie 2010, publicată în MONITORUL OFICIAL nr. 195 din 29 martie 2010.

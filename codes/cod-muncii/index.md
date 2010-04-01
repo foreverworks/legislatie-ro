@@ -2,14 +2,14 @@
 code: "cod-muncii"
 title: "Codul muncii"
 act: "Legea nr. 53/2003"
-consolidation: "2009-11-16"
-document_id: 113394
-source: "https://legislatie.just.ro/Public/DetaliiDocument/113394"
+consolidation: "2010-04-01"
+document_id: 117546
+source: "https://legislatie.just.ro/Public/DetaliiDocument/117546"
 ---
 
 # Codul muncii
 
-Legea nr. 53/2003, consolidated form in force from 2009-11-16. Source: https://legislatie.just.ro/Public/DetaliiDocument/113394
+Legea nr. 53/2003, consolidated form in force from 2010-04-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/117546
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
@@ -66,7 +66,7 @@ Legea nr. 53/2003, consolidated form in force from 2009-11-16. Source: https://l
 - [Articolul 53](art-53.md)
 - [Articolul 54](art-54.md)
 - [Articolul 55](art-55.md)
-- [Articolul 56](art-56.md)
+- [Articolul 56 - Contractul individual de muncă existent încetează de drept:](art-56.md)
 - [Articolul 57](art-57.md)
 - [Articolul 58](art-58.md)
 - [Articolul 59](art-59.md)
