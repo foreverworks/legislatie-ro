@@ -2,14 +2,14 @@
 code: "legea-31-1990"
 title: "Legea societăților"
 act: "Legea nr. 31/1990"
-consolidation: "2010-06-23"
-document_id: 119909
-source: "https://legislatie.just.ro/Public/DetaliiDocument/119909"
+consolidation: "2010-10-04"
+document_id: 122616
+source: "https://legislatie.just.ro/Public/DetaliiDocument/122616"
 ---
 
 # Legea societăților
 
-Legea nr. 31/1990, consolidated form in force from 2010-06-23. Source: https://legislatie.just.ro/Public/DetaliiDocument/119909
+Legea nr. 31/1990, consolidated form in force from 2010-10-04. Source: https://legislatie.just.ro/Public/DetaliiDocument/122616
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
@@ -249,7 +249,7 @@ Legea nr. 31/1990, consolidated form in force from 2010-06-23. Source: https://l
 - [Articolul 182](art-182.md)
 - [Articolul 183](art-183.md)
 - [Articolul 184](art-184.md)
-- [Articolul 185](art-185.md)
+- [Articolul 185*)](art-185.md)
 - [Articolul 186 - Aprobarea situațiilor financiare anuale de către adunarea generală nu împiedică exercitarea acțiunii în răspundere, în conformitate cu prevederile art. 155.](art-186.md)
 - [Articolul 187 - Dispozițiile prezentului capitol se completează cu normele privind societățile pe acțiuni, cu excepția celor referitoare la sistemul dualist de administrare.](art-187.md)
 - [Articolul 188](art-188.md)
@@ -312,7 +312,7 @@ Legea nr. 31/1990, consolidated form in force from 2010-06-23. Source: https://l
 - [Articolul 241](art-241.md)
 - [Articolul 241^1](art-241_1.md)
 - [Articolul 242](art-242.md)
-- [Articolul 243](art-243.md)
+- [Articolul 243*)](art-243.md)
 - [Articolul 243^1](art-243_1.md)
 - [Articolul 243^2](art-243_2.md)
 - [Articolul 243^3](art-243_3.md)
@@ -334,7 +334,7 @@ Legea nr. 31/1990, consolidated form in force from 2010-06-23. Source: https://l
 - [Articolul 251^6](art-251_6.md)
 - [Articolul 251^7](art-251_7.md)
 - [Articolul 251^8](art-251_8.md)
-- [Articolul 251^9](art-251_9.md)
+- [Articolul 251^9*) - Creditorii societăților comerciale - persoane juridice române sau societăți europene cu sediul în România care iau parte la fuziune au dreptul la o protecție adecvată a intereselor lor. Orice astfel de creditor, care deține o creanță certă, lichidă și anterioară datei publicării proiectului de fuziune, nescadentă la data publicării proiectului, și care nu deține deja garanții sau privilegii adecvate pentru satisfacerea creanței sale, poate face opoziție, cu respectarea condițiilor de procedură și de fond și cu efectele prevăzute la art. 243.](art-251_9.md)
 - [Articolul 251^10](art-251_10.md)
 - [Articolul 251^11](art-251_11.md)
 - [Articolul 251^12](art-251_12.md)
@@ -401,4 +401,4 @@ Legea nr. 31/1990, consolidated form in force from 2010-06-23. Source: https://l
 - [Articolul 291](art-291.md)
 - [Articolul 292](art-292.md)
 - [Articolul 293 - Abrogat.](art-293.md)
-- [Articolul 294](art-294.md)
+- [Articolul 294 - Pe data întrării în vigoare a prezentei legi se abrogă prevederile art. 77 - 220 și 236 din Codul comercial**), prevederile referitoare la întreprinderile mici și la asociațiile cu scop lucrativ, cu personalitate juridică, din Decretul-lege nr. 54/1990 privind organizarea și desfășurarea unor activități economice pe baza liberei inițiative, Decretul nr. 424/1972 privind constituirea și funcționarea societăților mixte în România, cu excepția art. 15, art. 28 alin. 1, art. 33 și art. 35 alin. 2 și 3, Decretul-lege nr. 96/1990 privind unele măsuri pentru atragerea investiției de capital străin în România.](art-294.md)
