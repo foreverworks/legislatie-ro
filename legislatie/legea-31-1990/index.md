@@ -2,14 +2,14 @@
 code: "legea-31-1990"
 title: "Legea societăților"
 act: "Legea nr. 31/1990"
-consolidation: "2010-10-04"
-document_id: 122616
-source: "https://legislatie.just.ro/Public/DetaliiDocument/122616"
+consolidation: "2010-11-25"
+document_id: 123148
+source: "https://legislatie.just.ro/Public/DetaliiDocument/123148"
 ---
 
 # Legea societăților
 
-Legea nr. 31/1990, consolidated form in force from 2010-10-04. Source: https://legislatie.just.ro/Public/DetaliiDocument/122616
+Legea nr. 31/1990, consolidated form in force from 2010-11-25. Source: https://legislatie.just.ro/Public/DetaliiDocument/123148
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
@@ -401,4 +401,4 @@ Legea nr. 31/1990, consolidated form in force from 2010-10-04. Source: https://l
 - [Articolul 291](art-291.md)
 - [Articolul 292](art-292.md)
 - [Articolul 293 - Abrogat.](art-293.md)
-- [Articolul 294 - Pe data întrării în vigoare a prezentei legi se abrogă prevederile art. 77 - 220 și 236 din Codul comercial**), prevederile referitoare la întreprinderile mici și la asociațiile cu scop lucrativ, cu personalitate juridică, din Decretul-lege nr. 54/1990 privind organizarea și desfășurarea unor activități economice pe baza liberei inițiative, Decretul nr. 424/1972 privind constituirea și funcționarea societăților mixte în România, cu excepția art. 15, art. 28 alin. 1, art. 33 și art. 35 alin. 2 și 3, Decretul-lege nr. 96/1990 privind unele măsuri pentru atragerea investiției de capital străin în România.](art-294.md)
+- [Articolul 294](art-294.md)
