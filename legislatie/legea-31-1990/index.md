@@ -2,14 +2,14 @@
 code: "legea-31-1990"
 title: "Legea societăților"
 act: "Legea nr. 31/1990"
-consolidation: "2010-11-25"
-document_id: 123148
-source: "https://legislatie.just.ro/Public/DetaliiDocument/123148"
+consolidation: "2011-04-22"
+document_id: 128145
+source: "https://legislatie.just.ro/Public/DetaliiDocument/128145"
 ---
 
 # Legea societăților
 
-Legea nr. 31/1990, consolidated form in force from 2010-11-25. Source: https://legislatie.just.ro/Public/DetaliiDocument/123148
+Legea nr. 31/1990, consolidated form in force from 2011-04-22. Source: https://legislatie.just.ro/Public/DetaliiDocument/128145
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
