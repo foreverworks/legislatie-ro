@@ -3,15 +3,17 @@ code: "cod-muncii"
 kind: "article"
 article: "81"
 path: ["Titlul II","Capitolul VI"]
-since: "2007-04-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/81322"
+since: "2011-04-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/127264"
 ---
 
 # Articolul 81
 
 Contractul individual de muncă poate fi incheiat pentru o durată determinata numai în urmatoarele cazuri:
 a) inlocuirea unui salariat în cazul suspendarii contractului sau de muncă, cu excepția situației în care acel salariat participa la greva;
-b) cresterea temporara a activității angajatorului;
+b) creșterea și/sau modificarea temporară a structurii activității angajatorului;
+-----------------
+Litera b) a art. 81 a fost modificată de pct. 42 al art. I din LEGEA nr. 40 din 31 martie 2011, publicată în MONITORUL OFICIAL nr. 225 din 31 martie 2011.
 c) desfășurarea unor activități cu caracter sezonier;
 d) în situația în care este incheiat în temeiul unor dispozitii legale emise cu scopul de a favoriza temporar anumite categorii de persoane fără loc de muncă;
 d^1) angajarea unei persoane care, în termen de 5 ani de la data angajarii, indeplineste condițiile de pensionare pentru limita de vârsta;
@@ -23,6 +25,6 @@ Litera d^2) a art. 81 a fost introdusa de pct. 42 al art. I din ORDONANȚA DE UR
 d^3) angajarea pensionarilor care, în condițiile legii, pot cumula pensia cu salariul;
 ----------------
 Litera d^3) a art. 81 a fost introdusa de pct. 42 al art. I din ORDONANȚA DE URGENȚĂ nr. 65 din 29 iunie 2005, publicată în MONITORUL OFICIAL nr. 576 din 5 iulie 2005.
-e) în alte cazuri prevăzute expres de legi speciale ori pentru desfășurarea unor lucrari, proiecte, programe, în condițiile stabilite prin contractul colectiv de muncă incheiat la nivel național și/sau la nivel de ramura.
-----------------
-Litera e) a art. 81 a fost modificata de pct. 43 al art. I din ORDONANȚA DE URGENȚĂ nr. 65 din 29 iunie 2005, publicată în MONITORUL OFICIAL nr. 576 din 5 iulie 2005.
+e) în alte cazuri prevăzute expres de legi speciale ori pentru desfășurarea unor lucrări, proiecte sau programe.
+-----------------
+Litera e) a art. 81 a fost modificată de pct. 42 al art. I din LEGEA nr. 40 din 31 martie 2011, publicată în MONITORUL OFICIAL nr. 225 din 31 martie 2011.

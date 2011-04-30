@@ -3,14 +3,15 @@ code: "cod-muncii"
 kind: "article"
 article: "16"
 path: ["Titlul II","Capitolul I"]
-since: "2007-04-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/81322"
+since: "2011-04-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/127264"
 ---
 
 # Articolul 16
 
-(1) Contractul individual de muncă se incheie în baza consimtamantului părților, în forma scrisa, în limba română. Obligația de încheiere a contractului individual de muncă în forma scrisa revine angajatorului. Angajatorul persoana juridica, persoana fizica autorizata sa desfasoare o activitate independenta, precum și asociația familiala au obligația de a incheia, în forma scrisa, contractul individual de muncă anterior începerii raporturilor de muncă.
--------------
-Alin. (1) al art. 16 a fost modificat de pct. 3 al art. I din ORDONANȚA DE URGENȚĂ nr. 65 din 29 iunie 2005, publicată în MONITORUL OFICIAL nr. 576 din 5 iulie 2005.
-(2) În situația în care contractul individual de muncă nu a fost incheiat în forma scrisa, se prezuma ca a fost incheiat pe o durată nedeterminata, iar părțile pot face dovada prevederilor contractuale și a prestatiilor efectuate prin orice alt mijloc de proba.
-(3) Munca prestata în temeiul unui contract individual de muncă îi conferă salariatului vechime în munca.
+(1) Contractul individual de muncă se încheie în baza consimțământului părților, în formă scrisă, în limba română. Obligația de încheiere a contractului individual de muncă în formă scrisă revine angajatorului. Forma scrisă este obligatorie pentru încheierea valabilă a contractului.
+(2) Anterior începerii activității, contractul individual de muncă se înregistrează în registrul general de evidență a salariaților, care se transmite inspectoratului teritorial de muncă.
+(3) Angajatorul este obligat ca, anterior începerii activității, să înmâneze salariatului un exemplar din contractul individual de muncă.
+(4) Munca prestată în temeiul unui contract individual de muncă constituie vechime în muncă.
+--------------
+Art. 16 a fost modificat de pct. 2 al art. I din LEGEA nr. 40 din 31 martie 2011, publicată în MONITORUL OFICIAL nr. 225 din 31 martie 2011.

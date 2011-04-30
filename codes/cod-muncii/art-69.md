@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "69"
 path: ["Titlul II","Capitolul V","Secțiunea a 5-a"]
-since: "2007-04-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/81322"
+since: "2011-04-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/127264"
 ---
 
 # Articolul 69
@@ -21,6 +21,9 @@ e) masurile avute în vedere pentru limitarea numarului concedierilor;
 f) masurile pentru atenuarea consecintelor concedierii și compensatiile ce urmeaza să fie acordate salariatilor concediati, conform dispozițiilor legale și/sau contractului colectiv de muncă aplicabil;
 g) data de la care sau perioada în care vor avea loc concedierile;
 h) termenul inauntrul caruia sindicatul sau, după caz, reprezentantii salariatilor pot face propuneri pentru evitarea ori diminuarea numarului salariatilor concediati.
+(2^1) Criteriile prevăzute la alin. (2) lit. d) se aplică pentru departajarea salariaților după evaluarea realizării obiectivelor de performanță.
+-------------
+Alin. (2^1) al art. 69 a fost introdus de pct. 35 al art. I din LEGEA nr. 40 din 31 martie 2011, publicată în MONITORUL OFICIAL nr. 225 din 31 martie 2011.
 (3) Oblibațiile prevăzute la alin. (1) și (2) se mentin indiferent dacă decizia care determina concedierile colective este luata de către angajator sau de o intreprindere care detine controlul asupra angajatorului.
 (4) În situația în care decizia care determina concedierile colective este luata de o intreprindere care detine controlul asupra angajatorului, acesta nu se poate prevala, în nerespectarea obligațiilor prevăzute la alin. (1) și (2), de faptul ca intreprinderea respectiva nu i-a furnizat informațiile necesare.
 ----------------

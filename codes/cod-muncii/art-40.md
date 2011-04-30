@@ -3,20 +3,23 @@ code: "cod-muncii"
 kind: "article"
 article: "40"
 path: ["Titlul II","Capitolul II"]
-since: "2007-04-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/81322"
+since: "2011-04-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/127264"
 ---
 
 # Articolul 40
 
 (1) Angajatorul are, în principal, urmatoarele drepturi:
 a) sa stabileasca organizarea și functionarea unității;
-b) sa stabileasca atribuțiile corespunzătoare pentru fiecare salariat, în condițiile legii și/sau în condițiile contractului colectiv de muncă aplicabil, incheiat la nivel național, la nivel de ramura de activitate sau de grup de unități;
+b) să stabilească atribuțiile corespunzătoare fiecărui salariat, în condițiile legii;
 -------------
-Litera b) a alin. (1) al art. 40 a fost modificata de pct. 11 al articolului unic din LEGEA nr. 371 din 13 decembrie 2005, publicată în MONITORUL OFICIAL nr. 1.147 din 19 decembrie 2005.
+Litera b) a alin. (1) al art. 40 a fost modificată de pct. 18 al art. I din LEGEA nr. 40 din 31 martie 2011, publicată în MONITORUL OFICIAL nr. 225 din 31 martie 2011.
 c) sa dea dispozitii cu caracter obligatoriu pentru salariat, sub rezerva legalității lor;
 d) sa exercite controlul asupra modului de indeplinire a sarcinilor de serviciu;
-e) să constate savarsirea abaterilor disciplinare și să aplice sanctiunile corespunzătoare, potrivit legii, contractului colectiv de muncă aplicabil și regulamentului intern.
+e) să constate savarsirea abaterilor disciplinare și să aplice sanctiunile corespunzătoare, potrivit legii, contractului colectiv de muncă aplicabil și regulamentului intern;
+f) să stabilească obiectivele de performanță individuală, precum și criteriile de evaluare a realizării acestora.
+-------------
+Litera f) a alin. (1) al art. 40 a fost introdusă de pct. 19 al art. I din LEGEA nr. 40 din 31 martie 2011, publicată în MONITORUL OFICIAL nr. 225 din 31 martie 2011.
 (2) Angajatorului în revin, în principal, urmatoarele obligații:
 a) sa informeze salariații asupra condițiilor de muncă și asupra elementelor care privesc desfășurarea relatiilor de muncă;
 b) să asigure permanent condițiile tehnice și organizatorice avute în vedere la elaborarea normelor de muncă și condițiile corespunzătoare de muncă;

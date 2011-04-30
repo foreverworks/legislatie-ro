@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "17"
 path: ["Titlul II","Capitolul I"]
-since: "2007-04-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/81322"
+since: "2011-04-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/127264"
 ---
 
 # Articolul 17
@@ -21,9 +21,12 @@ Partea introductiva a alin. (2) al art. 17 a fost modificata de pct. 3 al artico
 a) identitatea părților;
 b) locul de muncă sau, în lipsa unui loc de muncă fix, posibilitatea ca salariatul sa munceasca în diverse locuri;
 c) sediul sau, după caz, domiciliul angajatorului;
-d) functia/ocupatia conform specificatiei Clasificarii ocupatiilor din România sau altor acte normative și atribuțiile postului;
+d) funcția/ocupația conform specificației Clasificării ocupațiilor din România sau altor acte normative, precum și fișa postului, cu specificarea atribuțiilor postului;
 -------------
-Litera d) a alin. (2) al art. 17 a fost modificata de pct. 7 al art. I din ORDONANȚA DE URGENȚĂ nr. 65 din 29 iunie 2005, publicată în MONITORUL OFICIAL nr. 576 din 5 iulie 2005.
+Litera d) a alin. (2) al art. 17 a fost modificată de pct. 3 al art. I din LEGEA nr. 40 din 31 martie 2011, publicată în MONITORUL OFICIAL nr. 225 din 31 martie 2011.
+d^1) criteriile de evaluare a activității profesionale a salariatului aplicabile la nivelul angajatorului;
+-------------
+Litera d^1) a alin. (2) al art. 17 a fost introdusă de pct. 4 al art. I din LEGEA nr. 40 din 31 martie 2011, publicată în MONITORUL OFICIAL nr. 225 din 31 martie 2011.
 e) riscurile specifice postului;
 f) data de la care contractul urmeaza să își produca efectele;
 g) în cazul unui contract de muncă pe durata determinata sau al unui contract de muncă temporara, durata acestora;
@@ -36,7 +39,9 @@ m) durata perioadei de proba;
 ---------------
 Litera m) a alin. (2) al art. 17 a fost modificata de pct. 4 al articolului unic din LEGEA nr. 371 din 13 decembrie 2005, publicată în MONITORUL OFICIAL nr. 1.147 din 19 decembrie 2005.
 (3) Elementele din informarea prevăzută la alin. (2) trebuie să se regaseasca și în conținutul contractului individual de muncă.
-(4) Orice modificare a unuia dintre elementele prevăzute la alin. (2) în timpul executarii contractului individual de muncă impune incheierea unui act aditional la contract, într-un termen de 15 zile de la data incunostintarii în scris a salariatului, cu excepția situațiilor în care o asemenea modificare rezultă ca posibila din lege sau din contractul colectiv de muncă aplicabil.
+(4) Orice modificare a unuia dintre elementele prevăzute la alin. (2) în timpul executării contractului individual de muncă impune încheierea unui act adițional la contract, într-un termen de 20 de zile lucrătoare de la data apariției modificării, cu excepția situațiilor în care o asemenea modificare este prevăzută în mod expres de lege.
+-------------
+Alin. (4) al art. 17 a fost modificat de pct. 5 al art. I din LEGEA nr. 40 din 31 martie 2011, publicată în MONITORUL OFICIAL nr. 225 din 31 martie 2011.
 (4^1) La negocierea, incheierea sau modificarea contractului individual de muncă, oricare dintre părți poate fi asistată de terti, conform propriei optiuni, cu respectarea prevederilor alin. (5).
 ---------------
 Alin. (4^1) al art. 17 a fost modificat de pct. 5 al articolului unic din LEGEA nr. 371 din 13 decembrie 2005, publicată în MONITORUL OFICIAL nr. 1.147 din 19 decembrie 2005.
