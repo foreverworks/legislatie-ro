@@ -2,14 +2,14 @@
 code: "oug-44-2008"
 title: "OUG privind PFA, întreprinderile individuale și familiale"
 act: "OUG nr. 44/2008"
-consolidation: "2009-04-24"
-document_id: 105365
-source: "https://legislatie.just.ro/Public/DetaliiDocument/105365"
+consolidation: "2011-05-19"
+document_id: 128759
+source: "https://legislatie.just.ro/Public/DetaliiDocument/128759"
 ---
 
 # OUG privind PFA, întreprinderile individuale și familiale
 
-OUG nr. 44/2008, consolidated form in force from 2009-04-24. Source: https://legislatie.just.ro/Public/DetaliiDocument/105365
+OUG nr. 44/2008, consolidated form in force from 2011-05-19. Source: https://legislatie.just.ro/Public/DetaliiDocument/128759
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
