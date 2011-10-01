@@ -2,16 +2,16 @@
 code: "legea-31-1990"
 title: "Legea societăților"
 act: "Legea nr. 31/1990"
-consolidation: "2011-04-22"
-document_id: 128145
-source: "https://legislatie.just.ro/Public/DetaliiDocument/128145"
+consolidation: "2011-10-01"
+document_id: 129712
+source: "https://legislatie.just.ro/Public/DetaliiDocument/129712"
 ---
 
 # Legea societăților
 
-Legea nr. 31/1990, consolidated form in force from 2011-04-22. Source: https://legislatie.just.ro/Public/DetaliiDocument/128145
+Legea nr. 31/1990, consolidated form in force from 2011-10-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/129712
 
-- [Articolul 1](art-1.md)
+- [Articolul 1 - În vederea desfășurării de activități cu scop lucrativ, persoanele fizice și persoanele juridice se pot asocia și pot constitui societăți comerciale, cu respectarea dispozițiilor prezentei legi.](art-1.md)
 - [Articolul 2](art-2.md)
 - [Articolul 3](art-3.md)
 - [Articolul 4](art-4.md)
@@ -76,7 +76,7 @@ Legea nr. 31/1990, consolidated form in force from 2011-04-22. Source: https://l
 - [Articolul 60](art-60.md)
 - [Articolul 61](art-61.md)
 - [Articolul 62](art-62.md)
-- [Articolul 63](art-63.md)
+- [Articolul 63 - Cererile și căile de atac prevăzute de prezenta lege, de competența instanțelor judecătorești, se soluționează de tribunalul în a cărui circumscripție își are societatea sediul principal.](art-63.md)
 - [Articolul 64](art-64.md)
 - [Articolul 65](art-65.md)
 - [Articolul 66](art-66.md)
@@ -398,7 +398,7 @@ Legea nr. 31/1990, consolidated form in force from 2011-04-22. Source: https://l
 - [Articolul 288](art-288.md)
 - [Articolul 289](art-289.md)
 - [Articolul 290](art-290.md)
-- [Articolul 291](art-291.md)
+- [Articolul 291 - Prevederile din prezenta lege se completează cu dispozițiile Codului civil și ale Codului de procedură civilă.](art-291.md)
 - [Articolul 292](art-292.md)
 - [Articolul 293 - Abrogat.](art-293.md)
 - [Articolul 294](art-294.md)

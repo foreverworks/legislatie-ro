@@ -3,10 +3,11 @@ code: "legea-31-1990"
 kind: "article"
 article: "63"
 path: ["Titlul II","Capitolul V"]
-since: "2005-10-30"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/35041"
+since: "2011-10-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/129712"
 ---
 
-# Articolul 63
+# Articolul 63 - Cererile și căile de atac prevăzute de prezenta lege, de competența instanțelor judecătorești, se soluționează de tribunalul în a cărui circumscripție își are societatea sediul principal.
 
-Cererile și căile de atac prevăzute de prezenta lege, de competența instanțelor judecătorești, se soluționează de instanța locului unde societatea își are sediul principal.
+----------
+Art. 63 a fost modificat de pct. 3 al art. 10, Secțiunea a 3-a, Cap. II din LEGEA nr. 71 din 3 iunie 2011, publicată în MONITORUL OFICIAL nr. 409 din 10 iunie 2011.
