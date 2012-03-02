@@ -2,14 +2,14 @@
 code: "legea-31-1990"
 title: "Legea societăților"
 act: "Legea nr. 31/1990"
-consolidation: "2011-10-01"
-document_id: 129712
-source: "https://legislatie.just.ro/Public/DetaliiDocument/129712"
+consolidation: "2012-03-02"
+document_id: 135906
+source: "https://legislatie.just.ro/Public/DetaliiDocument/135906"
 ---
 
 # Legea societăților
 
-Legea nr. 31/1990, consolidated form in force from 2011-10-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/129712
+Legea nr. 31/1990, consolidated form in force from 2012-03-02. Source: https://legislatie.just.ro/Public/DetaliiDocument/135906
 
 - [Articolul 1 - În vederea desfășurării de activități cu scop lucrativ, persoanele fizice și persoanele juridice se pot asocia și pot constitui societăți comerciale, cu respectarea dispozițiilor prezentei legi.](art-1.md)
 - [Articolul 2](art-2.md)
@@ -316,13 +316,18 @@ Legea nr. 31/1990, consolidated form in force from 2011-10-01. Source: https://l
 - [Articolul 243^1](art-243_1.md)
 - [Articolul 243^2](art-243_2.md)
 - [Articolul 243^3](art-243_3.md)
+- [Articolul 243^4 - În cazul unei fuziuni prin absorbție, prin care una sau mai multe societăți sunt dizolvate fără a intra în lichidare și transferă toate activele și pasivele lor unei alte societăți care deține toate acțiunile lor sau alte titluri conferind drepturi de vot în adunarea generală, următoarele articole nu se vor aplica: art. 241 lit. c)-e), art. 243^2, art. 243^3, art. 244 alin. (1) lit. b) și f), art. 245 și art. 250 alin. (1) lit. b). Articolul 242 alin. (3) rămâne aplicabil.](art-243_4.md)
+- [Articolul 243^5 - În cazul în care fuziunea prin absorbție este realizată de o societate absorbantă care deține cel puțin 90%, dar nu totalitatea acțiunilor/părților sociale sau a altor valori mobiliare ce conferă titularilor lor drept de vot în adunările generale ale societăților, nu este necesară elaborarea rapoartelor prevăzute la art. 243^2 și 243^3 și îndeplinirea cerințelor privind informarea acționarilor/asociaților prevăzute la art. 244 alin. (1) lit. b), d) și e). Articolul 242 alin. (3) rămâne aplicabil.](art-243_5.md)
+- [Articolul 243^6 - În cazul divizării, dacă acțiunile/părțile sociale ale fiecăreia dintre societățile nou-constituite sunt repartizate acționarilor/asociaților societății divizate proporțional cu cota de participare la capitalul social al societății divizate, următoarele articole nu se vor aplica: art. 243^2, art. 243^3, art. 244 alin. (1) lit. b), d) și e).](art-243_6.md)
 - [Articolul 244](art-244.md)
 - [Articolul 245](art-245.md)
 - [Articolul 246](art-246.md)
+- [Articolul 246^1](art-246_1.md)
+- [Articolul 246^2](art-246_2.md)
 - [Articolul 247](art-247.md)
 - [Articolul 248](art-248.md)
 - [Articolul 249](art-249.md)
-- [Articolul 249^1 - În cazul unei fuziuni prin absorbție, prin care una sau mai multe societăți sunt dizolvate fără a intra în lichidare și transferă toate activele și pasivele lor unei alte societăți care deține toate acțiunile lor sau alte titluri conferind drepturi de vot în adunarea generală, următoarele articole nu se vor aplica: art. 241 lit. c), d) și e), art. 243^2, art. 243^3, art. 244 alin. (1) lit. b) și f), art. 245 și art. 250 alin. (1) lit. b).](art-249_1.md)
+- [Articolul 249^1 - Abrogat.](art-249_1.md)
 - [Articolul 250](art-250.md)
 - [Articolul 250^1](art-250_1.md)
 - [Articolul 251](art-251.md)
@@ -343,7 +348,7 @@ Legea nr. 31/1990, consolidated form in force from 2011-10-01. Source: https://l
 - [Articolul 251^15](art-251_15.md)
 - [Articolul 251^16](art-251_16.md)
 - [Articolul 251^17 - În cazul unei fuziuni prin absorbție, prin care una sau mai multe societăți sunt dizolvate fără a intra în lichidare și transferă toate activele și pasivele lor unei alte societăți care deține toate acțiunile lor sau alte titluri conferind drepturi de vot în adunarea generală, nu se aplică prevederile art. 251^5 alin. (1) lit. c), d) și e), art. 251^8, art. 251^15 alin. (1) lit. b) și ale art. 251^16.](art-251_17.md)
-- [Articolul 251^18](art-251_18.md)
+- [Articolul 251^18 - În cazul în care fuziunea transfrontalieră prin absorbție este realizată de o societate absorbantă care deține cel puțin 90%, dar nu totalitatea acțiunilor/părților sociale sau a altor valori mobiliare ce conferă titularilor lor drept de vot în adunările generale ale societății/societăților absorbite, se aplică, în mod corespunzător, prevederile art. 243^3.](art-251_18.md)
 - [Articolul 251^19](art-251_19.md)
 - [Articolul 252](art-252.md)
 - [Articolul 252^1 - Abrogat.](art-252_1.md)
