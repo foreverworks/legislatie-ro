@@ -3,18 +3,13 @@ code: "cod-muncii"
 kind: "article"
 article: "95"
 path: ["Titlul II","Capitolul VII"]
-since: "2011-04-30"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/127264"
+since: "2012-07-27"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/139946"
 ---
 
 # Articolul 95
 
-(1) Pe toata durata misiunii salariatul temporar beneficiaza de salariul platit de agentul de muncă temporara.
-(2) Salariul primit de salariatul temporar pentru fiecare misiune se stabilește prin negociere directă cu agentul de muncă temporară și nu poate fi mai mic decât salariul minim brut pe țară garantat în plată.
------------------
-Alin. (2) al art. 95 a fost modificat de pct. 52 al art. I din LEGEA nr. 40 din 31 martie 2011, publicată în MONITORUL OFICIAL nr. 225 din 31 martie 2011.
------------------
-Alin. (3) al art. 95 a fost abrogat de pct. 53 al art. I din LEGEA nr. 40 din 31 martie 2011, publicată în MONITORUL OFICIAL nr. 225 din 31 martie 2011.
-(4) Agentul de muncă temporara este cel care retine și virează toate contribuțiile și impozitele datorate de salariatul temporar către bugetele statului și plateste pentru acesta toate contribuțiile datorate în condițiile legii.
-(5) În cazul în care în termen de 15 zile calendaristice de la data la care oblibațiile privind plata salariului și cele privind contribuțiile și impozitele au devenit scadente și exigibile, iar agentul de muncă temporara nu le executa, ele vor fi platite de utilizator, în baza solicitarii salariatului temporar.
-(6) Utilizatorul care a platit sumele datorate potrivit alin. (5) se subroga, pentru sumele platite, în drepturile salariatului temporar împotriva agentului de muncă temporara.
+(1) Contractul de muncă temporară se poate încheia și pentru mai multe misiuni, cu respectarea termenului prevăzut la art. 90 alin. (2).
+(2) Agentul de muncă temporară poate încheia cu salariatul temporar un contract de muncă pe durată nedeterminată, situație în care în perioada dintre două misiuni salariatul temporar se află la dispoziția agentului de muncă temporară.
+(3) Pentru fiecare nouă misiune între părți se încheie un contract de muncă temporară, în care vor fi precizate toate elementele prevăzute la art. 94 alin. (2).
+(4) Contractul de muncă temporară încetează la terminarea misiunii pentru care a fost încheiat sau dacă utilizatorul renunță la serviciile sale înainte de încheierea misiunii, în condițiile contractului de punere la dispoziție.

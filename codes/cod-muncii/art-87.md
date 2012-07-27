@@ -2,17 +2,13 @@
 code: "cod-muncii"
 kind: "article"
 article: "87"
-path: ["Titlul II","Capitolul VII"]
-since: "2011-04-30"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/127264"
+path: ["Titlul II","Capitolul VI"]
+since: "2012-07-27"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/139946"
 ---
 
 # Articolul 87
 
-(1) Munca prin agent de muncă temporară este munca prestată de un salariat temporar care a încheiat un contract de muncă temporară cu un agent de muncă temporară și care este pus la dispoziția utilizatorului pentru a lucra temporar sub supravegherea și conducerea acestuia din urmă.
-(2) Salariatul temporar este persoana care a încheiat un contract de muncă temporară cu un agent de muncă temporară, în vederea punerii sale la dispoziția unui utilizator pentru a lucra temporar sub supravegherea și conducerea acestuia din urmă.
-(3) Agentul de muncă temporară este persoana juridică, autorizată de Ministerul Muncii, Familiei și Protecției Sociale, care încheie contracte de muncă temporară cu salariați temporari, pentru a-i pune la dispoziția utilizatorului, pentru a lucra pe perioada stabilită de contractul de punere la dispoziție sub supravegherea și conducerea acestuia. Condițiile de funcționare a agentului de muncă temporară, precum și procedura de autorizare se stabilesc prin hotărâre a Guvernului.
-(4) Utilizatorul este persoana fizică sau juridică pentru care și sub supravegherea și conducerea căreia muncește temporar un salariat temporar pus la dispoziție de agentul de muncă temporară.
-(5) Misiunea de muncă temporară înseamnă acea perioadă în care salariatul temporar este pus la dispoziția utilizatorului pentru a lucra temporar sub supravegherea și conducerea acestuia, pentru executarea unei sarcini precise și cu caracter temporar.
------------------
-Art. 87 a fost modificat de pct. 46 al art. I din LEGEA nr. 40 din 31 martie 2011, publicată în MONITORUL OFICIAL nr. 225 din 31 martie 2011.
+(1) Referitor la condițiile de angajare și de muncă, salariații cu contract individual de muncă pe durată determinată nu vor fi tratați mai puțin favorabil decât salariații permanenți comparabili, numai pe motivul duratei contractului individual de muncă, cu excepția cazurilor în care tratamentul diferit este justificat de motive obiective.
+(2) În sensul alin. (1), salariatul permanent comparabil reprezintă salariatul al cărui contract individual de muncă este încheiat pe durată nedeterminată și care desfășoară aceeași activitate sau una similară, în aceeași unitate, avându-se în vedere calificarea/aptitudinile profesionale.
+(3) Atunci când nu există un salariat cu contract individual de muncă încheiat pe durată nedeterminată comparabil în aceeași unitate, se au în vedere dispozițiile din contractul colectiv de muncă aplicabil sau, în lipsa acestuia, reglementările legale în domeniu.

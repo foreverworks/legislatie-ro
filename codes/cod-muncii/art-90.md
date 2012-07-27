@@ -3,21 +3,12 @@ code: "cod-muncii"
 kind: "article"
 article: "90"
 path: ["Titlul II","Capitolul VII"]
-since: "2011-04-30"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/127264"
+since: "2012-07-27"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/139946"
 ---
 
 # Articolul 90
 
-(1) Agentul de muncă temporara pune la dispoziție utilizatorului un salariat angajat prin contract de muncă temporara, în baza unui contract de punere la dispoziție incheiat în forma scrisa.
-(2) Contractul de punere la dispoziție trebuie să cuprindă:
-a) durata misiunii;
-b) caracteristicile specifice postului, în special calificarea necesară, locul executării misiunii și programul de lucru;
-c) condițiile concrete de muncă;
-d) echipamentele individuale de protecție și de muncă pe care salariatul temporar trebuie să le utilizeze;
-e) orice alte servicii și facilități în favoarea salariatului temporar;
-f) valoarea comisionului de care beneficiază agentul de muncă temporară, precum și remunerația la care are dreptul salariatul;
-g) condițiile în care utilizatorul poate refuza un salariat temporar pus la dispoziție de un agent de muncă temporară.
------------------
-Alin. (2) al art. 90 a fost modificat de pct. 49 al art. I din LEGEA nr. 40 din 31 martie 2011, publicată în MONITORUL OFICIAL nr. 225 din 31 martie 2011.
-(3) Orice clauza prin care se interzice angajarea de către utilizator a salariatului temporar după indeplinirea misiunii este nula.
+(1) Misiunea de muncă temporară se stabilește pentru un termen care nu poate fi mai mare de 24 de luni.
+(2) Durata misiunii de muncă temporară poate fi prelungită pe perioade succesive care, adăugate la durata inițială a misiunii, nu poate conduce la depășirea unei perioade de 36 de luni.
+(3) Condițiile în care durata unei misiuni de muncă temporară poate fi prelungită sunt prevăzute în contractul de muncă temporară sau pot face obiectul unui act adițional la acest contract.

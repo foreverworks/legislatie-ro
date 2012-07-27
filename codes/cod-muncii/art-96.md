@@ -3,17 +3,14 @@ code: "cod-muncii"
 kind: "article"
 article: "96"
 path: ["Titlul II","Capitolul VII"]
-since: "2011-04-30"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/127264"
+since: "2012-07-27"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/139946"
 ---
 
 # Articolul 96
 
-Prin contractul de muncă temporară se poate stabili o perioadă de probă pentru realizarea misiunii, a cărei durată nu poate fi mai mare de:
-a) două zile lucrătoare, în cazul în care contractul de muncă temporară este încheiat pentru o perioadă mai mică sau egală cu o lună;
-b) 5 zile lucrătoare, în cazul în care contractul de muncă temporară este încheiat pentru o perioadă cuprinsă între o lună și 3 luni;
-c) 15 zile lucrătoare, în cazul în care contractul de muncă temporară este încheiat pentru o perioadă cuprinsă între 3 și 6 luni;
-d) 20 de zile lucrătoare, în cazul în care contractul de muncă temporară este încheiat pentru o perioadă mai mare de 6 luni;
-e) 30 de zile lucrătoare în cazul salariaților încadrați în funcții de conducere, pentru o durată a contractului de muncă temporară mai mare de 6 luni.
------------------
-Art. 96 a fost modificat de pct. 54 al art. I din LEGEA nr. 40 din 31 martie 2011, publicată în MONITORUL OFICIAL nr. 225 din 31 martie 2011.
+(1) Pe toată durata misiunii salariatul temporar beneficiază de salariul plătit de agentul de muncă temporară.
+(2) Salariul primit de salariatul temporar pentru fiecare misiune se stabilește prin negociere directă cu agentul de muncă temporară și nu poate fi mai mic decât salariul minim brut pe țară garantat în plată.
+(3) Agentul de muncă temporară este cel care reține și virează toate contribuțiile și impozitele datorate de salariatul temporar către bugetele statului și plătește pentru acesta toate contribuțiile datorate în condițiile legii.
+(4) În cazul în care în termen de 15 zile calendaristice de la data la care obligațiile privind plata salariului și cele privind contribuțiile și impozitele au devenit scadente și exigibile, iar agentul de muncă temporară nu le execută, ele vor fi plătite de utilizator, în baza solicitării salariatului temporar.
+(5) Utilizatorul care a plătit sumele datorate potrivit alin. (4) se subrogă, pentru sumele plătite, în drepturile salariatului temporar împotriva agentului de muncă temporară.

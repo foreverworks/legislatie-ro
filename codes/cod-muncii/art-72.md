@@ -3,17 +3,15 @@ code: "cod-muncii"
 kind: "article"
 article: "72"
 path: ["Titlul II","Capitolul V","Secțiunea a 5-a"]
-since: "2011-04-30"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/127264"
+since: "2012-07-27"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/139946"
 ---
 
 # Articolul 72
 
-(1) În termen de 45 de zile calendaristice de la data concedierii, salariatul concediat prin concediere colectivă are dreptul de a fi reangajat cu prioritate pe postul reînființat în aceeași activitate, fără examen, concurs sau perioadă de probă.
-(2) În situația în care în perioada prevăzută la alin. (1) se reiau aceleași activități, angajatorul va transmite salariaților care au fost concediați de pe posturile a căror activitate este reluată în aceleași condiții de competență profesională o comunicare scrisă, prin care sunt informați asupra reluării activității.
-(3) Salariații au la dispoziție un termen de maximum 5 zile calendaristice de la data comunicării angajatorului, prevăzută la alin. (2), pentru a-și manifesta în scris consimțământul cu privire la locul de muncă oferit.
-(4) În situația în care salariații care au dreptul de a fi reangajați potrivit alin. (2) nu își manifestă în scris consimțământul în termenul prevăzut la alin. (3) sau refuză locul de muncă oferit, angajatorul poate face noi încadrări pe locurile de muncă rămase vacante.
-(5) Prevederile art. 68-71^2 nu se aplică salariaților din instituțiile publice și autoritățile publice.
-(6) Prevederile art. 68-71^2 nu se aplică în cazul contractelor individuale de muncă încheiate pe durată determinată, cu excepția cazurilor în care aceste concedieri au loc înainte de data expirării acestor contracte.
------------------
-Art. 72 a fost modificat de pct. 37 al art. I din LEGEA nr. 40 din 31 martie 2011, publicată în MONITORUL OFICIAL nr. 225 din 31 martie 2011.
+(1) În situația în care, ulterior consultărilor cu sindicatul sau reprezentanții salariaților, potrivit prevederilor art. 69 și 71, angajatorul decide aplicarea măsurii de concediere colectivă, acesta are obligația de a notifica în scris inspectoratul teritorial de muncă și agenția teritorială de ocupare a forței de muncă, cu cel puțin 30 de zile calendaristice anterioare datei emiterii deciziilor de concediere.
+(2) Notificarea prevăzută la alin. (1) trebuie să cuprindă toate informațiile relevante cu privire la intenția de concediere colectivă, prevăzute la art. 69 alin. (2), precum și rezultatele consultărilor cu sindicatul sau reprezentanții salariaților, prevăzute la art. 69 alin. (1) și art. 71, în special motivele concedierilor, numărul total al salariaților, numărul salariaților afectați de concediere și data de la care sau perioada în care vor avea loc aceste concedieri.
+(3) Angajatorul are obligația să comunice o copie a notificării prevăzute la alin. (1) sindicatului sau reprezentanților salariaților, la aceeași dată la care a comunicat-o inspectoratului teritorial de muncă și agenției teritoriale de ocupare a forței de muncă.
+(4) Sindicatul sau reprezentanții salariaților pot transmite eventuale puncte de vedere inspectoratului teritorial de muncă.
+(5) La solicitarea motivată a oricăreia dintre părți, inspectoratul teritorial de muncă, cu avizul agenției teritoriale de ocupare a forței de muncă, poate dispune reducerea perioadei prevăzute la alin. (1), fără a aduce atingere drepturilor individuale cu privire la perioada de preaviz.
+(6) Inspectoratul teritorial de muncă are obligația de a informa în termen de 3 zile lucrătoare angajatorul și sindicatul sau reprezentanții salariaților, după caz, asupra reducerii sau prelungirii perioadei prevăzute la alin. (1), precum și cu privire la motivele care au stat la baza acestei decizii.

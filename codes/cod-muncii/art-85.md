@@ -3,13 +3,14 @@ code: "cod-muncii"
 kind: "article"
 article: "85"
 path: ["Titlul II","Capitolul VI"]
-since: "2007-04-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/81322"
+since: "2012-07-27"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/139946"
 ---
 
 # Articolul 85
 
-(1) Angajatorii sunt obligati sa informeze salariații angajați cu contract individual de muncă pe durata determinata despre locurile de muncă vacante sau care vor deveni vacante, corespunzătoare pregatirii lor profesionale, și să le asigure accesul la aceste locuri de muncă în condiții egale cu cele ale salariatilor angajați cu contract individual de muncă pe perioada nedeterminata. Aceasta informare se face printr-un anunt afisat la sediul angajatorului.
-(2) O copie a anuntului prevăzut la alin. (1) se transmite de îndată sindicatului sau reprezentantilor salariatilor.
-----------------
-Alin. (2) al art. 85 a fost introdus de pct. 18 al art. I din ORDONANȚA DE URGENȚĂ nr. 55 din 30 august 2006, publicată în MONITORUL OFICIAL nr. 788 din 18 septembrie 2006.
+Salariatul încadrat cu contract individual de muncă pe durată determinată poate fi supus unei perioade de probă, care nu va depăși:
+a) 5 zile lucrătoare pentru o durată a contractului individual de muncă mai mică de 3 luni;
+b) 15 zile lucrătoare pentru o durată a contractului individual de muncă cuprinsă între 3 și 6 luni;
+c) 30 de zile lucrătoare pentru o durată a contractului individual de muncă mai mare de 6 luni;
+d) 45 de zile lucrătoare în cazul salariaților încadrați în funcții de conducere, pentru o durată a contractului individual de muncă mai mare de 6 luni.

@@ -2,17 +2,13 @@
 code: "cod-muncii"
 kind: "article"
 article: "73"
-path: ["Titlul II","Capitolul V","Secțiunea a 6-a"]
-since: "2011-04-30"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/127264"
+path: ["Titlul II","Capitolul V","Secțiunea a 5-a"]
+since: "2012-07-27"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/139946"
 ---
 
 # Articolul 73
 
-(1) Persoanele concediate în temeiul art. 61 lit. c) și d), al art. 65 și 66 beneficiază de dreptul la un preaviz ce nu poate fi mai mic de 20 de zile lucrătoare.
------------------
-Alin. (1) al art. 73 a fost modificat de pct. 38 al art. I din LEGEA nr. 40 din 31 martie 2011, publicată în MONITORUL OFICIAL nr. 225 din 31 martie 2011.
-(2) Fac excepție de la prevederile alin. (1) persoanele concediate în temeiul art. 61 lit. d), care se afla în perioada de proba.
-(3) În situația în care în perioada de preaviz contractul individual de muncă este suspendat, termenul de preaviz va fi suspendat corespunzător, cu excepția cazului prevăzut la art. 51 alin. (2).
-----------------
-Alin. (3) al art. 73 a fost introdus de pct. 38 al art. I din ORDONANȚA DE URGENȚĂ nr. 65 din 29 iunie 2005, publicată în MONITORUL OFICIAL nr. 576 din 5 iulie 2005.
+(1) În perioada prevăzută la art. 72 alin. (1), agenția teritorială de ocupare a forței de muncă trebuie să caute soluții la problemele ridicate de concedierile colective preconizate și să le comunice în timp util angajatorului și sindicatului ori, după caz, reprezentanților salariaților.
+(2) La solicitarea motivată a oricăreia dintre părți, inspectoratul teritorial de muncă, cu consultarea agenției teritoriale de ocupare a forței de muncă, poate dispune amânarea momentului emiterii deciziilor de concediere cu maximum 10 zile calendaristice, în cazul în care aspectele legate de concedierea colectivă avută în vedere nu pot fi soluționate până la data stabilită în notificarea de concediere colectivă prevăzută la art. 72 alin. (1) ca fiind data emiterii deciziilor de concediere.
+(3) Inspectoratul teritorial de muncă are obligația de a informa în scris angajatorul și sindicatul sau reprezentanții salariaților, după caz, asupra amânării momentului emiterii deciziilor de concediere, precum și despre motivele care au stat la baza acestei decizii, înainte de expirarea perioadei inițiale prevăzute la art. 72 alin. (1).

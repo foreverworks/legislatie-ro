@@ -3,13 +3,11 @@ code: "cod-muncii"
 kind: "article"
 article: "98"
 path: ["Titlul II","Capitolul VII"]
-since: "2011-04-30"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/127264"
+since: "2012-07-27"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/139946"
 ---
 
 # Articolul 98
 
-(1) La încetarea misiunii salariatul temporar poate incheia cu utilizatorul un contract individual de muncă.
-(2) În cazul în care utilizatorul angajează, după o misiune, un salariat temporar, durata misiunii efectuate se ia în calcul la stabilirea drepturilor salariale, precum și a celorlalte drepturi prevăzute de legislatia muncii.
------------------
-Alin. (3) al art. 98 a fost abrogat de pct. 55 al art. I din LEGEA nr. 40 din 31 martie 2011, publicată în MONITORUL OFICIAL nr. 225 din 31 martie 2011.
+(1) Pe parcursul misiunii utilizatorul răspunde pentru asigurarea condițiilor de muncă pentru salariatul temporar, în conformitate cu legislația în vigoare.
+(2) Utilizatorul va notifica de îndată agentului de muncă temporară orice accident de muncă sau îmbolnăvire profesională de care a luat cunoștință și a cărei victimă a fost un salariat temporar pus la dispoziție de agentul de muncă temporară.
