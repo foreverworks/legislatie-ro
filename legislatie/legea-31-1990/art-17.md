@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "17"
 path: ["Titlul II","Capitolul I"]
-since: "2010-06-23"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/119909"
+since: "2012-09-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/139596"
 ---
 
 # Articolul 17
@@ -17,5 +17,7 @@ b) un certificat emis de organul fiscal prevăzut la lit. a), care certifică fa
 c) în cazul în care din certificatul emis potrivit lit. b) rezultă că sunt deja înregistrate la organul fiscal alte documente care atestă cedarea dreptului de folosință asupra aceluiași imobil cu destinație de sediu social, o declarație pe propria răspundere în formă autentică privind respectarea condițiilor referitoare la sediul social, prevăzute la alin. (4).
 (4) La același sediu vor putea funcționa mai multe societăți numai dacă imobilul, prin structura lui și suprafața sa utilă, permite funcționarea mai multor societăți în încăperi diferite sau în spații distinct partajate. Numărul societăților comerciale ce funcționează într-un imobil nu poate depăși numărul de încăperi sau spații distincte obținute prin partajare.
 (5) Informațiile privind calitatea de asociat unic și îndeplinirea condițiilor privind sediul social se înregistrează în registrul comerțului pe cheltuiala solicitantului.
-----------
-Art. 17 a fost modificat de pct. 1 al art. XIII din ORDONANȚA DE URGENȚĂ nr. 54 din 23 iunie 2010, publicată în MONITORUL OFICIAL nr. 421 din 23 iunie 2010.
+
+## Note
+
+> (la 23-06-2010, Art. 17 a fost modificat de pct. 1 al art. XIII din ORDONANȚA DE URGENȚĂ nr. 54 din 23 iunie 2010, publicată în MONITORUL OFICIAL nr. 421 din 23 iunie 2010. )
