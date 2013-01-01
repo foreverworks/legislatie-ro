@@ -1,0 +1,18 @@
+---
+code: "cod-penal"
+kind: "article"
+article: "43"
+path: ["Partea GENERALĂ","Titlul II","Capitolul V"]
+since: "2013-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/136456"
+---
+
+# Articolul 43 - Pedeapsa în caz de recidivă
+
+(1) Dacă înainte ca pedeapsa anterioară să fi fost executată sau considerată ca executată se săvârșește o nouă infracțiune în stare de recidivă, pedeapsa stabilită pentru aceasta se adaugă la pedeapsa anterioară neexecutată ori la restul rămas neexecutat din aceasta.
+(2) Când înainte ca pedeapsa anterioară să fi fost executată sau considerată ca executată sunt săvârșite mai multe infracțiuni concurente, dintre care cel puțin una se află în stare de recidivă, pedepsele stabilite se contopesc potrivit dispozițiilor referitoare la concursul de infracțiuni, iar pedeapsa rezultată se adaugă la pedeapsa anterioară neexecutată ori la restul rămas neexecutat din aceasta.
+(3) Dacă prin însumarea pedepselor în condițiile alin. (1) și alin. (2) s-ar depăși cu mai mult de 10 ani maximul general al pedepsei închisorii, iar pentru cel puțin una dintre infracțiunile săvârșite pedeapsa prevăzută de lege este închisoarea de 20 de ani sau mai mare, în locul pedepselor cu închisoarea se poate aplica pedeapsa detențiunii pe viață.
+(4) Când pedeapsa anterioară sau pedeapsa stabilită pentru infracțiunea săvârșită în stare de recidivă este detențiunea pe viață, se va executa pedeapsa detențiunii pe viață.
+(5) Dacă după ce pedeapsa anterioară a fost executată sau considerată ca executată se săvârșește o nouă infracțiune în stare de recidivă, limitele speciale ale pedepsei prevăzute de lege pentru noua infracțiune se majorează cu jumătate.
+(6) Dacă după rămânerea definitivă a hotărârii de condamnare pentru noua infracțiune și mai înainte ca pedeapsa să fi fost executată sau considerată ca executată se descoperă că cel condamnat se află în stare de recidivă, instanța aplică dispozițiile alin. (1)-(5).
+(7) Dispozițiile alin. (6) se aplică și în cazul în care condamnarea la pedeapsa detențiunii pe viață a fost comutată sau înlocuită cu pedeapsa închisorii.

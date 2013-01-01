@@ -1,0 +1,14 @@
+---
+code: "cod-penal"
+kind: "article"
+article: "41"
+path: ["Partea GENERALĂ","Titlul II","Capitolul V"]
+since: "2013-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/136456"
+---
+
+# Articolul 41 - Recidiva
+
+(1) Există recidivă când, după rămânerea definitivă a unei hotărâri de condamnare la pedeapsa închisorii mai mare de un an și până la reabilitare sau împlinirea termenului de reabilitare, condamnatul săvârșește din nou o infracțiune cu intenție sau cu intenție depășită, pentru care legea prevede pedeapsa închisorii de un an sau mai mare.
+(2) Există recidivă și în cazul în care una dintre pedepsele prevăzute în alin. (1) este detențiunea pe viață.
+(3) Pentru stabilirea stării de recidivă se ține seama și de hotărârea de condamnare pronunțată în străinătate, pentru o faptă prevăzută și de legea penală română, dacă hotărârea de condamnare a fost recunoscută potrivit legii.
