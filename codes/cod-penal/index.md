@@ -2,14 +2,14 @@
 code: "cod-penal"
 title: "Codul penal"
 act: "Legea nr. 286/2009"
-consolidation: "2013-01-01"
-document_id: 136456
-source: "https://legislatie.just.ro/Public/DetaliiDocument/136456"
+consolidation: "2013-01-02"
+document_id: 137246
+source: "https://legislatie.just.ro/Public/DetaliiDocument/137246"
 ---
 
 # Codul penal
 
-Legea nr. 286/2009, consolidated form in force from 2013-01-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/136456
+Legea nr. 286/2009, consolidated form in force from 2013-01-02. Source: https://legislatie.just.ro/Public/DetaliiDocument/137246
 
 - [Articolul 1 - Legalitatea incriminării](art-1.md)
 - [Articolul 2 - Legalitatea sancțiunilor de drept penal](art-2.md)
@@ -123,6 +123,7 @@ Legea nr. 286/2009, consolidated form in force from 2013-01-01. Source: https://
 - [Articolul 110 - Internarea medicală](art-110.md)
 - [Articolul 111 - Interzicerea ocupării unei funcții sau a exercitării unei profesii](art-111.md)
 - [Articolul 112 - Confiscarea specială](art-112.md)
+- [Articolul 112^1 - Confiscarea extinsă](art-112_1.md)
 - [Articolul 113 - Limitele răspunderii penale](art-113.md)
 - [Articolul 114 - Consecințele răspunderii penale](art-114.md)
 - [Articolul 115 - Măsurile educative](art-115.md)
