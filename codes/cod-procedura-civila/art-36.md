@@ -4,9 +4,9 @@ kind: "article"
 article: "36"
 path: ["Cartea I","Titlul I"]
 since: "2013-02-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/138577"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/142861"
 ---
 
-# Articolul 36 - Legitimarea procesuală a altor persoane
+# Articolul 36 - Calitatea procesuală
 
-În cazurile și condițiile prevăzute exclusiv prin lege, se pot introduce cereri sau se pot formula apărări și de persoane, organizații, instituții sau autorități, care, fără a justifica un interes personal, acționează pentru apărarea drepturilor ori intereselor legitime ale unor persoane aflate în situații speciale sau, după caz, în scopul ocrotirii unui interes de grup ori general.
+Calitatea procesuală rezultă din identitatea dintre părți și subiectele raportului juridic litigios, astfel cum acesta este dedus judecății. Existența sau inexistența drepturilor și a obligațiilor afirmate constituie o chestiune de fond.

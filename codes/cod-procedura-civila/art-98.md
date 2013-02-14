@@ -4,10 +4,11 @@ kind: "article"
 article: "98"
 path: ["Cartea I","Titlul III","Capitolul I","Secțiunea a 2-a"]
 since: "2013-02-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/138577"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/142861"
 ---
 
-# Articolul 98 - Cererea formulată de mai mulți reclamanți
+# Articolul 98 - Reguli generale
 
-(1) Dacă mai mulți reclamanți, prin aceeași cerere de chemare în judecată, formulează pretenții proprii împotriva aceluiași pârât, invocând raporturi juridice distincte și neaflate într-o legătură care să facă necesară judecarea lor împreună, determinarea instanței competente se face cu observarea valorii sau, după caz, a naturii ori obiectului fiecărei pretenții în parte.
-(2) Dispozițiile alin. (1) sunt aplicabile și atunci când unul sau mai mulți reclamanți formulează, prin aceeași cerere de chemare în judecată, pretenții împotriva mai multor pârâți, invocând raporturi juridice distincte și fără legătură între ele.
+(1) Competența se determină după valoarea obiectului cererii arătată în capătul principal de cerere.
+(2) Pentru stabilirea valorii, nu se vor avea în vedere accesoriile pretenției principale, precum dobânzile, penalitățile, fructele, cheltuielile sau altele asemenea, indiferent de data scadenței, și nici prestațiile periodice ajunse la scadență în cursul judecății.
+(3) În caz de contestație, valoarea se stabilește după înscrisurile prezentate și explicațiile date de părți.

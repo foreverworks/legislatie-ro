@@ -4,12 +4,12 @@ kind: "article"
 article: "47"
 path: ["Cartea I","Titlul II","Capitolul I"]
 since: "2013-02-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/138577"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/142861"
 ---
 
-# Articolul 47 - Abținerea judecătorului recuzat
+# Articolul 47 - Cererea de recuzare. Condiții
 
-(1) Judecătorul împotriva căruia este formulată o cerere de recuzare poate declara că se abține.
-(2) Declarația de abținere se soluționează cu prioritate.
-(3) În caz de admitere a declarației de abținere, cererea de recuzare, indiferent de motivul acesteia, va fi respinsă, prin aceeași încheiere, ca rămasă fără obiect.
-(4) În cazul în care declarația de abținere se respinge, prin aceeași încheiere instanța se va pronunța și asupra cererii de recuzare.
+(1) Cererea de recuzare se poate face verbal în ședință sau în scris pentru fiecare judecător în parte, arătându-se cazul de incompatibilitate și probele de care partea înțelege să se folosească.
+(2) Este inadmisibilă cererea în care se invocă alte motive decât cele prevăzute la art. 41 și 42.
+(3) Sunt, de asemenea, inadmisibile cererea de recuzare privitoare la alți judecători decât cei prevăzuți la art. 46, precum și cererea îndreptată împotriva aceluiași judecător pentru același motiv de incompatibilitate.
+(4) Nerespectarea condițiilor prezentului articol atrage inadmisibilitatea cererii de recuzare. În acest caz, inadmisibilitatea se constată chiar de completul în fața căruia s-a formulat cererea de recuzare, cu participarea judecătorului recuzat.

@@ -4,10 +4,10 @@ kind: "article"
 article: "49"
 path: ["Cartea I","Titlul II","Capitolul I"]
 since: "2013-02-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/138577"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/142861"
 ---
 
-# Articolul 49 - Compunerea completului de judecată
+# Articolul 49 - Starea cauzei până la soluționarea cererii
 
-(1) Abținerea sau recuzarea se soluționează de un alt complet al instanței respective, în compunerea căruia nu poate intra judecătorul recuzat sau care a declarat că se abține. Dispozițiile art. 46 alin. (4) rămân aplicabile.
-(2) Când, din pricina abținerii sau recuzării, nu se poate alcătui completul de judecată, cererea se judecă de instanța ierarhic superioară.
+(1) Până la soluționarea declarației de abținere nu se va face niciun act de procedură în cauză.
+(2) Formularea unei cereri de recuzare nu determină suspendarea judecății. Cu toate acestea, pronunțarea soluției în cauză nu poate avea loc decât după soluționarea cererii de recuzare.

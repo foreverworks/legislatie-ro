@@ -4,11 +4,11 @@ kind: "article"
 article: "61"
 path: ["Cartea I","Titlul II","Capitolul II","Secțiunea a 3-a"]
 since: "2013-02-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/138577"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/142861"
 ---
 
-# Articolul 61 - Intervenția principală
+# Articolul 61 - Forme
 
-(1) Cererea de intervenție principală va fi făcută în forma prevăzută pentru cererea de chemare în judecată.
-(2) Cererea poate fi făcută numai în fața primei instanțe, înainte de închiderea dezbaterilor în fond.
-(3) Cu acordul expres al părților, intervenția principală se poate face și în instanța de apel.
+(1) Oricine are interes poate interveni într-un proces care se judecă între părțile originare.
+(2) Intervenția este principală, când intervenientul pretinde pentru sine, în tot sau în parte, dreptul dedus judecății sau un drept strâns legat de acesta.
+(3) Intervenția este accesorie, când sprijină numai apărarea uneia dintre părți.

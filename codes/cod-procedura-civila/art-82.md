@@ -4,12 +4,10 @@ kind: "article"
 article: "82"
 path: ["Cartea I","Titlul II","Capitolul II","Secțiunea a 4-a"]
 since: "2013-02-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/138577"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/142861"
 ---
 
-# Articolul 82 - Reprezentarea convențională a persoanelor fizice
+# Articolul 82 - Lipsa dovezii calității de reprezentant
 
-(1) În fața primei instanțe, precum și în apel, persoanele fizice pot fi reprezentate de către avocat sau alt mandatar. Dacă mandatul este dat unei alte persoane decât unui avocat, mandatarul nu poate pune concluzii asupra excepțiilor procesuale și asupra fondului decât prin avocat, atât în etapa cercetării procesului, cât și în etapa dezbaterilor.
-(2) În cazul în care mandatarul persoanei fizice este soț sau o rudă până la gradul al doilea inclusiv, acesta poate pune concluzii în fața oricărei instanțe, fără să fie asistat de avocat, dacă este licențiat în drept.
-(3) La redactarea cererii și a motivelor de recurs, precum și în exercitarea și susținerea recursului, persoanele fizice vor fi asistate și, după caz, reprezentate, sub sancțiunea nulității, numai de către un avocat, în condițiile legii, cu excepția cazurilor prevăzute la art. 13 alin. (2).
-(4) În cazul contestației în anulare și al revizuirii, dispozițiile prezentului articol se aplică în mod corespunzător.
+(1) Când instanța constată lipsa dovezii calității de reprezentant a celui care a acționat în numele părții, va da un termen scurt pentru acoperirea lipsurilor. Dacă acestea nu se acoperă, cererea va fi anulată.
+(2) Excepția lipsei dovezii calității de reprezentant înaintea primei instanțe nu poate fi invocată pentru prima oară în calea de atac.

@@ -4,10 +4,11 @@ kind: "article"
 article: "62"
 path: ["Cartea I","Titlul II","Capitolul II","Secțiunea a 3-a"]
 since: "2013-02-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/138577"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/142861"
 ---
 
-# Articolul 62 - Intervenția accesorie
+# Articolul 62 - Intervenția principală
 
-(1) Cererea de intervenție accesorie va fi făcută în scris și va cuprinde elementele prevăzute la art. 143 alin. (1), care se va aplica în mod corespunzător.
-(2) Intervenția accesorie poate fi făcută până la închiderea dezbaterilor, în tot cursul judecății, chiar și în căile extraordinare de atac.
+(1) Cererea de intervenție principală va fi făcută în forma prevăzută pentru cererea de chemare în judecată.
+(2) Cererea poate fi făcută numai în fața primei instanțe, înainte de închiderea dezbaterilor în fond.
+(3) Cu acordul expres al părților, intervenția principală se poate face și în instanța de apel.

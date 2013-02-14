@@ -2,13 +2,11 @@
 code: "cod-procedura-civila"
 kind: "article"
 article: "55"
-path: ["Cartea I","Titlul II","Capitolul II","Secțiunea 1"]
+path: ["Cartea I","Titlul II","Capitolul II"]
 since: "2013-02-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/138577"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/142861"
 ---
 
-# Articolul 55 - Capacitatea procesuală de folosință
+# Articolul 55 - Enumerare
 
-(1) Poate fi parte în judecată orice persoană care are folosința drepturilor civile.
-(2) Cu toate acestea, pot sta în judecată asociațiile, societățile sau alte entități fără personalitate juridică, dacă sunt constituite potrivit legii.
-(3) Lipsa capacității procesuale de folosință poate fi invocată în orice stare a procesului. Actele de procedură îndeplinite de cel care nu are capacitate de folosință sunt lovite de nulitate absolută.
+Sunt părți reclamantul și pârâtul, precum și, în condițiile legii, terțele persoane care intervin voluntar sau forțat în proces.

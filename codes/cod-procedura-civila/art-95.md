@@ -4,13 +4,13 @@ kind: "article"
 article: "95"
 path: ["Cartea I","Titlul III","Capitolul I","Secțiunea 1"]
 since: "2013-02-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/138577"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/142861"
 ---
 
-# Articolul 95 - Înalta Curte de Casație și Justiție
+# Articolul 95 - Tribunalul
 
-Înalta Curte de Casație și Justiție judecă:
-1. recursurile declarate împotriva hotărârilor curților de apel, precum și a altor hotărâri, în cazurile prevăzute de lege;
-2. recursurile în interesul legii;
-3. cererile în vederea pronunțării unei hotărâri prealabile pentru dezlegarea unor probleme de drept;
-4. orice alte cereri date prin lege în competența sa.
+Tribunalele judecă:
+1. în primă instanță, toate cererile care nu sunt date prin lege în competența altor instanțe;
+2. ca instanțe de apel, apelurile declarate împotriva hotărârilor pronunțate de judecătorii în primă instanță;
+3. ca instanțe de recurs, în cazurile anume prevăzute de lege;
+4. orice alte cereri date prin lege în competența lor.

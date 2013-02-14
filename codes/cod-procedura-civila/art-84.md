@@ -4,11 +4,11 @@ kind: "article"
 article: "84"
 path: ["Cartea I","Titlul II","Capitolul II","Secțiunea a 4-a"]
 since: "2013-02-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/138577"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/142861"
 ---
 
-# Articolul 84 - Forma mandatului
+# Articolul 84 - Reprezentarea convențională a persoanelor juridice
 
-(1) Împuternicirea de a reprezenta o persoană fizică dată mandatarului care nu are calitatea de avocat se dovedește prin înscris autentic.
-(2) În cazurile prevăzute la alin. (1), dreptul de reprezentare mai poate fi dat și prin declarație verbală, făcută în instanță și consemnată în încheierea de ședință, cu arătarea limitelor și a duratei reprezentării.
-(3) Împuternicirea de a reprezenta o persoană fizică sau o persoană juridică dată unui avocat ori consilier juridic se dovedește prin înscris, potrivit legilor de organizare și exercitare a profesiei.
+(1) Persoanele juridice pot fi reprezentate convențional în fața instanțelor de judecată numai prin consilier juridic sau avocat, în condițiile legii.
+(2) La redactarea cererii și a motivelor de recurs, precum și în exercitarea și susținerea recursului, persoanele juridice vor fi asistate și, după caz, reprezentate, sub sancțiunea nulității, numai de către un avocat sau consilier juridic, în condițiile legii.
+(3) Dispozițiile alin. (1) și (2) se aplică în mod corespunzător și entităților arătate la art. 56 alin. (2).

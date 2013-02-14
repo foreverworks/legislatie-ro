@@ -4,13 +4,12 @@ kind: "article"
 article: "67"
 path: ["Cartea I","Titlul II","Capitolul II","Secțiunea a 3-a"]
 since: "2013-02-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/138577"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/142861"
 ---
 
-# Articolul 67 - Formularea cererii. Termene
+# Articolul 67 - Judecarea cererii de intervenție accesorie
 
----------
-Denumirea marginală a art. 67 a fost modificată de art. 15 din LEGEA nr. 76 din 24 mai 2012, publicată în MONITORUL OFICIAL nr. 365 din 30 mai 2012.
-(1) Oricare dintre părți poate să cheme în judecată o altă persoană care ar putea să pretindă, pe calea unei cereri separate, aceleași drepturi ca și reclamantul.
-(2) Cererea făcută de reclamant sau de intervenientul principal se va depune cel mai târziu până la terminarea cercetării procesului înaintea primei instanțe.
-(3) Cererea făcută de pârât se va depune în termenul prevăzut pentru depunerea întâmpinării înaintea primei instanțe, iar dacă întâmpinarea nu este obligatorie, cel mai târziu la primul termen de judecată.
+(1) Judecarea cererii de intervenție accesorie nu poate fi disjunsă de judecarea cererii principale, iar instanța este obligată să se pronunțe asupra acesteia prin aceeași hotărâre, odată cu fondul.
+(2) Intervenientul accesoriu poate să săvârșească numai actele de procedură care nu contravin interesului părții în favoarea căreia a intervenit.
+(3) După admiterea în principiu, intervenientul accesoriu poate să renunțe la judecarea cererii de intervenție doar cu acordul părții pentru care a intervenit.
+(4) Calea de atac exercitată de intervenientul accesoriu se socotește neavenită dacă partea pentru care a intervenit nu a exercitat calea de atac, a renunțat la calea de atac exercitată ori aceasta a fost anulată, perimată sau respinsă fără a fi cercetată în fond.

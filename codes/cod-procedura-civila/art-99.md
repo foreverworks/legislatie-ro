@@ -4,11 +4,10 @@ kind: "article"
 article: "99"
 path: ["Cartea I","Titlul III","Capitolul I","Secțiunea a 2-a"]
 since: "2013-02-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/138577"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/142861"
 ---
 
-# Articolul 99 - Valoarea cererii în cazuri speciale
+# Articolul 99 - Cazul mai multor capete principale de cerere
 
-(1) În cererile privitoare la executarea unui contract ori a unui alt act juridic, pentru stabilirea competenței instanței se va ține seama de valoarea obiectului acestuia sau, după caz, de aceea a părții din obiectul dedus judecății.
-(2) Aceeași valoare va fi avută în vedere și în cererile privind constatarea nulității absolute, anularea, rezoluțiunea sau rezilierea actului juridic, chiar dacă nu se solicită și repunerea părților în situația anterioară, precum și în cererile privind constatarea existenței sau inexistenței unui drept.
-(3) În cererile de aceeași natură, privitoare la contracte de locațiune ori de leasing, precum și în acelea privitoare la predarea sau restituirea bunului închiriat ori arendat, valoarea cererii se socotește după chiria sau arenda anuală.
+(1) Când reclamantul a sesizat instanța cu mai multe capete principale de cerere întemeiate pe fapte ori cauze diferite, competența se stabilește în raport cu valoarea sau, după caz, cu natura ori obiectul fiecărei pretenții în parte. Dacă unul dintre capetele de cerere este de competența altei instanțe, instanța sesizată va dispune disjungerea și își va declina în mod corespunzător competența.
+(2) În cazul în care mai multe capete principale de cerere întemeiate pe un titlu comun ori având aceeași cauză sau chiar cauze diferite, dar aflate în strânsă legătură, au fost deduse judecății printr-o unică cerere de chemare în judecată, instanța competentă să le soluționeze se determină ținându-se seama de acea pretenție care atrage competența unei instanțe de grad mai înalt.
