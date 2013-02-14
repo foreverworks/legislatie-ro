@@ -1,0 +1,14 @@
+---
+code: "cod-procedura-civila"
+kind: "article"
+article: "83"
+path: ["Cartea I","Titlul II","Capitolul II","Secțiunea a 4-a"]
+since: "2013-02-14"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/138577"
+---
+
+# Articolul 83 - Reprezentarea convențională a persoanelor juridice
+
+(1) Persoanele juridice pot fi reprezentate convențional în fața instanțelor de judecată numai prin consilier juridic sau avocat, în condițiile legii.
+(2) La redactarea cererii și a motivelor de recurs, precum și în exercitarea și susținerea recursului, persoanele juridice vor fi asistate și, după caz, reprezentate, sub sancțiunea nulității, numai de către un avocat sau consilier juridic, în condițiile legii.
+(3) Dispozițiile alin. (1) și (2) se aplică în mod corespunzător și entităților arătate la art. 55 alin. (2).
