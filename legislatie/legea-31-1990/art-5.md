@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "5"
 path: ["Titlul II","Capitolul I"]
-since: "2012-09-06"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/139596"
+since: "2013-02-15"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/141163"
 ---
 
 # Articolul 5
@@ -16,10 +16,8 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/139596"
 (5) În cazurile în care contractul de societate și statutul constituie acte distincte, acesta din urmă va cuprinde datele de identificare a asociaților și clauze reglementând organizarea, funcționarea și desfășurarea activității societății.
 (6) Actul constitutiv se încheie sub semnătură privată, se semnează de toți asociații sau, în caz de subscripție publică, de fondatori. Forma autentică a actului constitutiv este obligatorie atunci când:
 a) printre bunurile subscrise ca aport la capitalul social se află un imobil;
+----------
+Lit. a) a alin. (6) al art. 5 a fost modificată de pct. 2 al art. 10, Secțiunea a 3-a, Cap. II din LEGEA nr. 71 din 3 iunie 2011, publicată în MONITORUL OFICIAL nr. 409 din 10 iunie 2011.
 b) se constituie o societate în nume colectiv sau în comandită simplă;
 c) societatea pe acțiuni se constituie prin subscripție publică.
 (7) Actul constitutiv dobândește dată certă și prin depunerea la oficiul registrului comerțului.
-
-## Note
-
-> (la 13-06-2011, Lit. a) a alin. (6) al art. 5 a fost modificată de pct. 2 al art. 10, Secțiunea a 3-a, Cap. II din LEGEA nr. 71 din 3 iunie 2011, publicată în MONITORUL OFICIAL nr. 409 din 10 iunie 2011. )
