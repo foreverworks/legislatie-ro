@@ -3,8 +3,8 @@ code: "cod-procedura-civila"
 kind: "article"
 article: "94"
 path: ["Cartea I","Titlul III","Capitolul I","Secțiunea 1"]
-since: "2013-02-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/142861"
+since: "2013-02-15"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/145083"
 ---
 
 # Articolul 94 - Judecătoria
@@ -21,6 +21,8 @@ g) cererile posesorii;
 h) cererile privind obligațiile de a face sau de a nu face neevaluabile în bani, indiferent de izvorul lor contractual sau extracontractual, cu excepția celor date de lege în competența altor instanțe;
 i) cererile de împărțeală judiciară, indiferent de valoare;
 j) orice alte cereri evaluabile în bani în valoare de până la 200.000 lei inclusiv, indiferent de calitatea părților, profesioniști sau neprofesioniști;
-2. în primă și ultimă instanță, cererile privind creanțe având ca obiect plata unei sume de bani de până la 2.000 lei inclusiv;
+2. Abrogat.
+-------------
+Pct. 2 al art. 94 a fost abrogat de art. V din ORDONANȚA DE URGENȚĂ nr. 4 din 30 ianuarie 2013, publicată în MONITORUL OFICIAL nr. 68 din 31 ianuarie 2013.
 3. căile de atac împotriva hotărârilor autorităților administrației publice cu activitate jurisdicțională și ale altor organe cu astfel de activitate, în cazurile prevăzute de lege;
 4. orice alte cereri date prin lege în competența lor.

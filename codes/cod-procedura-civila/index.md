@@ -2,14 +2,14 @@
 code: "cod-procedura-civila"
 title: "Codul de procedură civilă"
 act: "Legea nr. 134/2010"
-consolidation: "2013-02-14"
-document_id: 142861
-source: "https://legislatie.just.ro/Public/DetaliiDocument/142861"
+consolidation: "2013-02-15"
+document_id: 145083
+source: "https://legislatie.just.ro/Public/DetaliiDocument/145083"
 ---
 
 # Codul de procedură civilă
 
-Legea nr. 134/2010, consolidated form in force from 2013-02-14. Source: https://legislatie.just.ro/Public/DetaliiDocument/142861
+Legea nr. 134/2010, consolidated form in force from 2013-02-15. Source: https://legislatie.just.ro/Public/DetaliiDocument/145083
 
 - [Articolul 1 - Obiectul și scopul Codului de procedură civilă](art-1.md)
 - [Articolul 2 - Aplicabilitatea generală a Codului de procedură civilă](art-2.md)
@@ -481,9 +481,9 @@ Legea nr. 134/2010, consolidated form in force from 2013-02-14. Source: https://
 - [Articolul 468 - Termenul de apel](art-468.md)
 - [Articolul 469 - Întreruperea termenului de apel](art-469.md)
 - [Articolul 470 - Cererea de apel](art-470.md)
-- [Articolul 471 - Depunerea cererii de apel](art-471.md)
-- [Articolul 472 - Apelul incident](art-472.md)
-- [Articolul 473 - Apelul provocat](art-473.md)
+- [Articolul 471*) - Depunerea cererii de apel](art-471.md)
+- [Articolul 472*) - Apelul incident](art-472.md)
+- [Articolul 473*) - Apelul provocat](art-473.md)
 - [Articolul 474 - Depunerea apelului incident și a celui provocat](art-474.md)
 - [Articolul 475 - Pregătirea judecății apelului](art-475.md)
 - [Articolul 476 - Efectul devolutiv al apelului](art-476.md)
@@ -499,6 +499,7 @@ Legea nr. 134/2010, consolidated form in force from 2013-02-14. Source: https://
 - [Articolul 486 - Cererea de recurs](art-486.md)
 - [Articolul 487 - Motivarea recursului](art-487.md)
 - [Articolul 488 - Motivele de casare](art-488.md)
+- [Articolul XVII](art-xvii.md)
 - [Articolul 489 - Sancțiunea nemotivării recursului](art-489.md)
 - [Articolul 490 - Depunerea recursului](art-490.md)
 - [Articolul 491 - Recursul incident și recursul provocat](art-491.md)
