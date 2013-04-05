@@ -2,14 +2,14 @@
 code: "cod-procedura-civila"
 title: "Codul de procedură civilă"
 act: "Legea nr. 134/2010"
-consolidation: "2013-02-15"
-document_id: 145083
-source: "https://legislatie.just.ro/Public/DetaliiDocument/145083"
+consolidation: "2013-04-05"
+document_id: 146656
+source: "https://legislatie.just.ro/Public/DetaliiDocument/146656"
 ---
 
 # Codul de procedură civilă
 
-Legea nr. 134/2010, consolidated form in force from 2013-02-15. Source: https://legislatie.just.ro/Public/DetaliiDocument/145083
+Legea nr. 134/2010, consolidated form in force from 2013-04-05. Source: https://legislatie.just.ro/Public/DetaliiDocument/146656
 
 - [Articolul 1 - Obiectul și scopul Codului de procedură civilă](art-1.md)
 - [Articolul 2 - Aplicabilitatea generală a Codului de procedură civilă](art-2.md)
@@ -49,7 +49,7 @@ Legea nr. 134/2010, consolidated form in force from 2013-02-15. Source: https://
 - [Articolul 36 - Calitatea procesuală](art-36.md)
 - [Articolul 37 - Legitimarea procesuală a altor persoane](art-37.md)
 - [Articolul 38 - Transmiterea calității procesuale](art-38.md)
-- [Articolul 39 - Situația procesuală a înstrăinătorului și a succesorilor săi](art-39.md)
+- [Articolul 39 - Situația procesuală a înstrăînătorului și a succesorilor săi](art-39.md)
 - [Articolul 40 - Sancțiunea încălcării condițiilor de exercitare a acțiunii civile](art-40.md)
 - [Articolul 41 - Cazuri de incompatibilitate absolută](art-41.md)
 - [Articolul 42 - Alte cazuri de incompatibilitate absolută](art-42.md)
@@ -366,7 +366,7 @@ Legea nr. 134/2010, consolidated form in force from 2013-02-15. Source: https://
 - [Articolul 353 - Luarea interogatoriului reprezentantului legal](art-353.md)
 - [Articolul 354 - Consemnarea răspunsurilor la interogatoriu](art-354.md)
 - [Articolul 355 - Luarea interogatoriului persoanelor juridice](art-355.md)
-- [Articolul 356 - Luarea interogatoriului părții aflate în străinătate](art-356.md)
+- [Articolul 356 - Luarea interogatoriului părții aflate în străînătate](art-356.md)
 - [Articolul 357 - Luarea interogatoriului prin judecător delegat sau comisie rogatorie](art-357.md)
 - [Articolul 358 - Neprezentarea la interogatoriu și refuzul de a răspunde](art-358.md)
 - [Articolul 359 - Condiții de admisibilitate](art-359.md)
@@ -461,16 +461,16 @@ Legea nr. 134/2010, consolidated form in force from 2013-02-15. Source: https://
 - [Articolul 448 - Executarea provizorie de drept](art-448.md)
 - [Articolul 449 - Executarea provizorie judecătorească](art-449.md)
 - [Articolul 450 - Suspendarea executării provizorii](art-450.md)
-- [Articolul 451 - Suspendarea executării provizorii](art-451.md)
+- [Articolul 451 - Cuantumul cheltuielilor de judecată](art-451.md)
 - [Articolul 452 - Dovada cheltuielilor de judecată](art-452.md)
 - [Articolul 453 - Acordarea cheltuielilor de judecată](art-453.md)
 - [Articolul 454 - Exonerarea pârâtului de la plată](art-454.md)
 - [Articolul 455 - Situația mai multor reclamanți sau pârâți](art-455.md)
 - [Articolul 456 - Enumerare](art-456.md)
-- [Articolul 457 - Legalitatea căii de atac](art-457.md)
+- [Articolul 457 - Legalitatea căîi de atac](art-457.md)
 - [Articolul 458 - Subiectele căilor de atac](art-458.md)
 - [Articolul 459 - Ordinea exercitării căilor de atac](art-459.md)
-- [Articolul 460 - Unicitatea căii de atac](art-460.md)
+- [Articolul 460 - Unicitatea căîi de atac](art-460.md)
 - [Articolul 461 - Partea din hotărâre care poate fi atacată](art-461.md)
 - [Articolul 462 - Înțelegerea părților în căile de atac](art-462.md)
 - [Articolul 463 - Achiesarea la hotărâre](art-463.md)
