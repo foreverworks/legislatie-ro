@@ -3,14 +3,13 @@ code: "cod-vamal"
 kind: "article"
 article: "5"
 path: ["Titlul I","Capitolul II","Secțiunea 1"]
-since: "2009-04-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/104496"
+since: "2013-06-29"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/149397"
 ---
 
 # Articolul 5
 
-(1) Activitatea autorității vamale se exercită prin:
-a) Autoritatea Națională a Vămilor;
-b) direcțiile regionale vamale;
-c) birourile vamale.
+(1) Activitatea autorității vamale se exercită prin Agenția Națională de Administrare Fiscală și structurile subordonate.
+----------
+Alin. (1) al art. 5 a fost modificat de pct. 1 al art. 21 din ORDONANȚA DE URGENȚĂ nr. 74 din 26 iunie 2013, publicată în MONITORUL OFICIAL nr. 389 din 29 iunie 2013.
 (2) În cadrul birourilor vamale se pot înființa puncte vamale.

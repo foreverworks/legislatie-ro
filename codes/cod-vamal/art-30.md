@@ -3,10 +3,11 @@ code: "cod-vamal"
 kind: "article"
 article: "30"
 path: ["Titlul I","Capitolul II","Secțiunea a 4-a"]
-since: "2009-04-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/104496"
+since: "2013-06-29"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/149397"
 ---
 
-# Articolul 30
+# Articolul 30 - Agenția Națională de Administrare Fiscală realizează formarea și perfecționarea personalului vamal prin Școala de Finanțe Publice și Vamă, precum și prin programe de formare specializată în administrația publică.
 
-Autoritatea Națională a Vămilor realizează formarea și perfecționarea personalului vamal prin Școala de Finanțe Publice și Vamă, precum și prin programe de formare specializată în administrația publică.
+-----------
+Art. 30 a fost modificat de lit. a) a alin. (1) al art. 17 din ORDONANȚA DE URGENȚĂ nr. 74 din 26 iunie 2013, publicată în MONITORUL OFICIAL nr. 389 din 29 iunie 2013, prin înlocuirea unei denumiri.

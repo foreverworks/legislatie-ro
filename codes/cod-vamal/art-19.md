@@ -3,10 +3,11 @@ code: "cod-vamal"
 kind: "article"
 article: "19"
 path: ["Titlul I","Capitolul II","Secțiunea a 3-a"]
-since: "2009-04-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/104496"
+since: "2013-06-29"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/149397"
 ---
 
-# Articolul 19
+# Articolul 19 - Agenția Națională de Administrare Fiscală și direcțiile regionale vamale exercită coordonarea, îndrumarea și controlul efectuării operațiunilor realizate de birourile vamale, asigurând aplicarea uniformă a reglementărilor vamale.
 
-Autoritatea Națională a Vămilor și direcțiile regionale vamale exercită coordonarea, îndrumarea și controlul efectuării operațiunilor realizate de birourile vamale, asigurând aplicarea uniformă a reglementărilor vamale.
+-----------
+Art. 19 a fost modificat de lit. a) a alin. (1) al art. 17 din ORDONANȚA DE URGENȚĂ nr. 74 din 26 iunie 2013, publicată în MONITORUL OFICIAL nr. 389 din 29 iunie 2013, prin înlocuirea unei denumiri.
