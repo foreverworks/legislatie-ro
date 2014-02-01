@@ -3,13 +3,13 @@ code: "legea-31-1990"
 kind: "article"
 article: "6"
 path: ["Titlul II","Capitolul I"]
-since: "2013-02-15"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/141163"
+since: "2014-02-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/143107"
 ---
 
 # Articolul 6
 
 (1) Semnatarii actului constitutiv, precum și persoanele care au un rol determinant în constituirea societății sunt considerați fondatori.
-(2) Nu pot fi fondatori persoanele care, potrivit legii, sunt incapabile ori care au fost condamnate pentru gestiune frauduloasă, abuz de încredere, fals, uz de fals, înșelăciune, delapidare, mărturie mincinoasă, dare sau luare de mită, pentru infracțiunile prevăzute de Legea nr. 656/2002 pentru prevenirea și sancționarea spălării banilor, precum și pentru instituirea unor măsuri de prevenire și combatere a finanțării actelor de terorism, cu modificările și completările ulterioare, pentru infracțiunile prevăzute de art. 143-145 din Legea nr. 85/2006 privind procedura insolvenței sau pentru cele prevăzute de prezenta lege, cu modificările și completările ulterioare.
+(2) Nu pot fi fondatori persoanele care, potrivit legii, sunt incapabile ori care au fost condamnate pentru infracțiuni contra patrimoniului prin nesocotirea încrederii, infracțiuni de corupție, delapidare, infracțiuni de fals în înscrisuri, evaziune fiscală, infracțiuni prevăzute de Legea nr. 656/2002 pentru prevenirea și sancționarea spălării banilor, precum și pentru instituirea unor măsuri de prevenire și combatere a finanțării actelor de terorism, republicată, sau pentru infracțiunile prevăzute de prezenta lege.
 ----------
-Alin. (2) al art. 6 a fost modificat de pct. 1 al art. I din ORDONANȚA DE URGENȚĂ nr. 82 din 28 iunie 2007, publicată în MONITORUL OFICIAL nr. 446 din 29 iunie 2007.
+Alin. (2) al art. 6 a fost modificat de pct. 1 al art. 33, Titlul II din LEGEA nr. 187 din 24 octombrie 2012, publicată în MONITORUL OFICIAL nr. 757 din 12 noiembrie 2012.

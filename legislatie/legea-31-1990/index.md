@@ -2,14 +2,14 @@
 code: "legea-31-1990"
 title: "Legea societăților"
 act: "Legea nr. 31/1990"
-consolidation: "2013-02-15"
-document_id: 141163
-source: "https://legislatie.just.ro/Public/DetaliiDocument/141163"
+consolidation: "2014-02-01"
+document_id: 143107
+source: "https://legislatie.just.ro/Public/DetaliiDocument/143107"
 ---
 
 # Legea societăților
 
-Legea nr. 31/1990, consolidated form in force from 2013-02-15. Source: https://legislatie.just.ro/Public/DetaliiDocument/141163
+Legea nr. 31/1990, consolidated form in force from 2014-02-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/143107
 
 - [Articolul 1](art-1.md)
 - [Articolul 2 - Dacă prin lege nu se prevede altfel, societățile cu personalitate juridică se constituie în una dintre următoarele forme: a) societate în nume colectiv; b) societate în comandită simplă; c) societate pe acțiuni; d) societate în comandită pe acțiuni și e) societate cu răspundere limitată.](art-2.md)
@@ -378,23 +378,23 @@ Legea nr. 31/1990, consolidated form in force from 2013-02-15. Source: https://l
 - [Articolul 270^2 d)](art-270_2d.md)
 - [Articolul 270^2 e)](art-270_2e.md)
 - [Articolul 270^3](art-270_3.md)
-- [Articolul 271 - Se pedepsește cu închisoare de la unu la 5 ani fondatorul, administratorul, directorul, directorul executiv sau reprezentantul legal al societății, care:](art-271.md)
+- [Articolul 271](art-271.md)
 - [Articolul 272](art-272.md)
-- [Articolul 272^1 - Se pedepsește cu închisoare de la 2 la 8 ani fondatorul, administratorul, directorul sau reprezentantul legal al societății, care:](art-272_1.md)
-- [Articolul 273 - Se pedepsește cu închisoare de la 6 luni la 5 ani administratorul, directorul, directorul executiv sau reprezentantul legal al societății, care:](art-273.md)
-- [Articolul 274 - Se pedepsește cu închisoare de la o lună la un an sau cu amendă administratorul, directorul, directorul executiv sau reprezentantul legal al societății, care:](art-274.md)
+- [Articolul 272^1](art-272_1.md)
+- [Articolul 273](art-273.md)
+- [Articolul 274](art-274.md)
 - [Articolul 275](art-275.md)
 - [Articolul 276](art-276.md)
 - [Articolul 277](art-277.md)
 - [Articolul 278](art-278.md)
 - [Articolul 279](art-279.md)
-- [Articolul 280](art-280.md)
-- [Articolul 280^1 - Transmiterea fictivă a părților sociale sau a acțiunilor deținute într-o societate, în scopul sustragerii de la urmărirea penală ori în scopul îngreunării acesteia, constituie infracțiune și se pedepsește cu închisoare de la 2 la 8 ani.](art-280_1.md)
-- [Articolul 280^2 - Determinarea înmatriculării unei societăți în temeiul unui act constitutiv fals constituie infracțiune și se pedepsește cu închisoare de la 2 la 8 ani.](art-280_2.md)
-- [Articolul 280^3 - Folosirea, cu știință, a actelor unei societăți radiate ca urmare a neîndeplinirii obligațiilor prevăzute de lege sau a actelor unei societăți create în modalitatea prevăzută la art. 280^2, în scopul producerii de efecte juridice, constituie infracțiune și se pedepsește cu închisoare de la 2 la 8 ani.](art-280_3.md)
-- [Articolul 281](art-281.md)
+- [Articolul 280 - Abrogat.](art-280.md)
+- [Articolul 280^1 - Transmiterea fictivă a părților sociale ori a acțiunilor deținute într-o societate comercială, în scopul săvârșirii unei infracțiuni sau al sustragerii de la urmărirea penală ori în scopul îngreunării acesteia, se pedepsește cu închisoare de la un an la 5 ani.](art-280_1.md)
+- [Articolul 280^2 - Abrogat.](art-280_2.md)
+- [Articolul 280^3 - Folosirea, cu știință, a actelor unei societăți radiate, în scopul producerii de consecințe juridice, constituie infracțiune și se pedepsește cu închisoare de la 3 luni la 3 ani sau cu amendă.](art-280_3.md)
+- [Articolul 281 - Faptele prevăzute în prezentul titlu, dacă, potrivit Codului penal sau unor legi speciale, constituie infracțiuni mai grave, se sancționează cu pedepsele prevăzute de acestea.](art-281.md)
 - [Articolul 282 - Abrogat.](art-282.md)
-- [Articolul 282^1 - Pentru infracțiunile prevăzute în prezentul titlu, acțiunea penală se exercită din oficiu.](art-282_1.md)
+- [Articolul 282^1 - Abrogat.](art-282_1.md)
 - [Articolul 283](art-283.md)
 - [Articolul 284 - Încadrarea salariaților la societăți se face pe bază de contract individual de muncă, cu respectarea legislației muncii și asigurărilor sociale.](art-284.md)
 - [Articolul 285](art-285.md)
