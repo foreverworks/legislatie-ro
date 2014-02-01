@@ -1,0 +1,29 @@
+---
+code: "cod-procedura-penala"
+kind: "article"
+article: "64"
+path: ["Partea GENERALĂ","Titlul III","Capitolul II","Secțiunea a 6-a"]
+since: "2014-02-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/150783"
+---
+
+# Articolul 64 - Incompatibilitatea judecătorului
+
+(1) Judecătorul este incompatibil dacă:
+a) a fost reprezentant sau avocat al unei părți ori al unui subiect procesual principal, chiar și în altă cauză;
+b) este rudă sau afin, până la gradul al IV-lea inclusiv, ori se află într-o altă situație dintre cele prevăzute la art. 177 din Codul penal cu una dintre părți, cu un subiect procesual principal, cu avocatul ori cu reprezentantul acestora;
+c) a fost expert sau martor, în cauză;
+d) este tutore sau curator al unei părți sau al unui subiect procesual principal;
+e) a efectuat, în cauză, acte de urmărire penală sau a participat, în calitate de procuror, la orice procedură desfășurată în fața unui judecător sau a unei instanțe de judecată;
+f) există o suspiciune rezonabilă că imparțialitatea judecătorului este afectată.
+(2) Nu pot face parte din același complet de judecată judecătorii care sunt soți, rude sau afini între ei, până la gradul al IV-lea inclusiv, ori se află într-o altă situație dintre cele prevăzute la art. 177 din Codul penal.
+(3) Judecătorul care a participat la judecarea unei cauze nu mai poate participa la judecarea aceleiași cauze într-o cale de atac sau la rejudecarea cauzei după desființarea ori casarea hotărârii.
+(4) Judecătorul de drepturi și libertăți nu poate participa, în aceeași cauză, la procedura de cameră preliminară, la judecata în fond sau în căile de atac.
+----------
+Alin. (4) al art. 64 a fost modificat de pct. 33 al art. 102, Titlul III din LEGEA nr. 255 din 19 iulie 2013, publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013.
+(5) Judecătorul care a participat la soluționarea plângerii împotriva soluțiilor de neurmărire sau netrimitere în judecată nu poate participa, în aceeași cauză, la judecata în fond sau în căile de atac.
+----------
+Alin. (5) al art. 64 a fost introdus de pct. 34 al art. 102, Titlul III din LEGEA nr. 255 din 19 iulie 2013, publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013.
+(6) Judecătorul care s-a pronunțat cu privire la o măsură supusă contestației nu poate participa la soluționarea contestației.
+----------
+Alin. (6) al art. 64 a fost introdus de pct. 34 al art. 102, Titlul III din LEGEA nr. 255 din 19 iulie 2013, publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013.
