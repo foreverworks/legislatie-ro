@@ -2,14 +2,14 @@
 code: "cod-penal"
 title: "Codul penal"
 act: "Legea nr. 286/2009"
-consolidation: "2013-01-02"
-document_id: 137246
-source: "https://legislatie.just.ro/Public/DetaliiDocument/137246"
+consolidation: "2014-02-01"
+document_id: 143710
+source: "https://legislatie.just.ro/Public/DetaliiDocument/143710"
 ---
 
 # Codul penal
 
-Legea nr. 286/2009, consolidated form in force from 2013-01-02. Source: https://legislatie.just.ro/Public/DetaliiDocument/137246
+Legea nr. 286/2009, consolidated form in force from 2014-02-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/143710
 
 - [Articolul 1 - Legalitatea incriminării](art-1.md)
 - [Articolul 2 - Legalitatea sancțiunilor de drept penal](art-2.md)
@@ -92,7 +92,7 @@ Legea nr. 286/2009, consolidated form in force from 2013-01-02. Source: https://
 - [Articolul 79 - Concursul între cauze de atenuare sau de agravare](art-79.md)
 - [Articolul 80 - Condițiile renunțării la aplicarea pedepsei](art-80.md)
 - [Articolul 81 - Avertismentul](art-81.md)
-- [Articolul 82 - Efectele renunțării la aplicarea pedepsei](art-82.md)
+- [Articolul 82 - Anularea și efectele renunțării la aplicarea pedepsei](art-82.md)
 - [Articolul 83 - Condițiile amânării aplicării pedepsei](art-83.md)
 - [Articolul 84 - Termenul de supraveghere](art-84.md)
 - [Articolul 85 - Măsurile de supraveghere și obligațiile](art-85.md)
@@ -242,7 +242,7 @@ Legea nr. 286/2009, consolidated form in force from 2013-01-02. Source: https://
 - [Articolul 228 - Furtul](art-228.md)
 - [Articolul 229 - Furtul calificat](art-229.md)
 - [Articolul 230 - Furtul în scop de folosință](art-230.md)
-- [Articolul 231 - Pedepsirea unor furturi la plângerea prealabilă](art-231.md)
+- [Articolul 231 - Plângerea prealabilă și împăcarea](art-231.md)
 - [Articolul 232 - Sancționarea tentativei](art-232.md)
 - [Articolul 233 - Tâlhăria](art-233.md)
 - [Articolul 234 - Tâlhăria calificată](art-234.md)
@@ -355,7 +355,7 @@ Legea nr. 286/2009, consolidated form in force from 2013-01-02. Source: https://
 - [Articolul 341 - Efectuarea de lucrări neautorizate în zona drumului public](art-341.md)
 - [Articolul 342 - Nerespectarea regimului armelor și al munițiilor](art-342.md)
 - [Articolul 343 - Uzul de armă fără drept](art-343.md)
-- [Articolul 344 - Ștergerea sau modificarea marcajelor de pe arme letale](art-344.md)
+- [Articolul 344 - Falsificarea sau modificarea. Ștergerea sau modificarea marcajelor de pe arme letale](art-344.md)
 - [Articolul 345 - Nerespectarea regimului materialelor nucleare sau al altor materii radioactive](art-345.md)
 - [Articolul 346 - Nerespectarea regimului materiilor explozive](art-346.md)
 - [Articolul 347 - Sancționarea tentativei](art-347.md)
@@ -441,7 +441,7 @@ Legea nr. 286/2009, consolidated form in force from 2013-01-02. Source: https://
 - [Articolul 427 - Coborârea pavilionului](art-427.md)
 - [Articolul 428 - Coliziunea](art-428.md)
 - [Articolul 429 - Sancționarea tentativei](art-429.md)
-- [Articolul 430 - Infracțiuni privitoare la aeronave militare](art-430.md)
+- [Articolul 430 - Dispozițiile art. 424-426, 428 și 429 se aplică în mod corespunzător și în cazul aeronavelor militare.](art-430.md)
 - [Articolul 431 - Punerea în mișcare a acțiunii penale](art-431.md)
 - [Articolul 432 - Sustragerea de la serviciul militar în timp de război](art-432.md)
 - [Articolul 433 - Agresiunea împotriva santinelei](art-433.md)

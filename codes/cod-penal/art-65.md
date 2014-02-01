@@ -3,19 +3,19 @@ code: "cod-penal"
 kind: "article"
 article: "65"
 path: ["Partea GENERALĂ","Titlul III","Capitolul III","Secțiunea 1"]
-since: "2013-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/136456"
+since: "2014-02-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/143710"
 ---
 
 # Articolul 65 - Conținutul și modul de executare a pedepsei accesorii a interzicerii exercitării unor drepturi
 
-(1) Pedeapsa accesorie constă în interzicerea exercitării drepturilor prevăzute în art. 66 alin. (1) lit. a), lit. b) și lit. d)-n), a căror exercitare a fost interzisă de instanță ca pedeapsă complementară.
-(2) În cazul pedepsei detențiunii pe viață, pedeapsa accesorie constă în interzicerea de drept a exercitării următoarelor drepturi:
-a) dreptul de a fi ales în autoritățile publice sau în orice alte funcții publice;
-b) dreptul de a ocupa o funcție care implică exercițiul autorității de stat;
-c) dreptul străinului de a se afla pe teritoriul României;
-d) dreptul de a alege;
-e) drepturile părintești;
-f) dreptul de a fi tutore sau curator.
+(1) Pedeapsa accesorie constă în interzicerea exercitării drepturilor prevăzute la art. 66 alin. (1) lit. a), b) și d)-o), a căror exercitare a fost interzisă de instanță ca pedeapsă complementară.
+-----------
+Alin. (1) al art. 65 a fost modificat de pct. 4 al art. 245 din LEGEA nr. 187 din 24 octombrie 2012, publicată în MONITORUL OFICIAL nr. 757 din 12 noiembrie 2012.
+(2) În cazul detențiunii pe viață, pedeapsa accesorie constă în interzicerea de către instanță a exercitării drepturilor prevăzute la art. 66 alin. (1) lit. a)-o) sau a unora dintre acestea.
+-----------
+Alin. (2) al art. 65 a fost modificat de pct. 4 al art. 245 din LEGEA nr. 187 din 24 octombrie 2012, publicată în MONITORUL OFICIAL nr. 757 din 12 noiembrie 2012.
 (3) Pedeapsa accesorie a interzicerii exercitării unor drepturi se execută din momentul rămânerii definitive a hotărârii de condamnare și până când pedeapsa principală privativă de libertate a fost executată sau considerată ca executată.
-(4) În cazul detențiunii pe viață, pedeapsa accesorie prevăzută în alin. (2) lit. c) se pune în executare la data liberării condiționate sau după ce pedeapsa a fost considerată ca executată.
+(4) În cazul detențiunii pe viață, pedeapsa accesorie având conținutul prevăzut la art. 66 alin. (1) lit. c) se pune în executare la data liberării condiționate sau după ce pedeapsa a fost considerată ca executată.
+-----------
+Alin. (4) al art. 65 a fost modificat de pct. 4 al art. 245 din LEGEA nr. 187 din 24 octombrie 2012, publicată în MONITORUL OFICIAL nr. 757 din 12 noiembrie 2012.

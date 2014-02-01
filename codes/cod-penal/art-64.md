@@ -3,8 +3,8 @@ code: "cod-penal"
 kind: "article"
 article: "64"
 path: ["Partea GENERALĂ","Titlul III","Capitolul II","Secțiunea a 3-a"]
-since: "2013-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/136456"
+since: "2014-02-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/143710"
 ---
 
 # Articolul 64 - Executarea pedepsei amenzii prin prestarea unei munci neremunerate în folosul comunității
@@ -15,5 +15,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/136456"
 (4) Executarea muncii în folosul comunității dispusă în condițiile alin. (1) încetează prin plata amenzii corespunzătoare zilelor-amendă rămase neexecutate.
 (5) Instanța înlocuiește zilele-amendă neexecutate prin muncă în folosul comunității cu un număr corespunzător de zile cu închisoare, dacă:
 a) persoana condamnată nu execută obligația de muncă în folosul comunității în condițiile stabilite de instanță;
-b) persoana condamnată săvârșește o nouă infracțiune descoperită înainte de executarea integrală a obligației de muncă în folosul comunității. Zilele-amendă neexecutate prin muncă în folosul comunității la data comiterii noii infracțiuni, înlocuite cu închisoarea, se adaugă la pedeapsa pentru noua infracțiune.
+b) persoana condamnată săvârșește o nouă infracțiune descoperită înainte de executarea integrală a obligației de muncă în folosul comunității. Zilele-amendă neexecutate prin muncă în folosul comunității la data condamnării definitive pentru noua infracțiune, înlocuite cu închisoarea, se adaugă la pedeapsa pentru noua infracțiune.
+-----------
+Lit. b) a alin. (5) al art. 64 a fost modificată de pct. 3 al art. 245 din LEGEA nr. 187 din 24 octombrie 2012, publicată în MONITORUL OFICIAL nr. 757 din 12 noiembrie 2012.
 (6) Dacă persoana condamnată, aflată în situația prevăzută în alin. (1), nu își dă consimțământul la prestarea unei munci neremunerate în folosul comunității, amenda neexecutată se înlocuiește cu pedeapsa închisorii conform art. 63.
