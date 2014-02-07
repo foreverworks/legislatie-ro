@@ -2,14 +2,14 @@
 code: "cod-procedura-penala"
 title: "Codul de procedură penală"
 act: "Legea nr. 135/2010"
-consolidation: "2014-02-01"
-document_id: 150783
-source: "https://legislatie.just.ro/Public/DetaliiDocument/150783"
+consolidation: "2014-02-07"
+document_id: 155318
+source: "https://legislatie.just.ro/Public/DetaliiDocument/155318"
 ---
 
 # Codul de procedură penală
 
-Legea nr. 135/2010, consolidated form in force from 2014-02-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/150783
+Legea nr. 135/2010, consolidated form in force from 2014-02-07. Source: https://legislatie.just.ro/Public/DetaliiDocument/155318
 
 - [Articolul 1 - Normele de procedură penală și scopul acestora](art-1.md)
 - [Articolul 2 - Legalitatea procesului penal](art-2.md)
@@ -444,6 +444,7 @@ Legea nr. 135/2010, consolidated form in force from 2014-02-01. Source: https://
 - [Articolul 423 - Desființarea hotărârii](art-423.md)
 - [Articolul 424 - Conținutul deciziei instanței de apel și comunicarea acesteia](art-424.md)
 - [Articolul 425 - Limitele rejudecării](art-425.md)
+- [Articolul 425^1 - Declararea și soluționarea contestației](art-425_1.md)
 - [Articolul 426 - Cazurile de contestație în anulare](art-426.md)
 - [Articolul 427 - Cererea de contestație în anulare](art-427.md)
 - [Articolul 428 - Termenul de introducere a contestației în anulare](art-428.md)
