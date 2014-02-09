@@ -3,8 +3,8 @@ code: "oug-44-2008"
 kind: "article"
 article: "2"
 path: ["Capitolul I"]
-since: "2009-04-24"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/105365"
+since: "2014-02-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/159519"
 ---
 
 # Articolul 2
@@ -19,5 +19,8 @@ f) întreprindere economică - activitatea economică desfășurată în mod org
 g) întreprindere individuală - întreprinderea economică, fără personalitate juridică, organizată de un întreprinzător persoană fizică;
 h) întreprindere familială - întreprinderea economică, fără personalitate juridică, organizată de un întreprinzător persoană fizică împreună cu familia sa;
 i) persoană fizică autorizată - persoana fizică autorizată să desfășoare orice formă de activitate economică permisă de lege, folosind în principal forța sa de muncă;
+i^1) soția/soțul titularului întreprinderii individuale/persoanei fizice autorizate - soția/soțul titularului întreprinderii individuale/persoanei fizice autorizate care, fără a fi înregistrată/înregistrat în registrul comerțului și autorizată/autorizat să funcționeze ea însăși/el însuși ca titular al întreprinderii individuale/persoană fizică autorizată sau fără a fi salariată/salariat, participă în mod obișnuit la activitatea întreprinderii individuale/persoanei fizice autorizate, îndeplinind fie aceleași sarcini, fie sarcini complementare, în condițiile legii;
+------------
+Lit. i^1) a art. 2 a fost introdusă de pct. 1 al art. I din LEGEA nr. 4 din 8 ianuarie 2014, publicată în MONITORUL OFICIAL nr. 15 din 10 ianuarie 2014.
 j) patrimoniul de afectațiune - totalitatea bunurilor, drepturilor și obligațiilor persoanei fizice autorizate, titularului întreprinderii individuale sau membrilor întreprinderii familiale, afectate scopului exercitării unei activități economice, constituite ca o fracțiune distinctă a patrimoniului persoanei fizice autorizate, titularului întreprinderii individuale sau membrilor întreprinderii familiale, separată de gajul general al creditorilor personali ai acestora;
 k) puncte de lucru - locațiile în care își desfășoară activitatea persoanele fizice autorizate, întreprinderile individuale sau familiale, în cazul în care aceasta nu se desfășoară exclusiv la sediul profesional, cu excepția cazului în care se desfășoară comerț ambulant, astfel cum este reglementat de Ordonanța Guvernului nr. 99/2000 privind comercializarea produselor și serviciilor de piață, republicată.

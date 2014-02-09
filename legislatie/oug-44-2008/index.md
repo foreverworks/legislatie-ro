@@ -2,14 +2,14 @@
 code: "oug-44-2008"
 title: "OUG privind PFA, întreprinderile individuale și familiale"
 act: "OUG nr. 44/2008"
-consolidation: "2011-05-19"
-document_id: 128759
-source: "https://legislatie.just.ro/Public/DetaliiDocument/128759"
+consolidation: "2014-02-09"
+document_id: 159519
+source: "https://legislatie.just.ro/Public/DetaliiDocument/159519"
 ---
 
 # OUG privind PFA, întreprinderile individuale și familiale
 
-OUG nr. 44/2008, consolidated form in force from 2011-05-19. Source: https://legislatie.just.ro/Public/DetaliiDocument/128759
+OUG nr. 44/2008, consolidated form in force from 2014-02-09. Source: https://legislatie.just.ro/Public/DetaliiDocument/159519
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
@@ -18,6 +18,7 @@ OUG nr. 44/2008, consolidated form in force from 2011-05-19. Source: https://leg
 - [Articolul 5](art-5.md)
 - [Articolul 6](art-6.md)
 - [Articolul 7](art-7.md)
+- [Articolul 7^1](art-7_1.md)
 - [Articolul 8](art-8.md)
 - [Articolul 9](art-9.md)
 - [Articolul 10](art-10.md)
@@ -32,6 +33,7 @@ OUG nr. 44/2008, consolidated form in force from 2011-05-19. Source: https://leg
 - [Articolul 19](art-19.md)
 - [Articolul 20](art-20.md)
 - [Articolul 21](art-21.md)
+- [Articolul 21^1 - Soția/Soțul titularului întreprinderii individuale/persoanei fizice autorizate se poate asigura în sistemul public de pensii pe bază de contract de asigurare socială, în sistemul asigurărilor pentru șomaj, prin încheierea unui contract de asigurare de șomaj în condițiile prevăzute la art. 22 din Legea nr. 76/2002 privind sistemul asigurărilor pentru șomaj și stimularea ocupării forței de muncă, cu modificările și completările ulterioare, precum și în sistemul asigurărilor de sănătate, în condițiile prevăzute de lege.](art-21_1.md)
 - [Articolul 22](art-22.md)
 - [Articolul 23](art-23.md)
 - [Articolul 24](art-24.md)
