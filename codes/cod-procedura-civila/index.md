@@ -2,14 +2,14 @@
 code: "cod-procedura-civila"
 title: "Codul de procedură civilă"
 act: "Legea nr. 134/2010"
-consolidation: "2014-01-15"
-document_id: 154682
-source: "https://legislatie.just.ro/Public/DetaliiDocument/154682"
+consolidation: "2014-03-02"
+document_id: 154684
+source: "https://legislatie.just.ro/Public/DetaliiDocument/154684"
 ---
 
 # Codul de procedură civilă
 
-Legea nr. 134/2010, consolidated form in force from 2014-01-15. Source: https://legislatie.just.ro/Public/DetaliiDocument/154682
+Legea nr. 134/2010, consolidated form in force from 2014-03-02. Source: https://legislatie.just.ro/Public/DetaliiDocument/154684
 
 - [Articolul 1 - Obiectul și scopul Codului de procedură civilă](art-1.md)
 - [Articolul 2 - Aplicabilitatea generală a Codului de procedură civilă](art-2.md)
@@ -499,7 +499,6 @@ Legea nr. 134/2010, consolidated form in force from 2014-01-15. Source: https://
 - [Articolul 486 - Cererea de recurs](art-486.md)
 - [Articolul 487 - Motivarea recursului](art-487.md)
 - [Articolul 488 - Motivele de casare](art-488.md)
-- [Articolul XVII](art-xvii.md)
 - [Articolul 489 - Sancțiunea nemotivării recursului](art-489.md)
 - [Articolul 490 - Depunerea recursului](art-490.md)
 - [Articolul 491 - Recursul incident și recursul provocat](art-491.md)

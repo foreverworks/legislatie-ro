@@ -2,9 +2,9 @@
 code: "cod-procedura-civila"
 kind: "article"
 article: "81"
-path: ["Cartea I","Titlul II","Capitolul II","Secțiunea a 4-a"]
-since: "2013-02-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/142861"
+path: ["Cartea I","Titlul II","Capitolul II","Secțiunea a 4-a","§ 1."]
+since: "2014-03-02"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/154684"
 ---
 
 # Articolul 81 - Limitele reprezentării. Continuarea judecării procesului

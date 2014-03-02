@@ -2,9 +2,9 @@
 code: "cod-procedura-civila"
 kind: "article"
 article: "75"
-path: ["Cartea I","Titlul II","Capitolul II","Secțiunea a 3-a"]
-since: "2013-02-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/142861"
+path: ["Cartea I","Titlul II","Capitolul II","Secțiunea a 3-a","§ 2."]
+since: "2014-03-02"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/154684"
 ---
 
 # Articolul 75 - Condiții
