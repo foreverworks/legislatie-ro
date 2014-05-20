@@ -3,8 +3,8 @@ code: "cod-penal"
 kind: "article"
 article: "61"
 path: ["Partea GENERALĂ","Titlul III","Capitolul II","Secțiunea a 3-a"]
-since: "2014-02-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/143710"
+since: "2014-05-20"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/158408"
 ---
 
 # Articolul 61 - Stabilirea amenzii
@@ -18,5 +18,5 @@ Alin. (3) al art. 61 a fost modificat de pct. 2 al art. 245 din LEGEA nr. 187 di
 a) 60 și 180 de zile-amendă, când legea prevede pentru infracțiunea săvârșită numai pedeapsa amenzii;
 b) 120 și 240 de zile-amendă, când legea prevede pedeapsa amenzii alternativ cu pedeapsa închisorii de cel mult doi ani;
 c) 180 și 300 de zile-amendă, când legea prevede pedeapsa amenzii alternativ cu pedeapsa închisorii mai mare de 2 ani.
-(5) Dacă prin infracțiunea săvârșită s-a urmărit obținerea unui folos patrimonial, iar pedeapsa prevăzută de lege este numai amenda ori instanța optează pentru aplicarea acestei pedepse, limitele speciale ale zilelor-amendă se pot majoră cu o treime.
+(5) Dacă prin infracțiunea săvârșită s-a urmărit obținerea unui folos patrimonial, iar pedeapsa prevăzută de lege este numai amenda ori instanța optează pentru aplicarea acestei pedepse, limitele speciale ale zilelor-amendă se pot majora cu o treime.
 (6) Fracțiile stabilite de lege pentru cauzele de atenuare sau agravare a pedepsei se aplică limitelor speciale ale zilelor-amendă prevăzute în alin. (4) și alin. (5).

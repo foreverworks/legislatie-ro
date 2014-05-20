@@ -2,20 +2,20 @@
 code: "cod-penal"
 title: "Codul penal"
 act: "Legea nr. 286/2009"
-consolidation: "2014-02-01"
-document_id: 143710
-source: "https://legislatie.just.ro/Public/DetaliiDocument/143710"
+consolidation: "2014-05-20"
+document_id: 158408
+source: "https://legislatie.just.ro/Public/DetaliiDocument/158408"
 ---
 
 # Codul penal
 
-Legea nr. 286/2009, consolidated form in force from 2014-02-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/143710
+Legea nr. 286/2009, consolidated form in force from 2014-05-20. Source: https://legislatie.just.ro/Public/DetaliiDocument/158408
 
 - [Articolul 1 - Legalitatea incriminării](art-1.md)
 - [Articolul 2 - Legalitatea sancțiunilor de drept penal](art-2.md)
 - [Articolul 3 - Activitatea legii penale](art-3.md)
 - [Articolul 4 - Aplicarea legii penale de dezincriminare](art-4.md)
-- [Articolul 5 - Aplicarea legii penale mai favorabile până la judecarea definitivă a cauzei](art-5.md)
+- [Articolul 5*) - Aplicarea legii penale mai favorabile până la judecarea definitivă a cauzei](art-5.md)
 - [Articolul 6 - Aplicarea legii penale mai favorabile după judecarea definitivă a cauzei](art-6.md)
 - [Articolul 7 - Aplicarea legii penale temporare](art-7.md)
 - [Articolul 8 - Teritorialitatea legii penale](art-8.md)
@@ -123,7 +123,7 @@ Legea nr. 286/2009, consolidated form in force from 2014-02-01. Source: https://
 - [Articolul 110 - Internarea medicală](art-110.md)
 - [Articolul 111 - Interzicerea ocupării unei funcții sau a exercitării unei profesii](art-111.md)
 - [Articolul 112 - Confiscarea specială](art-112.md)
-- [Articolul 112^1 - Confiscarea extinsă](art-112_1.md)
+- [Articolul 112^1](art-112_1.md)
 - [Articolul 113 - Limitele răspunderii penale](art-113.md)
 - [Articolul 114 - Consecințele răspunderii penale](art-114.md)
 - [Articolul 115 - Măsurile educative](art-115.md)
