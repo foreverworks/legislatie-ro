@@ -3,12 +3,19 @@ code: "cod-penal"
 kind: "article"
 article: "5"
 path: ["Partea GENERALĂ","Titlul I","Capitolul II","Secțiunea 1"]
-since: "2014-05-20"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/158408"
+since: "2014-07-04"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/163138"
 ---
 
 # Articolul 5*) - Aplicarea legii penale mai favorabile până la judecarea definitivă a cauzei
 
 (1) În cazul în care de la săvârșirea infracțiunii până la judecarea definitivă a cauzei au intervenit una sau mai multe legi penale, se aplică legea mai favorabilă.
 (2) Dispozițiile alin. (1) se aplică și actelor normative ori prevederilor din acestea declarate neconstituționale, precum și ordonanțelor de urgență aprobate de Parlament cu modificări sau completări ori respinse, dacă în timpul când acestea s-au aflat în vigoare au cuprins dispoziții penale mai favorabile.
---------------
+
+## Note
+
+> ──────────
+> *) Prin DECIZIA CURȚII CONSTITUȚIONALE nr. 265 din 6 mai 2014, publicată în MONITORUL OFICIAL nr. 372 din 20 mai 2014, s-a admis excepția de neconstituționalitate referitoare la dispozițiile art. 5 din Codul penal, constatându-se că aceste prevederi sunt constituționale în măsura în care nu permit combinarea prevederilor din legi succesive în stabilirea și aplicarea legii penale mai favorabile.
+> Conform art. 147 alin. (1) din CONSTITUȚIA ROMÂNIEI republicată în MONITORUL OFICIAL nr. 767 din 31 octombrie 2003 dispozițiile din legile și ordonanțele în vigoare, precum și cele din regulamente, constatate ca fiind neconstituționale, își încetează efectele juridice la 45 de zile de la publicarea deciziei Curții Constituționale dacă, în acest interval, Parlamentul sau Guvernul, după caz, nu pun de acord prevederile neconstituționale cu dispozițiile Constituției. Pe durata acestui termen, dispozițiile constatate ca fiind neconstituționale sunt suspendate de drept.
+> Prin urmare, în intervalul 20 mai 2014-3 iulie 2014, dispozițiile art. 5 din Codul penal, în măsura în care permit combinarea prevederilor din legi succesive în stabilirea și aplicarea legii penale mai favorabile, au fost suspendate de drept, încetându-și efectele juridice începând cu data de 4 iulie 2014, întrucât legiuitorul nu a intervenit pentru modificarea prevederilor declarate neconstituționale.
+> ──────────
