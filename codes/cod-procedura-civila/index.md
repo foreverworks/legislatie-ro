@@ -2,14 +2,14 @@
 code: "cod-procedura-civila"
 title: "Codul de procedură civilă"
 act: "Legea nr. 134/2010"
-consolidation: "2014-03-02"
-document_id: 154684
-source: "https://legislatie.just.ro/Public/DetaliiDocument/154684"
+consolidation: "2014-07-16"
+document_id: 159969
+source: "https://legislatie.just.ro/Public/DetaliiDocument/159969"
 ---
 
 # Codul de procedură civilă
 
-Legea nr. 134/2010, consolidated form in force from 2014-03-02. Source: https://legislatie.just.ro/Public/DetaliiDocument/154684
+Legea nr. 134/2010, consolidated form in force from 2014-07-16. Source: https://legislatie.just.ro/Public/DetaliiDocument/159969
 
 - [Articolul 1 - Obiectul și scopul Codului de procedură civilă](art-1.md)
 - [Articolul 2 - Aplicabilitatea generală a Codului de procedură civilă](art-2.md)
@@ -176,7 +176,7 @@ Legea nr. 134/2010, consolidated form in force from 2014-03-02. Source: https://
 - [Articolul 163 - Procedura de comunicare](art-163.md)
 - [Articolul 164 - Cuprinsul dovezii de înmânare și al procesului-verbal](art-164.md)
 - [Articolul 165 - Data îndeplinirii procedurii](art-165.md)
-- [Articolul 166 - Imposibilitatea de a comunică actul de procedură](art-166.md)
+- [Articolul 166 - Imposibilitatea de a comunica actul de procedură](art-166.md)
 - [Articolul 167 - Citarea prin publicitate](art-167.md)
 - [Articolul 168 - Afișarea](art-168.md)
 - [Articolul 169 - Comunicarea între avocați sau consilieri juridici](art-169.md)
@@ -439,7 +439,7 @@ Legea nr. 134/2010, consolidated form in force from 2014-03-02. Source: https://
 - [Articolul 426 - Redactarea și semnarea hotărârii](art-426.md)
 - [Articolul 427 - Comunicarea hotărârii](art-427.md)
 - [Articolul 428 - Adăugirile, schimbările sau corecturile](art-428.md)
-- [Articolul 429 - Dezinvestirea instanței](art-429.md)
+- [Articolul 429 - Dezînvestirea instanței](art-429.md)
 - [Articolul 430 - Autoritatea de lucru judecat](art-430.md)
 - [Articolul 431 - Efectele lucrului judecat](art-431.md)
 - [Articolul 432 - Excepția autorității de lucru judecat](art-432.md)
