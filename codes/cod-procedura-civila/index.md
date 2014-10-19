@@ -2,14 +2,14 @@
 code: "cod-procedura-civila"
 title: "Codul de procedură civilă"
 act: "Legea nr. 134/2010"
-consolidation: "2014-08-31"
-document_id: 159971
-source: "https://legislatie.just.ro/Public/DetaliiDocument/159971"
+consolidation: "2014-10-19"
+document_id: 162245
+source: "https://legislatie.just.ro/Public/DetaliiDocument/162245"
 ---
 
 # Codul de procedură civilă
 
-Legea nr. 134/2010, consolidated form in force from 2014-08-31. Source: https://legislatie.just.ro/Public/DetaliiDocument/159971
+Legea nr. 134/2010, consolidated form in force from 2014-10-19. Source: https://legislatie.just.ro/Public/DetaliiDocument/162245
 
 - [Articolul 1 - Obiectul și scopul Codului de procedură civilă](art-1.md)
 - [Articolul 2 - Aplicabilitatea generală a Codului de procedură civilă](art-2.md)
@@ -210,7 +210,7 @@ Legea nr. 134/2010, consolidated form in force from 2014-08-31. Source: https://
 - [Articolul 197 - Timbrarea cererii](art-197.md)
 - [Articolul 198 - Cumulul de cereri](art-198.md)
 - [Articolul 199 - Înregistrarea cererii](art-199.md)
-- [Articolul 200 - Verificarea cererii și regularizarea acesteia](art-200.md)
+- [Articolul 200*) - Verificarea cererii și regularizarea acesteia](art-200.md)
 - [Articolul 201 - Fixarea primului termen de judecată](art-201.md)
 - [Articolul 202 - Reprezentarea judiciară a părților în caz de coparticipare procesuală](art-202.md)
 - [Articolul 203 - Măsuri pentru pregătirea judecății](art-203.md)
@@ -651,6 +651,7 @@ Legea nr. 134/2010, consolidated form in force from 2014-08-31. Source: https://
 - [Articolul 638 - Alte titluri executorii](art-638.md)
 - [Articolul 639 - Înscrisurile autentice notariale](art-639.md)
 - [Articolul 640 - Titlurile de credit](art-640.md)
+- [Articolul 640^1 - Învestirea cu formulă executorie](art-640_1.md)
 - [Articolul 641 - Refuzul eliberării titlului executoriu](art-641.md)
 - [Articolul 642 - Desființarea titlului executoriu](art-642.md)
 - [Articolul 643 - Enumerare](art-643.md)
@@ -828,9 +829,9 @@ Legea nr. 134/2010, consolidated form in force from 2014-08-31. Source: https://
 - [Articolul 815 - Imobilele minorilor și interzișilor](art-815.md)
 - [Articolul 816 - Urmărirea imobilelor ipotecate](art-816.md)
 - [Articolul 817 - Urmărirea imobilelor proprietate comună](art-817.md)
-- [Articolul 818 - Cererea de urmărire](art-818.md)
-- [Articolul 819 - Înregistrarea cererii de urmărire](art-819.md)
-- [Articolul 820 - Încuviințarea urmăririi](art-820.md)
+- [Articolul 818 - Competența](art-818.md)
+- [Articolul 819 - Înștiințarea debitorului și terțului dobânditor](art-819.md)
+- [Articolul 820 - Înștiințarea altor persoane](art-820.md)
 - [Articolul 821 - Publicitatea urmăririi](art-821.md)
 - [Articolul 822 - Vânzarea în întregime a imobilului aflat în coproprietate](art-822.md)
 - [Articolul 823 - Suspendarea urmăririi la cererea debitorului](art-823.md)
@@ -853,18 +854,19 @@ Legea nr. 134/2010, consolidated form in force from 2014-08-31. Source: https://
 - [Articolul 840 - Situația vânzătorului imobilului urmărit](art-840.md)
 - [Articolul 841 - Locul licitației](art-841.md)
 - [Articolul 842 - Participanții la licitație](art-842.md)
-- [Articolul 843 - Garanția de participare](art-843.md)
+- [Articolul 843 - Garanția de participare și oferta de cumpărare](art-843.md)
 - [Articolul 844 - Amânarea licitației](art-844.md)
 - [Articolul 845 - Efectuarea licitației](art-845.md)
 - [Articolul 846 - Procesul-verbal de licitație](art-846.md)
 - [Articolul 847 - Stingerea dreptului de preempțiune](art-847.md)
+- [Articolul 847^1 - Contestația împotriva procesului-verbal de licitație](art-847_1.md)
 - [Articolul 848 - Depunerea prețului](art-848.md)
 - [Articolul 849 - Nedepunerea prețului. Reluarea licitației](art-849.md)
 - [Articolul 850 - Restituirea garanțiilor](art-850.md)
 - [Articolul 851 - Plata prețului în rate](art-851.md)
 - [Articolul 852 - Actul de adjudecare](art-852.md)
-- [Articolul 853 - Predarea și comunicarea actului de adjudecare](art-853.md)
-- [Articolul 854 - Contestarea actului de adjudecare](art-854.md)
+- [Articolul 853 - Predarea actului de adjudecare](art-853.md)
+- [Articolul 854 - Abrogat.](art-854.md)
 - [Articolul 855 - Intabularea dreptului de proprietate și punerea în posesie a adjudecatarului](art-855.md)
 - [Articolul 856 - Transmiterea proprietății imobilului](art-856.md)
 - [Articolul 857 - Viciile ascunse și leziunea](art-857.md)
@@ -901,7 +903,7 @@ Legea nr. 134/2010, consolidated form in force from 2014-08-31. Source: https://
 - [Articolul 888 - Executarea fără somație](art-888.md)
 - [Articolul 889 - Procesul-verbal de îndeplinire a executării](art-889.md)
 - [Articolul 890 - Imposibilitatea predării silite a bunului](art-890.md)
-- [Articolul 891 - Obligarea debitorului la plata contravalorii bunului](art-891.md)
+- [Articolul 891 - Obligarea debitorului la despăgubiri](art-891.md)
 - [Articolul 892 - Înștiințarea debitorului](art-892.md)
 - [Articolul 893 - Efectuarea executării silite](art-893.md)
 - [Articolul 894 - Imposibilitatea de predare](art-894.md)
@@ -947,14 +949,14 @@ Legea nr. 134/2010, consolidated form in force from 2014-08-31. Source: https://
 - [Articolul 934 - Divorțul pentru separarea în fapt îndelungată](art-934.md)
 - [Articolul 935 - Instanța competentă](art-935.md)
 - [Articolul 936 - Conținutul cererii](art-936.md)
-- [Articolul 937 - Măsuri prealabile](art-937.md)
+- [Articolul 937*) - Măsuri prealabile](art-937.md)
 - [Articolul 938 - Internarea provizorie](art-938.md)
 - [Articolul 939 - Judecata](art-939.md)
 - [Articolul 940 - Comunicarea hotărârii](art-940.md)
 - [Articolul 941 - Numirea tutorelui](art-941.md)
 - [Articolul 942 - Ridicarea interdicției](art-942.md)
 - [Articolul 943 - Instanța competentă](art-943.md)
-- [Articolul 944 - Măsuri prealabile](art-944.md)
+- [Articolul 944*) - Măsuri prealabile](art-944.md)
 - [Articolul 945 - Judecata](art-945.md)
 - [Articolul 946 - Comunicarea hotărârii](art-946.md)
 - [Articolul 947 - Situații speciale](art-947.md)
