@@ -2,14 +2,14 @@
 code: "cod-procedura-civila"
 title: "Codul de procedură civilă"
 act: "Legea nr. 134/2010"
-consolidation: "2014-10-19"
-document_id: 162245
-source: "https://legislatie.just.ro/Public/DetaliiDocument/162245"
+consolidation: "2014-10-24"
+document_id: 162561
+source: "https://legislatie.just.ro/Public/DetaliiDocument/162561"
 ---
 
 # Codul de procedură civilă
 
-Legea nr. 134/2010, consolidated form in force from 2014-10-19. Source: https://legislatie.just.ro/Public/DetaliiDocument/162245
+Legea nr. 134/2010, consolidated form in force from 2014-10-24. Source: https://legislatie.just.ro/Public/DetaliiDocument/162561
 
 - [Articolul 1 - Obiectul și scopul Codului de procedură civilă](art-1.md)
 - [Articolul 2 - Aplicabilitatea generală a Codului de procedură civilă](art-2.md)
@@ -626,6 +626,8 @@ Legea nr. 134/2010, consolidated form in force from 2014-10-19. Source: https://
 - [Articolul 613 - Judecarea acțiunii în anulare](art-613.md)
 - [Articolul 614 - Executarea de bunăvoie](art-614.md)
 - [Articolul 615 - Executarea silită](art-615.md)
+- [Articolul XII](art-xii.md)
+- [Articolul XIII](art-xiii.md)
 - [Articolul 616 - Noțiune](art-616.md)
 - [Articolul 617 - Alegerea arbitrajului instituționalizat](art-617.md)
 - [Articolul 618 - Arbitrii](art-618.md)
@@ -1076,6 +1078,24 @@ Legea nr. 134/2010, consolidated form in force from 2014-10-19. Source: https://
 - [Articolul 1.061 - Procedura de stabilire a cauțiunii](art-1061.md)
 - [Articolul 1.062 - Înlocuirea cauțiunii în numerar](art-1062.md)
 - [Articolul 1.063 - Restituirea cauțiunii](art-1063.md)
+- [Articolul 1.064 - Domeniul de aplicare](art-1064.md)
+- [Articolul 1.065 - Competența întemeiată pe domiciliul sau sediul pârâtului](art-1065.md)
+- [Articolul 1.066 - Prorogarea voluntară de competență în favoarea instanței române](art-1066.md)
+- [Articolul 1.067 - Alegerea forului](art-1067.md)
+- [Articolul 1.068 - Excepția de arbitraj](art-1068.md)
+- [Articolul 1.069 - For de necesitate](art-1069.md)
+- [Articolul 1.070 - Verificarea competenței internaționale](art-1070.md)
+- [Articolul 1.071 - Competența internă](art-1071.md)
+- [Articolul 1.072 - Chestiuni preliminare](art-1072.md)
+- [Articolul 1.073 - Cereri incidentale](art-1073.md)
+- [Articolul 1.074 - Măsuri provizorii, conservatorii și de executare](art-1074.md)
+- [Articolul 1.075 - Litispendența internațională](art-1075.md)
+- [Articolul 1.076 - Conexitatea internațională](art-1076.md)
+- [Articolul 1.077 - Termene](art-1077.md)
+- [Articolul 1.078 - Competența personală exclusivă](art-1078.md)
+- [Articolul 1.079 - Competența exclusivă în materia unor acțiuni patrimoniale](art-1079.md)
+- [Articolul 1.080 - Competența preferențială a instanțelor române](art-1080.md)
+- [Articolul 1.081 - Convenții inoperante](art-1081.md)
 - [Articolul 1.082 - Capacitatea procesuală](art-1082.md)
 - [Articolul 1.083 - Condiția străinului](art-1083.md)
 - [Articolul 1.084 - Scutirea de cauțiunea judiciară](art-1084.md)

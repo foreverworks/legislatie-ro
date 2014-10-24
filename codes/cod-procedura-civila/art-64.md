@@ -2,9 +2,9 @@
 code: "cod-procedura-civila"
 kind: "article"
 article: "64"
-path: ["Cartea I","Titlul II","Capitolul II","Secțiunea a 3-a","§ 1."]
-since: "2014-07-16"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/159969"
+path: ["Cartea I","Titlul II","Capitolul II","Secțiunea a 3-a"]
+since: "2014-10-24"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/162561"
 ---
 
 # Articolul 64 - Procedura de judecată. Căi de atac
