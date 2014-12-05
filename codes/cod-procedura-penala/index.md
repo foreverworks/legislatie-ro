@@ -2,21 +2,21 @@
 code: "cod-procedura-penala"
 title: "Codul de procedură penală"
 act: "Legea nr. 135/2010"
-consolidation: "2014-02-07"
-document_id: 155318
-source: "https://legislatie.just.ro/Public/DetaliiDocument/155318"
+consolidation: "2014-12-05"
+document_id: 163653
+source: "https://legislatie.just.ro/Public/DetaliiDocument/163653"
 ---
 
 # Codul de procedură penală
 
-Legea nr. 135/2010, consolidated form in force from 2014-02-07. Source: https://legislatie.just.ro/Public/DetaliiDocument/155318
+Legea nr. 135/2010, consolidated form in force from 2014-12-05. Source: https://legislatie.just.ro/Public/DetaliiDocument/163653
 
 - [Articolul 1 - Normele de procedură penală și scopul acestora](art-1.md)
 - [Articolul 2 - Legalitatea procesului penal](art-2.md)
 - [Articolul 3 - Separarea funcțiilor judiciare](art-3.md)
 - [Articolul 4 - Prezumția de nevinovăție](art-4.md)
 - [Articolul 5 - Aflarea adevărului](art-5.md)
-- [Articolul 6 - Ne bis în idem](art-6.md)
+- [Articolul 6 - Ne bis in idem](art-6.md)
 - [Articolul 7 - Obligativitatea punerii în mișcare și a exercitării acțiunii penale](art-7.md)
 - [Articolul 8 - Caracterul echitabil și termenul rezonabil al procesului penal](art-8.md)
 - [Articolul 9 - Dreptul la libertate și siguranță](art-9.md)
@@ -278,7 +278,7 @@ Legea nr. 135/2010, consolidated form in force from 2014-02-07. Source: https://
 - [Articolul 259 - Locul de citare](art-259.md)
 - [Articolul 260 - Înmânarea citației](art-260.md)
 - [Articolul 261 - Înmânarea citației altor persoane](art-261.md)
-- [Articolul 261^1 - Imposibilitatea de a comunică citația](art-261_1.md)
+- [Articolul 261^1 - Imposibilitatea de a comunica citația](art-261_1.md)
 - [Articolul 262 - Dovada de primire și procesul-verbal de predare a citației](art-262.md)
 - [Articolul 263 - Incidente privind citarea](art-263.md)
 - [Articolul 264 - Comunicarea altor acte procedurale](art-264.md)

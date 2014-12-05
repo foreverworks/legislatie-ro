@@ -3,8 +3,8 @@ code: "cod-procedura-penala"
 kind: "article"
 article: "83"
 path: ["Partea GENERALĂ","Titlul III","Capitolul IV"]
-since: "2014-02-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/150783"
+since: "2014-12-05"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/163653"
 ---
 
 # Articolul 83 - Drepturile inculpatului
@@ -18,7 +18,7 @@ b) dreptul de a consulta dosarul, în condițiile legii;
 c) dreptul de a avea un avocat ales, iar dacă nu își desemnează unul, în cazurile de asistență obligatorie, dreptul de a i se desemna un avocat din oficiu;
 d) dreptul de a propune administrarea de probe în condițiile prevăzute de lege, de a ridica excepții și de a pune concluzii;
 e) dreptul de a formula orice alte cereri ce țin de soluționarea laturii penale și civile a cauzei;
-f) dreptul de a beneficia în mod gratuit de un interpret atunci când nu înțelege, nu se exprimă bine sau nu poate comunică în limba română;
+f) dreptul de a beneficia în mod gratuit de un interpret atunci când nu înțelege, nu se exprimă bine sau nu poate comunica în limba română;
 g) dreptul de a apela la un mediator, în cazurile permise de lege;
 g^1) dreptul de a fi informat cu privire la drepturile sale;
 ----------
