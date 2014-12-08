@@ -2,14 +2,14 @@
 code: "cod-penal"
 title: "Codul penal"
 act: "Legea nr. 286/2009"
-consolidation: "2014-11-19"
-document_id: 163645
-source: "https://legislatie.just.ro/Public/DetaliiDocument/163645"
+consolidation: "2014-12-08"
+document_id: 165243
+source: "https://legislatie.just.ro/Public/DetaliiDocument/165243"
 ---
 
 # Codul penal
 
-Legea nr. 286/2009, consolidated form in force from 2014-11-19. Source: https://legislatie.just.ro/Public/DetaliiDocument/163645
+Legea nr. 286/2009, consolidated form in force from 2014-12-08. Source: https://legislatie.just.ro/Public/DetaliiDocument/165243
 
 - [Articolul 1 - Legalitatea incriminării](art-1.md)
 - [Articolul 2 - Legalitatea sancțiunilor de drept penal](art-2.md)
@@ -287,7 +287,7 @@ Legea nr. 286/2009, consolidated form in force from 2014-11-19. Source: https://
 - [Articolul 273 - Mărturia mincinoasă](art-273.md)
 - [Articolul 274 - Răzbunarea pentru ajutorul dat justiției](art-274.md)
 - [Articolul 275 - Sustragerea sau distrugerea de probe ori de înscrisuri](art-275.md)
-- [Articolul 276 - Presiuni asupra justiției](art-276.md)
+- [Articolul 276 - Abrogat.](art-276.md)
 - [Articolul 277 - Compromiterea intereselor justiției](art-277.md)
 - [Articolul 278 - Încălcarea solemnității ședinței](art-278.md)
 - [Articolul 279 - Ultrajul judiciar](art-279.md)
