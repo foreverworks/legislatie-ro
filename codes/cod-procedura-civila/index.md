@@ -2,14 +2,14 @@
 code: "cod-procedura-civila"
 title: "Codul de procedură civilă"
 act: "Legea nr. 134/2010"
-consolidation: "2014-10-24"
-document_id: 162561
-source: "https://legislatie.just.ro/Public/DetaliiDocument/162561"
+consolidation: "2014-12-10"
+document_id: 163767
+source: "https://legislatie.just.ro/Public/DetaliiDocument/163767"
 ---
 
 # Codul de procedură civilă
 
-Legea nr. 134/2010, consolidated form in force from 2014-10-24. Source: https://legislatie.just.ro/Public/DetaliiDocument/162561
+Legea nr. 134/2010, consolidated form in force from 2014-12-10. Source: https://legislatie.just.ro/Public/DetaliiDocument/163767
 
 - [Articolul 1 - Obiectul și scopul Codului de procedură civilă](art-1.md)
 - [Articolul 2 - Aplicabilitatea generală a Codului de procedură civilă](art-2.md)
@@ -626,8 +626,6 @@ Legea nr. 134/2010, consolidated form in force from 2014-10-24. Source: https://
 - [Articolul 613 - Judecarea acțiunii în anulare](art-613.md)
 - [Articolul 614 - Executarea de bunăvoie](art-614.md)
 - [Articolul 615 - Executarea silită](art-615.md)
-- [Articolul XII](art-xii.md)
-- [Articolul XIII](art-xiii.md)
 - [Articolul 616 - Noțiune](art-616.md)
 - [Articolul 617 - Alegerea arbitrajului instituționalizat](art-617.md)
 - [Articolul 618 - Arbitrii](art-618.md)
