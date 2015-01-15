@@ -2,14 +2,14 @@
 code: "cod-procedura-penala"
 title: "Codul de procedură penală"
 act: "Legea nr. 135/2010"
-consolidation: "2014-12-15"
-document_id: 163895
-source: "https://legislatie.just.ro/Public/DetaliiDocument/163895"
+consolidation: "2015-01-15"
+document_id: 165245
+source: "https://legislatie.just.ro/Public/DetaliiDocument/165245"
 ---
 
 # Codul de procedură penală
 
-Legea nr. 135/2010, consolidated form in force from 2014-12-15. Source: https://legislatie.just.ro/Public/DetaliiDocument/163895
+Legea nr. 135/2010, consolidated form in force from 2015-01-15. Source: https://legislatie.just.ro/Public/DetaliiDocument/165245
 
 - [Articolul 1 - Normele de procedură penală și scopul acestora](art-1.md)
 - [Articolul 2 - Legalitatea procesului penal](art-2.md)
@@ -223,14 +223,14 @@ Legea nr. 135/2010, consolidated form in force from 2014-12-15. Source: https://
 - [Articolul 208 - Verificarea măsurilor preventive în cursul judecății](art-208.md)
 - [Articolul 209 - Reținerea](art-209.md)
 - [Articolul 210 - Încunoștințarea despre reținere](art-210.md)
-- [Articolul 211 - Condiții generale](art-211.md)
-- [Articolul 212 - Luarea măsurii controlului judiciar de către procuror](art-212.md)
-- [Articolul 213 - Calea de atac împotriva măsurii controlului judiciar dispuse de procuror](art-213.md)
-- [Articolul 214 - Luarea măsurii controlului judiciar de către judecătorul de cameră preliminară sau instanța de judecată](art-214.md)
-- [Articolul 215 - Conținutul controlului judiciar](art-215.md)
+- [Articolul 211*) - Condiții generale](art-211.md)
+- [Articolul 212*) - Luarea măsurii controlului judiciar de către procuror](art-212.md)
+- [Articolul 213*) - Calea de atac împotriva măsurii controlului judiciar dispuse de procuror](art-213.md)
+- [Articolul 214*) - Luarea măsurii controlului judiciar de către judecătorul de cameră preliminară sau instanța de judecată](art-214.md)
+- [Articolul 215*) - Conținutul controlului judiciar](art-215.md)
 - [Articolul 215^1 - Durata controlului judiciar](art-215_1.md)
-- [Articolul 216 - Condiții generale](art-216.md)
-- [Articolul 217 - Conținutul cauțiunii](art-217.md)
+- [Articolul 216*) - Condiții generale](art-216.md)
+- [Articolul 217*) - Conținutul cauțiunii](art-217.md)
 - [Articolul 218 - Condițiile generale de luare a măsurii arestului la domiciliu](art-218.md)
 - [Articolul 219 - Luarea măsurii arestului la domiciliu de către judecătorul de drepturi și libertăți](art-219.md)
 - [Articolul 220 - Luarea măsurii arestului la domiciliu de către judecătorul de cameră preliminară sau instanța de judecată](art-220.md)
