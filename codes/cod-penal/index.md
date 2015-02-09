@@ -2,14 +2,14 @@
 code: "cod-penal"
 title: "Codul penal"
 act: "Legea nr. 286/2009"
-consolidation: "2015-01-27"
-document_id: 173058
-source: "https://legislatie.just.ro/Public/DetaliiDocument/173058"
+consolidation: "2015-02-09"
+document_id: 178653
+source: "https://legislatie.just.ro/Public/DetaliiDocument/178653"
 ---
 
 # Codul penal
 
-Legea nr. 286/2009, consolidated form in force from 2015-01-27. Source: https://legislatie.just.ro/Public/DetaliiDocument/173058
+Legea nr. 286/2009, consolidated form in force from 2015-02-09. Source: https://legislatie.just.ro/Public/DetaliiDocument/178653
 
 - [Articolul 1 - Legalitatea incriminării](art-1.md)
 - [Articolul 2 - Legalitatea sancțiunilor de drept penal](art-2.md)
