@@ -2,14 +2,14 @@
 code: "cod-procedura-penala"
 title: "Codul de procedură penală"
 act: "Legea nr. 135/2010"
-consolidation: "2015-05-19"
-document_id: 168135
-source: "https://legislatie.just.ro/Public/DetaliiDocument/168135"
+consolidation: "2015-05-26"
+document_id: 168359
+source: "https://legislatie.just.ro/Public/DetaliiDocument/168359"
 ---
 
 # Codul de procedură penală
 
-Legea nr. 135/2010, consolidated form in force from 2015-05-19. Source: https://legislatie.just.ro/Public/DetaliiDocument/168135
+Legea nr. 135/2010, consolidated form in force from 2015-05-26. Source: https://legislatie.just.ro/Public/DetaliiDocument/168359
 
 - [Articolul 1 - Normele de procedură penală și scopul acestora](art-1.md)
 - [Articolul 2 - Legalitatea procesului penal](art-2.md)
@@ -510,7 +510,7 @@ Legea nr. 135/2010, consolidated form in force from 2015-05-19. Source: https://
 - [Articolul 485 - Soluțiile instanței](art-485.md)
 - [Articolul 486 - Soluționarea acțiunii civile](art-486.md)
 - [Articolul 487 - Cuprinsul sentinței](art-487.md)
-- [Articolul 488 - Calea de atac](art-488.md)
+- [Articolul 488*) - Calea de atac](art-488.md)
 - [Articolul 488^1*) - Introducerea contestației](art-488_1.md)
 - [Articolul 488^2*) - Competența de soluționare](art-488_2.md)
 - [Articolul 488^3*) - Conținutul contestației](art-488_3.md)
