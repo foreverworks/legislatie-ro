@@ -2,14 +2,14 @@
 code: "cod-procedura-penala"
 title: "Codul de procedură penală"
 act: "Legea nr. 135/2010"
-consolidation: "2015-06-06"
-document_id: 168859
-source: "https://legislatie.just.ro/Public/DetaliiDocument/168859"
+consolidation: "2015-06-12"
+document_id: 168861
+source: "https://legislatie.just.ro/Public/DetaliiDocument/168861"
 ---
 
 # Codul de procedură penală
 
-Legea nr. 135/2010, consolidated form in force from 2015-06-06. Source: https://legislatie.just.ro/Public/DetaliiDocument/168859
+Legea nr. 135/2010, consolidated form in force from 2015-06-12. Source: https://legislatie.just.ro/Public/DetaliiDocument/168861
 
 - [Articolul 1 - Normele de procedură penală și scopul acestora](art-1.md)
 - [Articolul 2 - Legalitatea procesului penal](art-2.md)
@@ -235,7 +235,7 @@ Legea nr. 135/2010, consolidated form in force from 2015-06-06. Source: https://
 - [Articolul 219 - Luarea măsurii arestului la domiciliu de către judecătorul de drepturi și libertăți](art-219.md)
 - [Articolul 220 - Luarea măsurii arestului la domiciliu de către judecătorul de cameră preliminară sau instanța de judecată](art-220.md)
 - [Articolul 221 - Conținutul măsurii arestului la domiciliu](art-221.md)
-- [Articolul 222 - Durata arestului la domiciliu](art-222.md)
+- [Articolul 222*) - Durata arestului la domiciliu](art-222.md)
 - [Articolul 223 - Condițiile și cazurile de aplicare a măsurii arestării preventive](art-223.md)
 - [Articolul 224 - Propunerea de arestare preventivă a inculpatului în cursul urmăririi penale](art-224.md)
 - [Articolul 225 - Soluționarea propunerii de arestare preventivă în cursul urmăririi penale](art-225.md)
