@@ -3,15 +3,15 @@ code: "cod-muncii"
 kind: "article"
 article: "52"
 path: ["Titlul II","Capitolul IV"]
-since: "2014-06-29"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/159439"
+since: "2015-06-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/168926"
 ---
 
 # Articolul 52
 
 (1) Contractul individual de muncă poate fi suspendat din inițiativa angajatorului în următoarele situații:
 a) pe durata cercetării disciplinare prealabile, în condițiile legii;
-b) în cazul în care angajatorul a formulat plângere penală împotriva salariatului sau acesta a fost trimis în judecată pentru fapte penale incompatibile cu funcția deținută, până la rămânerea definitivă a hotărârii judecătorești;
+b) în cazul în care angajatorul a formulat plângere penală împotriva salariatului sau acesta a fost trimis în judecată pentru fapte penale incompatibile cu funcția deținută, până la rămânerea definitivă a hotărârii judecătorești*);
 c) în cazul întreruperii sau reducerii temporare a activității, fără încetarea raportului de muncă, pentru motive economice, tehnologice, structurale sau similare;
 c^1) în cazul în care împotriva salariatului s-a luat, în condițiile Codului de procedură penală, măsura controlului judiciar ori a controlului judiciar pe cauțiune, dacă în sarcina acestuia au fost stabilite obligații care împiedică executarea contractului de muncă, precum și în cazul în care salariatul este arestat la domiciliu, iar conținutul măsurii împiedică executarea contractului de muncă;
 ----------
