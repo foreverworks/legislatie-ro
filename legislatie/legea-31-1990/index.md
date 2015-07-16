@@ -2,14 +2,14 @@
 code: "legea-31-1990"
 title: "Legea societăților"
 act: "Legea nr. 31/1990"
-consolidation: "2014-02-01"
-document_id: 143107
-source: "https://legislatie.just.ro/Public/DetaliiDocument/143107"
+consolidation: "2015-07-16"
+document_id: 169688
+source: "https://legislatie.just.ro/Public/DetaliiDocument/169688"
 ---
 
 # Legea societăților
 
-Legea nr. 31/1990, consolidated form in force from 2014-02-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/143107
+Legea nr. 31/1990, consolidated form in force from 2015-07-16. Source: https://legislatie.just.ro/Public/DetaliiDocument/169688
 
 - [Articolul 1](art-1.md)
 - [Articolul 2 - Dacă prin lege nu se prevede altfel, societățile cu personalitate juridică se constituie în una dintre următoarele forme: a) societate în nume colectiv; b) societate în comandită simplă; c) societate pe acțiuni; d) societate în comandită pe acțiuni și e) societate cu răspundere limitată.](art-2.md)
@@ -80,6 +80,7 @@ Legea nr. 31/1990, consolidated form in force from 2014-02-01. Source: https://l
 - [Articolul 64](art-64.md)
 - [Articolul 65](art-65.md)
 - [Articolul 66](art-66.md)
+- [Articolul 66^1 - Publicitatea, prin registrul comerțului, a popririi și a sechestrului prevăzute la art. 66 alin. (2) se realizează la cererea organului de executare, nefiind supusă prevederilor art. 71 din Ordonanța de urgență a Guvernului nr. 116/2009 pentru instituirea unor măsuri privind activitatea de înregistrare în registrul comerțului, aprobată cu modificări și completări prin Legea nr. 84/2010, cu modificările ulterioare.](art-66_1.md)
 - [Articolul 67](art-67.md)
 - [Articolul 68](art-68.md)
 - [Articolul 69 - Dacă se constată o pierdere a activului net, capitalul social subscris va trebui reîntregit sau redus înainte de a se putea face vreo repartizare sau distribuire de profit.](art-69.md)
@@ -348,7 +349,7 @@ Legea nr. 31/1990, consolidated form in force from 2014-02-01. Source: https://l
 - [Articolul 251^15](art-251_15.md)
 - [Articolul 251^16](art-251_16.md)
 - [Articolul 251^17 - În cazul unei fuziuni prin absorbție, prin care una sau mai multe societăți sunt dizolvate fără a intra în lichidare și transferă toate activele și pasivele lor unei alte societăți care deține toate acțiunile lor sau alte titluri conferind drepturi de vot în adunarea generală, nu se aplică prevederile art. 251^5 alin. (1) lit. c), d) și e), art. 251^8, art. 251^15 alin. (1) lit. b) și ale art. 251^16.](art-251_17.md)
-- [Articolul 251^18 - În cazul în care fuziunea transfrontalieră prin absorbție este realizată de o societate absorbantă care deține cel puțin 90%, dar nu totalitatea acțiunilor/părților sociale sau a altor valori mobiliare ce conferă titularilor lor drept de vot în adunările generale ale societății/societăților absorbite, se aplică, în mod corespunzător, prevederile art. 243^3.](art-251_18.md)
+- [Articolul 251^18 - În cazul în care fuziunea transfrontalieră prin absorbție este realizată de o societate absorbantă care deține cel puțin 90%, dar nu totalitatea acțiunilor/părților sociale sau a altor valori mobiliare ce conferă titularilor lor drept de vot în adunările generale ale societății/societăților absorbite, rapoartele expertului sau experților independenți, prevăzute la art. 251^18, și documentele supuse controlului sunt obligatorii numai în măsura în care legea care guvernează societatea absorbantă sau societatea/societățile absorbite prevede astfel.](art-251_18.md)
 - [Articolul 251^19](art-251_19.md)
 - [Articolul 252](art-252.md)
 - [Articolul 252^1 - Abrogat.](art-252_1.md)
@@ -372,7 +373,7 @@ Legea nr. 31/1990, consolidated form in force from 2014-02-01. Source: https://l
 - [Articolul 270](art-270.md)
 - [Articolul 270^1 - În cazul în care societatea aflată în lichidare este în stare de insolvență, lichidatorul este obligat să ceară deschiderea procedurii insolvenței. În condițiile legislației insolvenței, creditorii vor putea cere deschiderea procedurii insolvenței față de societatea aflată în curs de lichidare.](art-270_1.md)
 - [Articolul 270^2 - Constatând îndeplinirea condițiilor prevăzute de legea insolvenței, judecătorul-sindic va dispune deschiderea procedurii simplificate a insolvenței.](art-270_2.md)
-- [Articolul 270^2 a) - Societăților europene cu sediul în România le sunt aplicabile prevederile Regulamentului Consiliului (CE) nr. 2.157/2001 din 8 octombrie 2001 privind statutul societății europene, cele ale prezentului capitol, precum și cele privitoare la societățile pe acțiuni, în măsura compatibilității lor cu dispozițiile regulamentului comunitar.](art-270_2a.md)
+- [Articolul 270^2a) - Societăților europene cu sediul în România le sunt aplicabile prevederile Regulamentului Consiliului (CE) nr. 2.157/2001 din 8 octombrie 2001 privind statutul societății europene, cele ale prezentului capitol, precum și cele privitoare la societățile pe acțiuni, în măsura compatibilității lor cu dispozițiile regulamentului comunitar.](art-270_2a.md)
 - [Articolul 270^2 b)](art-270_2b.md)
 - [Articolul 270^2 c)](art-270_2c.md)
 - [Articolul 270^2 d)](art-270_2d.md)

@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "98"
 path: ["Titlul III","Capitolul IV","Secțiunea I"]
-since: "2013-02-15"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/141163"
+since: "2015-07-16"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/169688"
 ---
 
 # Articolul 98
@@ -13,4 +13,4 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/141163"
 (2) Dreptul de proprietate asupra acțiunilor emise în formă dematerializată și tranzacționate pe o piață reglementată sau în cadrul unui sistem alternativ de tranzacționare se transmite potrivit prevederilor legislației pieței de capital.
 ----------
 Alin. (2) al art. 98 a fost modificat de pct. 45 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
-(3) Subscriitorii și cesionarii ulteriori sunt răspunzători solidar de plata acțiunilor timp de 3 ani, socotiți de la data când s-a făcut mențiunea de transmitere în registrul acționarilor.
+(3) Subscriitorii și cesionării ulteriori sunt răspunzători solidar de plata acțiunilor timp de 3 ani, socotiți de la data când s-a făcut mențiunea de transmitere în registrul acționarilor.
