@@ -3,12 +3,21 @@ code: "cod-procedura-civila"
 kind: "article"
 article: "84"
 path: ["Cartea I","Titlul II","Capitolul II","Secțiunea a 4-a"]
-since: "2014-10-24"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/162561"
+since: "2015-07-20"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/169940"
 ---
 
 # Articolul 84 - Reprezentarea convențională a persoanelor juridice
 
 (1) Persoanele juridice pot fi reprezentate convențional în fața instanțelor de judecată numai prin consilier juridic sau avocat, în condițiile legii.
-(2) La redactarea cererii și a motivelor de recurs, precum și în exercitarea și susținerea recursului, persoanele juridice vor fi asistate și, după caz, reprezentate, sub sancțiunea nulității, numai de către un avocat sau consilier juridic, în condițiile legii.
+(2) La redactarea cererii și a motivelor de recurs, precum și în exercitarea și susținerea recursului, persoanele juridice vor fi asistate și, după caz, reprezentate, sub sancțiunea nulității, numai de către un avocat sau consilier juridic, în condițiile legii.*)
 (3) Dispozițiile alin. (1) și (2) se aplică în mod corespunzător și entităților arătate la art. 56 alin. (2).
+
+## Note
+
+> ──────────
+> *) Notă:
+> Prin DECIZIA CURȚII CONSTITUȚIONALE nr. 485 din 23 iunie 2015, publicată in MONITORUL OFICIAL nr. 539 din 20 iulie 2015 a fost admisă excepția de neconstituționalitate cu privire la dispozițiile art. 84 alin. (2) din Legea nr. 134/2010, republicată, privind Codul de procedură civilă, cu referire la mentiunile care decurg din obligativitatea formularii si sustinerii cererii de recurs de catre persoanele juridice prin avocat sau consilier juridic, constatandu-se ca acestea sunt neconstituționale.
+> Conform art. 147 din Constituția României republicată in Monitorul Oficial nr. 767 din 31 octombrie 2003, dispozițiile din legile si ordonanțele in vigoare, precum si cele din regulamente, constatate ca fiind neconstituționale, își încetează efectele juridice la 45 de zile de la publicarea deciziei Curții Constituționale dacă, in acest interval, Parlamentul sau Guvernul, după caz, nu pun de acord prevederile neconstituționale cu dispozițiile Constituției. Pe durata acestui termen, dispozițiile constatate ca fiind neconstituționale sunt suspendate de drept.
+> În consecință, începând cu data de 20 iulie 2015, dispozițiile art. 84 alin. (2) din Legea nr. 134/2010, republicată, privind Codul de procedură civilă se suspendă de drept, urmând să-și înceteze efectele juridice începând cu data de 04 septembrie 2015, dacă legiuitorul nu intervine pentru modificarea prevederilor declarate neconstituționale.
+> ──────────

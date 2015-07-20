@@ -3,8 +3,8 @@ code: "cod-procedura-civila"
 kind: "article"
 article: "94"
 path: ["Cartea I","Titlul III","Capitolul I","Secțiunea 1"]
-since: "2014-10-19"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/162245"
+since: "2015-07-20"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/169940"
 ---
 
 # Articolul 94 - Judecătoria
@@ -19,13 +19,8 @@ e) cererile referitoare la zidurile și șanțurile comune, distanța construcț
 f) cererile privitoare la strămutarea de hotare și cererile în grănițuire;
 g) cererile posesorii;
 h) cererile privind obligațiile de a face sau de a nu face neevaluabile în bani, indiferent de izvorul lor contractual sau extracontractual, cu excepția celor date de lege în competența altor instanțe;
-h^1) cererile de declarare judecătorească a morții unei persoane;
----------
-Lit. h^1) a pct. 1 al art. 94 a fost introdusă de pct. 1 al art. I din LEGEA nr. 138 din 15 octombrie 2014, publicată în MONITORUL OFICIAL nr. 753 din 16 octombrie 2014.
-i) cererile de împărțeală judiciară, indiferent de valoare;
-j) orice alte cereri evaluabile în bani în valoare de până la 200.000 lei inclusiv, indiferent de calitatea părților, profesioniști sau neprofesioniști;
-2. Abrogat.
--------------
-Pct. 2 al art. 94 a fost abrogat de art. V din ORDONANȚA DE URGENȚĂ nr. 4 din 30 ianuarie 2013, publicată în MONITORUL OFICIAL nr. 68 din 31 ianuarie 2013.
-3. căile de atac împotriva hotărârilor autorităților administrației publice cu activitate jurisdicțională și ale altor organe cu astfel de activitate, în cazurile prevăzute de lege;
-4. orice alte cereri date prin lege în competența lor.
+i) cererile de declarare judecătorească a morții unei persoane;
+j) cererile de împărțeală judiciară, indiferent de valoare;
+k) orice alte cereri evaluabile în bani în valoare de până la 200.000 lei inclusiv, indiferent de calitatea părților, profesioniști sau neprofesioniști;
+2. căile de atac împotriva hotărârilor autorităților administrației publice cu activitate jurisdicțională și ale altor organe cu astfel de activitate, în cazurile prevăzute de lege;
+3. orice alte cereri date prin lege în competența lor.

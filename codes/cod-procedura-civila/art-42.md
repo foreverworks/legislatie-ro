@@ -3,11 +3,11 @@ code: "cod-procedura-civila"
 kind: "article"
 article: "42"
 path: ["Cartea I","Titlul II","Capitolul I"]
-since: "2013-02-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/142861"
+since: "2015-07-20"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/169940"
 ---
 
-# Articolul 42 - Alte cazuri de incompatibilitate absolută
+# Articolul 42 - Alte cazuri de incompatibilitate
 
 (1) Judecătorul este, de asemenea, incompatibil de a judeca în următoarele situații:
 1. când și-a exprimat anterior părerea cu privire la soluție în cauza pe care a fost desemnat să o judece. Punerea în discuția părților, din oficiu, a unor chestiuni de fapt sau de drept, potrivit art. 14 alin. (4) și (5), nu îl face pe judecător incompatibil;
@@ -21,6 +21,6 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/142861"
 9. dacă el, soțul său ori una dintre rudele lor până la gradul al patrulea inclusiv sau afinii lor, după caz, se află în relații de dușmănie cu una dintre părți, soțul ori rudele acesteia până la gradul al patrulea inclusiv;
 10. dacă, atunci când este învestit cu soluționarea unei căi de atac, soțul sau o rudă a sa până la gradul al patrulea inclusiv a participat, ca judecător sau procuror, la judecarea aceleiași pricini înaintea altei instanțe;
 11. dacă este soț sau rudă până la gradul al patrulea inclusiv sau afin, după caz, cu un alt membru al completului de judecată;
-12. dacă soțul, o rudă ori un afin al său până la gradul al patrulea inclusiv a reprezentat sau asistat partea în aceeași pricină înaintea altei instanțe;
+12. dacă soțul, o rudă ori un afin al său până la gradul al patrulea inclusiv a reprezentat sau a asistat partea în aceeași pricină înaintea altei instanțe;
 13. atunci când există alte elemente care nasc în mod întemeiat îndoieli cu privire la imparțialitatea sa.
 (2) Dispozițiile alin. (1) privitoare la soț se aplică și în cazul concubinilor.
