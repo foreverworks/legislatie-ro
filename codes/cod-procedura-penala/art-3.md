@@ -3,8 +3,8 @@ code: "cod-procedura-penala"
 kind: "article"
 article: "3"
 path: ["Partea GENERALĂ","Titlul I"]
-since: "2014-02-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/150783"
+since: "2015-09-21"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/171469"
 ---
 
 # Articolul 3 - Separarea funcțiilor judiciare
@@ -17,7 +17,7 @@ c) funcția de verificare a legalității trimiterii ori netrimiterii în judeca
 Lit. c) a alin. (1) al art. 3 a fost modificată de pct. 2 al art. 102, Titlul III din LEGEA nr. 255 din 19 iulie 2013, publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013.
 d) funcția de judecată.
 (2) Funcțiile judiciare se exercită din oficiu, în afară de cazul când, prin lege, se dispune altfel.
-(3) În desfășurarea aceluiași proces penal, exercitarea unei funcții judiciare este incompatibilă cu exercitarea unei alte funcții judiciare, cu excepția celei prevăzute la alin. (1) lit. c), care este compatibilă cu funcția de judecată.
+(3) În desfășurarea aceluiași proces penal, exercitarea unei funcții judiciare este incompatibilă cu exercitarea unei alte funcții judiciare, cu excepția celei prevăzute la alin. (1) lit. c), care este compatibilă cu funcția de judecată*).
 ----------
 Alin. (3) al art. 3 a fost modificat de pct. 2 al art. 102, Titlul III din LEGEA nr. 255 din 19 iulie 2013, publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013.
 (4) În exercitarea funcției de urmărire penală, procurorul și organele de cercetare penală strâng probele necesare pentru a se constata dacă există sau nu temeiuri de trimitere în judecată.
