@@ -1,0 +1,22 @@
+---
+code: "cod-fiscal"
+kind: "article"
+article: "84"
+path: ["Titlul IV","Capitolul IV"]
+since: "2016-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/171769"
+---
+
+# Articolul 84 - Stabilirea venitului net anual din cedarea folosinței bunurilor
+
+(1) Venitul brut din cedarea folosinței bunurilor din patrimoniul personal, altele decât veniturile din arendarea bunurilor agricole, reprezintă totalitatea sumelor în bani și/sau echivalentul în lei al veniturilor în natură stabilite potrivit contractului încheiat între părți, pentru fiecare an fiscal, indiferent de momentul încasării acestora. Venitul brut se majorează cu valoarea cheltuielilor ce cad, conform dispozițiilor legale, în sarcina proprietarului, uzufructuarului sau a altui deținător legal, dacă sunt efectuate de cealaltă parte contractantă.
+(2) În cazul veniturilor obținute din închirierea bunurilor mobile și imobile din patrimoniul personal, venitul brut se stabilește pe baza chiriei prevăzute în contractul încheiat între părți pentru fiecare an fiscal, indiferent de momentul încasării chiriei.
+(3) Venitul net din cedarea folosinței bunurilor se stabilește prin deducerea din venitul brut a cheltuielilor determinate prin aplicarea cotei de 40% asupra venitului brut.
+(4) În cazul veniturilor obținute din arendarea bunurilor agricole din patrimoniul personal, venitul brut se stabilește pe baza raportului juridic/contractului încheiat între părți și reprezintă totalitatea sumelor în bani încasate și/sau echivalentul în lei al veniturilor în natură primite.
+(5) În cazul în care arenda se exprimă în natură, evaluarea în lei se face pe baza prețurilor medii ale produselor agricole, stabilite prin hotărâri ale consiliilor județene și, respectiv, ale Consiliului General al Municipiului București, ca urmare a propunerilor direcțiilor teritoriale de specialitate ale Ministerului Agriculturii și Dezvoltării Rurale, hotărâri ce trebuie emise înainte de începerea anului fiscal. Aceste hotărâri se transmit, în cadrul aceluiași termen, direcțiilor generale regionale ale finanțelor publice, pentru a fi comunicate unităților fiscale din subordine.
+(6) În cazul în care prețurile medii ale produselor agricole, stabilite potrivit prevederilor alin. (5), au fost modificate în cursul anului fiscal de realizare a venitului, potrivit procedurii de la alin. (5) noile prețuri pentru evaluarea în lei a veniturilor din arendă exprimate în natură, pentru determinarea bazei impozabile, se aplică începând cu data de 1 a lunii următoare comunicării acestora către direcțiile generale regionale ale finanțelor publice.
+(7) Venitul net din arendă se stabilește la fiecare plată prin deducerea din venitul brut a cheltuielilor determinate prin aplicarea cotei de 40% asupra venitului brut.
+(8) Impozitul pe veniturile din arendă se calculează prin reținere la sursă de către plătitorii de venit la momentul plății venitului, prin aplicarea cotei de 16% asupra venitului net, impozitul fiind final.
+(9) Impozitul astfel calculat și reținut pentru veniturile din arendă se plătește la bugetul de stat până la data de 25 inclusiv a lunii următoare celei în care a fost reținut.
+(10) Prin excepție de la prevederile alin. (1) și (2), contribuabilii pot opta pentru determinarea venitului net din cedarea folosinței bunurilor în sistem real, pe baza datelor din contabilitate, potrivit prevederilor art. 68. Contribuabilii care obțin venituri din cedarea folosinței bunurilor și nu determină venitul net din cedarea folosinței bunurilor în sistem real, pe baza datelor din contabilitate, potrivit prevederilor art. 68, nu au obligații de completare a Registrului de evidență fiscală și de conducere a evidenței contabile.
+(11) Dispozițiile privind opțiunea prevăzută la art. 71 alin. (2) și (3) se aplică și în cazul determinării venitului net potrivit prevederilor alin. (3).
