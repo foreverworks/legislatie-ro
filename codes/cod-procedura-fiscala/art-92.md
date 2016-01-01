@@ -1,0 +1,40 @@
+---
+code: "cod-procedura-fiscala"
+kind: "article"
+article: "92"
+path: ["Titlul IV"]
+since: "2016-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/172697"
+---
+
+# Articolul 92 - Registrul contribuabililor/plătitorilor inactivi/reactivați
+
+(1) Contribuabilul/Plătitorul persoană juridică sau orice entitate fără personalitate juridică este declarat inactiv și îi sunt aplicabile prevederile din Codul fiscal privind efectele inactivității dacă se află în una dintre următoarele situații:
+a) nu își îndeplinește, pe parcursul unui semestru calendaristic, nicio obligație declarativă prevăzută de lege;
+b) se sustrage controalelor efectuate de organul fiscal central prin declararea unor date de identificare a domiciliului fiscal care nu permit organului fiscal identificarea acestuia;
+c) organul fiscal central constatată că nu funcționează la domiciliul fiscal declarat;
+d) inactivitatea temporară înscrisă la registrul comerțului;
+e) durata de funcționare a societății este expirată;
+f) societatea nu mai are organe statutare;
+g) durata deținerii spațiului cu destinația de sediu social este expirată.
+(2) În cazul prevăzut la alin. (1) lit. a), declararea în inactivitate nu se poate face înainte de împlinirea termenului de 15 zile prevăzut la art. 107 alin. (1).
+(3) În cazurile prevăzute la alin. (1) lit. f) și g), declararea în inactivitate se va face după împlinirea termenului de 30 de zile de la comunicarea către contribuabil/plătitor a unei notificări referitoare la situațiile respective.
+(4) Declararea ca inactiv a contribuabilului/plătitorului, precum și reactivarea acestuia se efectuează de către organul fiscal central, prin decizie, emisă conform competențelor și procedurii stabilite prin ordin al președintelui A.N.A.F., care se comunică contribuabilului/plătitorului.
+(5) Contribuabilul/Plătitorul declarat inactiv se reactivează dacă sunt îndeplinite, cumulativ, următoarele condiții:
+a) își îndeplinește toate obligațiile declarative prevăzute de lege;
+b) nu înregistrează obligații fiscale restante;
+c) organul fiscal central constată că funcționează la domiciliul fiscal declarat.
+(6) În cazul contribuabilului/plătitorului prevăzut la alin. (1) lit. d)-g), în vederea reactivării, pe lângă condițiile prevăzute la alin. (5), trebuie să nu se mai afle în situația pentru care a fost declarat inactiv, conform mențiunilor înscrise în registrele în care a fost înregistrat.
+(7) Condiția prevăzută la alin. (5) lit. a) se consideră îndeplinită și în cazul în care obligațiile fiscale au fost stabilite, prin decizie, de către organul fiscal central.
+(8) Prin excepție de la prevederile alin. (5), contribuabilul/plătitorul pentru care s-a deschis procedura insolvenței în formă simplificată, contribuabilul/plătitorul care a intrat în faliment sau contribuabilul/plătitorul pentru care s-a pronunțat ori a fost adoptată o hotărâre de dizolvare se reactivează de organul fiscal central, la cererea acestora, după îndeplinirea obligațiilor declarative.
+(9) Ori de câte ori se constată că un contribuabil/plătitor a fost declarat inactiv din eroare, organul fiscal central emitent anulează decizia de declarare a contribuabilului/plătitorului ca inactiv, cu efect pentru viitor și pentru trecut.
+(10) A.N.A.F. organizează evidența contribuabililor/plătitorilor declarați inactivi/reactivați în cadrul Registrului contribuabililor/plătitorilor inactivi/reactivați, care conține:
+a) datele de identificare a contribuabilului/plătitorului;
+b) data declarării ca inactiv a contribuabilului/plătitorului;
+c) data reactivării;
+d) denumirea organului fiscal central care a emis decizia de declarare în inactivitate/reactivare;
+e) alte mențiuni.
+(11) Registrul contribuabililor/plătitorilor inactivi/reactivați este public și se afișează pe site-ul A.N.A.F.
+(12) Înscrierea în registrul prevăzut la alin. (11) se face de către organul fiscal central emitent, după comunicarea deciziei de declarare în inactivitate/reactivare, în termen de cel mult 5 zile de la data comunicării.
+(13) Decizia de declarare în inactivitate/reactivare produce efecte față de terți din ziua următoare datei înscrierii în registrul prevăzut la alin. (10).
+(14) Procedura de aplicare a prezentului articol se aprobă prin ordin al președintelui A.N.A.F.

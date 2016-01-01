@@ -1,0 +1,31 @@
+---
+code: "cod-procedura-fiscala"
+kind: "article"
+article: "82"
+path: ["Titlul IV"]
+since: "2016-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/172697"
+---
+
+# Articolul 82 - Obligația de înregistrare fiscală
+
+(1) Orice persoană sau entitate care este subiect într-un raport juridic fiscal se înregistrează fiscal primind un cod de identificare fiscală. Codul de identificare fiscală este:
+a) pentru persoanele juridice, precum și pentru asocieri și alte entități fără personalitate juridică, cu excepția celor prevăzute la lit. b), codul de înregistrare fiscală atribuit de organul fiscal;
+b) pentru persoanele fizice și juridice, precum și pentru alte entități care se înregistrează potrivit legii speciale la registrul comerțului, codul unic de înregistrare atribuit potrivit legii speciale;
+c) pentru persoanele fizice care desfășoară activități economice în mod independent sau exercită profesii libere, cu excepția celor prevăzute la lit. b), codul de înregistrare fiscală atribuit de organul fiscal;
+d) pentru persoanele fizice, altele decât cele prevăzute la lit. c), codul numeric personal atribuit potrivit legii speciale;
+e) pentru persoanele fizice care nu dețin cod numeric personal, numărul de identificare fiscală atribuit de organul fiscal.
+(2) În scopul administrării impozitului pe venit, în cazul persoanelor fizice care sunt contribuabili potrivit dispozițiilor din Codul fiscal privind impozitul pe venit, codul de identificare fiscală este codul numeric personal.
+(3) Prin excepție de la dispozițiile art. 18 alin. (1), pentru persoanele fizice prevăzute la alin. (1) lit. e), precum și pentru persoanele juridice nerezidente, care realizează numai venituri supuse regulilor de impunere la sursă, iar impozitul reținut este final, atribuirea codului de identificare fiscală se poate face de organul fiscal, la solicitarea plătitorului de venit.
+(4) Au obligația depunerii declarației de înregistrare fiscală și persoanele prevăzute la alin. (1) lit. d) și e) care au calitatea de angajator.
+(5) Persoanele fizice care dețin cod numeric personal și sunt supuse impozitului pe venit se înregistrează fiscal la data depunerii primei declarații fiscale.
+(6) Declarația de înregistrare fiscală se depune în termen de 30 de zile de la:
+a) data înființării potrivit legii, în cazul persoanelor juridice, asocierilor și al altor entități fără personalitate juridică;
+b) data eliberării actului legal de funcționare, data începerii activității, data obținerii primului venit sau dobândirii calității de angajator, după caz, în cazul persoanelor fizice.
+(7) În scopul administrării creanțelor fiscale, organul fiscal central poate să înregistreze, din oficiu sau la cererea altei autorități care administrează creanțe fiscale, un subiect de drept fiscal care nu și-a îndeplinit obligația de înregistrare fiscală, potrivit legii. Procedura de înregistrare din oficiu sau la cererea altei autorități care administrează creanțe fiscale se aprobă prin ordin al președintelui A.N.A.F.
+(8) În cazul contribuabililor nerezidenți care desfășoară activități pe teritoriul României prin unul sau mai multe sedii permanente, odată cu depunerea declarației de înregistrare fiscală, aceștia au obligația să indice sediul permanent desemnat potrivit dispozițiilor din Codul fiscal. În cazul înregistrării fiscale declarația de înregistrare fiscală se depune la organul fiscal în raza căruia se află sediul permanent ce urmează a fi desemnat.
+(9) În cazurile prevăzute la alin. (3) și (7), atribuirea codului de identificare fiscală se face pe baza cererii depuse de solicitant, cu excepția cazului în care înregistrarea fiscală se efectuează din oficiu.
+(10) Declarația de înregistrare fiscală depusă potrivit prezentului articol trebuie însoțită de copii ale documentelor doveditoare ale informațiilor înscrise în aceasta.
+(11) Data înregistrării fiscale este:
+a) data depunerii declarației fiscale, în cazul contribuabililor prevăzuți la alin. (5);
+b) data atribuirii codului de identificare fiscală, în celelalte cazuri.
