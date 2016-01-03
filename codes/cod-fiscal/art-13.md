@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "13"
 path: ["Titlul II","Capitolul I"]
-since: "2016-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/171769"
+since: "2016-01-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/174527"
 ---
 
 # Articolul 13 - Contribuabili
@@ -23,6 +23,9 @@ d) Banca Națională a României;
 e) Fondul de garantare a depozitelor în sistemul bancar, constituit potrivit legii;
 f) Fondul de compensare a investitorilor, înființat potrivit legii;
 g) Fondul de garantare a pensiilor private, înființat potrivit legii;
+g^1) Fondul de garantare a asiguraților, constituit potrivit legii;
+----------
+Lit. g^1) a alin. (2) al art. 13 a fost introdusă de pct. 1 al art. unic din LEGEA nr. 358 din 31 decembrie 2015, publicată în MONITORUL OFICIAL nr. 988 din 31 decembrie 2015, care completează art. I din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, cu un nou punct.
 h) persoana juridică română care plătește impozit pe veniturile microîntreprinderilor, în conformitate cu prevederile titlului III;
 i) fundația constituită ca urmare a unui legat;
 j) entitatea transparentă fiscal cu personalitate juridică.

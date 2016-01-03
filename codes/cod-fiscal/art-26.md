@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "26"
 path: ["Titlul II","Capitolul II"]
-since: "2016-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/171769"
+since: "2016-01-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/174527"
 ---
 
 # Articolul 26 - Provizioane/ajustări pentru depreciere și rezerve
@@ -44,3 +44,6 @@ n) ajustările pentru deprecierea mijloacelor fixe amortizabile constituite pent
 (8) Prin excepție de la prevederile alin. (5), în cazul în care nivelul capitalului social subscris și vărsat sau al patrimoniului a fost diminuat, partea din rezerva legală corespunzătoare diminuării, care a fost anterior dedusă, reprezintă elemente similare veniturilor. Prevederile prezentului alineat nu se aplică în situația în care, ca urmare a efectuării unor operațiuni de reorganizare, prevăzute de lege, rezerva legală a persoanei juridice beneficiare depășește a cincea parte din capitalul social sau din patrimoniul social, după caz, sau în situația în care rezerva constituită de persoanele juridice care furnizează utilități societăților care se restructurează, se reorganizează sau se privatizează este folosită pentru acoperirea pierderilor de valoare a pachetului de acțiuni obținut în urma procedurii de conversie a creanțelor.
 (9) Rezervele reprezentând facilități fiscale nu pot fi utilizate pentru majorarea capitalului social, pentru distribuire sau pentru acoperirea pierderilor. În cazul în care nu sunt respectate prevederile prezentului alineat, aceste sume se impozitează ca elemente similare veniturilor în perioada fiscală în care sunt utilizate. În situația în care sunt menținute până la lichidare, acestea nu sunt luate în calcul la rezultatul fiscal al lichidării. Nu se supun impozitării rezervele de influențe de curs valutar aferente aprecierii disponibilităților în valută, constituite potrivit legii, înregistrate de instituțiile de credit - persoane juridice române și sucursalele băncilor străine, care își desfășoară activitatea în România.
 (10) În înțelesul prezentului articol, prin constituirea unui provizion sau a unei rezerve se înțelege și majorarea unui provizion sau a unei rezerve.
+(11) Prevederile alin. (1) lit. c) și j) se aplică pentru creanțele, altele decât cele asupra clienților reprezentând sumele datorate de clienții interni și externi pentru produse, semifabricate, materiale, mărfuri vândute, lucrări executate și servicii prestate, înregistrate începând cu data de 1 ianuarie 2016.
+----------
+Alin. (11) al art. 26 a fost introdus de pct. 2 al art. unic din LEGEA nr. 358 din 31 decembrie 2015, publicată în MONITORUL OFICIAL nr. 988 din 31 decembrie 2015, care completează art. I din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, cu pct. 1^1.
