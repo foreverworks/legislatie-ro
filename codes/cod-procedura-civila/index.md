@@ -2,14 +2,14 @@
 code: "cod-procedura-civila"
 title: "Codul de procedură civilă"
 act: "Legea nr. 134/2010"
-consolidation: "2016-02-01"
-document_id: 175488
-source: "https://legislatie.just.ro/Public/DetaliiDocument/175488"
+consolidation: "2016-02-04"
+document_id: 175587
+source: "https://legislatie.just.ro/Public/DetaliiDocument/175587"
 ---
 
 # Codul de procedură civilă
 
-Legea nr. 134/2010, consolidated form in force from 2016-02-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/175488
+Legea nr. 134/2010, consolidated form in force from 2016-02-04. Source: https://legislatie.just.ro/Public/DetaliiDocument/175587
 
 - [Articolul 1 - Obiectul și scopul Codului de procedură civilă](art-1.md)
 - [Articolul 2 - Aplicabilitatea generală a Codului de procedură civilă](art-2.md)
@@ -651,7 +651,7 @@ Legea nr. 134/2010, consolidated form in force from 2016-02-01. Source: https://
 - [Articolul 638 - Alte titluri executorii](art-638.md)
 - [Articolul 639 - Înscrisurile autentice notariale](art-639.md)
 - [Articolul 640 - Titlurile de credit](art-640.md)
-- [Articolul 641 - Învestirea cu formulă executorie](art-641.md)
+- [Articolul 641 - Înscrisurile sub semnătură privată](art-641.md)
 - [Articolul 642 - Refuzul eliberării titlului executoriu](art-642.md)
 - [Articolul 643 - Desființarea titlului executoriu](art-643.md)
 - [Articolul 644 - Enumerare](art-644.md)
@@ -830,7 +830,7 @@ Legea nr. 134/2010, consolidated form in force from 2016-02-01. Source: https://
 - [Articolul 817 - Urmărirea imobilelor ipotecate](art-817.md)
 - [Articolul 818 - Urmărirea imobilelor proprietate comună](art-818.md)
 - [Articolul 819 - Competența](art-819.md)
-- [Articolul 820 - Înștiințarea debitorului și terțului dobânditor](art-820.md)
+- [Articolul 820 - Înștiințarea debitorului și a terțului dobânditor](art-820.md)
 - [Articolul 821 - Înștiințarea altor persoane](art-821.md)
 - [Articolul 822 - Publicitatea urmăririi](art-822.md)
 - [Articolul 823 - Vânzarea în întregime a imobilului aflat în coproprietate](art-823.md)
