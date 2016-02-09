@@ -2,14 +2,14 @@
 code: "norme-cod-fiscal"
 title: "Normele metodologice de aplicare a Codului fiscal"
 act: "HG nr. 1/2016"
-consolidation: "2016-02-03"
-document_id: 175576
-source: "https://legislatie.just.ro/Public/DetaliiDocument/175576"
+consolidation: "2016-02-09"
+document_id: 175716
+source: "https://legislatie.just.ro/Public/DetaliiDocument/175716"
 ---
 
 # Normele metodologice de aplicare a Codului fiscal
 
-HG nr. 1/2016, consolidated form in force from 2016-02-03. Source: https://legislatie.just.ro/Public/DetaliiDocument/175576
+HG nr. 1/2016, consolidated form in force from 2016-02-09. Source: https://legislatie.just.ro/Public/DetaliiDocument/175716
 
 - [Anexă](anexa.md)
 - [Anexa 1 - la normele metodologice de aplicare a prevederilor titlului VII din Codul fiscal](anexa-1.md)
