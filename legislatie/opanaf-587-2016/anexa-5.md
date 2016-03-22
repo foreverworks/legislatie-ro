@@ -1,0 +1,37 @@
+---
+code: "opanaf-587-2016"
+kind: "annex"
+article: "Anexa 5"
+path: []
+since: "2016-03-22"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/176843"
+---
+
+# Anexa 5 - INSTRUCȚIUNI
+
+de completare a formularului 710 "Declarație rectificativă",
+cod 14.13.01.00/r
+I. Depunerea declarației
+Declarația rectificativă se utilizează pentru corectarea impozitelor și taxelor administrate de Agenția Națională de Administrare Fiscală și stabilite de către plătitori prin autoimpunere sau cu regim de reținere la sursă, declarate în formularul 100 "Declarație privind obligațiile de plată la bugetul de stat".
+În cazul în care se corectează mai multe obligații fiscale care se referă la aceeași perioadă de raportare, pentru fiecare obligație se completează în același formular câte un tabel generat cu ajutorul programului de asistență. Pentru obligații fiscale care privesc perioade diferite de raportare se va completa câte un formular pentru obligațiile fiscale aferente fiecărei perioade de raportare.
+Declarația nu poate fi depusă după anularea rezervei verificării ulterioare, cu următoarele excepții:
+a) situația în care corecția se datorează îndeplinirii sau neîndeplinirii unei condiții prevăzute de lege care impune corectarea bazei de impozitare și/sau a creanței fiscale aferente;
+b) situația în care prin hotărâri judecătorești definitive s-au stabilit în sarcina plătitorului obligații de plată reprezentând venituri sau diferențe de venituri către beneficiarii acestora care generează obligații fiscale aferente unor perioade pentru care s-a anulat rezerva verificării ulterioare.
+În situația în care contribuabilul/plătitorul depune declarația după anularea rezervei verificării ulterioare, se bifează rubrica "Declarație depusă după anularea rezervei verificării ulterioare" și se completează temeiul legal pentru corectarea creanței fiscale, în rubrica prevăzută în acest scop.
+Declarația rectificativă se depune la organul fiscal în a cărui evidență fiscală contribuabilul este înregistrat ca plătitor de impozite și taxe.
+Declarația privind obligațiile de plată la bugetul de stat se completează cu ajutorul programului de asistență.
+Formularul se depune la organul fiscal competent, în format PDF, cu fișier XML atașat, pe suport CD, însoțit de formatul hârtie, semnat conform legii, sau se transmite prin mijloace electronice de transmitere la distanță, în conformitate cu prevederile legale în vigoare.
+II. Completarea declarației
+1. Perioada de raportare
+În rubrica "Luna" se înscrie cu cifre arabe numărul lunii la care se referă obligația sau numărul ultimei luni a perioadei de raportare, după caz (07 pentru luna iulie sau 06 pentru trimestrul II). Anul la care se referă declarația se înscrie cu cifre arabe, cu 4 caractere (de exemplu: 2016).
+2. Secțiunea A "Date de identificare a contribuabilului/ plătitorului"
+În caseta "Cod de identificare fiscală" se completează codul de identificare fiscală atribuit contribuabilului/plătitorului, conform legii, înscriindu-se cifrele cu aliniere la dreapta.
+În situația în care declarația se completează de către împuternicit/reprezentantul fiscal, desemnat potrivit legii, se înscriu codul de identificare fiscală atribuit de organul fiscal competent persoanei ale cărei obligații sunt îndeplinite, precum și datele de identificare ale acesteia, iar la rubrica "Funcția/Calitatea" din formular se înscrie "Împuternicit". În cazul în care contribuabilul/plătitorul este înregistrat în scopuri de taxă pe valoarea adăugată, în prima căsuță se înscrie prefixul RO.
+În rubrica "Denumire" se înscriu, după caz, denumirea sau numele și prenumele contribuabilului/plătitorului de impozit și taxe.
+Rubricile privind adresa se completează cu datele privind adresa domiciliului fiscal al contribuabilului/plătitorului de impozite și taxe.
+3. Secțiunea B "Date privind creanța fiscală"
+Denumire creanță fiscală" - se completează denumirea impozitului sau taxei care se rectifică. Se va prelua denumirea exactă a obligației de plată din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la prezentul ordin.
+Coloana "Suma inițială":
+Rândurile 1-4 se completează după caz, înscriindu-se suma care s-a completat eronat în declarația care se rectifică, respectiv formularul 100 "Declarație privind obligațiile de plată la bugetul de stat", sau, după caz, formularul 710 "Declarație rectificativă".
+Coloana "Suma corectată":
+Rândurile 1-4 se completează după caz, înscriindu-se suma corectă reprezentând impozitul sau taxa datorat/datorată în perioada la care se referă declarația corectată.
