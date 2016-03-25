@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2016-01-03"
-document_id: 174527
-source: "https://legislatie.just.ro/Public/DetaliiDocument/174527"
+consolidation: "2016-03-25"
+document_id: 176901
+source: "https://legislatie.just.ro/Public/DetaliiDocument/176901"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2016-01-03. Source: https://legislatie.just.ro/Public/DetaliiDocument/174527
+Legea nr. 227/2015, consolidated form in force from 2016-03-25. Source: https://legislatie.just.ro/Public/DetaliiDocument/176901
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -506,6 +506,7 @@ Legea nr. 227/2015, consolidated form in force from 2016-01-03. Source: https://
 - [Articolul 493 - Sancțiuni](art-493.md)
 - [Articolul 494 - Implicații bugetare ale impozitelor și taxelor locale](art-494.md)
 - [Articolul 495 - Dispoziții tranzitorii](art-495.md)
+- [Articolul 495^1](art-495_1.md)
 - [Articolul 496 - Contribuabili](art-496.md)
 - [Articolul 497 - Definiția construcțiilor](art-497.md)
 - [Articolul 498 - Cota de impozitare și baza impozabilă](art-498.md)
