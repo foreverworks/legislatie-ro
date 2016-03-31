@@ -2,14 +2,14 @@
 code: "cod-procedura-penala"
 title: "Codul de procedură penală"
 act: "Legea nr. 135/2010"
-consolidation: "2016-03-14"
-document_id: 176560
-source: "https://legislatie.just.ro/Public/DetaliiDocument/176560"
+consolidation: "2016-03-31"
+document_id: 177062
+source: "https://legislatie.just.ro/Public/DetaliiDocument/177062"
 ---
 
 # Codul de procedură penală
 
-Legea nr. 135/2010, consolidated form in force from 2016-03-14. Source: https://legislatie.just.ro/Public/DetaliiDocument/176560
+Legea nr. 135/2010, consolidated form in force from 2016-03-31. Source: https://legislatie.just.ro/Public/DetaliiDocument/177062
 
 - [Articolul 1 - Normele de procedură penală și scopul acestora](art-1.md)
 - [Articolul 2 - Legalitatea procesului penal](art-2.md)
@@ -337,7 +337,7 @@ Legea nr. 135/2010, consolidated form in force from 2016-03-14. Source: https://
 - [Articolul 315 - Clasarea](art-315.md)
 - [Articolul 316 - Înștiințarea despre clasare](art-316.md)
 - [Articolul 317 - Restituirea dosarului organului de cercetare penală](art-317.md)
-- [Articolul 318 - Renunțarea la urmărirea penală](art-318.md)
+- [Articolul 318*) - Renunțarea la urmărirea penală](art-318.md)
 - [Articolul 319 - Continuarea urmăririi penale la cererea suspectului sau a inculpatului](art-319.md)
 - [Articolul 320 - Modul de sesizare a procurorului pentru soluționarea cauzei](art-320.md)
 - [Articolul 321 - Înaintarea dosarului privind pe inculpat](art-321.md)
