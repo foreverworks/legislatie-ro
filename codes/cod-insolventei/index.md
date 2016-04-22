@@ -2,14 +2,14 @@
 code: "cod-insolventei"
 title: "Codul insolvenței"
 act: "Legea nr. 85/2014"
-consolidation: "2015-12-14"
-document_id: 173886
-source: "https://legislatie.just.ro/Public/DetaliiDocument/173886"
+consolidation: "2016-04-22"
+document_id: 177736
+source: "https://legislatie.just.ro/Public/DetaliiDocument/177736"
 ---
 
 # Codul insolvenței
 
-Legea nr. 85/2014, consolidated form in force from 2015-12-14. Source: https://legislatie.just.ro/Public/DetaliiDocument/173886
+Legea nr. 85/2014, consolidated form in force from 2016-04-22. Source: https://legislatie.just.ro/Public/DetaliiDocument/177736
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
@@ -277,7 +277,7 @@ Legea nr. 85/2014, consolidated form in force from 2015-12-14. Source: https://l
 - [Articolul 258](art-258.md)
 - [Articolul 259](art-259.md)
 - [Articolul 260](art-260.md)
-- [Articolul 261 - Rapoartele a căror întocmire de către lichidatorul judiciar este obligatorie, potrivit prezentei legi, se transmit, în mod obligatoriu, și Autorității de Supraveghere Financiară, precum și Fondului de garantare.](art-261.md)
+- [Articolul 261](art-261.md)
 - [Articolul 262](art-262.md)
 - [Articolul 263](art-263.md)
 - [Articolul 264](art-264.md)

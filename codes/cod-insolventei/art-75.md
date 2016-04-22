@@ -3,8 +3,8 @@ code: "cod-insolventei"
 kind: "article"
 article: "75"
 path: ["Titlul II","Capitolul I","Secțiunea a 3-a"]
-since: "2015-12-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/173886"
+since: "2016-04-22"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/177736"
 ---
 
 # Articolul 75
@@ -12,7 +12,10 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/173886"
 (1) De la data deschiderii procedurii se suspendă de drept toate acțiunile judiciare, extrajudiciare sau măsurile de executare silită pentru realizarea creanțelor asupra averii debitorului. Valorificarea drepturilor acestora se poate face numai în cadrul procedurii insolvenței, prin depunerea cererilor de admitere a creanțelor. Repunerea pe rol a acestora este posibilă doar în cazul desființării hotărârii de deschidere a procedurii, a revocării încheierii de deschidere a procedurii sau în cazul închiderii procedurii în condițiile art. 178. În cazul în care hotărârea de deschidere a procedurii este desființată sau, după caz, revocată, acțiunile judiciare sau extrajudiciare pentru realizarea creanțelor asupra averii debitorului pot fi repuse pe rol, iar măsurile de executare silită pot fi reluate. La data rămânerii definitive a hotărârii de deschidere a procedurii, atât acțiunea judiciară sau extrajudiciară, cât și executările silite suspendate încetează.
 (2) Nu sunt supuse suspendării de drept prevăzute la alin. (1):
 a) căile de atac promovate de debitor împotriva acțiunilor unui/unor creditor/creditori începute înaintea deschiderii procedurii și nici acțiunile civile din procesele penale îndreptate împotriva debitorului;
-b) acțiunile judiciare îndreptate împotriva codebitorilor și/sau terților garanți.
+b) acțiunile judiciare îndreptate împotriva codebitorilor și/sau terților garanți;
+c) procedurile extrajudiciare aflate pe rolul comisiilor sportive din cadrul federațiilor sportive care funcționează potrivit Legii educației fizice și sportului nr. 69/2000, cu modificările și completările ulterioare, având ca obiect denunțarea unilaterală a contractelor individuale de muncă sau convențiilor civile ale sportivilor și sancțiuni sportive aplicabile în această situație sau orice alte litigii având ca obiect dreptul sportivului de a participa la competiție.
+----------
+Lit. c) a alin. (2) al art. 75 a fost introdusă de art. unic din LEGEA nr. 62 din 12 aprilie 2016 publicată în MONITORUL OFICIAL nr. 295 din 19 aprilie 2016.
 (3) Nu sunt supuse suspendării prevăzute la alin. (1) acțiunile judiciare pentru determinarea existenței și/sau cuantumului unor creanțe asupra debitorului, născute după data deschiderii procedurii. Pentru astfel de acțiuni se va putea formula, pe parcursul perioadei de observație și de reorganizare, cerere de plată ce va fi analizată de către administratorul judiciar cu respectarea prevederilor art. 106 alin. (1), care se aplică în mod corespunzător, fără ca aceste creanțe să fie înscrise în tabelul de creanțe. Împotriva măsurii dispuse de către administratorul judiciar se va putea formula contestație cu respectarea art. 59 alin. (5), (6) și (7).
 (4) Titularul unei creanțe curente, certe, lichide și exigibile ce a fost recunoscută de către administratorul judiciar sau de către judecătorul-sindic potrivit alin. (3) și al cărei cuantum depășește valoarea-prag poate solicita pe parcursul duratei perioadei de observație deschiderea procedurii de faliment al debitorului dacă aceste creanțe nu sunt achitate în termen de 60 de zile de la data luării măsurii de către administratorul judiciar sau a hotărârii instanței de judecată. Prevederile art. 143 alin. (2) și (3) se vor aplica în mod corespunzător.
 (5) În cazul bunurilor debitorului deja adjudecate sau al sumelor indisponibilizate prin proceduri de executare silită până la data deschiderii procedurii, organele de executare vor vira sumele corespunzătoare în contul prevăzut la art. 39 alin. (2), mai puțin onorariul acestora și celelalte cheltuieli de executare efectuate; debitorul își păstrează toate drepturile prevăzute de respectiva procedură.
