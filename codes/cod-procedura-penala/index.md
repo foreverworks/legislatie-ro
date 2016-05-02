@@ -2,14 +2,14 @@
 code: "cod-procedura-penala"
 title: "Codul de procedură penală"
 act: "Legea nr. 135/2010"
-consolidation: "2016-04-12"
-document_id: 177502
-source: "https://legislatie.just.ro/Public/DetaliiDocument/177502"
+consolidation: "2016-05-02"
+document_id: 178092
+source: "https://legislatie.just.ro/Public/DetaliiDocument/178092"
 ---
 
 # Codul de procedură penală
 
-Legea nr. 135/2010, consolidated form in force from 2016-04-12. Source: https://legislatie.just.ro/Public/DetaliiDocument/177502
+Legea nr. 135/2010, consolidated form in force from 2016-05-02. Source: https://legislatie.just.ro/Public/DetaliiDocument/178092
 
 - [Articolul 1 - Normele de procedură penală și scopul acestora](art-1.md)
 - [Articolul 2 - Legalitatea procesului penal](art-2.md)
@@ -163,7 +163,7 @@ Legea nr. 135/2010, consolidated form in force from 2016-04-12. Source: https://
 - [Articolul 149 - Măsurile de protecție a investigatorilor sub acoperire și a colaboratorilor](art-149.md)
 - [Articolul 150 - Participarea autorizată la anumite activități](art-150.md)
 - [Articolul 151 - Livrarea supravegheată](art-151.md)
-- [Articolul 152 - Obținerea datelor generate sau prelucrate de către furnizorii de rețele publice de comunicații electronice sau furnizorii de servicii de comunicații electronice destinate publicului, altele decât conținutul comunicațiilor, și reținute de către aceștia](art-152.md)
+- [Articolul 152 - Obținerea datelor de trafic și de localizare prelucrate de către furnizorii de rețele publice de comunicații electronice ori furnizorii de servicii de comunicații electronice destinate publicului](art-152.md)
 - [Articolul 153 - Obținerea de date privind situația financiară a unei persoane](art-153.md)
 - [Articolul 154 - Conservarea datelor informatice](art-154.md)
 - [Articolul 155 - Abrogat.](art-155.md)
@@ -364,7 +364,7 @@ Legea nr. 135/2010, consolidated form in force from 2016-04-12. Source: https://
 - [Articolul 342 - Obiectul procedurii în camera preliminară](art-342.md)
 - [Articolul 343 - Durata procedurii în camera preliminară](art-343.md)
 - [Articolul 344 - Măsurile premergătoare](art-344.md)
-- [Articolul 345 - Procedura în camera preliminară](art-345.md)
+- [Articolul 345 - Procedura de judecată în camera preliminară](art-345.md)
 - [Articolul 346 - Soluțiile](art-346.md)
 - [Articolul 347 - Contestația](art-347.md)
 - [Articolul 348 - Măsurile preventive în procedura de cameră preliminară](art-348.md)
@@ -552,7 +552,7 @@ Legea nr. 135/2010, consolidated form in force from 2016-04-12. Source: https://
 - [Articolul 521 - Darea în urmărire](art-521.md)
 - [Articolul 522 - Urmărirea](art-522.md)
 - [Articolul 523 - Activitățile ce pot fi efectuate în procedura urmăririi](art-523.md)
-- [Articolul 524 - Supravegherea tehnică, reținerea, predarea și percheziționarea corespondenței și a obiectelor și percheziția în procedura dării în urmărire](art-524.md)
+- [Articolul 524 - Supravegherea tehnică, reținerea, predarea și percheziționarea corespondenței și a obiectelor, percheziția și obținerea datelor de trafic și de localizare prelucrate de către furnizorii de rețele publice de comunicații electronice ori furnizorii de servicii de comunicații electronice destinate publicului în procedura dării în urmărire](art-524.md)
 - [Articolul 525 - Ridicarea de obiecte sau înscrisuri în procedura dării în urmărire](art-525.md)
 - [Articolul 526 - Revocarea urmăririi](art-526.md)
 - [Articolul 527 - Reabilitarea](art-527.md)
