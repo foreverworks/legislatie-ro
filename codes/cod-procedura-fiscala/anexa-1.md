@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "annex"
 article: "Anexa 1"
 path: []
-since: "2016-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/172697"
+since: "2016-05-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/178457"
 ---
 
 # Anexa 1 - NORME
@@ -46,7 +46,7 @@ C. În cazul în care soldul sau pragul valorii urmează să se stabilească în
 D. Instituțiile Financiare Raportoare pot să utilizeze prestatori de servicii în scopul îndeplinirii obligațiilor de raportare și de diligență fiscală impuse respectivelor Instituții Financiare Raportoare, prevăzute de legislația națională, dar responsabilitatea pentru respectivele obligații revine în continuare Instituțiilor Financiare Raportoare.
 ----------
 Lit. D, secțiunea II din anexa 1 a fost modificată de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme.
-E. Instituțiile Financiare Raportoare pot să aplice procedurile de diligență fiscală pentru Conturile Noi în cazul Conturilor Preexistente, precum și procedurile de diligență fiscală pentru Conturile cu Valoare Mare în cazul Conturilor cu Valoare Mai Mică. Dispozițiile privind Conturile Preexistente sunt aplicabile în mod corespunzător.
+E. Instituțiile Financiare Raportoare pot să aplice procedurile de diligență fiscală pentru Conturile Noi în cazul Conturilor Preexistente, precum și procedurile de precauție pentru Conturile cu Valoare Mare în cazul Conturilor cu Valoare Mai Mică. Dispozițiile privind Conturile Preexistente sunt aplicabile în mod corespunzător.
 ----------
 Lit. E, secțiunea II din anexa 1 a fost modificată de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme.
 Secțiunea a III-a Diligență fiscală în ceea ce privește conturile de persoană fizică preexistente
