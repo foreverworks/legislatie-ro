@@ -2,14 +2,14 @@
 code: "cod-penal"
 title: "Codul penal"
 act: "Legea nr. 286/2009"
-consolidation: "2015-12-28"
-document_id: 178657
-source: "https://legislatie.just.ro/Public/DetaliiDocument/178657"
+consolidation: "2016-05-23"
+document_id: 178658
+source: "https://legislatie.just.ro/Public/DetaliiDocument/178658"
 ---
 
 # Codul penal
 
-Legea nr. 286/2009, consolidated form in force from 2015-12-28. Source: https://legislatie.just.ro/Public/DetaliiDocument/178657
+Legea nr. 286/2009, consolidated form in force from 2016-05-23. Source: https://legislatie.just.ro/Public/DetaliiDocument/178658
 
 - [Articolul 1 - Legalitatea incriminării](art-1.md)
 - [Articolul 2 - Legalitatea sancțiunilor de drept penal](art-2.md)
@@ -228,6 +228,7 @@ Legea nr. 286/2009, consolidated form in force from 2015-12-28. Source: https://
 - [Articolul 214 - Exploatarea cerșetoriei](art-214.md)
 - [Articolul 215 - Folosirea unui minor în scop de cerșetorie](art-215.md)
 - [Articolul 216 - Folosirea serviciilor unei persoane exploatate](art-216.md)
+- [Articolul 216^1 - Folosirea prostituției infantile](art-216_1.md)
 - [Articolul 217 - Sancționarea tentativei](art-217.md)
 - [Articolul 218 - Violul](art-218.md)
 - [Articolul 219 - Agresiunea sexuală](art-219.md)
@@ -268,6 +269,7 @@ Legea nr. 286/2009, consolidated form in force from 2015-12-28. Source: https://
 - [Articolul 254 - Distrugerea calificată](art-254.md)
 - [Articolul 255 - Distrugerea din culpă](art-255.md)
 - [Articolul 256 - Tulburarea de posesie](art-256.md)
+- [Articolul 256^1 - Faptele care au produs consecințe deosebit de grave](art-256_1.md)
 - [Articolul 257 - Ultrajul](art-257.md)
 - [Articolul 258 - Uzurparea de calități oficiale](art-258.md)
 - [Articolul 259 - Sustragerea sau distrugerea de înscrisuri](art-259.md)
