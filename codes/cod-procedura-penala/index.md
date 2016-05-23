@@ -2,14 +2,14 @@
 code: "cod-procedura-penala"
 title: "Codul de procedură penală"
 act: "Legea nr. 135/2010"
-consolidation: "2016-05-15"
-document_id: 178684
-source: "https://legislatie.just.ro/Public/DetaliiDocument/178684"
+consolidation: "2016-05-23"
+document_id: 178686
+source: "https://legislatie.just.ro/Public/DetaliiDocument/178686"
 ---
 
 # Codul de procedură penală
 
-Legea nr. 135/2010, consolidated form in force from 2016-05-15. Source: https://legislatie.just.ro/Public/DetaliiDocument/178684
+Legea nr. 135/2010, consolidated form in force from 2016-05-23. Source: https://legislatie.just.ro/Public/DetaliiDocument/178686
 
 - [Articolul 1 - Normele de procedură penală și scopul acestora](art-1.md)
 - [Articolul 2 - Legalitatea procesului penal](art-2.md)
@@ -155,9 +155,10 @@ Legea nr. 135/2010, consolidated form in force from 2016-05-15. Source: https://
 - [Articolul 142 - Punerea în executare a mandatului de supraveghere tehnică](art-142.md)
 - [Articolul 142^1](art-142_1.md)
 - [Articolul 143 - Consemnarea activităților de supraveghere tehnică](art-143.md)
-- [Articolul 144 - Prelungirea mandatului de supraveghere tehnică](art-144.md)
+- [Articolul 144 - Prelungirea măsurii supravegherii tehnice](art-144.md)
 - [Articolul 145 - Informarea persoanei supravegheate](art-145.md)
 - [Articolul 146 - Conservarea materialelor rezultate din supravegherea tehnică](art-146.md)
+- [Articolul 146^1 - Obținerea datelor privind tranzacțiile financiare ale unei persoane](art-146_1.md)
 - [Articolul 147 - Reținerea, predarea și percheziționarea trimiterilor poștale](art-147.md)
 - [Articolul 148 - Utilizarea investigatorilor sub acoperire sau cu identitate reală și a colaboratorilor](art-148.md)
 - [Articolul 149 - Măsurile de protecție a investigatorilor sub acoperire și a colaboratorilor](art-149.md)
@@ -180,6 +181,7 @@ Legea nr. 135/2010, consolidated form in force from 2016-05-15. Source: https://
 - [Articolul 166 - Efectuarea percheziției corporale](art-166.md)
 - [Articolul 167 - Percheziția unui vehicul](art-167.md)
 - [Articolul 168 - Percheziția informatică](art-168.md)
+- [Articolul 168^1 - Efectuarea percheziției informatice de lucrători de poliție](art-168_1.md)
 - [Articolul 169 - Ridicarea de obiecte și înscrisuri](art-169.md)
 - [Articolul 170 - Predarea obiectelor, înscrisurilor sau a datelor informatice](art-170.md)
 - [Articolul 171 - Ridicarea silită de obiecte și înscrisuri](art-171.md)
@@ -221,6 +223,7 @@ Legea nr. 135/2010, consolidated form in force from 2016-05-15. Source: https://
 - [Articolul 206 - Calea de atac împotriva încheierilor prin care se dispune asupra măsurilor preventive în cursul judecății](art-206.md)
 - [Articolul 207 - Verificarea măsurilor preventive în procedura de cameră preliminară](art-207.md)
 - [Articolul 208 - Verificarea măsurilor preventive în cursul judecății](art-208.md)
+- [Articolul 208^1 - Modificarea conținutului unor măsuri preventive](art-208_1.md)
 - [Articolul 209 - Reținerea](art-209.md)
 - [Articolul 210 - Încunoștințarea despre reținere](art-210.md)
 - [Articolul 211*) - Condiții generale](art-211.md)
@@ -264,6 +267,7 @@ Legea nr. 135/2010, consolidated form in force from 2016-05-15. Source: https://
 - [Articolul 248 - Procedura de aplicare și de ridicare a măsurii](art-248.md)
 - [Articolul 249 - Condițiile generale de luare a măsurilor asigurătorii](art-249.md)
 - [Articolul 250 - Contestarea măsurilor asigurătorii](art-250.md)
+- [Articolul 250^1 - Contestarea măsurilor asigurătorii dispuse în cursul judecății](art-250_1.md)
 - [Articolul 251 - Organele care aduc la îndeplinire măsurile asigurătorii](art-251.md)
 - [Articolul 252 - Procedura sechestrului](art-252.md)
 - [Articolul 252^1 - Cazuri speciale de valorificare a bunurilor mobile sechestrate](art-252_1.md)
@@ -313,7 +317,7 @@ Legea nr. 135/2010, consolidated form in force from 2016-05-15. Source: https://
 - [Articolul 292 - Sesizarea din oficiu](art-292.md)
 - [Articolul 293 - Constatarea infracțiunii flagrante](art-293.md)
 - [Articolul 294 - Examinarea sesizării](art-294.md)
-- [Articolul 294^1 - Efectuarea de verificări prealabile](art-294_1.md)
+- [Articolul 294^1 - Autorizări sau alte condiții prealabile efectuării în continuare a urmăririi penale față de o persoană](art-294_1.md)
 - [Articolul 295 - Plângerea prealabilă](art-295.md)
 - [Articolul 296 - Termenul de introducere a plângerii prealabile](art-296.md)
 - [Articolul 297 - Obligațiile organului de urmărire penală în procedura plângerii prealabile](art-297.md)
@@ -337,7 +341,7 @@ Legea nr. 135/2010, consolidated form in force from 2016-05-15. Source: https://
 - [Articolul 315 - Clasarea](art-315.md)
 - [Articolul 316 - Înștiințarea despre clasare](art-316.md)
 - [Articolul 317 - Restituirea dosarului organului de cercetare penală](art-317.md)
-- [Articolul 318*) - Renunțarea la urmărirea penală](art-318.md)
+- [Articolul 318 - Renunțarea la urmărire penală](art-318.md)
 - [Articolul 319 - Continuarea urmăririi penale la cererea suspectului sau a inculpatului](art-319.md)
 - [Articolul 320 - Modul de sesizare a procurorului pentru soluționarea cauzei](art-320.md)
 - [Articolul 321 - Înaintarea dosarului privind pe inculpat](art-321.md)
@@ -490,7 +494,7 @@ Legea nr. 135/2010, consolidated form in force from 2016-05-15. Source: https://
 - [Articolul 467 - Cererea de redeschidere a procesului penal](art-467.md)
 - [Articolul 468 - Măsurile premergătoare](art-468.md)
 - [Articolul 469 - Judecarea cererii de redeschidere a procesului](art-469.md)
-- [Articolul 470 - Rejudecarea cauzei](art-470.md)
+- [Articolul 470 - Abrogat.](art-470.md)
 - [Articolul 471 - Cererea de recurs în interesul legii](art-471.md)
 - [Articolul 472 - Condițiile de admisibilitate](art-472.md)
 - [Articolul 473 - Judecarea recursului în interesul legii](art-473.md)
@@ -578,7 +582,7 @@ Legea nr. 135/2010, consolidated form in force from 2016-05-15. Source: https://
 - [Articolul 547 - Reconstituirea înscrisului sau dosarului](art-547.md)
 - [Articolul 548 - Dispoziții privind asistența judiciară internațională](art-548.md)
 - [Articolul 549 - Executarea dispozițiilor civile dintr-o hotărâre judecătorească penală străină](art-549.md)
-- [Articolul 549^1 - Procedura de confiscare sau desființare a unui înscris în cazul clasării](art-549_1.md)
+- [Articolul 549^1 - Procedura de confiscare sau de desființare a unui înscris în cazul clasării](art-549_1.md)
 - [Articolul 550 - Hotărârile executorii](art-550.md)
 - [Articolul 551 - Rămânerea definitivă a hotărârii primei instanțe](art-551.md)
 - [Articolul 552 - Rămânerea definitivă a hotărârii instanței de apel și a hotărârii pronunțate în calea de atac a contestației](art-552.md)
@@ -632,5 +636,6 @@ Legea nr. 135/2010, consolidated form in force from 2016-05-15. Source: https://
 - [Articolul 599 - Rezolvarea contestației la executare](art-599.md)
 - [Articolul 600 - Contestația privind executarea dispozițiilor civile](art-600.md)
 - [Articolul 601 - Contestația privitoare la amenzile judiciare](art-601.md)
+- [Articolul 601^1 - Soluționarea cererilor fictive](art-601_1.md)
 - [Articolul 602 - Termenii explicați în Codul penal](art-602.md)
 - [Articolul 603 - Intrarea în vigoare](art-603.md)

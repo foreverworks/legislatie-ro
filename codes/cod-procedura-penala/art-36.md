@@ -3,16 +3,16 @@ code: "cod-procedura-penala"
 kind: "article"
 article: "36"
 path: ["Partea GENERALĂ","Titlul III","Capitolul II","Secțiunea 1"]
-since: "2014-02-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/150783"
+since: "2016-05-23"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/178686"
 ---
 
 # Articolul 36 - Competența tribunalului
 
 (1) Tribunalul judecă în primă instanță:
-a) infracțiunile prevăzute de Codul penal la art. 188-191, art. 209-211, art. 254, 263, 282, art. 289-294, art. 303, 304, 306, 307, 309, 345, 346, 354 și art. 360-367;
+a) infracțiunile prevăzute de Codul penal la art. 188-191, art. 209-211, art. 254, 256^1, 263, 282, art. 289-294, art. 303, 304, 306, 307, 309, 345, 346, 354 și art. 360-367;
 ----------
-Lit. a) a alin. (1) al art. 36 a fost modificată de pct. 19 al art. 102, Titlul III din LEGEA nr. 255 din 19 iulie 2013, publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013.
+Lit. a) a alin. (1) al art. 36 a fost modificată de pct. 3 al art. II din ORDONANȚA DE URGENȚĂ nr. 18 din 18 mai 2016, publicată în MONITORUL OFICIAL nr. 389 din 23 mai 2016.
 b) infracțiunile săvârșite cu intenție depășită care au avut ca urmare moartea unei persoane;
 ----------
 Lit. b) a alin. (1) al art. 36 a fost modificată de pct. 19 al art. 102, Titlul III din LEGEA nr. 255 din 19 iulie 2013, publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013.
