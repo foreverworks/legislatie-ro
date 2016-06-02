@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2016-03-25"
-document_id: 176901
-source: "https://legislatie.just.ro/Public/DetaliiDocument/176901"
+consolidation: "2016-06-02"
+document_id: 177663
+source: "https://legislatie.just.ro/Public/DetaliiDocument/177663"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2016-03-25. Source: https://legislatie.just.ro/Public/DetaliiDocument/176901
+Legea nr. 227/2015, consolidated form in force from 2016-06-02. Source: https://legislatie.just.ro/Public/DetaliiDocument/177663
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -190,10 +190,10 @@ Legea nr. 227/2015, consolidated form in force from 2016-03-25. Source: https://
 - [Articolul 177 - Baza de calcul al contribuției de asigurări sociale de sănătate datorate de persoanele fizice care realizează venituri din alte surse](art-177.md)
 - [Articolul 178 - Stabilirea contribuției](art-178.md)
 - [Articolul 179](art-179.md)
-- [Articolul 180 - Înregistrarea în evidența fiscală a persoanelor fizice care nu realizează venituri](art-180.md)
+- [Articolul 180 - Contribuția de asigurări sociale de sănătate datorată de către persoanele fizice care nu realizează venituri de natura celor menționate la art. 155 sau care realizează venituri lunare exclusiv din investiții și/sau din alte surse sub nivelul valorii salariului de bază minim brut pe țară și nu se încadrează în categoriile de persoane exceptate de la plata contribuției de asigurări sociale de sănătate prevăzute la art. 154 sau în categoriile de persoane prevăzute la art. 153 alin. (1) lit. g)-o), pentru care plata contribuției se suportă din alte surse](art-180.md)
 - [Articolul 181 - Depunerea declarației](art-181.md)
-- [Articolul 182 - Stabilirea și plata contribuției](art-182.md)
-- [Articolul 183 - Prevederi privind scoaterea din evidența fiscală a persoanelor fizice care nu realizează venituri](art-183.md)
+- [Articolul 182 - Plata contribuției](art-182.md)
+- [Articolul 183 - Prevederi privind încetarea plății contribuției de asigurări sociale de sănătate](art-183.md)
 - [Articolul 184 - Contribuabilii/plătitorii de venit la sistemul de asigurări pentru șomaj](art-184.md)
 - [Articolul 185 - Categorii de venituri supuse contribuțiilor de asigurări pentru șomaj](art-185.md)
 - [Articolul 186 - Cotele de contribuții de asigurări pentru șomaj](art-186.md)
