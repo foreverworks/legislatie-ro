@@ -3,14 +3,14 @@ code: "cod-muncii"
 kind: "article"
 article: "52"
 path: ["Titlul II","Capitolul IV"]
-since: "2015-08-02"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/174289"
+since: "2016-07-07"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/177606"
 ---
 
 # Articolul 52
 
 (1) Contractul individual de muncă poate fi suspendat din inițiativa angajatorului în următoarele situații:
-a) pe durata cercetării disciplinare prealabile, în condițiile legii;
+a) pe durata cercetării disciplinare prealabile, în condițiile legii;*)
 b) în cazul în care angajatorul a formulat plângere penală împotriva salariatului sau acesta a fost trimis în judecată pentru fapte penale incompatibile cu funcția deținută, până la rămânerea definitivă a hotărârii judecătorești*);
 c) în cazul întreruperii sau reducerii temporare a activității, fără încetarea raportului de muncă, pentru motive economice, tehnologice, structurale sau similare;
 c^1) în cazul în care împotriva salariatului s-a luat, în condițiile Codului de procedură penală, măsura controlului judiciar ori a controlului judiciar pe cauțiune, dacă în sarcina acestuia au fost stabilite obligații care împiedică executarea contractului de muncă, precum și în cazul în care salariatul este arestat la domiciliu, iar conținutul măsurii împiedică executarea contractului de muncă;
@@ -22,6 +22,12 @@ e) pe durata suspendării de către autoritățile competente a avizelor, autori
 (3) În cazul reducerii temporare a activității, pentru motive economice, tehnologice, structurale sau similare, pe perioade care depășesc 30 de zile lucrătoare, angajatorul va avea posibilitatea reducerii programului de lucru de la 5 zile la 4 zile pe săptămână, cu reducerea corespunzătoare a salariului, până la remedierea situației care a cauzat reducerea programului, după consultarea prealabilă a sindicatului reprezentativ de la nivelul unității sau a reprezentanților salariaților, după caz.
 
 ## Note
+
+> ──────────
+> Prin DECIZIA CURȚII CONSTITUȚIONALE nr. 261 din 5 mai 2016, publicată în MONITORUL OFICIAL nr. 511 din 7 iulie 2016, s-a admis excepția de neconstituționalitate a prevederilor art. 52 alin. (1) lit. a) din Legea nr. 53/2003 - Codul muncii, constatându-se că acestea sunt neconstituționale.
+> Conform art. 147 alin. (1) din CONSTITUȚIA ROMÂNIEI republicată în MONITORUL OFICIAL nr. 767 din 31 octombrie 2003 dispozițiile din legile și ordonanțele în vigoare, precum și cele din regulamente, constatate ca fiind neconstituționale, își încetează efectele juridice la 45 de zile de la publicarea deciziei Curții Constituționale dacă, în acest interval, Parlamentul sau Guvernul, după caz, nu pun de acord prevederile neconstituționale cu dispozițiile Constituției. Pe durata acestui termen, dispozițiile constatate ca fiind neconstituționale sunt suspendate de drept.
+> Prin urmare, începând cu data de 7 iulie 2016, prevederile art. 52 alin. (1) lit. a) din Legea nr. 53/2003 - Codul muncii se suspendă de drept, urmând să-și înceteze efectele juridice, începând cu data de 21 august 2016, dacă legiuitorul nu intervine pentru modificarea prevederilor atacate.
+> ──────────
 
 > ──────────
 > Prin DECIZIA CURȚII CONSTITUȚIONALE nr. 279 din 23 aprilie 2015, publicată în MONITORUL OFICIAL nr. 431 din 17 iunie 2015, s-a admis excepția de neconstituționalitate a prevederilor art. 52 alin. (1) lit. b) teza întâi din Legea nr. 53/2003 - Codul muncii, constatându-se că acestea sunt neconstituționale.
