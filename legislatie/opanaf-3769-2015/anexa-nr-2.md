@@ -1,21 +1,20 @@
 ---
 code: "opanaf-3769-2015"
 kind: "annex"
-article: "Anexa 2"
+article: "Anexa nr. 2"
 path: []
-since: "2016-07-29"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/180565"
+since: "2016-08-08"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/180781"
 ---
 
-# Anexa 2 - INSTRUCȚIUNI
+# Anexa nr. 2 - INSTRUCȚIUNI
 
 de depunere și completare a formularului (394) "Declarație
 informativă privind livrările/prestările și achizițiile
 efectuate pe teritoriul național de persoanele înregistrate
 în scopuri de TVA", cod MFP 14.13.01.02/f
 1. Declarația se completează și se depune de către:
-a) persoanele impozabile înregistrate în scopuri de TVA în România conform art. 316 din Legea nr. 227/2015
-privind Codul fiscal, cu modificările și completările ulterioare, denumită în continuare Codul fiscal, pentru livrările de bunuri/prestările de servicii taxabile în România pentru care persoana obligată la plata taxei este furnizorul/prestatorul conform art. 307 alin. (1) sau (7) din Codul fiscal sau beneficiarul conform art. 331 din Codul fiscal. Declarația se depune pentru orice operațiune taxabilă în România pentru care, conform titlului VII din Codul fiscal, este emisă o factură, inclusiv pentru avansuri, precum și pentru operațiunile la care se aplică sistemul TVA la încasare.
+a) persoanele impozabile înregistrate în scopuri de TVA în România conform art. 316 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, denumită în continuare Codul fiscal, pentru livrările de bunuri/prestările de servicii taxabile în România pentru care persoana obligată la plata taxei este furnizorul/prestatorul conform art. 307 alin. (1) sau (7) din Codul fiscal sau beneficiarul conform art. 331 din Codul fiscal. Declarația se depune pentru orice operațiune taxabilă în România pentru care, conform titlului VII din Codul fiscal, este emisă o factură, inclusiv pentru avansuri, precum și pentru operațiunile la care se aplică sistemul TVA la încasare.
 Declarația trebuie să conțină facturile care au fost emise în perioada de raportare, inclusiv cele care au înscrisă mențiunea "taxare inversă" sau "TVA la încasare", indiferent de data la care intervine exigibilitatea TVA.
 De asemenea, în declarație se înscriu, pentru livrările de bunuri/prestările de servicii taxabile în România, următoarele informații:
 - baza impozabilă și TVA aferente facturilor emise prin autofacturare conform lit. I pct. 2 din anexa nr. 1 la ordin;
@@ -28,8 +27,7 @@ De asemenea, în declarație se înscrie valoarea totală a facturilor simplific
 2. Declarația se depune la organul fiscal competent până în data de 30 inclusiv a lunii următoare încheierii perioadei de raportare, declarate pentru depunerea decontului (luna, trimestrul etc.), inclusiv dacă în această perioadă nu au fost realizate operațiuni de natura celor care fac obiectul declarației. În cazul în care perioada de raportare este luna calendaristică, termenul de depunere a declarației pentru luna ianuarie este până la data de 28, respectiv 29 februarie.
 3. În cazul în care, după depunerea declarației, persoana impozabilă constată existența unor omisiuni/erori în datele declarate, aceasta trebuie să depună o nouă declarație corect completată cu operațiunile care necesită modificarea și/sau operațiunile care nu au fost declarate, declarație care înlocuiește declarația informativă depusă inițial. Nu vor face obiectul redepunerii declarației facturile primite de persoana impozabilă în altă perioadă de raportare față de data emiterii acestora de către furnizori.
 4. Declarația se depune în format electronic sub forma unui fișier PDF, care are atașat un fișier XML, a cărui structură este disponibilă pe portalul Agenției Naționale de Administrare Fiscală (ANAF).
-4.1. Declarația se depune prin mijloace electronice de transmitere la distanță, pe portalul e-România. Pentru depunerea declarației, plătitorul trebuie să dețină un certificat calificat, eliberat în condițiile Legii nr. 455/2001
-privind semnătura electronică, republicată.
+4.1. Declarația se depune prin mijloace electronice de transmitere la distanță, pe portalul e-România. Pentru depunerea declarației, plătitorul trebuie să dețină un certificat calificat, eliberat în condițiile Legii nr. 455/2001 privind semnătura electronică, republicată.
 4.2. Declarația se poate depune și în format electronic, însoțită de anexa nr. 1 la ordin, în format hârtie (doar prima pagină), semnată și ștampilată, conform legii. Declarația în format electronic, însoțită de formularul listat, semnat și ștampilat, se depune direct la registratura organului fiscal competent ori se comunică prin poștă cu confirmare de primire.
 5. Declarația se completează/validează cu ajutorul programelor de asistență. Programele de asistență sunt puse la dispoziția contribuabililor gratuit de unitățile fiscale subordonate sau pot fi descărcate de pe site-ul ANAF, la adresa www.anaf.mfinante.gov.ro
 Completarea declarației
@@ -105,13 +103,11 @@ Acest cartuș conține:
 8. numărul total al facturilor primite pentru achizițiile de bunuri și servicii pentru care beneficiarul este obligat la plata TVA conform art. 307 alin. (2), (3), (5) și (6) din Codul fiscal;
 9. valoarea totală a bazei impozabile aferentă achizițiilor de bunuri și servicii pentru care beneficiarul este obligat la plata TVA conform art. 307 alin. (2), (3), (5) și (6) din Codul fiscal și valoarea totală a TVA aferentă acestora, defalcate pe cote de TVA;
 10. se vor declara numai operațiunile taxabile pentru care locul livrării/prestării este în România conform art. 275, respectiv art. 278 din Codul fiscal și, în cazul achizițiilor de bunuri/servicii, beneficiarul este obligat la plata TVA conform art. 307 alin. (2), (3), (5) și (6) din Codul fiscal. Nu vor fi declarate operațiunile de export și import de bunuri (inclusiv în cazul persoanei impozabile pentru care s-a acordat certificat de amânare de la plata în vamă a TVA) și nici operațiunile care se înscriu în declarația recapitulativă privind livrările/achizițiile intracomunitare (formular 390).
-G. Rezumatul declarației privind încasările realizate din operațiuni efectuate prin intermediul aparatelor de marcat electronice fiscale, precum și din activități exceptate, conform prevederilor Ordonanței de urgență a Guvernului nr. 28/1999
-privind obligația operatorilor economici de a utiliza aparate de marcat electronice fiscale, republicată, cu modificările și completările ulterioare
+G. Rezumatul declarației privind încasările realizate din operațiuni efectuate prin intermediul aparatelor de marcat electronice fiscale, precum și din activități exceptate, conform prevederilor Ordonanței de urgență a Guvernului nr. 28/1999 privind obligația operatorilor economici de a utiliza aparate de marcat electronice fiscale, republicată, cu modificările și completările ulterioare
 Acest cartuș conține:
 1. numărul total al bonurilor fiscale și valoarea totală a încasărilor efectuate prin intermediul aparatelor de marcat electronice fiscale, emise în perioada de raportare, inclusiv a încasărilor prin intermediul bonurilor fiscale care îndeplinesc condițiile unei facturi simplificate, indiferent dacă au/nu au înscris codul de TVA al beneficiarului. Nu vor fi incluse în acest cartuș bonurile fiscale pentru care au fost emise facturi conform art. 319 din Codul fiscal;
 2. valoarea totală a bazei impozabile aferentă livrărilor de bunuri/prestărilor de servicii taxabile efectuate prin intermediul aparatelor de marcat electronice fiscale și valoarea totală a TVA aferentă acestora, defalcate pe cote de TVA;
-3. valoarea totală a încasărilor din activități exceptate de la obligația utilizării aparatelor de marcat electronice fiscale conform prevederilor legale în vigoare (Ordonanța de urgență a Guvernului nr. 28/1999
-, republicată, cu modificările și completările ulterioare). În situația în care pentru aceste activități au fost emise și facturi, acestea se vor declara în cartușul corespunzător operațiunii;
+3. valoarea totală a încasărilor din activități exceptate de la obligația utilizării aparatelor de marcat electronice fiscale conform prevederilor legale în vigoare (Ordonanța de urgență a Guvernului nr. 28/1999, republicată, cu modificările și completările ulterioare). În situația în care pentru aceste activități au fost emise și facturi, acestea se vor declara în cartușul corespunzător operațiunii;
 4. valoarea totală a bazei impozabile aferentă activităților economice exceptate de la obligația utilizării aparatelor de marcat electronice fiscale conform prevederilor legale în vigoare la data aplicării și valoarea totală a TVA aferentă acestora, defalcate pe cote de TVA.
 H. Rezumatul declarației
 Acest cartuș se completează automat pe baza informațiilor cuprinse în listele de detaliu din secțiunea a 2-a și conține:
@@ -174,8 +170,7 @@ Lista de mai sus va fi actualizată prin formularul electronic 394 pus la dispoz
 Datele înscrise în declarație referitoare la tranzacțiile derulate cu fiecare persoană impozabilă (client/furnizor) înregistrată în scop de TVA pot fi consultate de către aceasta prin intermediul aplicației informatice puse la dispoziție de ANAF și cu acordul persoanei impozabile care depune declarația. Acordul va fi dat în prima declarație depusă de persoana impozabilă și va fi valabil pentru toate declarațiile informative 394 pentru care există obligativitatea depunerii în anul fiscal menționat, fără a avea posibilitatea schimbării opțiunii.
 În cazul în care persoana impozabilă nu și-a exprimat acordul, aceasta are posibilitatea schimbării opțiunii în cursul anului. Astfel, persoana impozabilă va bifa în mod corespunzător căsuța corespunzătoare schimbării opțiunii.
 În situația în care persoana impozabilă nu și-a exprimat acordul prin nicio declarație informativă depusă pe parcursul anului, aceasta nu va putea consulta datele înscrise de parteneri în declarațiile informative 394, referitoare la tranzacțiile bilaterale, indiferent de opțiunea acestora.
-Informațiile rezultate din declarație pot face obiectul analizei de risc conform prevederilor din Legea nr. 207/2015
-privind Codul de procedură fiscală.
+Informațiile rezultate din declarație pot face obiectul analizei de risc conform prevederilor din Legea nr. 207/2015 privind Codul de procedură fiscală.
 Secțiunea a 2-a
 Prezenta secțiune, pentru fiecare rezumat al declarației, va avea următorul cuprins:
 - valorile totale înscrise în facturile emise/primite, în borderourile de achiziții, în filele carnetelor de comercializare a produselor din sectorul agricol și în contracte (încheiate cu persoane fizice)/alte documente, pentru fiecare partener de tranzacție pentru perioada de raportare, inclusiv raportul lunar al memoriei fiscale de la aparatele de marcat electronice fiscale, defalcate pe fiecare cotă de TVA;
@@ -203,8 +198,7 @@ b) pentru livrările de bunuri/prestările de servicii efectuate de persoanele i
 - C - achiziții de bunuri/servicii pentru care se aplică taxarea inversă;
 - N - achiziții de bunuri/servicii de la persoane neînregistrate în scopuri de TVA, pentru care au fost primite facturi/borderouri de achiziții/file din carnetele de comercializare a produselor din sectorul agricol/contracte;
 - Î1 - încasări efectuate prin intermediul aparatelor de marcat electronice fiscale;
-- Î2 - încasări efectuate din activități exceptate de la obligația utilizării aparatelor de marcat electronice fiscale, conform prevederilor legale în vigoare (Ordonanța de urgență a Guvernului nr. 28/1999
-, republicată, cu modificările și completările ulterioare);
+- Î2 - încasări efectuate din activități exceptate de la obligația utilizării aparatelor de marcat electronice fiscale, conform prevederilor legale în vigoare (Ordonanța de urgență a Guvernului nr. 28/1999, republicată, cu modificările și completările ulterioare);
 - nr. de AMEF - se va completa numărul aparatelor de marcat electronice fiscale ce sunt utilizate în fiecare lună din perioada de raportare.
 3. Coloana "CIF/CUI/CNP/NIF/Cod de înregistrare în scopuri de TVA al furnizorului/beneficiarului/Cod valabil de TVA în statul membru/Cod de înregistrare" de la lit. C, D, E, F - se înscriu, după caz:
 - CIF - codul de identificare fiscală al furnizorului/ beneficiarului;

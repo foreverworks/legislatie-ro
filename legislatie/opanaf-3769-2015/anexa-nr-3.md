@@ -1,15 +1,16 @@
 ---
 code: "opanaf-3769-2015"
 kind: "annex"
-article: "Anexa 3"
+article: "Anexa nr. 3"
 path: []
-since: "2016-04-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/177150"
+since: "2016-08-08"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/180781"
 ---
 
-# Anexa 3 - Procedura de gestiune a formularului (394)
+# Anexa nr. 3
 
-"Declarație informativă privind livrările/prestările
+Procedura de gestiune a formularului (394)
+Declarație informativă privind livrările/prestările
 și achizițiile efectuate pe teritoriul național
 de persoanele înregistrate în scopuri de TVA",
 cod MFP 14.13.01.02/f

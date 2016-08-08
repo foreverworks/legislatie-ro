@@ -1,13 +1,13 @@
 ---
 code: "opanaf-3769-2015"
 kind: "annex"
-article: "Anexa 4"
+article: "Anexa nr. 4"
 path: []
-since: "2016-04-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/177150"
+since: "2016-08-08"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/180781"
 ---
 
-# Anexa 4 - Caracteristici de tipărire, modul de difuzare,
+# Anexa nr. 4 - Caracteristici de tipărire, modul de difuzare,
 
 de utilizare și păstrare a formularului
 Denumirea formularului: "Declarație informativă privind livrările/prestările și achizițiile efectuate pe teritoriul național de persoanele înregistrate în scopuri de TVA"
@@ -23,4 +23,3 @@ Circulă:
 - în format electronic, la organul fiscal competent;
 - formularul în format hârtie, în două exemplare listate, semnate și ștampilate conform legii: un exemplar la contribuabil și un exemplar la organul fiscal competent.
 Se arhivează la organul fiscal: formatul electronic, în arhiva de documente electronice, iar formularul - în format hârtie - "Declarație informativă privind livrările/prestările și achizițiile efectuate pe teritoriul național de persoanele înregistrate în scopuri de TVA" însoțitor, listat, semnat și ștampilat conform legii, la dosarul fiscal al contribuabilului.
-------
