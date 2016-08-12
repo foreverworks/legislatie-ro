@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2016-06-30"
-document_id: 178854
-source: "https://legislatie.just.ro/Public/DetaliiDocument/178854"
+consolidation: "2016-08-12"
+document_id: 179640
+source: "https://legislatie.just.ro/Public/DetaliiDocument/179640"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2016-06-30. Source: https://legislatie.just.ro/Public/DetaliiDocument/178854
+Legea nr. 227/2015, consolidated form in force from 2016-08-12. Source: https://legislatie.just.ro/Public/DetaliiDocument/179640
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -172,7 +172,7 @@ Legea nr. 227/2015, consolidated form in force from 2016-06-30. Source: https://
 - [Articolul 159 - Prevederi specifice privind contribuția individuală de asigurări sociale de sănătate](art-159.md)
 - [Articolul 160 - Baza de calcul al contribuției de asigurări sociale de sănătate datorate de persoanele fizice cu venituri din pensii și de cele care primesc indemnizații pentru incapacitate temporară de muncă ca urmare a unui accident de muncă sau a unei boli profesionale](art-160.md)
 - [Articolul 161 - Baza de calcul al contribuției de asigurări sociale de sănătate datorate pentru persoanele fizice care beneficiază de drepturi bănești lunare ce se suportă din bugetul asigurărilor pentru șomaj, potrivit legii](art-161.md)
-- [Articolul 162 - Baza de calcul al contribuției de asigurări sociale de sănătate datorate pentru persoanele fizice care beneficiază de indemnizație pentru creșterea copilului în vârstă de până la 2 ani sau, în cazul copilului cu handicap, de până la 3 ani, precum și pentru persoanele care beneficiază de indemnizație pentru copilul cu handicap cu vârsta cuprinsă între 3 și 7 ani](art-162.md)
+- [Articolul 162 - Baza de calcul al contribuției de asigurări sociale de sănătate datorată pentru persoanele fizice care beneficiază de indemnizație lunară pe perioada concediului de acomodare, pentru persoanele fizice care beneficiază de indemnizație pentru creșterea copilului, precum și pentru persoanele care beneficiază de indemnizație pentru copilul cu handicap](art-162.md)
 - [Articolul 163 - Baza de calcul al contribuției de asigurări sociale de sănătate datorate pentru persoanele fizice care beneficiază de ajutor social](art-163.md)
 - [Articolul 164 - Baza de calcul al contribuției de asigurări sociale de sănătate datorate pentru persoanele fizice care execută o pedeapsă privativă de libertate sau se află în arest preventiv, precum și pentru persoanele fizice care se află în executarea unei măsuri educative ori de siguranță privative de libertate, respectiv persoanele care se află în perioada de amânare sau de întrerupere a executării pedepsei privative de libertate, dacă nu au venituri](art-164.md)
 - [Articolul 165 - Baza de calcul al contribuției de asigurări sociale de sănătate datorate pentru străinii aflați în centrele de cazare în vederea returnării ori expulzării, precum și pentru cei care sunt victime ale traficului de persoane, care se află în timpul procedurilor necesare stabilirii identității și sunt cazați în centrele special amenajate potrivit legii](art-165.md)
