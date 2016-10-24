@@ -3,8 +3,8 @@ code: "cod-procedura-penala"
 kind: "article"
 article: "36"
 path: ["Partea GENERALĂ","Titlul III","Capitolul II","Secțiunea 1"]
-since: "2016-09-21"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/181903"
+since: "2016-10-24"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/182908"
 ---
 
 # Articolul 36 - Competența tribunalului
@@ -17,7 +17,8 @@ b) infracțiunile săvârșite cu intenție depășită care au avut ca urmare m
 ----------
 Lit. b) a alin. (1) al art. 36 a fost modificată de pct. 19 al art. 102, Titlul III din LEGEA nr. 255 din 19 iulie 2013, publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013.
 c) infracțiunile cu privire la care urmărirea penală a fost efectuată de către Direcția de Investigare a Infracțiunilor de Criminalitate Organizată și Terorism sau Direcția Națională Anticorupție, dacă nu sunt date prin lege în competența altor instanțe ierarhic superioare;
-c^1) infracțiunile de spălare a banilor și infracțiunile de evaziune fiscală prevăzute de art. 9 din Legea nr. 241/2005 pentru prevenirea și combaterea evaziunii fiscale, cu modificările ulterioare;
+c^1) infracțiunile de spălare a banilor și infracțiunile de evaziune fiscală prevăzute de art. 9 din Legea nr. 241/2005
+pentru prevenirea și combaterea evaziunii fiscale, cu modificările ulterioare;
 ----------
 Lit. c^1) a alin. (1) al art. 36 a fost introdusă de pct. 20 al art. 102, Titlul III din LEGEA nr. 255 din 19 iulie 2013, publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013.
 d) alte infracțiuni date prin lege în competența sa.
