@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "annex"
 article: "Anexa 2"
 path: ["Titlul II"]
-since: "2016-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/171769"
+since: "2016-12-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/184312"
 ---
 
 # Anexa 2 - LISTA IMPOZITELOR
@@ -14,6 +14,7 @@ pct. 3, alin. (5) lit. b) pct. 3,
 respectiv art. 229 alin. (1) lit. c)
 Pentru îndeplinirea condiției de la art. 24 alin. (1) lit. b) pct. 3, alin. (5) lit. b) pct. 3, respectiv art. 229 alin. (1) lit. c), persoanele juridice străine din state membre, societăți-mamă și filiale, trebuie să plătească, în conformitate cu legislația fiscală a unui stat membru, fără posibilitatea unei opțiuni sau exceptări, unul din următoarele impozite:
 - impot des societes/vennootschapsbelasting în Belgia;
+- (text în limba bulgară)*) în Bulgaria;
 - dan z prijmu pravnickych osob în Republica Cehă;
 - selskabsskat în Danemarca;
 - Korperschaftssteuer în Germania;
