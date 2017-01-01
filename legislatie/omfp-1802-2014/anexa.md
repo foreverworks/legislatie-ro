@@ -1,12 +1,12 @@
 ---
 code: "omfp-1802-2014"
 kind: "annex"
-article: "Anexă"
+article: "Anexa"
 path: []
-since: "2015-07-09"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/169660"
+since: "2017-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/181423"
 ---
 
-# Anexă
+# Anexa
 
 REGLEMENTARI 29/12/2014
