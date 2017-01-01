@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2016-12-06"
-document_id: 184360
-source: "https://legislatie.just.ro/Public/DetaliiDocument/184360"
+consolidation: "2017-01-01"
+document_id: 184472
+source: "https://legislatie.just.ro/Public/DetaliiDocument/184472"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2016-12-06. Source: https://legislatie.just.ro/Public/DetaliiDocument/184360
+Legea nr. 207/2015, consolidated form in force from 2017-01-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/184472
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
@@ -302,6 +302,8 @@ Legea nr. 207/2015, consolidated form in force from 2016-12-06. Source: https://
 - [Articolul 289 - Anchete administrative](art-289.md)
 - [Articolul 290 - Termene pentru schimbul de informații la cerere](art-290.md)
 - [Articolul 291 - Sfera de aplicare și condițiile schimbului automat obligatoriu de informații](art-291.md)
+- [Articolul 291^1 - Domeniul de aplicare și condițiile schimbului obligatoriu de informații privind deciziile fiscale anticipate cu aplicare transfrontalieră și acordurile prealabile privind prețul de transfer](art-291_1.md)
+- [Articolul 291^2 - Statistici privind schimburile automate](art-291_2.md)
 - [Articolul 292 - Sfera de aplicare și condițiile schimbului spontan de informații](art-292.md)
 - [Articolul 293 - Termene pentru schimbul spontan de informații](art-293.md)
 - [Articolul 294 - Sfera de aplicare și condiții](art-294.md)
@@ -317,6 +319,7 @@ Legea nr. 207/2015, consolidated form in force from 2016-12-06. Source: https://
 - [Articolul 304 - Măsuri practice](art-304.md)
 - [Articolul 305 - Obligații speciale](art-305.md)
 - [Articolul 306 - Evaluare](art-306.md)
+- [Articolul 306^1 - Confidențialitatea informațiilor](art-306_1.md)
 - [Articolul 307 - Schimbul de informații cu țările terțe](art-307.md)
 - [Articolul 308 - Protecția datelor](art-308.md)
 - [Articolul 309 - Păstrarea informațiilor](art-309.md)
