@@ -2,14 +2,14 @@
 code: "oug-44-2008"
 title: "OUG privind PFA, întreprinderile individuale și familiale"
 act: "OUG nr. 44/2008"
-consolidation: "2014-02-09"
-document_id: 159519
-source: "https://legislatie.just.ro/Public/DetaliiDocument/159519"
+consolidation: "2017-01-17"
+document_id: 182763
+source: "https://legislatie.just.ro/Public/DetaliiDocument/182763"
 ---
 
 # OUG privind PFA, întreprinderile individuale și familiale
 
-OUG nr. 44/2008, consolidated form in force from 2014-02-09. Source: https://legislatie.just.ro/Public/DetaliiDocument/159519
+OUG nr. 44/2008, consolidated form in force from 2017-01-17. Source: https://legislatie.just.ro/Public/DetaliiDocument/182763
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
@@ -33,7 +33,7 @@ OUG nr. 44/2008, consolidated form in force from 2014-02-09. Source: https://leg
 - [Articolul 19](art-19.md)
 - [Articolul 20](art-20.md)
 - [Articolul 21](art-21.md)
-- [Articolul 21^1 - Soția/Soțul titularului întreprinderii individuale/persoanei fizice autorizate se poate asigura în sistemul public de pensii pe bază de contract de asigurare socială, în sistemul asigurărilor pentru șomaj, prin încheierea unui contract de asigurare de șomaj în condițiile prevăzute la art. 22 din Legea nr. 76/2002 privind sistemul asigurărilor pentru șomaj și stimularea ocupării forței de muncă, cu modificările și completările ulterioare, precum și în sistemul asigurărilor de sănătate, în condițiile prevăzute de lege.](art-21_1.md)
+- [Articolul 21^1](art-21_1.md)
 - [Articolul 22](art-22.md)
 - [Articolul 23](art-23.md)
 - [Articolul 24](art-24.md)
@@ -48,13 +48,14 @@ OUG nr. 44/2008, consolidated form in force from 2014-02-09. Source: https://leg
 - [Articolul 33](art-33.md)
 - [Articolul 34](art-34.md)
 - [Articolul 35](art-35.md)
+- [Articolul 35^1](art-35_1.md)
 - [Articolul 36](art-36.md)
 - [Articolul 37](art-37.md)
 - [Articolul 38](art-38.md)
 - [Articolul 39](art-39.md)
 - [Articolul 40](art-40.md)
 - [Articolul 41](art-41.md)
-- [Articolul 42 - La Ordonanța Guvernului nr. 75/2001 privind organizarea și funcționarea cazierului fiscal, republicată în Monitorul Oficial al României, Partea I, nr. 664 din 23 iulie 2004, cu modificările și completările ulterioare, articolul 8 alineatul (1^1) se modifică și va avea următorul cuprins:](art-42.md)
+- [Articolul 42](art-42.md)
 - [Articolul 43 - La Legea nr. 359/2004 privind simplificarea formalităților la înregistrarea în registrul comerțului a persoanelor fizice, asociațiilor familiale și persoanelor juridice, înregistrarea fiscală a acestora, precum și la autorizarea funcționării persoanelor juridice, publicată în Monitorul Oficial al României Partea I, nr. 839 din 13 septembrie 2004, cu modificările și completările ulterioare, articolul 3 alineatul (1) se modifică și va avea următorul cuprins:](art-43.md)
 - [Articolul 44](art-44.md)
-- [Anexă - 1. Documentația de susținere a cererii de înregistrare în registrul comerțului și de autorizare a funcționării PFA](anexa.md)
+- [Anexă](anexa.md)
