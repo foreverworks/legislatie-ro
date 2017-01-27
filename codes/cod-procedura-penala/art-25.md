@@ -3,8 +3,8 @@ code: "cod-procedura-penala"
 kind: "article"
 article: "25"
 path: ["Partea GENERALĂ","Titlul II","Capitolul II"]
-since: "2016-12-13"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/184492"
+since: "2017-01-27"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/185909"
 ---
 
 # Articolul 25 - Rezolvarea acțiunii civile în procesul penal
@@ -29,5 +29,5 @@ Alin. (6) al art. 25 a fost introdus de pct. 14 al art. 102, Titlul III din LEGE
 > ──────────
 > *) Prin DECIZIA CURȚII CONSTITUȚIONALE nr. 586 din 13 septembrie 2016, publicată în MONITORUL OFICIAL nr. 1.001 din 13 decembrie 2016, s-a admis excepția de neconstituționalitate a dispozițiilor art. 25 alin. (5) din Codul de procedură penală, cu referire la dispozițiile art. 16 alin. (1) lit. f) din Codul de procedură penală, constatându-se că acestea sunt neconstituționale în ceea ce privește lăsarea ca nesoluționată a acțiunii civile de către instanța penală, în cazul încetării procesului penal, ca urmare a intervenirii prescripției răspunderii penale.
 > Conform art. 147 alin. (1) din CONSTITUȚIA ROMÂNIEI republicată în MONITORUL OFICIAL nr. 767 din 31 octombrie 2003 dispozițiile din legile și ordonanțele în vigoare, precum și cele din regulamente, constatate ca fiind neconstituționale, își încetează efectele juridice la 45 de zile de la publicarea deciziei Curții Constituționale dacă, în acest interval, Parlamentul sau Guvernul, după caz, nu pun de acord prevederile neconstituționale cu dispozițiile Constituției. Pe durata acestui termen, dispozițiile constatate ca fiind neconstituționale sunt suspendate de drept.
-> Prin urmare, începând cu data de 13 decembrie 2016, dispozițiile art. 25 alin. (5) din Codul de procedură penală, cu referire la dispozițiile art. 16 alin. (1) lit. f) din Codul de procedură penală, în ceea ce privește lăsarea ca nesoluționată a acțiunii civile de către instanța penală, în cazul încetării procesului penal, ca urmare a intervenirii prescripției răspunderii penale, se suspendă de drept, urmând să-și înceteze efectele juridice începând cu data de 28 ianuarie 2017, dacă legiuitorul nu intervine pentru modificarea prevederilor atacate.
+> Prin urmare, în intervalul 13 decembrie 2016-26 ianuarie 2017, dispozițiile art. 25 alin. (5) din Codul de procedură penală, cu referire la dispozițiile art. 16 alin. (1) lit. f) din Codul de procedură penală, în ceea ce privește lăsarea ca nesoluționată a acțiunii civile de către instanța penală, în cazul încetării procesului penal, ca urmare a intervenirii prescripției răspunderii penale, au fost suspendate de drept, încetându-și efectele juridice în data de 27 ianuarie 2017, întrucât legiuitorul nu a intervenit pentru modificarea prevederilor atacate.
 > ──────────
