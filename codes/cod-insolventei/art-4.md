@@ -3,12 +3,13 @@ code: "cod-insolventei"
 kind: "article"
 article: "4"
 path: ["Titlul PRELIMINAR","Capitolul II","Secțiunea 1"]
-since: "2015-12-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/173886"
+since: "2017-02-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/185284"
 ---
 
-# Articolul 4 - Prevederile prezentei legi se bazează pe următoarele principii:
+# Articolul 4
 
+Prevederile prezentei legi se bazează pe următoarele principii:
 1. maximizarea gradului de valorificare a activelor și de recuperare a creanțelor;
 2. acordarea unei șanse debitorilor de redresare eficientă și efectivă a afacerii, fie prin intermediul procedurilor de prevenire a insolvenței, fie prin procedura de reorganizare judiciară;
 3. asigurarea unei proceduri eficiente, inclusiv prin mecanisme adecvate de comunicare și derulare a procedurii într-un timp util și rezonabil, într-o manieră obiectivă și imparțială, cu un minim de costuri;
