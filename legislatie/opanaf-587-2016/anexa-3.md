@@ -3,12 +3,12 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa 3"
 path: []
-since: "2016-03-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/176843"
+since: "2017-03-10"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/186688"
 ---
 
 # Anexa 3 - Nomenclatorul obligațiilor de plată la bugetul de stat
 
 ----------
-Pct. 66-68 ale anexei 3 au fost modificate de lit. a) a pct. 1 al art. I din ORDINUL nr. 1.053 din 17 martie 2016 publicat în MONITORUL OFICIAL nr. 209 din 22 martie 2016.
-Pct. 70 și 71 ale anexei 3 au fost introduse de lit. b) a pct. 1 al art. I din ORDINUL nr. 1.053 din 17 martie 2016 publicat în MONITORUL OFICIAL nr. 209 din 22 martie 2016.
+Poziția 64 din anexa 3 a fost abrogată de pct. 1 al art. I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017.
+Pozițiile 72 și 73 din anexa 3 au fost introduse de pct. 2 al art. I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017.

@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa 6"
 path: []
-since: "2016-03-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/176843"
+since: "2017-03-10"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/186688"
 ---
 
 # Anexa 6 - CARACTERISTICI
@@ -31,4 +31,3 @@ de păstrare a formularelor
 2.5. Se arhivează la organul fiscal:
 - formatul hârtie, la dosarul fiscal al contribuabilului/ plătitorului;
 - formatul electronic, în arhiva de documente electronice.
--------
