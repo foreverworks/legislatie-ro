@@ -3,8 +3,8 @@ code: "cod-procedura-penala"
 kind: "article"
 article: "3"
 path: ["Partea GENERALĂ","Titlul I"]
-since: "2016-05-23"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/178686"
+since: "2017-03-24"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/187311"
 ---
 
 # Articolul 3 - Separarea funcțiilor judiciare
@@ -29,8 +29,6 @@ Alin. (6) al art. 3 a fost modificat de pct. 2 al art. 102, Titlul III din LEGEA
 
 ## Note
 
-> ──────────
 > *) Prin DECIZIA CURȚII CONSTITUȚIONALE nr. 552 din 16 iulie 2015, publicată în MONITORUL OFICIAL nr. 707 din 21 septembrie 2015, s-a admis excepția de neconstituționalitate cu privire la dispozițiile art. 3 alin. (3) teza a doua din Codul de procedură penală, constatându-se că, soluția legislativă potrivit căreia, exercitarea funcției de verificare a legalității netrimiterii în judecată este compatibilă cu exercitarea funcției de judecată este neconstituțională.
 > Conform art. 147 alin. (1) din CONSTITUȚIA ROMÂNIEI republicată în MONITORUL OFICIAL nr. 767 din 31 octombrie 2003 dispozițiile din legile și ordonanțele în vigoare, precum și cele din regulamente, constatate ca fiind neconstituționale, își încetează efectele juridice la 45 de zile de la publicarea deciziei Curții Constituționale dacă, în acest interval, Parlamentul sau Guvernul, după caz, nu pun de acord prevederile neconstituționale cu dispozițiile Constituției. Pe durata acestui termen, dispozițiile constatate ca fiind neconstituționale sunt suspendate de drept.
 > Prin urmare, în intervalul 21 septembrie 2015-4 noiembrie 2015, dispozițiile invocate mai sus, în măsura în care exercitarea funcției de verificare a legalității netrimiterii în judecată este compatibilă cu exercitarea funcției de judecată, au fost suspendate de drept, încetându-și efectele juridice începând cu data de 5 noiembrie 2015, întrucât legiuitorul nu a intervenit pentru modificarea prevederilor atacate.
-> ──────────
