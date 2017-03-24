@@ -2,14 +2,14 @@
 code: "cod-civil"
 title: "Codul civil"
 act: "Legea nr. 287/2009"
-consolidation: "2016-07-04"
-document_id: 179824
-source: "https://legislatie.just.ro/Public/DetaliiDocument/179824"
+consolidation: "2017-03-24"
+document_id: 187262
+source: "https://legislatie.just.ro/Public/DetaliiDocument/187262"
 ---
 
 # Codul civil
 
-Legea nr. 287/2009, consolidated form in force from 2016-07-04. Source: https://legislatie.just.ro/Public/DetaliiDocument/179824
+Legea nr. 287/2009, consolidated form in force from 2017-03-24. Source: https://legislatie.just.ro/Public/DetaliiDocument/187262
 
 - [Articolul 1 - Izvoarele dreptului civil](art-1.md)
 - [Articolul 2 - Obiectul și conținutul Codului civil](art-2.md)
@@ -2091,7 +2091,7 @@ Legea nr. 287/2009, consolidated form in force from 2016-07-04. Source: https://
 - [Articolul 2.078 - Forma contractului](art-2078.md)
 - [Articolul 2.079 - Obligațiile agentului](art-2079.md)
 - [Articolul 2.080 - Obligațiile comitentului](art-2080.md)
-- [Articolul 2.081 - Renunțarea comitentului la încheierea contractelor negociate](art-2081.md)
+- [Articolul 2.081](art-2081.md)
 - [Articolul 2.082 - Remunerația agentului](art-2082.md)
 - [Articolul 2.083 - Condițiile comisionului](art-2083.md)
 - [Articolul 2.084 - Remunerarea după încetarea contractului](art-2084.md)
@@ -2675,3 +2675,38 @@ Legea nr. 287/2009, consolidated form in force from 2016-07-04. Source: https://
 - [Articolul 2.662 - Situațiile speciale](art-2662.md)
 - [Articolul 2.663 - Legea aplicabilă](art-2663.md)
 - [Articolul 2.664 - Data intrării în vigoare](art-2664.md)
+- [Cartea a II-a, Titlul II, Capitolul VII, Secțiunea a 2-a, punctul I](pct-cartea-a-ii-a-titlul-ii-capitolul-vii-sectiunea-a-2-a-i.md)
+- [Cartea a II-a, Titlul II, Capitolul VII, Secțiunea a 2-a, punctul II](pct-cartea-a-ii-a-titlul-ii-capitolul-vii-sectiunea-a-2-a-ii.md)
+- [Cartea a II-a, Titlul II, Capitolul VII, Secțiunea a 2-a, punctul III](pct-cartea-a-ii-a-titlul-ii-capitolul-vii-sectiunea-a-2-a-iii.md)
+- [Cartea a II-a, Titlul II, Capitolul VII, Secțiunea a 2-a, punctul IV](pct-cartea-a-ii-a-titlul-ii-capitolul-vii-sectiunea-a-2-a-iv.md)
+- [Cartea a II-a, Titlul III, Capitolul II, Secțiunea 1, punctul I](pct-cartea-a-ii-a-titlul-iii-capitolul-ii-sectiunea-1-i.md)
+- [Cartea a II-a, Titlul III, Capitolul II, Secțiunea 1, punctul II](pct-cartea-a-ii-a-titlul-iii-capitolul-ii-sectiunea-1-ii.md)
+- [Cartea a II-a, Titlul III, Capitolul II, Secțiunea 1, punctul III](pct-cartea-a-ii-a-titlul-iii-capitolul-ii-sectiunea-1-iii.md)
+- [Cartea a II-a, Titlul III, Capitolul II, Secțiunea 1, punctul IV](pct-cartea-a-ii-a-titlul-iii-capitolul-ii-sectiunea-1-iv.md)
+- [Cartea a II-a, Titlul III, Capitolul II, Secțiunea 1, punctul V](pct-cartea-a-ii-a-titlul-iii-capitolul-ii-sectiunea-1-v.md)
+- [Cartea a III-a, Titlul II, Capitolul IV, Secțiunea a 3-a, punctul I](pct-cartea-a-iii-a-titlul-ii-capitolul-iv-sectiunea-a-3-a-i.md)
+- [Cartea a III-a, Titlul II, Capitolul IV, Secțiunea a 3-a, punctul II](pct-cartea-a-iii-a-titlul-ii-capitolul-iv-sectiunea-a-3-a-ii.md)
+- [Cartea a III-a, Titlul II, Capitolul IV, Secțiunea a 3-a, punctul III](pct-cartea-a-iii-a-titlul-ii-capitolul-iv-sectiunea-a-3-a-iii.md)
+- [Cartea a V-a, Titlul II, Capitolul I, Secțiunea a 6-a, punctul I](pct-cartea-a-v-a-titlul-ii-capitolul-i-sectiunea-a-6-a-i.md)
+- [Cartea a V-a, Titlul II, Capitolul I, Secțiunea a 6-a, punctul II](pct-cartea-a-v-a-titlul-ii-capitolul-i-sectiunea-a-6-a-ii.md)
+- [Cartea a V-a, Titlul II, Capitolul I, Secțiunea a 6-a, punctul III](pct-cartea-a-v-a-titlul-ii-capitolul-i-sectiunea-a-6-a-iii.md)
+- [Cartea a V-a, Titlul II, Capitolul I, Secțiunea a 6-a, punctul IV](pct-cartea-a-v-a-titlul-ii-capitolul-i-sectiunea-a-6-a-iv.md)
+- [Cartea a V-a, Titlul IV, Capitolul II, Secțiunea a 2-a, punctul I](pct-cartea-a-v-a-titlul-iv-capitolul-ii-sectiunea-a-2-a-i.md)
+- [Cartea a V-a, Titlul IV, Capitolul II, Secțiunea a 2-a, punctul II](pct-cartea-a-v-a-titlul-iv-capitolul-ii-sectiunea-a-2-a-ii.md)
+- [Cartea a V-a, Titlul V, Capitolul II, Secțiunea a 4-a, punctul I](pct-cartea-a-v-a-titlul-v-capitolul-ii-sectiunea-a-4-a-i.md)
+- [Cartea a V-a, Titlul V, Capitolul II, Secțiunea a 4-a, punctul II](pct-cartea-a-v-a-titlul-v-capitolul-ii-sectiunea-a-4-a-ii.md)
+- [Cartea a V-a, Titlul IX, Capitolul I, Secțiunea 1, punctul I](pct-cartea-a-v-a-titlul-ix-capitolul-i-sectiunea-1-i.md)
+- [Cartea a V-a, Titlul IX, Capitolul I, Secțiunea 1, punctul II](pct-cartea-a-v-a-titlul-ix-capitolul-i-sectiunea-1-ii.md)
+- [Cartea a V-a, Titlul IX, Capitolul I, Secțiunea 1, punctul III](pct-cartea-a-v-a-titlul-ix-capitolul-i-sectiunea-1-iii.md)
+- [Cartea a V-a, Titlul IX, Capitolul I, Secțiunea 1, punctul IV](pct-cartea-a-v-a-titlul-ix-capitolul-i-sectiunea-1-iv.md)
+- [Cartea a V-a, Titlul IX, Capitolul I, Secțiunea 1, punctul V](pct-cartea-a-v-a-titlul-ix-capitolul-i-sectiunea-1-v.md)
+- [Cartea a V-a, Titlul IX, Capitolul I, Secțiunea 1, punctul VI](pct-cartea-a-v-a-titlul-ix-capitolul-i-sectiunea-1-vi.md)
+- [Cartea a V-a, Titlul IX, Capitolul VII, Secțiunea a 2-a, punctul I](pct-cartea-a-v-a-titlul-ix-capitolul-vii-sectiunea-a-2-a-i.md)
+- [Cartea a V-a, Titlul IX, Capitolul VII, Secțiunea a 2-a, punctul II](pct-cartea-a-v-a-titlul-ix-capitolul-vii-sectiunea-a-2-a-ii.md)
+- [Cartea a V-a, Titlul IX, Capitolul VII, Secțiunea a 2-a, punctul III](pct-cartea-a-v-a-titlul-ix-capitolul-vii-sectiunea-a-2-a-iii.md)
+- [Cartea a V-a, Titlul XI, Capitolul III, Secțiunea a 3-a, punctul I](pct-cartea-a-v-a-titlul-xi-capitolul-iii-sectiunea-a-3-a-i.md)
+- [Cartea a V-a, Titlul XI, Capitolul III, Secțiunea a 3-a, punctul II](pct-cartea-a-v-a-titlul-xi-capitolul-iii-sectiunea-a-3-a-ii.md)
+- [Cartea a V-a, Titlul XI, Capitolul III, Secțiunea a 3-a, punctul I](pct-cartea-a-v-a-titlul-xi-capitolul-iii-sectiunea-a-3-a-i-2.md)
+- [Cartea a V-a, Titlul XI, Capitolul III, Secțiunea a 3-a, punctul II](pct-cartea-a-v-a-titlul-xi-capitolul-iii-sectiunea-a-3-a-ii-2.md)
+- [Cartea a V-a, Titlul XI, Capitolul IV, Secțiunea a 2-a, punctul I](pct-cartea-a-v-a-titlul-xi-capitolul-iv-sectiunea-a-2-a-i.md)
+- [Cartea a V-a, Titlul XI, Capitolul IV, Secțiunea a 2-a, punctul II](pct-cartea-a-v-a-titlul-xi-capitolul-iv-sectiunea-a-2-a-ii.md)
