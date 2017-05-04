@@ -1,0 +1,16 @@
+---
+code: "norme-cod-fiscal"
+kind: "point"
+article: "15"
+path: ["Titlul VIII","Capitolul I","Secțiunea a 6-a"]
+since: "2017-05-04"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+---
+
+# Titlul VIII, Capitolul I, Secțiunea a 6-a, punctul 15
+
+(1) În sensul art. 356 alin. (1) din Codul fiscal, prin distribuitor sau redistribuitor de gaz natural se înțelege operatorul economic autorizat de autoritatea competentă în domeniu să furnizeze gazul natural direct consumatorilor finali prevăzuți la art. 336 pct. 6 din Codul fiscal.
+(2) În aplicarea art. 356 alin. (2) din Codul fiscal, distribuitorii și redistribuitorii prevăzuți la alin. (1) au obligația de înregistrare la autoritatea fiscală centrală, direcția de specialitate care asigură secretariatul comisiei. Înregistrarea se face pe baza unei cereri care se întocmește potrivit modelului prezentat în anexa nr. 5, care face parte integrantă din prezentele norme metodologice.
+(3) În aplicarea art. 356 alin. (3) din Codul fiscal, în cazul gazului natural provenit de la un distribuitor sau redistribuitor stabilit în alt stat membru, plata accizelor se efectuează de către un operator economic desemnat de acel distribuitor sau redistribuitor pentru a-l reprezenta în România. Desemnarea persoanei care reprezintă distribuitorul sau redistribuitorul din alt stat membru se realizează potrivit prevederilor Codului de procedură fiscală. Operatorul economic desemnat are obligația de a se înregistra la autoritatea fiscală centrală, direcția de specialitate care asigură secretariatul comisiei, în calitatea sa de reprezentant al furnizorului extern și de a se înregistra ca plătitor de accize.
+(4) În cazul operatorilor economici care efectuează achiziții de gaz natural din alte state membre ori care importă gaz natural pentru consum propriu, inclusiv în scop de producție, accizele devin exigibile la momentul consumului. Operatorii economici aflați în această situație au obligația să întocmească o autofactură în scopuri de accize până pe data de 25 a lunii următoare celei în care a fost înregistrat consumul propriu.
+(5) În sensul art. 355 alin. (8) din Codul fiscal, în cazul operatorilor economici care produc gaz natural pentru consum propriu, în alte scopuri decât cel de producție, accizele devin exigibile la momentul consumului. Operatorii economici aflați în această situație au obligația să întocmească o autofactură în scopuri de accize până pe data de 25 a lunii următoare celei în care a fost înregistrat consumul propriu.

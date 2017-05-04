@@ -1,0 +1,25 @@
+---
+code: "norme-cod-fiscal"
+kind: "point"
+article: "43"
+path: ["Titlul VIII","Capitolul I","Secțiunea a 10-a"]
+since: "2017-05-04"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+---
+
+# Titlul VIII, Capitolul I, Secțiunea a 10-a, punctul 43
+
+(1) În sensul art. 372 alin. (1) din Codul fiscal, locul în care destinatarul înregistrat realizează recepția produselor accizabile deplasate în regim suspensiv de accize din alte state membre poate să reprezinte sediul social, în măsura în care acesta îndeplinește condițiile pentru recepția fizică a respectivelor produse, sau un punct de lucru pentru recepția produselor accizabile înregistrat la oficiul registrului comerțului în condițiile prevăzute la alin. (2).
+(2) Locurile declarate de către destinatarul înregistrat, altele decât sediul social, nu reprezintă locuri de livrare directă în sensul art. 401 alin. (3) din Codul fiscal. Totuși, în vederea deplasării în regim suspensiv de la plata accizelor a produselor accizabile către oricare dintre punctele de lucru declarate, exclusiv în scopul realizării supravegherii fiscale, se utilizează opțiunea de livrare directă, operată informatic în programul NSEA Autorizări.
+(3) În cazul în care destinatarul înregistrat dorește să primească produse accizabile în regim suspensiv de la plata accizelor în locuri de livrare directă se aplică prevederile pct. 124.
+(4) Destinatarul înregistrat care primește doar ocazional produse accizabile care se deplasează în regim suspensiv de accize, conform prevederilor art. 372 alin. (2) din Codul fiscal, nu poate utiliza opțiunea de livrare directă.
+(5) În aplicarea art. 372 alin. (4), autoritatea vamală teritorială verifică realitatea și exactitatea informațiilor și a documentelor depuse de persoana care intenționează să obțină calitatea de destinatar înregistrat.
+(6) Autoritatea vamală teritorială poate să solicite persoanei care intenționează să fie destinatar înregistrat orice informație și documente pe care le consideră necesare, după caz, cu privire la:
+a) identitatea acesteia;
+b) amplasarea și capacitatea maximă de depozitare a locurilor unde se recepționează produsele accizabile;
+c) tipurile de produse accizabile, identificate prin încadrarea în nomenclatorul codurilor de produse accizabile ce urmează a fi recepționate în fiecare locație;
+d) capacitatea acesteia de a asigura garanția conform prevederilor pct. 8 alin. (20) și (21).
+(7) Destinatarii înregistrați care primesc produse energetice în vrac potrivit pct. 14 alin. (1) trebuie să facă dovada deținerii, sub orice formă, de rezervoare fixe, standardizate, calibrate de Biroul Român de Metrologie Legală, în locul în care urmează a fi recepționate produsele energetice.
+----------
+Alin. (7) al pct. 43 din titlul VIII din Codul fiscal a fost modificat de pct. 6 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
+(8) În acțiunea de verificare, autoritatea vamală teritorială poate solicita sprijinul organelor cu atribuții de control pentru furnizarea unor elemente de preinvestigare în ceea ce privește îndeplinirea condițiilor de autorizare a fiecărui solicitant.

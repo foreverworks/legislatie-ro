@@ -1,0 +1,95 @@
+---
+code: "norme-cod-fiscal"
+kind: "point"
+article: "8"
+path: ["Titlul VIII","Capitolul I","Secțiunea a 3-a"]
+since: "2017-05-04"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+---
+
+# Titlul VIII, Capitolul I, Secțiunea a 3-a, punctul 8
+
+(1) Garanția prevăzută la art. 348 alin. (1) din Codul fiscal se constituie în favoarea autorității fiscale teritoriale.
+(2) Garanția prevăzută la alin. (1) poate fi constituită sub formă de:
+a) depozit în numerar;
+b) garanție personală.
+(3) În cazul garanției constituite sub formă de depozit în numerar se aplică următoarele reguli:
+a) se consemnează mijloacele bănești la unitatea Trezoreriei Statului la care este arondată autoritatea fiscală teritorială;
+b) orice dobândă plătită de trezorerie în legătură cu depozitul aparține deponentului.
+(4) În cazul garanției constituite sub formă de garanție personală se aplică următoarele reguli:
+a) garantul trebuie să fie o societate bancară înregistrată în Uniunea Europeană și Spațiul Economic European, autorizată să își desfășoare activitatea pe teritoriul României;
+b) trebuie să existe o scrisoare de garanție bancară ori un instrument de garantare emis în condițiile legii de către o societate bancară în favoarea autorității fiscale teritoriale la care operatorul economic este înregistrat ca plătitor de impozite și taxe.
+(5) Antrepozitarul autorizat pentru producție nou-înființat are obligația de a constitui o garanție al cărei nivel corespunde unei cote de 6% din valoarea accizelor aferente produselor accizabile estimate a fi realizate în primul an de activitate.
+(6) Antrepozitarul autorizat pentru depozitare nou-înființat are obligația de a constitui o garanție al cărei nivel corespunde unei cote de 6% din valoarea accizelor aferente produselor accizabile estimate a fi intrate în primul an de activitate.
+(7) Antrepozitarul autorizat pentru producție nou-înființat, care deține și antrepozite fiscale de depozitare, trebuie să constituie garanție atât pentru antrepozitele de producție, cât și pentru antrepozitele fiscale de depozitare, potrivit prevederilor alin. (5) și (6), fără a se depăși garanția maximă prevăzută la alin. (14).
+(8) Orice antrepozitar autorizat are obligația constituirii unei garanții corespunzătoare unei cote de 6% din valoarea accizelor aferente cantităților de produse accizabile deplasate în regim suspensiv de accize către un alt stat membru în anul anterior constituirii garanției.
+(9) Cuantumul garanției constituite de antrepozitarii autorizați pentru producție nu poate fi mai mic decât limitele prevăzute mai jos:
+a) pentru producția de bere - 473.801 lei;
+b) pentru producția de bere realizată de micile fabrici de bere prevăzute la art. 349 alin. (6) din Codul fiscal - 236.901 lei;
+c) pentru producția de bere de maximum 5.000 hl pe an realizată de micile fabrici de bere prevăzute la art. 349 alin. (6) din Codul fiscal - 9.476 lei;
+d) pentru producția de vinuri de maximum 5.000 hl pe an - 11.845 lei;
+e) pentru producția de vinuri între 5.001 hl și 10.000 hl pe an - 23.690 lei;
+f) pentru producția de vinuri peste 10.000 hl pe an - 47.380 lei;
+g) pentru producția de băuturi fermentate, altele decât bere și vinuri, de maximum 5.000 hl pe an - 94.760 lei;
+h) pentru producția de băuturi fermentate, altele decât bere și vinuri, peste 5.000 hl pe an - 236.901 lei;
+i) pentru producția de produse intermediare de maximum 5.000 hl pe an - 118.450 lei;
+j) pentru producția de produse intermediare peste 5.000 hl pe an - 355.351 lei;
+k) pentru producția de alcool etilic și/sau băuturi spirtoase de maximum 100 hl alcool pur pe an - 23.690 lei;
+l) pentru producția de alcool etilic și/sau băuturi spirtoase între 101 și 1.000 hl alcool pur pe an - 118.450 lei;
+m) pentru producția de alcool etilic și/sau băuturi spirtoase între 1.001 și 5.000 hl alcool pur pe an - 473.801 lei;
+n) pentru producția de alcool etilic și/sau băuturi spirtoase peste 5.000 hl alcool pur pe an - 1.184.503 lei;
+o) pentru producția de alcool etilic realizată de micile distilerii definite la pct. 12 alin. (16) - 1.185 lei;
+p) pentru producția de tutun prelucrat - 4.738.014 lei;
+q) pentru producția de produse energetice, exceptând producția de GPL, de maximum 10.000 tone pe an - 1.184.503 lei;
+r) pentru producția de produse energetice, exceptând producția de GPL, între 10.001 tone și 40.000 tone - 4.738.014 lei;
+s) pentru producția de produse energetice, exceptând producția de GPL, peste 40.000 tone - 9.476.027 lei;
+ș) pentru producția de GPL - 47.380 lei;
+t) pentru producția exclusivă de biocombustibili și biocarburanți - 23.690 lei.
+(10) În aplicarea alin. (9), antrepozitarii autorizați care produc mai multe tipuri de produse accizabile au obligația de a constitui garanția minimă corespunzătoare acelui tip de produs accizabil pentru care, potrivit alin. (9), este prevăzut, respectiv calculat cuantumul cel mai mare.
+(11) Cuantumul garanției constituite de antrepozitarii autorizați pentru depozitarea produselor accizabile nu poate fi mai mic de 6% din contravaloarea accizelor aferente limitelor trimestriale prevăzute la pct. 30 alin. (8), raportate la nivelul unui an.
+(12) În aplicarea alin. (11), antrepozitarii autorizați care depozitează mai multe tipuri de produse accizabile au obligația de a constitui garanția corespunzătoare acelui tip de produs accizabil pentru care este prevăzut, respectiv calculat cuantumul cel mai mare.
+(13) Antrepozitarii autorizați care dețin atât antrepozite fiscale de producție, cât și antrepozite fiscale de depozitare au obligația de a constitui atât garanția minimă prevăzută pentru antrepozitele fiscale de producție, cât și garanția minimă prevăzută pentru antrepozitele fiscale de depozitare, fără a se depăși garanția maximă prevăzută la alin. (14).
+(14) Cuantumul garanției maxime constituite de antrepozitarii autorizați se stabilește la nivelurile prevăzute mai jos:
+a) pentru alcool etilic și băuturi alcoolice - 9.476.027 lei;
+b) pentru tutun prelucrat - 47.380.137 lei;
+c) pentru produse energetice - 71.070.206 lei.
+(15) În cazul antrepozitarului autorizat pentru producție de biodiesel, destinat utilizării în producția de produse energetice, valoarea accizelor care constituie baza de calcul pentru stabilirea garanției se determină prin aplicarea nivelului accizelor prevăzut pentru motorină.
+(16) În cazul antrepozitarului autorizat exclusiv pentru producție de bioetanol, destinat utilizării în producția de produse energetice, valoarea accizelor care constituie baza de calcul pentru stabilirea garanției se determină prin aplicarea nivelului accizelor prevăzut pentru benzina fără plumb, cu condiția denaturării acestui produs potrivit pct. 78 alin. (3) lit. b), în caz contrar fiind aplicabil nivelul accizelor prevăzut pentru alcoolul etilic.
+(17) Expeditorul înregistrat are obligația de a constitui o garanție al cărei nivel corespunde unei cote de 6% din contravaloarea accizelor aferente produselor accizabile expediate în regim suspensiv de accize, estimate la nivelul unui an.
+(18) În aplicarea alin. (17), pentru produsele energetice prevăzute la art. 355 alin. (2) din Codul fiscal, altele decât cele prevăzute la art. 355 alin. (3) din Codul fiscal, nivelul garanției se determină pe baza nivelului accizelor aferent motorinei.
+(19) În aplicarea prevederilor art. 348 alin. (7) din Codul fiscal, antrepozitarul autorizat care deține și calitatea de expeditor înregistrat trebuie să constituie garanția atât în calitate de antrepozitar autorizat, cât și în calitate de expeditor înregistrat, numai pentru produsele accizabile pe care le deplasează în regim suspensiv de accize către alte locații decât antrepozitele fiscale proprii.
+(20) În cazul destinatarului înregistrat, nivelul garanției care trebuie constituită corespunde unei cote de 6% din contravaloarea accizelor aferente cantităților de produse accizabile primite în regim suspensiv de la plata accizelor, estimate la nivelul unui an.
+(21) În cazul destinatarului înregistrat care primește doar ocazional produse accizabile, nivelul garanției care trebuie constituită reprezintă contravaloarea accizelor aferente cantității de produse accizabile primite în regim suspensiv de la plata accizelor cu ocazia fiecărei deplasări. Pentru produsele energetice prevăzute la art. 355 alin. (2) din Codul fiscal, dar care nu se regăsesc la alin. (3) de la același articol, nivelul garanției care trebuie constituită se determină pe baza nivelului accizelor prevăzut pentru motorină.
+(22) În cazul importatorului autorizat, nivelul garanției care trebuie constituită corespunde unei cote de 6% din contravaloarea accizelor aferente cantităților de produse accizabile importate, estimate la nivelul unui an.
+(23) Nivelul garanției se analizează anual sau ori de câte ori este necesar de către autoritatea vamală teritorială, în vederea actualizării în funcție de schimbările intervenite în volumul afacerii, în activitatea antrepozitarului autorizat/destinatarului înregistrat/expeditorului înregistrat/importatorului autorizat sau în nivelul accizelor datorate.
+(24) Pentru antrepozitarul autorizat pentru producție, nivelul garanției se actualizează în funcție de ieșirile de produse accizabile din anul precedent, care nu poate fi mai mică de 6% din valoarea accizelor aferente produselor accizabile realizate în anul precedent.
+(25) Pentru antrepozitarii autorizați pentru depozitare, nivelul garanției se actualizează în funcție de cantitățile de produse accizabile ieșite în anul precedent.
+(26) Pentru antrepozitarul autorizat pentru producție, care deține și antrepozite fiscale de depozitare, nivelul garanției pentru antrepozitele fiscale de depozitare se actualizează în funcție de ieșirile de produse accizabile din anul precedent, altele decât cele provenite din antrepozitul de producție propriu.
+(27) Pentru destinatarul înregistrat, nivelul garanției se actualizează în funcție de cantitățile de produse accizabile achiziționate în anul precedent.
+(28) Pentru expeditorul înregistrat, nivelul garanției se actualizează în funcție de cantitățile de produse accizabile expediate în anul precedent.
+(29) Pentru importatorul autorizat, nivelul garanției se actualizează în funcție de cantitățile de produse accizabile importate în anul precedent.
+(30) În vederea actualizării nivelului garanției, antrepozitarul autorizat/destinatarul înregistrat/expeditorul înregistrat/importatorul autorizat trebuie să depună anual, până la data de 15 ianuarie inclusiv a anului următor, la autoritatea vamală teritorială, o declarație privind informațiile necesare analizei potrivit prevederilor alin. (23)-(29).
+----------
+Alin. (30) al pct. 8 din titlul VIII din Codul fiscal a fost modificat de pct. 2 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
+(31) Cuantumul garanției stabilite prin actualizare se comunică antrepozitarului autorizat/destinatarului înregistrat/ expeditorului înregistrat/importatorului autorizat prin decizie emisă de autoritatea vamală teritorială, care va face parte integrantă din autorizația de antrepozit fiscal/destinatar înregistrat/expeditor înregistrat/importator autorizat. O copie a deciziei se transmite și comisiei sau comisiei teritoriale, după caz. Termenul de constituire a garanției astfel stabilite va fi de cel mult 30 de zile lucrătoare de la data comunicării deciziei.
+----------
+Alin. (31) al pct. 8 din titlul VIII din Codul fiscal a fost modificat de pct. 2 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
+(32) Orice reprezentant fiscal are obligația de a constitui garanția echivalentă cu valoarea accizelor aferente fiecărei operațiuni cu produse accizabile. Garanția va fi constituită înainte de livrarea produselor de către vânzătorul din alt stat membru în România.
+(33) Garanțiile constituite sunt valabile atât timp cât nu sunt executate de autoritatea fiscală teritorială la care sunt înregistrați ca plătitori de impozite și taxe antrepozitarul autorizat, destinatarul înregistrat, expeditorul înregistrat sau importatorul autorizat.
+(34) În situația în care se constată că antrepozitarul autorizat, destinatarul înregistrat, expeditorul înregistrat, importatorul autorizat sau reprezentantul fiscal:
+a) înregistrează întârzieri de la plata accizelor peste termenul prevăzut la art. 433 din Codul fiscal, autoritatea fiscală teritorială dispune executarea garanției și comunică acest fapt autorității vamale teritoriale, în termen de cel mult două zile lucrătoare de la data executării garanției;
+b) înregistrează întârzieri de la plata altor obligații fiscale de natura celor administrate de Agenția Națională de Administrare Fiscală, în sensul art. 157 din Codul de procedură fiscală, cu mai mult de 30 de zile față de termenul legal de plată, autoritatea fiscală teritorială dispune executarea garanției și comunică acest fapt autorității vamale teritoriale în termen de cel mult două zile lucrătoare de la data executării garanției.
+----------
+Alin. (34) al pct. 8 din titlul VIII din Codul fiscal a fost modificat de pct. 2 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
+(35) Garanțiile constituite de antrepozitarii autorizați se depun la autoritatea fiscală teritorială în termen de maximum 30 de zile lucrătoare de la data când devine valabilă autorizația. Diferențele rezultate din actualizarea sau executarea garanției constituite de antrepozitarii autorizați, destinatarii înregistrați, expeditorii înregistrați, importatorii autorizați și reprezentanții fiscali se regularizează prin depunerea la autoritatea fiscală teritorială, în termen de maximum 30 de zile lucrătoare de la data actualizării sau executării garanției, după caz, a unui depozit în numerar sau a unei garanții personale. În termen de 5 zile lucrătoare de la data constituirii/reîntregirii garanției, autoritatea fiscală teritorială transmite la autoritatea vamală teritorială o copie a documentului care atestă constituirea/ reîntregirea garanției. Autoritatea vamală teritorială înștiințează comisia sau comisia teritorială, după caz.
+----------
+Alin. (35) al pct. 8 din titlul VIII din Codul fiscal a fost modificat de pct. 2 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
+(36) În toate situațiile, valoarea accizelor care constituie baza de calcul pentru stabilirea/actualizarea garanției se determină prin aplicarea nivelurilor accizelor în vigoare la momentul constituirii garanției, prevăzute în anexa nr. 1 la titlul VIII - Accize și alte taxe speciale din Codul fiscal, actualizate potrivit art. 342 din Codul fiscal.
+(37) Orice antrepozitar autorizat poate să asigure, la cerere, o singură garanție care să acopere riscul de neplată a accizelor pentru toate antrepozitele fiscale ale acelui antrepozitar autorizat. Valoarea garanției totale va fi egală cu suma garanțiilor aferente fiecărui antrepozit fiscal deținut de către antrepozitarul autorizat.
+(38) În cazul antrepozitarului autorizat pentru producție de alcool etilic și băuturi alcoolice în sistem integrat, garanția va fi stabilită în funcție de producția realizată cea mai mare, respectiv a alcoolului etilic ca materie primă sau a băuturilor alcoolice.
+(39) În cazul antrepozitarului autorizat, destinatarului înregistrat și expeditorului înregistrat, comisia sau, după caz, comisia teritorială aprobă reducerea garanției, la cerere, după cum urmează:
+a) cu 50%, în situația în care în ultimii 2 ani consecutivi de activitate pentru care a fost autorizat nu a înregistrat obligații fiscale restante la bugetul general consolidat, de natura celor administrate de Agenția Națională de Administrare Fiscală, în sensul art. 157 din Codul de procedură fiscală, pentru care s-a dispus executarea garanției și a fost începută procedura de executare silită;
+b) cu 75%, în situația în care în ultimii 3 ani consecutivi de activitate pentru care a fost autorizat nu a înregistrat obligații fiscale restante la bugetul general consolidat, de natura celor administrate de Agenția Națională de Administrare Fiscală, în sensul art. 157 din Codul de procedură fiscală, pentru care s-a dispus executarea garanției și a fost începută procedura de executare silită.
+(40) Nivelul de reducere a garanției stabilit potrivit prevederilor alin. (39) rămâne în vigoare până la o decizie ulterioară a comisiei sau a comisiei teritoriale, după caz, chiar dacă în acest interval de timp a intervenit actualizarea garanției.
+(41) Nivelul de reducere a garanției stabilit potrivit prevederilor alin. (39) rămâne neschimbat în cazul în care antrepozitarul autorizat solicită autorizarea unui nou loc ca antrepozit fiscal sau solicită reautorizarea.
+(42) Garanția poate fi deblocată, total sau parțial, la solicitarea operatorului economic, cu viza autorității fiscale teritoriale, numai după verificarea asupra conformării cu prevederile legale ale titlului VIII din Codul fiscal.
