@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2017-05-05"
-document_id: 188274
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188274"
+consolidation: "2017-06-13"
+document_id: 189755
+source: "https://legislatie.just.ro/Public/DetaliiDocument/189755"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2017-05-05. Source: https://legislatie.just.ro/Public/DetaliiDocument/188274
+Legea nr. 207/2015, consolidated form in force from 2017-06-13. Source: https://legislatie.just.ro/Public/DetaliiDocument/189755
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
@@ -304,6 +304,7 @@ Legea nr. 207/2015, consolidated form in force from 2017-05-05. Source: https://
 - [Articolul 291 - Sfera de aplicare și condițiile schimbului automat obligatoriu de informații](art-291.md)
 - [Articolul 291^1 - Domeniul de aplicare și condițiile schimbului obligatoriu de informații privind deciziile fiscale anticipate cu aplicare transfrontalieră și acordurile prealabile privind prețul de transfer](art-291_1.md)
 - [Articolul 291^2 - Statistici privind schimburile automate](art-291_2.md)
+- [Articolul 291^3 - Domeniul de aplicare și condițiile schimbului automat obligatoriu de informații cu privire la raportul pentru fiecare țară în parte](art-291_3.md)
 - [Articolul 292 - Sfera de aplicare și condițiile schimbului spontan de informații](art-292.md)
 - [Articolul 293 - Termene pentru schimbul spontan de informații](art-293.md)
 - [Articolul 294 - Sfera de aplicare și condiții](art-294.md)
@@ -370,3 +371,4 @@ Legea nr. 207/2015, consolidated form in force from 2017-05-05. Source: https://
 - [Articolul 354 - Abrogări](art-354.md)
 - [Anexa 1 - NORME](anexa-1.md)
 - [Anexa 2 - NORME SUPLIMENTARE](anexa-2.md)
+- [Anexa 3](anexa-3.md)
