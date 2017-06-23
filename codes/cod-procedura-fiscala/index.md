@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2017-06-13"
-document_id: 189755
-source: "https://legislatie.just.ro/Public/DetaliiDocument/189755"
+consolidation: "2017-06-23"
+document_id: 189759
+source: "https://legislatie.just.ro/Public/DetaliiDocument/189759"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2017-06-13. Source: https://legislatie.just.ro/Public/DetaliiDocument/189755
+Legea nr. 207/2015, consolidated form in force from 2017-06-23. Source: https://legislatie.just.ro/Public/DetaliiDocument/189759
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
