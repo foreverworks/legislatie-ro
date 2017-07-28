@@ -2,14 +2,14 @@
 code: "cod-penal"
 title: "Codul penal"
 act: "Legea nr. 286/2009"
-consolidation: "2017-07-24"
-document_id: 191357
-source: "https://legislatie.just.ro/Public/DetaliiDocument/191357"
+consolidation: "2017-07-28"
+document_id: 191366
+source: "https://legislatie.just.ro/Public/DetaliiDocument/191366"
 ---
 
 # Codul penal
 
-Legea nr. 286/2009, consolidated form in force from 2017-07-24. Source: https://legislatie.just.ro/Public/DetaliiDocument/191357
+Legea nr. 286/2009, consolidated form in force from 2017-07-28. Source: https://legislatie.just.ro/Public/DetaliiDocument/191366
 
 - [Articolul 1 - Legalitatea incriminării](art-1.md)
 - [Articolul 2 - Legalitatea sancțiunilor de drept penal](art-2.md)
@@ -314,7 +314,7 @@ Legea nr. 286/2009, consolidated form in force from 2017-07-24. Source: https://
 - [Articolul 298 - Neglijența în serviciu](art-298.md)
 - [Articolul 299 - Folosirea abuzivă a funcției în scop sexual](art-299.md)
 - [Articolul 300 - Uzurparea funcției](art-300.md)
-- [Articolul 301 - Conflictul de interese](art-301.md)
+- [Articolul 301 - Folosirea funcției pentru favorizarea unor persoane](art-301.md)
 - [Articolul 302 - Violarea secretului corespondenței](art-302.md)
 - [Articolul 303 - Divulgarea informațiilor secrete de stat](art-303.md)
 - [Articolul 304 - Divulgarea informațiilor secrete de serviciu sau nepublice](art-304.md)
