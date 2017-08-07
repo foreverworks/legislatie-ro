@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "4"
 path: ["Titlul I","Capitolul II"]
-since: "2016-08-12"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/179907"
+since: "2017-08-07"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/191867"
 ---
 
 # Articolul 4
@@ -19,6 +19,4 @@ d) în caz de forță majoră, respectiv în caz de război, catastrofe sau peri
 
 ## Note
 
-> ──────────
 > **) A se vedea Legea nr. 395/2005 privind suspendarea pe timp de pace a serviciului militar obligatoriu și trecerea la serviciul militar pe bază de voluntariat, publicată în Monitorul Oficial al României, Partea I, nr. 1.155 din 20 decembrie 2005, cu modificările ulterioare.
-> ──────────

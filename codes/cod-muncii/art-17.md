@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "17"
 path: ["Titlul II","Capitolul I"]
-since: "2012-07-27"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/139946"
+since: "2017-08-07"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/191867"
 ---
 
 # Articolul 17
@@ -27,6 +27,10 @@ l) durata normală a muncii, exprimată în ore/zi și ore/săptămână;
 m) indicarea contractului colectiv de muncă ce reglementează condițiile de muncă ale salariatului;
 n) durata perioadei de probă.
 (4) Elementele din informarea prevăzută la alin. (3) trebuie să se regăsească și în conținutul contractului individual de muncă.
-(5) Orice modificare a unuia dintre elementele prevăzute la alin. (3) în timpul executării contractului individual de muncă impune încheierea unui act adițional la contract, într-un termen de 20 de zile lucrătoare de la data apariției modificării, cu excepția situațiilor în care o asemenea modificare este prevăzută în mod expres de lege.
+(5) Orice modificare a unuia dintre elementele prevăzute la alin. (3) în timpul executării contractului individual de muncă impune încheierea unui act adițional la contract, anterior producerii modificării, cu excepția situațiilor în care o asemenea modificare este prevăzută în mod expres de lege sau în contractul colectiv de muncă aplicabil.
 (6) La negocierea, încheierea sau modificarea contractului individual de muncă, oricare dintre părți poate fi asistată de terți, conform propriei opțiuni, cu respectarea prevederilor alin. (7).
 (7) Cu privire la informațiile furnizate salariatului, prealabil încheierii contractului individual de muncă, între părți poate interveni un contract de confidențialitate.
+
+## Note
+
+> (la 07-08-2017, Alineatul (5) din Articolul 17 , Capitolul I , Titlul II a fost modificat de Punctul 3, Articolul I din ORDONANȚA DE URGENȚĂ nr. 53 din 4 august 2017, publicată în MONITORUL OFICIAL nr. 644 din 07 august 2017 )
