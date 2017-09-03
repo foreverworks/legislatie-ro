@@ -1,13 +1,13 @@
 ---
 code: "cod-procedura-fiscala"
 kind: "annex"
-article: "Anexa 3"
+article: "Anexa nr. 3"
 path: []
-since: "2017-06-13"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/189755"
+since: "2017-09-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/192623"
 ---
 
-# Anexa 3
+# Anexa nr. 3
 
 NORME
 de raportare pentru grupurile de întreprinderi multinaționale

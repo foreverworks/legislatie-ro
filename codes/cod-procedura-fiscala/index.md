@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2017-06-23"
-document_id: 189759
-source: "https://legislatie.just.ro/Public/DetaliiDocument/189759"
+consolidation: "2017-09-03"
+document_id: 192623
+source: "https://legislatie.just.ro/Public/DetaliiDocument/192623"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2017-06-23. Source: https://legislatie.just.ro/Public/DetaliiDocument/189759
+Legea nr. 207/2015, consolidated form in force from 2017-09-03. Source: https://legislatie.just.ro/Public/DetaliiDocument/192623
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
@@ -93,7 +93,7 @@ Legea nr. 207/2015, consolidated form in force from 2017-06-23. Source: https://
 - [Articolul 80 - Identificarea contribuabilului/plătitorului în mediul electronic](art-80.md)
 - [Articolul 81 - Sfera activității de înregistrare fiscală](art-81.md)
 - [Articolul 82 - Obligația de înregistrare fiscală](art-82.md)
-- [Articolul 83 - Prevederi speciale privind înregistrarea fiscală a persoanelor fizice nerezidente](art-83.md)
+- [Articolul 83 - Prevederi speciale privind înregistrarea fiscală a persoanelor nerezidente](art-83.md)
 - [Articolul 84 - Identificarea contribuabilului/plătitorului în relația cu organul fiscal local](art-84.md)
 - [Articolul 85 - Declararea filialelor și sediilor secundare](art-85.md)
 - [Articolul 86 - Forma și conținutul declarației de înregistrare fiscală](art-86.md)
@@ -211,7 +211,7 @@ Legea nr. 207/2015, consolidated form in force from 2017-06-23. Source: https://
 - [Articolul 198 - Penalitate](art-198.md)
 - [Articolul 199 - Pierderea valabilității eșalonării la plată și consecințele pierderii acesteia](art-199.md)
 - [Articolul 200 - Menținerea eșalonării la plată](art-200.md)
-- [Articolul 201 - Dobânzi și majorări de întârziere în cazul pierderii valabilității eșalonării la plată](art-201.md)
+- [Articolul 201 - Dobânzi în cazul pierderii valabilității eșalonării la plată](art-201.md)
 - [Articolul 202 - Executarea garanțiilor](art-202.md)
 - [Articolul 203 - Suspendarea executării silite](art-203.md)
 - [Articolul 204 - Regimul special al obligațiilor fiscale de a căror plată depinde menținerea autorizației, acordului ori a altui act administrativ similar](art-204.md)
@@ -238,6 +238,7 @@ Legea nr. 207/2015, consolidated form in force from 2017-06-23. Source: https://
 - [Articolul 225 - Executarea silită împotriva unei asocieri fără personalitate juridică](art-225.md)
 - [Articolul 226 - Titlul executoriu și condițiile pentru începerea executării silite](art-226.md)
 - [Articolul 227 - Reguli privind executarea silită](art-227.md)
+- [Articolul 227^1 - Reguli speciale privind începerea sau continuarea executării silite](art-227_1.md)
 - [Articolul 228 - Obligația de informare](art-228.md)
 - [Articolul 229 - Precizarea naturii debitului](art-229.md)
 - [Articolul 230 - Somația](art-230.md)
@@ -277,6 +278,11 @@ Legea nr. 207/2015, consolidated form in force from 2017-06-23. Source: https://
 - [Articolul 264 - Conversia în acțiuni a obligațiilor fiscale](art-264.md)
 - [Articolul 265 - Conduita organului fiscal în cazul insolvabilității și al deschiderii procedurii insolvenței potrivit Legii nr. 85/2014](art-265.md)
 - [Articolul 266 - Anularea creanțelor fiscale](art-266.md)
+- [Articolul 266^1 - Sfera de aplicare](art-266_1.md)
+- [Articolul 266^2 - Comunicarea actelor de executare silită în cazuri speciale](art-266_2.md)
+- [Articolul 266^3 - Executarea silită în cazul debitorilor insolvenți](art-266_3.md)
+- [Articolul 266^4 - Titlul executoriu și condițiile pentru începerea executării silite](art-266_4.md)
+- [Articolul 266^5 - Condițiile începerii executării silite cazuri speciale](art-266_5.md)
 - [Articolul 267 - Dispoziții speciale privind colectarea](art-267.md)
 - [Articolul 268 - Posibilitatea de contestare](art-268.md)
 - [Articolul 269 - Forma și conținutul contestației](art-269.md)
@@ -350,6 +356,9 @@ Legea nr. 207/2015, consolidated form in force from 2017-06-23. Source: https://
 - [Articolul 333 - Aplicarea altor acorduri privind asistența](art-333.md)
 - [Articolul 334 - Norme de aplicare](art-334.md)
 - [Articolul 335 - Raportare](art-335.md)
+- [Articolul 335^1 - Scopul](art-335_1.md)
+- [Articolul 335^2 - Sfera de aplicare](art-335_2.md)
+- [Articolul 335^3 - Autoritatea competentă](art-335_3.md)
 - [Articolul 336 - Contravenții](art-336.md)
 - [Articolul 337 - Contravenții în cazul declarațiilor recapitulative](art-337.md)
 - [Articolul 338 - Constatarea contravențiilor și aplicarea sancțiunilor](art-338.md)
@@ -369,6 +378,6 @@ Legea nr. 207/2015, consolidated form in force from 2017-06-23. Source: https://
 - [Articolul 352 - Aplicarea legii noi și ultraactivarea legii vechi](art-352.md)
 - [Articolul 353 - Intrarea în vigoare](art-353.md)
 - [Articolul 354 - Abrogări](art-354.md)
-- [Anexa 1 - NORME](anexa-1.md)
-- [Anexa 2 - NORME SUPLIMENTARE](anexa-2.md)
-- [Anexa 3](anexa-3.md)
+- [Anexa nr. 1 - NORME](anexa-nr-1.md)
+- [Anexa nr. 2 - NORME SUPLIMENTARE](anexa-nr-2.md)
+- [Anexa nr. 3](anexa-nr-3.md)

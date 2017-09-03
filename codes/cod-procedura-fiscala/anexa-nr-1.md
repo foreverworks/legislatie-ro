@@ -1,13 +1,13 @@
 ---
 code: "cod-procedura-fiscala"
 kind: "annex"
-article: "Anexa 1"
+article: "Anexa nr. 1"
 path: []
-since: "2016-05-12"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/178457"
+since: "2017-09-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/192623"
 ---
 
-# Anexa 1 - NORME
+# Anexa nr. 1 - NORME
 
 de raportare și de diligență fiscală pentru schimbul
 de informații referitoare la conturile financiare

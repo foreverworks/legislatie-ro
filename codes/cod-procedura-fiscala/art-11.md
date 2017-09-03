@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "11"
 path: ["Titlul I","Capitolul II"]
-since: "2016-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/172697"
+since: "2017-09-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/192623"
 ---
 
 # Articolul 11 - Secretul fiscal
@@ -15,7 +15,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/172697"
 a) autorităților publice, în scopul îndeplinirii obligațiilor prevăzute de lege;
 b) autorităților fiscale ale altor țări, în condiții de reciprocitate, în baza unor instrumente juridice internaționale semnate de România și care cuprind prevederi privind cooperarea administrativă în domeniul fiscal și/sau recuperarea creanțelor fiscale;
 c) autorităților judiciare competente, potrivit legii;
-d) oricărui solicitant, cu acordul scris al contribuabilului/plătitorului despre care au fost solicitate informații;
+d) oricărui solicitant, cu acordul scris al contribuabilului/ plătitorului despre care au fost solicitate informații. Prin acord scris se înțelege ca acordul să fie emis fie pe suport hârtie, fie în formă electronică, exprimat în condițiile legii;
 e) în alte cazuri prevăzute expres de lege.
 (4) Autoritatea care primește informații fiscale este obligată să păstreze secretul asupra informațiilor primite.
 (5) Este permisă transmiterea informațiilor de natura celor prevăzute la alin. (1), inclusiv pentru perioada în care a avut calitatea de contribuabil/plătitor:
@@ -30,3 +30,7 @@ b) ori de câte ori, prin acte administrative sau prin hotărâri judecătoreșt
 ----------
 Alin. (9) al art. 11 a fost modificat de pct. 2 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin modificarea unei sintagme.
 (10) Prelucrarea datelor cu caracter personal de către organele fiscale centrale și locale se realizează cu respectarea prevederilor Legii nr. 677/2001 pentru protecția persoanelor cu privire la prelucrarea datelor cu caracter personal și libera circulație a acestor date, cu modificările și completările ulterioare.
+
+## Note
+
+> (la 03-09-2017, Litera d) din Alineatul (3) , Articolul 11 , Capitolul II , Titlul I a fost modificată de Punctul 3, Articolul I din ORDONANȚA nr. 30 din 30 august 2017, publicată în MONITORUL OFICIAL nr. 708 din 31 august 2017 )

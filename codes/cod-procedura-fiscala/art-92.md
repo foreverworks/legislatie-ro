@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "92"
 path: ["Titlul IV"]
-since: "2017-05-05"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188274"
+since: "2017-09-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/192623"
 ---
 
 # Articolul 92 - Registrul contribuabililor/plătitorilor inactivi/reactivați
@@ -17,6 +17,7 @@ d) inactivitatea temporară înscrisă la registrul comerțului;
 e) durata de funcționare a societății este expirată;
 f) societatea nu mai are organe statutare;
 g) durata deținerii spațiului cu destinația de sediu social este expirată.
+(1^1) Prin excepție de la prevederile alin. (1), contribuabilul/ plătitorul pentru care s-a deschis procedura insolvenței în formă simplificată, contribuabilul/plătitorul care a intrat în faliment sau contribuabilul/plătitorul pentru care s-a pronunțat ori a fost adoptată o hotărâre de dizolvare este declarat inactiv doar dacă se află în situația prevăzută la alin. (1) lit. a).
 (2) În cazul prevăzut la alin. (1) lit. a), declararea în inactivitate nu se poate face înainte de împlinirea termenului de 15 zile prevăzut la art. 107 alin. (1).
 (3) În cazurile prevăzute la alin. (1) lit. f) și g), declararea în inactivitate se va face după împlinirea termenului de 30 de zile de la comunicarea către contribuabil/plătitor a unei notificări referitoare la situațiile respective.
 (4) Declararea ca inactiv a contribuabilului/plătitorului, precum și reactivarea acestuia se efectuează de către organul fiscal central, prin decizie, emisă conform competențelor și procedurii stabilite prin ordin al președintelui A.N.A.F., care se comunică contribuabilului/plătitorului.
@@ -40,6 +41,8 @@ e) alte mențiuni.
 (14) Procedura de aplicare a prezentului articol se aprobă prin ordin al președintelui A.N.A.F.
 
 ## Note
+
+> (la 03-09-2017, Articolul 92 din Titlul IV a fost completat de Punctul 18, Articolul I din ORDONANȚA nr. 30 din 30 august 2017, publicată în MONITORUL OFICIAL nr. 708 din 31 august 2017 )
 
 > (la 06-12-2016, Alineatul (5) din Articolul 92 , Titlul IV a fost modificat de Punctul 2, Articolul II din ORDONANȚA DE URGENȚĂ nr. 84 din 16 noiembrie 2016, publicată în MONITORUL OFICIAL nr. 977 din 06 decembrie 2016 )
 

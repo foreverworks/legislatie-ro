@@ -1,13 +1,13 @@
 ---
 code: "cod-procedura-fiscala"
 kind: "annex"
-article: "Anexa 2"
+article: "Anexa nr. 2"
 path: []
-since: "2016-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/172697"
+since: "2017-09-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/192623"
 ---
 
-# Anexa 2 - NORME SUPLIMENTARE
+# Anexa nr. 2 - NORME SUPLIMENTARE
 
 de raportare și de diligență fiscală pentru schimbul
 de informații referitoare la conturile financiare
