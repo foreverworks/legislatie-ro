@@ -1,14 +1,15 @@
 ---
 code: "opanaf-587-2016"
 kind: "annex"
-article: "Anexa 5"
+article: "Anexa nr. 5"
 path: []
-since: "2016-03-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/176843"
+since: "2017-10-13"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/193575"
 ---
 
-# Anexa 5 - INSTRUCȚIUNI
+# Anexa nr. 5
 
+INSTRUCȚIUNI
 de completare a formularului 710 "Declarație rectificativă",
 cod 14.13.01.00/r
 I. Depunerea declarației
@@ -18,6 +19,7 @@ Declarația nu poate fi depusă după anularea rezervei verificării ulterioare,
 a) situația în care corecția se datorează îndeplinirii sau neîndeplinirii unei condiții prevăzute de lege care impune corectarea bazei de impozitare și/sau a creanței fiscale aferente;
 b) situația în care prin hotărâri judecătorești definitive s-au stabilit în sarcina plătitorului obligații de plată reprezentând venituri sau diferențe de venituri către beneficiarii acestora care generează obligații fiscale aferente unor perioade pentru care s-a anulat rezerva verificării ulterioare.
 În situația în care contribuabilul/plătitorul depune declarația după anularea rezervei verificării ulterioare, se bifează rubrica "Declarație depusă după anularea rezervei verificării ulterioare" și se completează temeiul legal pentru corectarea creanței fiscale, în rubrica prevăzută în acest scop.
+În situația îndeplinirii de către succesorii persoanelor/entităților care și-au încetat existența a obligațiilor fiscale aferente perioadei în care persoana/entitatea a avut calitatea de subiect de drept fiscal, se bifează rubrica «Declarație depusă potrivit art. 90 alin. (4) din Legea nr. 207/2015 privind Codul de procedură fiscală» și se completează codul de identificare fiscală al succesorului. De asemenea, la secțiunea «Date de identificare a contribuabilului/plătitorului», la rubrica «Cod de identificare fiscală» se înscrie codul de identificare fiscală al entității care și-a încetat existența.
 Declarația rectificativă se depune la organul fiscal în a cărui evidență fiscală contribuabilul este înregistrat ca plătitor de impozite și taxe.
 Declarația privind obligațiile de plată la bugetul de stat se completează cu ajutorul programului de asistență.
 Formularul se depune la organul fiscal competent, în format PDF, cu fișier XML atașat, pe suport CD, însoțit de formatul hârtie, semnat conform legii, sau se transmite prin mijloace electronice de transmitere la distanță, în conformitate cu prevederile legale în vigoare.
@@ -35,3 +37,7 @@ Coloana "Suma inițială":
 Rândurile 1-4 se completează după caz, înscriindu-se suma care s-a completat eronat în declarația care se rectifică, respectiv formularul 100 "Declarație privind obligațiile de plată la bugetul de stat", sau, după caz, formularul 710 "Declarație rectificativă".
 Coloana "Suma corectată":
 Rândurile 1-4 se completează după caz, înscriindu-se suma corectă reprezentând impozitul sau taxa datorat/datorată în perioada la care se referă declarația corectată.
+
+## Note
+
+> (la 13-10-2017, Anexa nr. 5 a fost completata de Punctul 4, Articolul I din ORDINUL nr. 2.935 din 11 octombrie 2017, publicat în MONITORUL OFICIAL nr. 812 din 13 octombrie 2017 )

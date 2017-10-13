@@ -1,14 +1,15 @@
 ---
 code: "opanaf-587-2016"
 kind: "annex"
-article: "Anexa 6"
+article: "Anexa nr. 6"
 path: []
-since: "2017-03-10"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/186688"
+since: "2017-10-13"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/193575"
 ---
 
-# Anexa 6 - CARACTERISTICI
+# Anexa nr. 6
 
+CARACTERISTICI
 de tipărire, modul de difuzare, de utilizare și
 de păstrare a formularelor
 1. Denumire: 100 "Declarație privind obligațiile de plată la bugetul de stat", cod 14.13.01.99/bs
