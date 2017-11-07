@@ -1,0 +1,14 @@
+---
+code: "omfp-1802-2014-reglementari"
+kind: "point"
+article: "556^5"
+path: ["Capitolul 8","Secțiunea 8.14"]
+since: "2017-11-07"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/194310"
+---
+
+# Capitolul 8, Secțiunea 8.14, punctul 556^5
+
+- Auditorul statutar sau firma de audit verifică dacă s-a furnizat declarația nefinanciară consolidată menționată la pct. 556^1 sau raportul separat menționat la pct. 556^4.
+----------
+Pct. 556^5 a fost introdus de pct. 3 al art. I din ORDINUL nr. 1.938 din 17 august 2016, publicat în MONITORUL OFICIAL nr. 680 din 2 septembrie 2016.

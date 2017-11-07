@@ -1,0 +1,43 @@
+---
+code: "omfp-1802-2014-reglementari"
+kind: "point"
+article: "8"
+path: ["Capitolul 1","Secțiunea 1.2"]
+since: "2017-11-07"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/194310"
+---
+
+# Capitolul 1, Secțiunea 1.2, punctul 8
+
+- În înțelesul prezentelor reglementări se aplică următoarele definiții:
+1. entități de interes public înseamnă societățile/companiile naționale, societățile cu capital integral sau majoritar de stat și regiile autonome;
+2. interes de participare înseamnă drepturi în capitalul altor entități, reprezentate sau nu prin certificate, care, prin crearea unei legături durabile cu aceste entități, sunt destinate să contribuie la activitatea entității care deține drepturile respective. Deținerea unei părți din capitalul unei alte entități reprezintă un interes de participare, dacă depășește un prag procentual de 20%;
+3. parte legată are același înțeles ca în standardele internaționale de contabilitate adoptate în conformitate cu Regulamentul (CE) nr. 1.606/2002 al Parlamentului European și al Consiliului din 19 iulie 2002 privind aplicarea standardelor internaționale de contabilitate*1).
+Sunt avute în vedere prevederile secțiunii 6.4 "Părți legate";
+4. active imobilizate înseamnă activele care sunt destinate să servească o perioadă îndelungată activitățile entității, respectiv mai mare de un an;
+5. cifră de afaceri netă înseamnă sumele obținute din vânzarea de produse și prestarea de servicii după deducerea reducerilor comerciale și a taxei pe valoarea adăugată și a altor impozite direct legate de cifra de afaceri;
+6. cost de achiziție înseamnă prețul datorat și eventualele cheltuieli conexe minus eventualele reduceri ale costului de achiziție.
+În acest sens, costul de achiziție al bunurilor cuprinde prețul de cumpărare, taxele de import și alte taxe (cu excepția acelora pe care persoana juridică le poate recupera de la autoritățile fiscale), cheltuielile de transport, manipulare și alte cheltuieli care pot fi atribuibile direct achiziției bunurilor respective.
+În costul de achiziție se includ, de asemenea, comisioanele, taxele notariale, cheltuielile cu obținerea de autorizații și alte cheltuieli nerecuperabile, atribuibile direct bunurilor respective.
+Cheltuielile de transport sunt incluse în costul de achiziție și atunci când funcția de aprovizionare este externalizată;
+7. cost de producție înseamnă prețul de achiziție al materiilor prime și al materialelor consumabile și alte cheltuieli care pot fi atribuite direct bunului în cauză.
+Costul de producție sau de prelucrare al stocurilor, precum și costul de producție al imobilizărilor cuprind cheltuielile directe aferente producției, și anume: materiale directe, energie consumată în scopuri tehnologice, manoperă directă și alte cheltuieli directe de producție, costul proiectării produselor, precum și cota cheltuielilor indirecte de producție alocată în mod rațional ca fiind legată de fabricația acestora.
+Costurile de conversie (prelucrare) a stocurilor includ costurile direct legate de unitățile produse, cum ar fi costurile cu manopera directă. De asemenea, ele includ și alocarea sistematică a regiei fixe și variabile de producție generată de transformarea materialelor în produse finite. Regia fixă de producție constă în acele costuri indirecte de producție care rămân relativ constante, indiferent de volumul producției, cum sunt: amortizarea, întreținerea secțiilor și utilajelor, precum și costurile cu conducerea și administrarea secțiilor. Regia variabilă de producție constă în acele costuri indirecte de producție care variază direct proporțional sau aproape direct proporțional cu volumul producției, cum sunt materialele indirecte și forța de muncă indirectă.
+Alocarea regiei fixe de producție asupra costurilor de conversie se face pe baza capacității normale a instalațiilor de producție. Nivelul real de producție poate fi folosit dacă se consideră că acesta aproximează capacitatea normală. Valoarea cheltuielilor cu regia fixă alocate fiecărei unități de producție nu se majorează ca urmare a obținerii unei producții scăzute sau a neutilizării unor echipamente. Cheltuielile de regie nealocate sunt recunoscute drept cheltuială în perioada în care sunt suportate. În perioadele în care se înregistrează o producție neobișnuit de mare, valoarea cheltuielilor cu regia fixă alocate fiecărei unități de producție este diminuată, astfel încât stocurile să nu fie evaluate la o valoare mai mare decât costul lor. Regia variabilă de producție este alocată fiecărei unități de producție pe baza folosirii reale a instalațiilor de producție.
+Un proces de producție poate conduce la obținerea simultană a mai multor produse, de exemplu, în cazul obținerii produselor cuplate sau în cazul în care există un produs principal și altul secundar. Atunci când costurile de conversie nu se pot identifica distinct, pentru fiecare produs în parte, acestea se alocă pe baza unei metode raționale, aplicate cu consecvență. Alocarea se poate baza, de exemplu, pe valoarea de vânzare relativă a fiecărui produs, fie în stadiul de producție în care produsele devin identificabile în mod distinct, fie în momentul finalizării procesului de producție. Prin natura lor, majoritatea produselor secundare au o valoare nesemnificativă. În acest caz, ele sunt adesea evaluate la valoarea realizabilă netă și această valoare se deduce din costul produsului principal. Ca urmare, valoarea contabilă a produsului principal nu diferă în mod semnificativ de costul său.
+În situația în care anumite costuri (regii) generale sau costuri de proiectare a produselor pot fi identificate ca având legătură cu unele stocuri, acestea se includ în costul stocurilor respective.
+În măsura în care prestatorii de servicii au stocuri, ei le evaluează la costurile lor de producție. Aceste costuri constau, în primul rând, în manoperă și în alte costuri legate de personalul direct angajat în furnizarea serviciilor, inclusiv personalul însărcinat cu supravegherea, precum și în cheltuielile de regie de atribuit. Manopera și alte costuri legate de vânzare și de personalul angajat în administrația generală nu se includ, ci sunt recunoscute drept cheltuieli în perioada în care sunt suportate. Costul stocurilor unui prestator de servicii nu include marjele de profit sau cheltuielile de regie neatribuibile, care sunt adesea încorporate în prețurile facturate de prestatorii de servicii.
+În costul de producție al bunului se include o proporție rezonabilă din cheltuielile de regie fixe sau variabile atribuibile indirect bunului în cauză, în măsura în care acestea se referă la perioada de producție. Includerea în costul stocurilor a regiilor generale poate fi adecvată în măsura în care reprezintă costuri suportate pentru a aduce stocurile în locul și forma dorite.
+În costul de producție nu se includ costurile de distribuție;
+8. ajustări de valoare înseamnă ajustările destinate să țină cont de modificările valorilor activelor individuale, stabilite la data bilanțului, indiferent dacă modificarea este definitivă sau nu.
+Ajustările negative de valoare pot fi: ajustări permanente, denumite în continuare amortizări, și/sau ajustări provizorii, denumite în continuare ajustări pentru depreciere sau pierdere de valoare, în funcție de caracterul permanent sau provizoriu al ajustării respective;
+9. societate-mamă înseamnă o entitate care controlează una sau mai multe filiale;
+10. filială înseamnă o entitate controlată de o societate-mamă, inclusiv orice filială a societății-mamă care le conduce;
+11. grup înseamnă o societate-mamă și toate filialele acesteia;
+12. entități afiliate înseamnă două sau mai multe entități din cadrul unui grup;
+13. entitate asociată înseamnă o entitate în care o altă entitate are un interes de participare și ale cărei politici de exploatare și financiare fac obiectul unei influențe semnificative exercitate de cealaltă entitate. Se consideră că o entitate exercită o influență semnificativă asupra altei entități dacă deține cel puțin 20% din drepturile de vot ale acționarilor sau asociaților respectivei entități. Ca urmare, existența unei entități asociate presupune îndeplinirea cumulativă a două condiții, respectiv deținerea unui interes de participare în cealaltă entitate și exercitarea influenței semnificative asupra politicilor de exploatare și financiare ale acesteia;
+14. prag de semnificație înseamnă statutul informațiilor în cazul în care se poate anticipa în mod rezonabil că omiterea sau prezentarea eronată a acestora influențează deciziile pe care utilizatorii le adoptă pe baza situațiilor financiare ale entității. Pragul de semnificație al elementelor individuale se evaluează în contextul altor elemente similare.
+
+## Note
+
+> *1) JO L 243, 11.9.2002, p. 1.
