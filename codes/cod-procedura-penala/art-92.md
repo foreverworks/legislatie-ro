@@ -3,12 +3,13 @@ code: "cod-procedura-penala"
 kind: "article"
 article: "92"
 path: ["Partea GENERALĂ","Titlul III","Capitolul VII"]
-since: "2014-02-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/150783"
+since: "2017-11-10"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/195357"
 ---
 
-# Articolul 92 - Drepturile avocatului suspectului și inculpatului
+# Articolul 92
 
+Drepturile avocatului suspectului și inculpatului
 ----------
 Denumirea marginală a art. 92 a fost modificată de pct. 53 al art. 102, Titlul III din LEGEA nr. 255 din 19 iulie 2013, publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013.
 (1) În cursul urmăririi penale, avocatul suspectului sau inculpatului are dreptul să asiste la efectuarea oricărui act de urmărire penală, cu excepția:
