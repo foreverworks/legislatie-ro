@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 4"
 path: []
-since: "2017-10-13"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/193575"
+since: "2017-12-28"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/195920"
 ---
 
 # Anexa nr. 4
@@ -21,7 +21,7 @@ Declarația nu poate fi depusă și nu poate fi corectată după anularea rezerv
 - până la data de 25 inclusiv a lunii următoare perioadei de raportare, potrivit pct. 1.1 și 1.2;
 - la alte termene, astfel cum este prevăzut pentru obligațiile de plată menționate la pct. 1.3.
 1.1. Lunar, pentru obligațiile de plată reprezentând:
-a) impozit pe venitul persoanelor fizice: impozit pe veniturile din dividende distribuite persoanelor fizice, impozit pe veniturile din dobânzi, impozit pe veniturile din premii, impozit pe veniturile din jocuri de noroc, impozit pe veniturile din transferul proprietăților imobiliare din patrimoniul personal, impozit pe veniturile din alte surse, datorat de persoanele fizice, impozit pe veniturile din pensii;
+a) impozit pe venitul persoanelor fizice: impozit pe veniturile din dividende distribuite persoanelor fizice, impozit pe veniturile din dobânzi, impozit pe veniturile din premii, impozit pe veniturile din jocuri de noroc, impozit pe veniturile din transferul proprietăților imobiliare din patrimoniul personal, impozit pe veniturile din pensii, impozit pe veniturile din drepturi de proprietate intelectuală, impozit pe veniturile din arendarea bunurilor agricole, impozit pe veniturile din alte surse, datorat de persoanele fizice;
 b) accize, cu excepția situațiilor prevăzute la pct. 1.3;
 c) impozit pe dividende distribuite/plătite persoanelor juridice;
 d) impozit pe veniturile obținute din România de nerezidenți, persoane fizice/juridice, respectiv obținute de persoane nerezidente care fac parte dintr-o asociere/entitate transparentă fiscal fără personalitate juridică, conform titlului VI din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, sau conform convențiilor de evitare a dublei impuneri încheiate de România cu alte state;
@@ -41,6 +41,7 @@ c) impozitul pe profit datorat de persoane juridice române și persoanele jurid
 d) impozit pe veniturile microîntreprinderilor;
 e) redevențe miniere și petroliere;
 f) redevențe rezultate din contractele de concesiune, arendă și alte contracte de exploatare eficientă a terenurilor cu destinație agricolă.
+g) impozit pe veniturile realizate de persoanele fizice dintro asociere cu o persoană juridică contribuabil potrivit titlului II din Legea nr. 227/2015, cu modificările și completările ulterioare, impozit pe veniturile obținute de persoanele fizice dintr-o asociere cu o persoană juridică contribuabil potrivit Legii nr. 170/2016, impozit pe veniturile realizate de persoanele fizice dintr-o asociere cu o persoană juridică contribuabil potrivit titlului III din Legea nr. 227/2015, cu modificările și completările ulterioare.
 1.3. Alte termene:
 a) până la data de 25 decembrie, pentru plățile anticipate aferente trimestrului IV, în cazul contribuabililor care declară și plătesc impozit pe profit anual, cu plăți anticipate efectuate trimestrial, și care determină plățile anticipate trimestriale în sumă de o pătrime din impozitul datorat pentru anul precedent, potrivit art. 41 alin. (8) din Legea nr. 227/2015, cu modificările și completările ulterioare;
 b) în cazul impozitului pe profit datorat de contribuabilii care au optat pentru anul fiscal diferit de anul calendaristic, termenele de plată sunt:
@@ -56,11 +57,8 @@ Atenție! Obligațiile de plată prevăzute în nomenclatorul din anexa nr. 3 pe
 2. Organul fiscal competent
 Declarația privind obligațiile de plată la bugetul de stat se depune la organul fiscal competent pentru administrarea creanțelor fiscale datorate de către contribuabil/plătitor.
 3. Modul de depunere
-Declarația privind obligațiile de plată la bugetul de stat se completează cu ajutorul programului de asistență.
-Formularul se depune la organul fiscal competent, în format PDF, cu fișier XML atașat, pe suport CD, însoțit de formatul hârtie, semnat conform legii, sau se transmite prin mijloace electronice de transmitere la distanță, în conformitate cu prevederile legale în vigoare.
-Pentru declararea unei obligații de plată, pentru aceeași perioadă de raportare, nu se utilizează simultan mai multe metode de depunere a declarațiilor fiscale.
-În situația în care plătitorul de impozite sau taxe a utilizat pentru aceeași obligație de plată și aceeași perioadă de raportare mai multe metode de depunere, va fi înregistrată prima declarație depusă, conform legii.
-În situația în care, în declarația privind obligațiile de plată la bugetul de stat depusă la organul fiscal, pentru o perioadă de raportare, depusă la organul fiscal competent, nu au fost cuprinse toate impozitele sau taxele pentru care este prevăzută, conform legii, obligația declarării acestora, plătitorul depune un formular referitor la aceeași perioadă de raportare, pentru impozitele ori taxele nedeclarate inițial. Data depunerii acestui formular se stabilește în conformitate cu prevederile legale.
+Declarația privind obligațiile de plată la bugetul de stat se completează cu ajutorul programului de asistență și se transmite prin mijloace electronice de transmitere la distanță, în conformitate cu prevederile legale în vigoare.
+În situația în care, în declarația privind obligațiile de plată la bugetul de stat depusă la organul fiscal, pentru o perioadă de raportare, nu au fost cuprinse toate impozitele sau taxele pentru care este prevăzută, conform legii, obligația declarării acestora, plătitorul depune un formular referitor la aceeași perioadă de raportare, pentru impozitele ori taxele nedeclarate inițial. Data depunerii acestui formular se stabilește în conformitate cu prevederile legale.
 II. Completarea declarației
 1. Perioada de raportare
 În rubrica «Luna» se înscrie cu cifre arabe numărul lunii la care se referă obligația sau numărul ultimei luni a perioadei de raportare, după caz (de exemplu: 1 pentru luna ianuarie, 3 pentru trimestrul I sau 6 pentru semestrul I).
@@ -77,7 +75,7 @@ Pentru fiecare impozit și taxă prevăzute în Nomenclatorul obligațiilor de p
 Necompletarea tabelului corespunzător tipului de impozit ori taxă din secțiunea B, respectiv a tabelului de la pct. I sau II, după caz, pentru impozitul ori taxa pentru care există obligație declarativă potrivit legii, echivalează cu nedeclararea obligației respective.
 Corectarea obligațiilor declarate eronat în formular se face prin depunerea formularului 710 "Declarație rectificativă", cod 14.13.01.00/r, conform procedurii legale în vigoare.
 Coloana "Denumire creanță fiscală": se înscrie denumirea obligației de plată, conform Nomenclatorului obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, datorată în perioada de raportare.
-3.1. Tabelul de la pct. I «Impozite și taxe care se plătesc în contul unic» din anexa nr. 1 la ordin se completează pentru declararea obligațiilor de plată prevăzute la pozițiile 1-10, 12-24, 28, 72 și 73 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin.
+3.1. Tabelul de la pct. I «Impozite și taxe care se plătesc în contul unic» din anexa nr. 1 la ordin se completează pentru declararea obligațiilor de plată prevăzute la pozițiile 1-10, 12-24, 28, 72-78 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin.
 Rândul 1 "Suma datorată" - se înscrie suma reprezentând impozitul datorat/taxa datorată în perioada de raportare, conform legii.
 Rândul 2 "Suma de plată" - se înscrie suma de la rândul 1.
 Rândul "Total obligații de plată" - se înscrie suma reprezentând obligațiile de plată la bugetul de stat pentru perioada de raportare, care se plătește în contul unic corespunzător, respectiv totalul sumelor declarate, înscrise la rândul 2 "Suma de plată", pentru fiecare impozit/taxă declarată în perioada de raportare.
@@ -101,7 +99,7 @@ Contribuabilii care în primul an al perioadei obligatorii, prevăzute la art. 4
 3.1.3. (1) Pentru impozitul pe veniturile microîntreprinderilor, de la poziția 5 din Nomenclatorul obligațiilor de plată la bugetul de stat prevăzut în anexa nr. 3 la ordin, formularul se completează după cum urmează:
 Rândul 1 "Suma datorată" - se înscrie suma reprezentând impozitul pe veniturile microîntreprinderilor, stabilit pentru perioada de raportare, conform titlului III din Legea nr. 227/2015, cu modificările și completările ulterioare.
 Rândul 2 "Suma de plată" - se înscrie suma de la rândul 1.
-(2) Microîntreprinderile care în cursul unui an fiscal realizează venituri mai mari de 500.000 euro sau a căror pondere a veniturilor realizate din consultanță și management în veniturile totale este de peste 20% inclusiv ori care încep să desfășoare activități de natura celor prevăzute la art. 48 alin. (6) din Legea nr. 227/2015, cu modificările și completările ulterioare, au obligația declarării impozitului pe profit începând cu trimestrul în care s-a depășit oricare dintre limitele prevăzute de lege sau începând cu trimestrul în care au început să desfășoare activitățile respective.
+(2) Microîntreprinderile care în cursul unui an fiscal realizează venituri mai mari de 1.000.000 euro au obligația declarării impozitului pe profit începând cu trimestrul în care sa depășit această limită.
 Rândul 1 "Suma datorată" - se înscrie suma reprezentând impozit pe profit, luând în calcul veniturile și cheltuielile înregistrate începând cu trimestrul respectiv.
 Rândul 2 "Suma de plată" - se înscrie suma de la rândul 1.
 3.1.4. La pozițiile 13-23 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, se declară impozitul pe veniturile obținute din România de persoane nerezidente, potrivit titlului VI din Legea nr. 227/2015, cu modificările și completările ulterioare.
@@ -136,7 +134,7 @@ Rândul 1 «Suma datorată» - se înscrie suma reprezentând taxa pentru obțin
 Rândul 3 «Suma de plată» - se preia suma înscrisă la rândul 1 «Suma datorată».
 ----------
 Alin. (2) al subpct. 3.2.3 de la pct. 3 al cap. II a fost modificat de lit. c) a pct. 2 al art. I din ORDINUL nr. 1.053 din 17 martie 2016 publicat în MONITORUL OFICIAL nr. 209 din 22 martie 2016.
-3.2.4. Impozitul pe veniturile din transferul proprietăților imobiliare din patrimoniul personal, prevăzut la poziția 11 din Nomenclatorul obligațiilor de plată la bugetul de stat, se stabilește de notarii publici, în conformitate cu dispozițiile art. 111 din Legea nr. 227/2015, cu modificările și completările ulterioare. Se va avea în vedere și procedura privind declararea și plata impozitului pe veniturile din transferul proprietăților imobiliare din patrimoniul personal, prevăzută în anexa nr. 3 la Ordinul ministrului economiei și finanțelor și al ministrului justiției nr. 1.706/1.889/C/2008 privind aprobarea procedurilor de stabilire, plată și rectificare a impozitului pe veniturile din transferul proprietăților imobiliare din patrimoniul personal și a modelului și conținutului unor formulare prevăzute la titlul III din Legea nr. 571/2003 privind Codul fiscal, cu modificările și completările ulterioare, cu modificările ulterioare .
+3.2.4. Impozitul pe veniturile din transferul proprietăților imobiliare din patrimoniul personal, prevăzut la poziția 11 din Nomenclatorul obligațiilor de plată la bugetul de stat, se stabilește de notarii publici, în conformitate cu dispozițiile art. 111 din Legea nr. 227/2015, cu modificările și completările ulterioare. Se va avea în vedere și procedura privind declararea și plata impozitului pe veniturile din transferul proprietăților imobiliare din patrimoniul personal, prevăzută în anexa nr. 7 la Ordinul ministrului finanțelor publice și al ministrului justiției nr. 1.022/2.562/2016 privind aprobarea procedurilor de stabilire, plată și rectificare a impozitului pe veniturile din transferul proprietăților imobiliare din patrimoniul personal și a modelului și conținutului unor formulare utilizate în administrarea impozitului pe venit, cu modificările ulterioare.
 3.2.5. Obligațiile prevăzute la pozițiile 57-59 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, se declară de către plătitorii de contribuții, prevăzuți la art. 4 alin. (3) și art. 13 alin. (3) din Ordonanța de urgență a Guvernului nr. 77/2011, cu modificările și completările ulterioare, după cum urmează:
 Rândul 1 "Suma datorată" - se înscrie suma reprezentând contribuțiile trimestriale datorate potrivit Ordonanței de urgență a Guvernului nr. 77/2011, aprobată prin Legea nr. 184/2015.
 În funcție de rezultatul regularizărilor efectuate potrivit art. 6 alin. (4) din Ordonanța de urgență a Guvernului nr. 77/2011, cu modificările și completările ulterioare, diferențele rezultate, aferente perioadei de raportare anterioare, se înscriu, după caz, la rândul 1 "Suma datorată", majorând obligația datorată în perioada de raportare curentă, sau la rândul 2 "Suma deductibilă".
@@ -147,28 +145,34 @@ Rândul 4 "Suma de restituit" - se completează, dacă este cazul, în funcție 
 
 > (la 13-10-2017, Capitolul I din Anexa nr. 4 a fost completat de Litera a), Punctul 3, Articolul I din ORDINUL nr. 2.935 din 11 octombrie 2017, publicat în MONITORUL OFICIAL nr. 812 din 13 octombrie 2017 )
 
-> (la 10-03-2017, Lit. a) a subpct. 1.1 al pct. 1 de la cap. I din anexa 4 a fost modificată de Punctul 3, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )
+> (la 28-12-2017, Litera a) din Punctul 1.1. , Capitolul I. , Anexa nr. 4 a fost modificată de Punctul 4, Articolul I din ORDINUL nr. 3.781 din 22 decembrie 2017, publicat în MONITORUL OFICIAL nr. 1037 din 28 decembrie 2017 )
 
-> (la 10-03-2017, Lit. e) a subpct. 1.3 al pct. 1 de la cap. I din anexa 4 a fost modificată de Punctul 4, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )
+> (la 28-12-2017, Punctul 1.2. din Capitolul I. , Anexa nr. 4 a fost completat de Punctul 5, Articolul I din ORDINUL nr. 3.781 din 22 decembrie 2017, publicat în MONITORUL OFICIAL nr. 1037 din 28 decembrie 2017 )
 
-> (la 10-03-2017, Lit. h) a subpct. 1.3 al pct. 1 de la cap. I din anexa 4 a fost abrogată de Punctul 5, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )
+> (la 10-03-2017, Lit. e) a subpct. 1.3 al pct. 1 de la Capitolul I din anexa 4 a fost modificată de Punctul 4, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )
+
+> (la 10-03-2017, Lit. h) a subpct. 1.3 al pct. 1 de la Capitolul I din anexa 4 a fost abrogată de Punctul 5, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )
 
 > (la 10-03-2017, Anexa 4 a fost completata de Punctul 6, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )
 
 > (la 10-03-2017, Anexa 4 a fost completata de Punctul 7, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )
 
-> (la 10-03-2017, Primul paragraf al pct. 1 de la cap. II din Anexa 4 a fost modificat de Punctul 8, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )
+> (la 28-12-2017, Punctul 3. din Capitolul I. , Anexa nr. 4 a fost modificat de Punctul 6, Articolul I din ORDINUL nr. 3.781 din 22 decembrie 2017, publicat în MONITORUL OFICIAL nr. 1037 din 28 decembrie 2017 )
 
-> (la 10-03-2017, Primul paragraf al pct. 3 de la cap. II din Anexa 4 a fost modificat de Punctul 9, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )
+> (la 10-03-2017, Primul paragraf al pct. 1 de la Capitolul II din Anexa 4 a fost modificat de Punctul 8, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )
 
-> (la 10-03-2017, Alineatul (2) , subpct. 3.1.2 al pct. 3 de la cap. II din Anexa 4 a fost modificat de Punctul 10, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )
+> (la 28-12-2017, Primul paragraf din Punctul 3.1., Punctul 3. , Capitolul II. , Anexa nr. 4 a fost modificat de Punctul 7, Articolul I din ORDINUL nr. 3.781 din 22 decembrie 2017, publicat în MONITORUL OFICIAL nr. 1037 din 28 decembrie 2017 )
+
+> (la 28-12-2017, Primul paragraf din Alineatul (2), Punctul 3.1.3. , Punctul 3. , Capitolul II. , Anexa nr. 4 a fost modificat de Punctul 8, Articolul I din ORDINUL nr. 3.781 din 22 decembrie 2017, publicat în MONITORUL OFICIAL nr. 1037 din 28 decembrie 2017 )
 
 > (la 13-10-2017, Subpunctul 3.1.5 din Punctul 3, Anexa nr. 4 a fost abrogat de Litera b), Punctul 3, Articolul I din ORDINUL nr. 2.935 din 11 octombrie 2017, publicat în MONITORUL OFICIAL nr. 812 din 13 octombrie 2017 )
 
-> (la 10-03-2017, Pct. 3 de la cap. II din Anexa 4 a fost completat de Punctul 11, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )
+> (la 10-03-2017, Pct. 3 de la Cap. II din Anexa 4 a fost completat de Punctul 11, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )
 
-> (la 10-03-2017, Pct. 3 de la cap. II din Anexa 4 a fost completat de Punctul 11, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )
+> (la 10-03-2017, Pct. 3 de la Cap. II din Anexa 4 a fost completat de Punctul 11, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )
 
-> (la 10-03-2017, Primul paragraf al subpct. 3.2, pct. 3 de la cap. II din Anexa 4 a fost modificat de Punctul 12, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )
+> (la 10-03-2017, Primul paragraf al subpct. 3.2, pct. 3 de la Cap. II din Anexa 4 a fost modificat de Punctul 12, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )
 
-> (la 10-03-2017, Subpct. 3.2.6, pct. 3 de la cap. II din Anexa 4 , Anexa 3 a fost abrogat de Punctul 13, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )
+> (la 28-12-2017, Punctul 3.2.4. din Punctul 3. , Capitolul II. , Anexa nr. 4 a fost modificat de Punctul 9, Articolul I din ORDINUL nr. 3.781 din 22 decembrie 2017, publicat în MONITORUL OFICIAL nr. 1037 din 28 decembrie 2017 )
+
+> (la 10-03-2017, Subpct. 3.2.6, pct. 3 de la Cap. II din Anexa 4 , Anexa 3 a fost abrogat de Punctul 13, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )

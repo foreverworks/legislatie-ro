@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 5"
 path: []
-since: "2017-10-13"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/193575"
+since: "2017-12-28"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/195920"
 ---
 
 # Anexa nr. 5
@@ -22,7 +22,7 @@ b) situația în care prin hotărâri judecătorești definitive s-au stabilit �
 În situația îndeplinirii de către succesorii persoanelor/entităților care și-au încetat existența a obligațiilor fiscale aferente perioadei în care persoana/entitatea a avut calitatea de subiect de drept fiscal, se bifează rubrica «Declarație depusă potrivit art. 90 alin. (4) din Legea nr. 207/2015 privind Codul de procedură fiscală» și se completează codul de identificare fiscală al succesorului. De asemenea, la secțiunea «Date de identificare a contribuabilului/plătitorului», la rubrica «Cod de identificare fiscală» se înscrie codul de identificare fiscală al entității care și-a încetat existența.
 Declarația rectificativă se depune la organul fiscal în a cărui evidență fiscală contribuabilul este înregistrat ca plătitor de impozite și taxe.
 Declarația privind obligațiile de plată la bugetul de stat se completează cu ajutorul programului de asistență.
-Formularul se depune la organul fiscal competent, în format PDF, cu fișier XML atașat, pe suport CD, însoțit de formatul hârtie, semnat conform legii, sau se transmite prin mijloace electronice de transmitere la distanță, în conformitate cu prevederile legale în vigoare.
+Declarația rectificativă se depune prin mijloace electronice de transmitere la distanță, în conformitate cu prevederile legale în vigoare.
 II. Completarea declarației
 1. Perioada de raportare
 În rubrica "Luna" se înscrie cu cifre arabe numărul lunii la care se referă obligația sau numărul ultimei luni a perioadei de raportare, după caz (07 pentru luna iulie sau 06 pentru trimestrul II). Anul la care se referă declarația se înscrie cu cifre arabe, cu 4 caractere (de exemplu: 2016).
@@ -41,3 +41,5 @@ Rândurile 1-4 se completează după caz, înscriindu-se suma corectă reprezent
 ## Note
 
 > (la 13-10-2017, Anexa nr. 5 a fost completata de Punctul 4, Articolul I din ORDINUL nr. 2.935 din 11 octombrie 2017, publicat în MONITORUL OFICIAL nr. 812 din 13 octombrie 2017 )
+
+> (la 28-12-2017, Ultimul paragraf din Capitolul I., Anexa nr. 5 a fost modificat de Punctul 10, Articolul I din ORDINUL nr. 3.781 din 22 decembrie 2017, publicat în MONITORUL OFICIAL nr. 1037 din 28 decembrie 2017 )
