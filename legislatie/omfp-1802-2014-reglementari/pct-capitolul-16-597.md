@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "597"
 path: ["Capitolul 16"]
-since: "2017-11-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/194310"
+since: "2018-01-23"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/197052"
 ---
 
 # Capitolul 16, punctul 597
@@ -2195,7 +2195,6 @@ Cu ajutorul acestui cont se ține evidența cheltuielilor privind dobânzile.
 - dobânda datorată pentru ratele de leasing financiar (404);
 - valoarea dobânzilor datorate, aferente împrumuturilor încasate de la entități afiliate, entități asociate și entități controlate în comun (451, 453);
 - valoarea dobânzilor cuvenite acționarilor/asociaților pentru disponibilitățile lăsate temporar la dispoziția entității (455);
-- valoarea dobânzilor repartizate pe cheltuieli pentru operațiunile de cumpărare cu plata în rate (471);
 - valoarea dobânzilor plătite, aferente creditelor acordate de bănci în conturile curente (512);
 - valoarea dobânzilor aferente creditelor bancare pe termen scurt (518, 519).
 Contul 667 "Cheltuieli privind sconturile acordate"
@@ -2427,7 +2426,6 @@ Cu ajutorul acestui cont se ține evidența veniturilor financiare din dobânzil
 - dobânzile aferente sumelor datorate de către debitorii diverși (461);
 - dobânzile primite, aferente disponibilităților aflate în conturi curente (512);
 - dobânzi de primit aferente disponibilităților aflate în conturi curente (518);
-- valoarea dobânzilor înregistrate pe venituri, pentru operațiunile de vânzare cu plata în rate (472).
 Contul 767 "Venituri din sconturi obținute"
 Cu ajutorul acestui cont se ține evidența veniturilor din sconturile obținute de la furnizori și alți creditori.
 În creditul contului 767 "Venituri din sconturi obținute" se înregistrează:
@@ -2520,10 +2518,10 @@ Contul 8037 "Efecte scontate neajunse la scadență"
 Cu ajutorul acestui cont se ține evidența efectelor scontate depuse la bancă, dar neajunse la scadență.
 În debitul contului 8037 "Efecte scontate neajunse la scadență" se înregistrează efectele scontate, dar neajunse la scadență, depuse la bancă, iar în credit, efectele scontate ajunse la termen.
 Soldul contului reprezintă efectele scontate depuse la bancă, neajunse la scadență.
-Contul 8038 "Bunuri primite în administrare, concesiune și cu chirie"
-Cu ajutorul acestui cont se ține evidența bunurilor primite în administrare, concesiune și cu chirie de către regii autonome, societăți/companii naționale, societăți.
-În debitul contului 8038 "Bunuri primite în administrare, concesiune și cu chirie" se înregistrează valoarea bunurilor primite în administrare, concesiune și cu chirie de către regii autonome, societăți/companii naționale, societăți, iar în credit, valoarea celor restituite.
-Soldul contului reprezintă valoarea bunurilor primite în administrare, concesiune și cu chirie de către regii autonome, societăți/companii naționale, societăți, existente în entitate la un moment dat.
+Contul 8038 «Bunuri primite în administrare, concesiune, cu chirie și alte bunuri similare
+Cu ajutorul acestui cont se ține evidența bunurilor proprietate publică primite în administrare, concesiune și cu chirie de către regii autonome, societăți/companii naționale, societăți, precum și a bunurilor din domeniul privat al statului, care nu îndeplinesc condițiile de recunoaștere ca active.
+În debitul contului 8038 «Bunuri primite în administrare, concesiune, cu chirie și alte bunuri similare» se înregistrează valoarea bunurilor proprietate publică primite în administrare, concesiune și cu chirie de către regii autonome, societăți/companii naționale, societăți, precum și a bunurilor din domeniul privat al statului, care nu îndeplinesc condițiile de recunoaștere ca active, iar în credit, valoarea celor restituite.
+Soldul contului reprezintă valoarea bunurilor proprietate publică primite în administrare, concesiune și cu chirie de către regii autonome, societăți/companii naționale, societăți, precum și a bunurilor din domeniul privat al statului, care nu îndeplinesc condițiile de recunoaștere ca active, existente în entitate la un moment dat.
 Contul 8039 «Alte valori în afara bilanțului»
 Cu ajutorul acestui cont se ține evidența bunurilor care au fost predate în leasing financiar de către entitățile radiate din Registrul general și care mai au în derulare contracte de leasing, a angajamentelor de cumpărare sau vânzare, aferente instrumentelor derivate, a mărfurilor primite în consignație, precum și a altor valori în afara bilanțului decât cele cuprinse în conturile 8031-8038.
 În debitul contului 8039 «Alte valori în afara bilanțului» se înregistrează alte valori obținute în afara bilanțului, iar în credit, stingerea obligațiilor entității în legătură cu aceste valori.
@@ -2569,12 +2567,18 @@ Cu ajutorul acestui cont se asigură închiderea tuturor conturilor.
 
 > (la 01-02-2017, Capitolul 16 a fost modificat de Punctul 16, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
 
+> (la 23-01-2018, Elementul „valoarea dobânzilor repartizate pe cheltuieli pentru operațiunile de cumpărare cu plata în rate (471)“ din funcțiunea contului 666 din cadrul Capitolului 16 a fost eliminat de Punctul 7, Articolul 13 din ORDINUL nr. 470 din 11 ianuarie 2018, publicat în MONITORUL OFICIAL nr. 66 din 23 ianuarie 2018 )
+
+> (la 23-01-2018, Elementul „valoarea dobânzilor înregistrate pe venituri, pentru operațiunile de vânzare cu plata în rate (472)“ din funcțiunea contului 766 din cadrul Capitolului 16 a fost eliminat de Punctul 8, Articolul 13 din ORDINUL nr. 470 din 11 ianuarie 2018, publicat în MONITORUL OFICIAL nr. 66 din 23 ianuarie 2018 )
+
 > (la 01-02-2017, Contul 8031 Imobilizări corporale luate cu chirie a fost eliminat de Punctul 15, Articolul 12 ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
 
 > (la 01-02-2017, Capitolul 16 a fost completat de Punctul 15, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
 
 > (la 01-02-2017, Capitolul 16 a fost modificat de Punctul 16, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
 
-> (la 01-02-2017, Capitolul 16 a fost modificat de Punctul 16, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
+> (la 23-01-2018, Funcțiunea contului 8038 din Capitolul 16 a fost modificată de Punctul 9, Articolul 13 din ORDINUL nr. 470 din 11 ianuarie 2018, publicat în MONITORUL OFICIAL nr. 66 din 23 ianuarie 2018 )
+
+> (la 01-02-2017, Funcțiunea contului 8038, Capitolul 16 a fost modificată de Punctul 16, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
 
 > (la 21-06-2017, Funcțiunea Contului 804 Certificate verzi a fost introdusă de Punctul 3, Articolul 8 din ORDINUL nr. 895 din 16 iunie 2017, publicat în MONITORUL OFICIAL nr. 463 din 21 iunie 2017 )

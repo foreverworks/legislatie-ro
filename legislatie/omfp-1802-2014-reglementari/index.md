@@ -2,14 +2,14 @@
 code: "omfp-1802-2014-reglementari"
 title: "Reglementările contabile privind situațiile financiare"
 act: "OMFP nr. 1802/2014, reglementări"
-consolidation: "2017-11-07"
-document_id: 194310
-source: "https://legislatie.just.ro/Public/DetaliiDocument/194310"
+consolidation: "2018-01-23"
+document_id: 197052
+source: "https://legislatie.just.ro/Public/DetaliiDocument/197052"
 ---
 
 # Reglementările contabile privind situațiile financiare
 
-OMFP nr. 1802/2014, reglementări, consolidated form in force from 2017-11-07. Source: https://legislatie.just.ro/Public/DetaliiDocument/194310
+OMFP nr. 1802/2014, reglementări, consolidated form in force from 2018-01-23. Source: https://legislatie.just.ro/Public/DetaliiDocument/197052
 
 - [Capitolul 1, punctul 1](pct-capitolul-1-1.md)
 - [Capitolul 1, punctul 2](pct-capitolul-1-2.md)
@@ -262,6 +262,7 @@ OMFP nr. 1802/2014, reglementări, consolidated form in force from 2017-11-07. S
 - [Capitolul 8, Secțiunea 8.14, punctul 556^3](pct-capitolul-8-sectiunea-8-14-556_3.md)
 - [Capitolul 8, Secțiunea 8.14, punctul 556^4](pct-capitolul-8-sectiunea-8-14-556_4.md)
 - [Capitolul 8, Secțiunea 8.14, punctul 556^5](pct-capitolul-8-sectiunea-8-14-556_5.md)
+- [Capitolul 8, Secțiunea 8.14, punctul 556^6](pct-capitolul-8-sectiunea-8-14-556_6.md)
 - [Capitolul 9, punctul 557](pct-capitolul-9-557.md)
 - [Capitolul 9, Secțiunea 9.1, punctul 558](pct-capitolul-9-sectiunea-9-1-558.md)
 - [Capitolul 9, Secțiunea 9.1, punctul 559](pct-capitolul-9-sectiunea-9-1-559.md)
@@ -307,8 +308,6 @@ OMFP nr. 1802/2014, reglementări, consolidated form in force from 2017-11-07. S
 - [Capitolul 13, Secțiunea 13.5, punctul 592^1](pct-capitolul-13-sectiunea-13-5-592_1.md)
 - [Capitolul 14, punctul 593](pct-capitolul-14-593.md)
 - [Capitolul 14, punctul 594](pct-capitolul-14-594.md)
-- [Capitolul 14, punctul 8031](pct-capitolul-14-8031.md)
-- [Capitolul 14, punctul 8031](pct-capitolul-14-8031-2.md)
 - [Capitolul 15, punctul 595](pct-capitolul-15-595.md)
 - [Capitolul 16, punctul 596](pct-capitolul-16-596.md)
 - [Capitolul 16, punctul 597](pct-capitolul-16-597.md)

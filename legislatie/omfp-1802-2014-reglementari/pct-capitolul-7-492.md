@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "492"
 path: ["Capitolul 7"]
-since: "2017-11-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/194310"
+since: "2018-01-23"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/197052"
 ---
 
 # Capitolul 7, punctul 492
@@ -41,3 +41,8 @@ Pct. 492^4 a fost introdus de pct. 2 al art. I din ORDINUL nr. 1.938 din 17 augu
 492^5. - Auditorul statutar sau firma de audit statutar verifică dacă s-a furnizat declarația nefinanciară menționată la pct. 492^1 sau raportul separat menționat la pct. 492^4.
 ----------
 Pct. 492^5 a fost introdus de pct. 2 al art. I din ORDINUL nr. 1.938 din 17 august 2016, publicat în MONITORUL OFICIAL nr. 680 din 2 septembrie 2016.
+492^6. - La prezentarea informațiilor nefinanciare este avută în vedere Comunicarea Comisiei Europene «Ghid privind raportarea informațiilor nefinanciare (metodologia de raportare a informațiilor nefinanciare) (2017/C 215/01)», publicată în Jurnalul Oficial al Uniunii Europene, seria C, nr. 215 din data de 5 iulie 2017.
+
+## Note
+
+> (la 23-01-2018, Capitolul 7 a fost completat de Punctul 3, Articolul 13 din ORDINUL nr. 470 din 11 ianuarie 2018, publicat în MONITORUL OFICIAL nr. 66 din 23 ianuarie 2018 )
