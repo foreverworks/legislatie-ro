@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "56"
 path: ["Titlul II","Capitolul V","Secțiunea 1"]
-since: "2015-01-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/164873"
+since: "2018-02-05"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/197013"
 ---
 
 # Articolul 56
@@ -23,3 +23,9 @@ h) ca urmare a interzicerii exercitării unei profesii sau a unei funcții, ca m
 i) la data expirării termenului contractului individual de muncă încheiat pe durată determinată;
 j) retragerea acordului părinților sau al reprezentanților legali, în cazul salariaților cu vârsta cuprinsă între 15 și 16 ani.
 (2) Pentru situațiile prevăzute la alin. (1) lit. c)-j), constatarea cazului de încetare de drept a contractului individual de muncă se face în termen de 5 zile lucrătoare de la intervenirea acestuia, în scris, prin decizie a angajatorului, și se comunică persoanelor aflate în situațiile respective în termen de 5 zile lucrătoare.
+
+## Note
+
+> Prin DECIZIA CURȚII CONSTITUȚIONALE nr. 759 din 23 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 108 din 5 februarie 2018, s-a admis excepția de neconstituționalitate a prevederilor art. 56 alin. (1) lit. c) teza a doua, prima ipoteză din Legea nr. 53/2003 - Codul muncii, constatându-se că acestea sunt neconstituționale.
+> Conform art. 147 alin. (1) din CONSTITUȚIA ROMÂNIEI republicată în MONITORUL OFICIAL nr. 767 din 31 octombrie 2003 dispozițiile din legile și ordonanțele în vigoare, precum și cele din regulamente, constatate ca fiind neconstituționale, își încetează efectele juridice la 45 de zile de la publicarea deciziei Curții Constituționale dacă, în acest interval, Parlamentul sau Guvernul, după caz, nu pun de acord prevederile neconstituționale cu dispozițiile Constituției. Pe durata acestui termen, dispozițiile constatate ca fiind neconstituționale sunt suspendate de drept.
+> Prin urmare, începând cu data de 5 februarie 2018, prevederile art. 56 alin. (1) lit. c) teza a doua, prima ipoteză din Legea nr. 53/2003 - Codul muncii se suspendă de drept, urmând să-și înceteze efectele juridice, începând cu data de 22 martie 2018, dacă legiuitorul nu intervine pentru modificarea prevederilor atacate.
