@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "56"
 path: ["Titlul II","Capitolul V","Secțiunea 1"]
-since: "2018-02-05"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/197013"
+since: "2018-03-16"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/198372"
 ---
 
 # Articolul 56
@@ -28,4 +28,4 @@ j) retragerea acordului părinților sau al reprezentanților legali, în cazul 
 
 > Prin DECIZIA CURȚII CONSTITUȚIONALE nr. 759 din 23 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 108 din 5 februarie 2018, s-a admis excepția de neconstituționalitate a prevederilor art. 56 alin. (1) lit. c) teza a doua, prima ipoteză din Legea nr. 53/2003 - Codul muncii, constatându-se că acestea sunt neconstituționale.
 > Conform art. 147 alin. (1) din CONSTITUȚIA ROMÂNIEI republicată în MONITORUL OFICIAL nr. 767 din 31 octombrie 2003 dispozițiile din legile și ordonanțele în vigoare, precum și cele din regulamente, constatate ca fiind neconstituționale, își încetează efectele juridice la 45 de zile de la publicarea deciziei Curții Constituționale dacă, în acest interval, Parlamentul sau Guvernul, după caz, nu pun de acord prevederile neconstituționale cu dispozițiile Constituției. Pe durata acestui termen, dispozițiile constatate ca fiind neconstituționale sunt suspendate de drept.
-> Prin urmare, începând cu data de 5 februarie 2018, prevederile art. 56 alin. (1) lit. c) teza a doua, prima ipoteză din Legea nr. 53/2003 - Codul muncii se suspendă de drept, urmând să-și înceteze efectele juridice, începând cu data de 22 martie 2018, dacă legiuitorul nu intervine pentru modificarea prevederilor atacate.
+> Prin urmare, în intervalul 5 februarie 2018-21 martie 2018, prevederile art. 56 alin. (1) lit. c) teza a doua, prima ipoteză din Legea nr. 53/2003 - Codul muncii au fost suspendate de drept, încetându-și efectele juridice, în data de 22 martie 2018, întrucât legiuitorul nu a intervenit pentru modificarea prevederilor atacate.
