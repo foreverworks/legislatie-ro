@@ -2,19 +2,19 @@
 code: "cod-vamal"
 title: "Codul vamal"
 act: "Legea nr. 86/2006"
-consolidation: "2014-02-01"
-document_id: 151229
-source: "https://legislatie.just.ro/Public/DetaliiDocument/151229"
+consolidation: "2018-04-01"
+document_id: 197773
+source: "https://legislatie.just.ro/Public/DetaliiDocument/197773"
 ---
 
 # Codul vamal
 
-Legea nr. 86/2006, consolidated form in force from 2014-02-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/151229
+Legea nr. 86/2006, consolidated form in force from 2018-04-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/197773
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
 - [Articolul 3](art-3.md)
-- [Articolul 4 - În sensul prezentei legi, termenii și expresiile de mai jos au următoarele semnificații:](art-4.md)
+- [Articolul 4](art-4.md)
 - [Articolul 5](art-5.md)
 - [Articolul 6](art-6.md)
 - [Articolul 7](art-7.md)
@@ -29,7 +29,7 @@ Legea nr. 86/2006, consolidated form in force from 2014-02-01. Source: https://l
 - [Articolul 16](art-16.md)
 - [Articolul 17](art-17.md)
 - [Articolul 18](art-18.md)
-- [Articolul 19 - Agenția Națională de Administrare Fiscală și direcțiile regionale vamale exercită coordonarea, îndrumarea și controlul efectuării operațiunilor realizate de birourile vamale, asigurând aplicarea uniformă a reglementărilor vamale.](art-19.md)
+- [Articolul 19](art-19.md)
 - [Articolul 20](art-20.md)
 - [Articolul 21](art-21.md)
 - [Articolul 22](art-22.md)
@@ -40,7 +40,7 @@ Legea nr. 86/2006, consolidated form in force from 2014-02-01. Source: https://l
 - [Articolul 27](art-27.md)
 - [Articolul 28](art-28.md)
 - [Articolul 29](art-29.md)
-- [Articolul 30 - Agenția Națională de Administrare Fiscală realizează formarea și perfecționarea personalului vamal prin Școala de Finanțe Publice și Vamă, precum și prin programe de formare specializată în administrația publică.](art-30.md)
+- [Articolul 30](art-30.md)
 - [Articolul 31](art-31.md)
 - [Articolul 32](art-32.md)
 - [Articolul 33](art-33.md)
@@ -232,7 +232,7 @@ Legea nr. 86/2006, consolidated form in force from 2014-02-01. Source: https://l
 - [Articolul 219](art-219.md)
 - [Articolul 220](art-220.md)
 - [Articolul 221](art-221.md)
-- [Articolul 222 - În cazuri temeinic justificate, pe baza metodologiei elaborate de către Agenția Națională de Administrare Fiscală și aprobată de ministrul finanțelor publice, autoritatea vamală poate acorda scutire de la obligația garantării datoriei vamale.](art-222.md)
+- [Articolul 222](art-222.md)
 - [Articolul 223](art-223.md)
 - [Articolul 224](art-224.md)
 - [Articolul 225](art-225.md)
@@ -286,16 +286,16 @@ Legea nr. 86/2006, consolidated form in force from 2014-02-01. Source: https://l
 - [Articolul 273](art-273.md)
 - [Articolul 274](art-274.md)
 - [Articolul 275](art-275.md)
-- [Articolul 276 - Abrogat.](art-276.md)
-- [Articolul 277 - Abrogat.](art-277.md)
-- [Articolul 278 - Abrogat.](art-278.md)
+- [Articolul 276](art-276.md)
+- [Articolul 277](art-277.md)
+- [Articolul 278](art-278.md)
 - [Articolul 279](art-279.md)
 - [Articolul 280](art-280.md)
 - [Articolul 281](art-281.md)
 - [Articolul 282](art-282.md)
 - [Articolul 283](art-283.md)
 - [Articolul 284](art-284.md)
-- [Articolul 285 - Agenția Națională de Administrare Fiscală este desemnată ca autoritate competentă să aplice pentru România, la data aderării la Uniunea Europeană, prevederile Convenției privind utilizarea tehnologiei informațiilor de către serviciile vamale, încheiată la 26 iulie 1995, în temeiul art. K.3 din Tratatul privind Uniunea Europeană - JO C 316, 27 noiembrie 1995, p. 34 - și ale Convenției cu privire la asistența reciprocă și cooperarea între administrațiile vamale, încheiată la 18 decembrie 1997, în temeiul art. K.3 din Tratatul privind Uniunea Europeană - JO C 24, 23 ianuarie 1998, p. 2.](art-285.md)
+- [Articolul 285](art-285.md)
 - [Articolul 286](art-286.md)
 - [Articolul 287](art-287.md)
 - [Articolul 288](art-288.md)

@@ -3,12 +3,13 @@ code: "cod-vamal"
 kind: "article"
 article: "4"
 path: ["Titlul I","Capitolul I"]
-since: "2009-04-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/104496"
+since: "2018-04-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/197773"
 ---
 
-# Articolul 4 - În sensul prezentei legi, termenii și expresiile de mai jos au următoarele semnificații:
+# Articolul 4
 
+În sensul prezentei legi, termenii și expresiile de mai jos au următoarele semnificații:
 1. persoană - persoană fizică sau juridică; în această definiție se încadrează și o asociație de persoane fizice care, deși nu are personalitate juridică, este recunoscută de lege;
 2. persoană stabilită în România - o persoană fizică cu domiciliul ori cu reședința în România sau o persoană juridică care are sediul social, sediul central sau sediul permanent în România ori asociația de persoane prevăzută la pct. 1 cu sediul în România;
 3. autoritate vamală - autoritate învestită, în principal, cu aplicarea reglementărilor vamale;
