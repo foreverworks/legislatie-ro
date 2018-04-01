@@ -2,14 +2,14 @@
 code: "cod-penal"
 title: "Codul penal"
 act: "Legea nr. 286/2009"
-consolidation: "2017-09-26"
-document_id: 193086
-source: "https://legislatie.just.ro/Public/DetaliiDocument/193086"
+consolidation: "2018-04-01"
+document_id: 197769
+source: "https://legislatie.just.ro/Public/DetaliiDocument/197769"
 ---
 
 # Codul penal
 
-Legea nr. 286/2009, consolidated form in force from 2017-09-26. Source: https://legislatie.just.ro/Public/DetaliiDocument/193086
+Legea nr. 286/2009, consolidated form in force from 2018-04-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/197769
 
 - [Articolul 1 - Legalitatea incriminării](art-1.md)
 - [Articolul 2 - Legalitatea sancțiunilor de drept penal](art-2.md)
@@ -289,7 +289,7 @@ Legea nr. 286/2009, consolidated form in force from 2017-09-26. Source: https://
 - [Articolul 273 - Mărturia mincinoasă](art-273.md)
 - [Articolul 274 - Răzbunarea pentru ajutorul dat justiției](art-274.md)
 - [Articolul 275 - Sustragerea sau distrugerea de probe ori de înscrisuri](art-275.md)
-- [Articolul 276 - Abrogat.](art-276.md)
+- [Articolul 276](art-276.md)
 - [Articolul 277 - Compromiterea intereselor justiției](art-277.md)
 - [Articolul 278 - Încălcarea solemnității ședinței](art-278.md)
 - [Articolul 279 - Ultrajul judiciar](art-279.md)
@@ -360,6 +360,7 @@ Legea nr. 286/2009, consolidated form in force from 2017-09-26. Source: https://
 - [Articolul 344 - Falsificarea sau modificarea. Ștergerea sau modificarea marcajelor de pe arme letale](art-344.md)
 - [Articolul 345 - Nerespectarea regimului materialelor nucleare sau al altor materii radioactive](art-345.md)
 - [Articolul 346 - Nerespectarea regimului materiilor explozive](art-346.md)
+- [Articolul 346^1 - Nerespectarea regimului precursorilor de explozivi restricționați](art-346_1.md)
 - [Articolul 347 - Sancționarea tentativei](art-347.md)
 - [Articolul 348 - Exercitarea fără drept a unei profesii sau activități](art-348.md)
 - [Articolul 349 - Neluarea măsurilor legale de securitate și sănătate în muncă](art-349.md)
@@ -443,7 +444,7 @@ Legea nr. 286/2009, consolidated form in force from 2017-09-26. Source: https://
 - [Articolul 427 - Coborârea pavilionului](art-427.md)
 - [Articolul 428 - Coliziunea](art-428.md)
 - [Articolul 429 - Sancționarea tentativei](art-429.md)
-- [Articolul 430 - Dispozițiile art. 424-426, 428 și 429 se aplică în mod corespunzător și în cazul aeronavelor militare.](art-430.md)
+- [Articolul 430](art-430.md)
 - [Articolul 431 - Punerea în mișcare a acțiunii penale](art-431.md)
 - [Articolul 432 - Sustragerea de la serviciul militar în timp de război](art-432.md)
 - [Articolul 433 - Agresiunea împotriva santinelei](art-433.md)
