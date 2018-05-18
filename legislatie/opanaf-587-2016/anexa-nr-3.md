@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 3"
 path: []
-since: "2017-12-28"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/195920"
+since: "2018-05-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200499"
 ---
 
 # Anexa nr. 3 - Nomenclatorul obligațiilor de plată la bugetul de stat
@@ -84,13 +84,15 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/195920"
 | 71. | Taxa pentru videoloterie | pct. 3 lit. A din anexa la Ordonanța de urgență a Guvernului nr. 77/2009, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare; art. 13 alin. (3) din Normele metodologice de punere în aplicare a Ordonanței de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobate prin Hotărârea Guvernului nr. 111/2016 |
 | 72. | Impozit specific unor activități | art. 1 și 8 din Legea nr. 170/2016 privind impozitul specific unor activități |
 | 73. | Impozit pe veniturile din pensii | art. 101 și art. 132 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
-| 74 | Impozit pe veniturile din drepturi de proprietate intelectuală | art. 72 alin. (1) și (3), art. 73 alin. (2) și (4) și art. 132 din Legea nr. 227/2015, cu modificările și completările ulterioare |
-| 75 | Impozit pe veniturile din arendarea bunurilor agricole | art. 84 alin. (8) și (9) și art. 132 din Legea nr. 227/2015, cu modificările și completările ulterioare |
-| 76 | Impozit pe veniturile realizate de persoanele fizice dintr-o asociere cu o persoană juridică contribuabil potrivit titlului II din Legea nr. 227/2015, cu modificările și completările ulterioare | art. 125 alin. (8) și art. 132 din Legea nr. 227/2015, cu modificările și completările ulterioare |
-| 77 | Impozit pe veniturile obținute de persoanele fizice dintr-o asociere cu o persoană juridică contribuabil potrivit Legii nr. 170/2016 | art. 125 alin. (8^1) și art. 132 din Legea nr. 227/2015, cu modificările și completările ulterioare |
-| 78 | Impozit pe veniturile realizate de persoanele fizice dintr-o asociere cu o persoană juridică contribuabil potrivit titlului III din Legea nr. 227/2015, cu modificările și completările ulterioare | art. 125 alin. (9) și art. 132 din Legea nr. 227/2015, cu modificările și completările ulterioare |
+| 74 | Eliminat | Eliminat |
+| 75 | Eliminat | Eliminat |
+| 76 | Eliminat | Eliminat |
+| 77 | Eliminat | Eliminat |
+| 78 | Eliminat | Eliminat |
 
 ## Note
+
+> (la 18-05-2018, Tabelul din anexa nr. 3 a fost modificat de Punctul 4, Articolul I din ORDINUL nr. 1.203 din 10 mai 2018, publicat în MONITORUL OFICIAL nr. 424 din 18 mai 2018 )
 
 > (la 28-12-2017, Poziția 73 din anexa nr. 3 a fost modificată de Punctul 2, Articolul I ORDINUL nr. 3.781 din 22 decembrie 2017, publicat în MONITORUL OFICIAL nr. 1037 din 28 decembrie 2017 )
 
