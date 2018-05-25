@@ -3,13 +3,13 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "33"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 9-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 9-a, punctul 33
 
-(1) În sensul prevederilor art. 365 alin. (5) din Codul fiscal, antrepozitarii autorizați pot solicita autorității fiscale centrale sau autorității teritoriale, după caz, modificarea autorizației atunci când constată erori în redactarea autorizației de antrepozit fiscal ori în alte situații cum ar fi: introducerea unui nou produs accizabil în nomenclatorul de fabricație, înscrierea de noi materii prime accizabile în autorizația de antrepozit fiscal.
+(1) În sensul prevederilor art. 365 alin. (5) din Codul fiscal, antrepozitarii autorizați pot solicita autorității fiscale teritoriale modificarea autorizației atunci când constată erori în redactarea autorizației de antrepozit fiscal. În alte situații cum ar fi introducerea unui nou produs accizabil în nomenclatorul de fabricație sau înscrierea de noi materii prime accizabile în autorizația de antrepozit fiscal, solicitările se depun la autoritatea vamală teritorială, care, după ce le analizează, le transmite, împreună cu propunerea de soluționare, către autoritatea fiscală teritorială.
 (2) În cazul oricărui nou produs ce urmează a intra în nomenclatorul de fabricație, antrepozitarul autorizat are obligația de a prezenta autorității vamale centrale documentația completă potrivit prevederilor pct. 24 alin. (3), în vederea obținerii încadrării tarifare a produsului, precum și a încadrării în nomenclatorul codurilor de produse accizabile, efectuate de această autoritate.
 (3) În sensul alin. (2), prin noțiunea de "produs nou" se înțelege produsul finit accizabil care datorită caracteristicilor și proprietăților fizico-chimice și organoleptice determină o încadrare într-o nouă categorie de produse în nomenclatorul codurilor de produse accizabile ale antrepozitului fiscal, față de cele deținute potrivit autorizației de antrepozit fiscal.
 (4) În situația prevăzută la alin. (2), antrepozitarul autorizat poate desfășura activitatea de producție în condițiile în care a fost depusă documentația completă în vederea obținerii încadrării tarifare a produselor finite, precum și a încadrării în nomenclatorul codurilor de produse accizabile.
@@ -18,3 +18,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
 a) în cazul în care produsului accizabil îi corespunde un nivel al accizelor mai ridicat, antrepozitarul autorizat are obligația de a plăti diferențele de accize stabilite potrivit noului nivel; în acest caz, momentul exigibilității accizelor este momentul eliberării pentru consum a produselor accizabile potrivit art. 340 alin. (1) lit. a) din Codul fiscal, iar plata accizelor se efectuează potrivit art. 345 alin. (1) din Codul fiscal;
 b) în cazul în care produsului accizabil îi corespunde un nivel al accizelor mai scăzut, antrepozitarul autorizat poate solicita restituirea diferențelor de accize stabilite potrivit noului nivel, în conformitate cu prevederile art. 168 din Codul de procedură fiscală.
 Încadrarea tarifară și stabilirea codurilor de produse accizabile se efectuează de autoritatea vamală centrală.
+
+## Note
+
+> (la 25-05-2018, Alineatul (1) din Punctul 33. , Subsectiunea a 4-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 105, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

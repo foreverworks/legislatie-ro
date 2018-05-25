@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "35"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 9-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 9-a, punctul 35
@@ -16,8 +16,14 @@ Alin. (1) al pct. 35 din titlul VIII din Codul fiscal a fost modificat de pct. 5
 ----------
 Alin. (2) al pct. 35 din titlul VIII din Codul fiscal a fost modificat de pct. 5 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 (3) Cererile de reautorizare nedepuse în termenul prevăzut la alin. (1) și (2) se soluționează potrivit procedurii generale de autorizare.
-(4) În termen de 30 de zile de la depunerea cererilor potrivit prevederilor alin. (1) și (2), autoritatea vamală teritorială înaintează documentațiile complete către direcția de specialitate care asigură secretariatul comisiei sau comisiei teritoriale, după caz, însoțite de un referat care să cuprindă fie propunerea de aprobare, fie propunerea de respingere a cererii de autorizare, după caz, precum și aspectele avute în vedere la luarea acestei decizii.
-(5) Direcția de specialitate care asigură secretariatul comisiei sau al comisiei teritoriale, după caz, poate să solicite antrepozitarului autorizat orice informație și documente pe care le consideră necesare cu privire la:
+(4) În termen de 30 de zile de la depunerea cererilor potrivit prevederilor alin. (1) și (2), autoritatea vamală teritorială înaintează documentațiile complete către autoritatea fiscală teritorială, însoțite de un referat care să cuprindă fie propunerea de aprobare, fie propunerea de respingere a cererii de autorizare, după caz, precum și aspectele avute în vedere la luarea acestei decizii.
+(5) Autoritatea fiscală teritorială poate solicita antrepozitarului autorizat orice informație și documente pe care le consideră necesare cu privire la:
 a) amplasarea și natura antrepozitului fiscal;
 b) tipurile, caracteristicile fizico-chimice și cantitățile de produse accizabile ce urmează a fi produse și/sau depozitate în antrepozitul fiscal;
 c) capacitatea antrepozitarului autorizat de a asigura garanția.
+
+## Note
+
+> (la 25-05-2018, Alineatul (4) din Punctul 35. , Subsectiunea a 4-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 106, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
+
+> (la 25-05-2018, Alineatul (5) din Punctul 35. , Subsectiunea a 4-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 106, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

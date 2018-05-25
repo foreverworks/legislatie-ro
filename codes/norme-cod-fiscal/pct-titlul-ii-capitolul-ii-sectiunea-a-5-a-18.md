@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "18"
 path: ["Titlul II","Capitolul II","Secțiunea a 5-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Titlul II, Capitolul II, Secțiunea a 5-a, punctul 18
@@ -31,6 +31,8 @@ c) pentru instituțiile prevăzute la art. 2 lit. a)-d) din Ordinul Băncii Naț
 (2) Exemplu de calcul privind scăderea din impozitul pe profit datorat a cheltuielilor reprezentând sponsorizarea.
 Un contribuabil plătitor de impozit pe profit încheie un contract de sponsorizare conform legii privind sponsorizarea, în calitate de sponsor, care are ca obiect plata unei sume de 15.000 lei. Contractul de sponsorizare se încheie în data de 2 noiembrie 2016, în aceeași lună efectuându-se și plata sumei de 15.000 lei.
 La calculul profitului impozabil pentru anul 2016, contribuabilul prezintă următoarele date financiare:
+| Venituri din vânzarea mărfurilor Venituri din prestări de servicii Total cifră de afaceri Cheltuieli privind mărfurile Cheltuieli cu personalul Alte cheltuieli de exploatare din care: 15.000 lei sponsorizare Total cheltuieli | = 1.000.000 lei = 2.000 lei ──────────────── = 1.002.000 lei = 750.000 lei = 20.000 lei = 90.000 lei ──────────────── 860.000 lei |
+| --- | --- |
 Calculul profitului impozabil pentru anul 2016:
 Profitul impozabil = 1.002.000 - 860.000 + 15.000 = 157.000 lei.
 Impozitul pe profit înainte de scăderea cheltuielii cu sponsorizarea:

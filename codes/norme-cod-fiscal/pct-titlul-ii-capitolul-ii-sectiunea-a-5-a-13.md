@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "13"
 path: ["Titlul II","Capitolul II","Secțiunea a 5-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Titlul II, Capitolul II, Secțiunea a 5-a, punctul 13
@@ -18,7 +18,7 @@ e) cheltuielile pentru perfecționarea managementului, a sistemelor informatice,
 f) cheltuielile pentru protejarea mediului și conservarea resurselor;
 g) cheltuielile efectuate cu editarea publicațiilor care sunt înregistrate ca retururi în perioada de determinare a profitului impozabil pe baza documentelor justificative și în limita cotelor prevăzute în contractele de distribuție;
 h) cheltuielile generate de taxa pe valoarea adăugată ca urmare a aplicării prevederilor titlului VII "Taxa pe valoarea adăugată" din Codul fiscal, în situația în care taxa pe valoarea adăugată este aferentă unor bunuri sau servicii achiziționate în scopul desfășurării activității economice, de exemplu: aplicare pro rată, efectuare de ajustări, taxa pe valoarea adăugată plătită într-un stat membru al UE;
-i) cheltuielile reprezentând valoarea creanțelor înstrăinate, potrivit legii;
+i) abrogată.
 j) cheltuielile reprezentând dobânzi penalizatoare, penalități și daune-interese, stabilite în cadrul contractelor încheiate, în derularea activității economice, cu persoane rezidente/ nerezidente, pe măsura înregistrării lor;
 k) cheltuielile privind serviciile care vizează eficientizarea, optimizarea, restructurarea operațională și/sau financiară a activității contribuabilului;
 l) cheltuielile rezultate din deprecierea titlurilor de participare și a obligațiunilor, înregistrate potrivit reglementărilor contabile aplicabile, dacă la data evaluării/reevaluării nu sunt îndeplinite condițiile prevăzute la art. 23 lit. i) din Codul fiscal;
@@ -27,3 +27,7 @@ m) cheltuielile generate de evaluarea ulterioară și executarea instrumentelor 
 a) cheltuielile efectuate pentru securitate și sănătate în muncă, potrivit legii;
 b) cheltuielile cu primele de asigurare pentru asigurarea de riscuri profesionale efectuate potrivit legislației specifice;
 c) cheltuielile înregistrate ca urmare a restituirii subvențiilor primite, potrivit legii, de la Guvern, agenții guvernamentale și alte instituții naționale și internaționale.
+
+## Note
+
+> (la 25-05-2018, Litera i) din Punctul 13. , Sectiunea a 5-a , Capitolul II , Titlul II a fost abrogată de Punctul 2, Litera A, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

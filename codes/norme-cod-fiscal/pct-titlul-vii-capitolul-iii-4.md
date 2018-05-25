@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "4"
 path: ["Titlul VII","Capitolul III"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Titlul VII, Capitolul III, punctul 4
@@ -31,7 +31,10 @@ b) livrarea de către organismele de cult religios a următoarelor obiecte: vase
 (11) În sensul art. 269 alin. (5) din Codul fiscal, distorsiuni concurențiale rezultă atunci când aceeași activitate este desfășurată de mai multe persoane, dintre care unele beneficiază de un tratament fiscal preferențial, astfel încât contravaloarea bunurilor livrate și/sau a serviciilor prestate de acestea nu este grevată de taxă, față de alte persoane care sunt obligate să greveze cu taxă contravaloarea livrărilor de bunuri și/sau a prestărilor de servicii efectuate.
 (12) În situația în care instituția publică desfășoară activități pentru care este tratată ca persoană impozabilă, este considerată persoană impozabilă în legătură cu acele activități sau, după caz, cu partea din structura organizatorică prin care sunt realizate acele activități. Prin excepție, în scopul stabilirii locului prestării serviciilor conform art. 278 din Codul fiscal, o persoană juridică neimpozabilă care este înregistrată în scopuri de TVA este considerată persoană impozabilă.
 (13) În sensul art. 269 alin. (8) din Codul fiscal, persoana fizică devine persoană impozabilă în cazul unei livrări intracomunitare de mijloace de transport noi. De asemenea, orice altă persoană juridică neimpozabilă se consideră persoană impozabilă pentru livrarea intracomunitară de mijloace de transport noi. Aceste persoane nu sunt obligate să se înregistreze în scopuri de TVA conform art. 316 din Codul fiscal pentru aceste livrări intracomunitare de mijloace de transport noi, în conformitate cu prevederile art. 316 alin. (3) din Codul fiscal.
+(14) În aplicarea prevederilor art. 269 alin. (1) din Codul fiscal, organismele de gestiune colectivă a drepturilor de autor și a drepturilor conexe, astfel cum acestea sunt definite de art. 124 din Legea nr. 8/1996 privind dreptul de autor și drepturile conexe, cu modificările și completările ulterioare, sunt considerate persoane impozabile.
 
 ## Note
 
 > (la 04-05-2017, Alineatul (7) din Punctul 4. , Capitolul III , Titlul VII a fost modificat de Punctul 1, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 284 din 27 aprilie 2017, publicată în MONITORUL OFICIAL nr. 319 din 04 mai 2017 )
+
+> (la 25-05-2018, Punctul 4. din Capitolul III , Titlul VII a fost completat de Punctul 90, Litera F, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

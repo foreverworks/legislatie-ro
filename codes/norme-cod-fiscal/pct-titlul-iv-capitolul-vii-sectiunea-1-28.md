@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "28"
 path: ["Titlul IV","Capitolul VII","Secțiunea 1"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Titlul IV, Capitolul VII, Secțiunea 1, punctul 28
@@ -34,7 +34,7 @@ b) Grupele de produse animale pentru care venitul se stabilește pe baza normelo
 (5) Sunt considerate în stare naturală produsele agricole vegetale obținute după recoltare, precum și produsele de origine animală: lapte, lână, ouă, piei crude, carne în viu și carcasă, miere și alte produse apicole definite potrivit legislației în materie, precum și altele asemenea.
 Preparatele din lapte și din carne sunt asimilate produselor de origine animală obținute în stare naturală.
 Norma de venit stabilită în condițiile prevăzute la art. 106 din Codul fiscal include și venitul realizat din înstrăinarea produselor vegetale, a animalelor și a produselor de origine animală, în stare naturală.
-(6) Modificarea structurii suprafețelor destinate producției agricole vegetale/numărului de capete de animale/familiilor de albine, intervenite după data de 25 mai, nu conduce la ajustarea normelor de venit, respectiv a venitului anual impozabil.
+(6) Modificarea structurii suprafețelor destinate producției agricole vegetale/numărului de capete de animale/familiilor de albine, intervenite după data de 15 martie inclusiv, nu conduce la ajustarea normelor de venit, respectiv a venitului anual impozabil.
 În cazul suprafețelor destinate produselor vegetale hamei, pomi și vie, suprafețele declarate cuprind numai grupele de produse vegetale intrate pe rod începând cu primul an de intrare pe rod. Suprafețele din grupa pomii pe rod cuprind numai pomii plantați în livezi.
 Norma de venit corespunzătoare veniturilor realizate din creșterea și exploatarea animalelor, precum și din valorificarea produselor de origine animală în stare naturală, în conformitate cu prevederile art. 106 din Codul fiscal, include și venitul realizat din:
 a) exemplarele feminine din speciile respective care nu îndeplinesc condițiile prevăzute la alin. (3) lit. b);
@@ -44,3 +44,7 @@ Veniturile din activități agricole realizate din creșterea și exploatarea ex
 (7) Contribuabilii care obțin doar venituri din activități agricole pentru care au fost stabilite norme de venit nu au obligații contabile.
 (8) În cazul în care un contribuabil desfășoară o activitate agricolă pentru care venitul net se determină pe bază de normă de venit și o altă activitate agricolă pentru care nu există obligația stabilirii normelor de venit potrivit art. 104 alin. (3) cheltuielile efectuate în comun, care sunt aferente veniturilor pentru care există regimuri fiscale diferite, vor fi alocate proporțional cu suprafețele de teren/numărul de capete de animale/numărul de familii de albine deținute.
 (9) În cazul în care un contribuabil desfășoară o activitate agricolă pentru care venitul net se determină pe bază de normă de venit și o altă activitate independentă pentru care venitul net anual se determină în sistem real, pe baza datelor din contabilitate se aplică regimul fiscal specific fiecărei activități în parte.
+
+## Note
+
+> (la 25-05-2018, Prima teză a Alineatului (6) al Punctului 28 a fost modificată de Punctul 32, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

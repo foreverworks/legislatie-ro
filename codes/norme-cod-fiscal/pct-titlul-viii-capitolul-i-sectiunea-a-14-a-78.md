@@ -3,14 +3,14 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "78"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 14-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 14-a, punctul 78
 
 (1) În înțelesul art. 397 alin. (1) lit. a) din Codul fiscal, prin alcool etilic complet denaturat se înțelege alcoolul etilic denaturat cu eurodenaturantul prevăzut la alin. (2), precum și cu denaturanții comunicați Comisiei Europene și acceptați de către aceasta și celelalte state membre.
-(2) În România, formula admisă a fi utilizată pentru denaturarea completă a alcoolului, în concentrație pe hectolitru de alcool pur, este următoarea: izopropanol (nr. CAS 67-63-0) 3 litri (chimic pur), metiletilcetonă (butanonă) (nr. CAS 78-93-3) 3 litri (chimic pură) și benzoat de denatoniu (nr. CAS 3734-33-6) 1 gram (chimic pur).
+(2) În România, formula admisă a fi utilizată pentru denaturarea completă a alcoolului, în concentrație pe hectolitru de alcool pur, este următoarea: izopropanol (nr. CAS 67-63-0) 1 litru (chimic pur), metiletilcetonă (butanonă) (nr. CAS 78-93-3) 1 litru (chimic pură) și benzoat de denatoniu (nr. CAS 3734-33-6) 1 gram (chimic pur).
 (3) În aplicarea art. 397 alin. (1) lit. b) din Codul fiscal, substanțele admise pentru denaturarea alcoolului etilic destinat a fi utilizat pe teritoriul României pentru fabricarea de produse ce nu sunt destinate consumului uman, substanțele admise pentru denaturarea acestuia, în concentrație pe hectolitru de alcool pur, sunt cel puțin două din următoarele:
 a) pentru produsele cosmetice:
 1. dietilftalat (nr. CAS 84-66-2) 0,1 litri (chimic pur);
@@ -37,6 +37,12 @@ b) pentru alte produse decât cele cosmetice:
 a) formula de denaturare care cuprinde doar uleiul de lavandă și uleiul de mentă; și
 b) formula de denaturare care cuprinde doar uleiul de mentă și 1,2 propandiol.
 (7) Pentru alcoolul etilic destinat altor produse decât cele cosmetice nu poate fi utilizată formula de denaturare care cuprinde doar albastrul de metilen și violetul de metil.
-(8) Operatorii economici utilizatori de alcool complet denaturat sau parțial denaturat, care, din motive sanitare, tehnice sau comerciale, nu pot folosi alcoolul denaturat cu substanțele prevăzute la alin. (2) și (3), pot solicita avizul laboratorului vamal pentru utilizarea de către antrepozitele fiscale din România a substanțelor pe care ei le propun. Solicitarea trebuie să cuprindă motivele pentru care este necesară aprobarea acelui denaturant specific și descrierea componentelor de bază ale denaturantului propus, precum și declarația pe propria răspundere a faptului că celelalte componente ale produsului în care se utilizează alcoolul denaturat nu intră în reacție cu substanțele propuse ca denaturanți, astfel încât să anuleze denaturarea. Acest aviz este eliberat numai pe baza analizelor de laborator efectuate mostrelor de alcool etilic denaturat cu substanțele respective prezentate de producătorii în cauză. Avizul stă la baza documentației necesare eliberării autorizației de utilizator final.
+(8) Operatorii economici utilizatori de alcool parțial denaturat, care, din motive sanitare, tehnice sau comerciale, nu pot folosi alcoolul parțial denaturat cu substanțele prevăzute la alin. (3), pot solicita avizul laboratorului vamal pentru utilizarea de către antrepozitele fiscale din România a substanțelor pe care ei le propun. Solicitarea trebuie să cuprindă motivele pentru care este necesară aprobarea acelui denaturant specific și descrierea componentelor de bază ale denaturantului propus, precum și declarația pe propria răspundere a faptului că celelalte componente ale produsului în care se utilizează alcoolul parțial denaturat nu intră în reacție cu substanțele propuse ca denaturanți, astfel încât să anuleze denaturarea. Acest aviz este eliberat numai pe baza analizelor de laborator efectuate mostrelor de alcool etilic parțial denaturat cu substanțele respective prezentate de producătorii în cauză. Avizul stă la baza documentației necesare eliberării autorizației de utilizator final.
 (9) Operatorii economici utilizatori de alcool parțial denaturat, care au primit avizul laboratorului vamal pentru utilizarea unor substanțe de denaturare a alcoolului etilic, altele decât cele prevăzute la alin. (3), pot efectua achiziții de alcool etilic astfel denaturat și de la antrepozite fiscale din alte state membre.
 (10) În înțelesul art. 397 alin. 91) lit. b) din Codul fiscal, prin produse destinate consumului uman se înțelege produsele alimentare astfel cum sunt definite la art. 2 pct. 1 din Legea nr. 321/2009 privind comercializarea produselor alimentare, cu modificările și completările ulterioare.
+
+## Note
+
+> (la 25-05-2018, Alineatul (2) din Punctul 78. , Subsectiunea a 2-a , Sectiunea a 14-a , Capitolul I , Titlul VIII a fost modificat de Punctul 123, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
+
+> (la 25-05-2018, Alineatul (8) din Punctul 78. , Subsectiunea a 2-a , Sectiunea a 14-a , Capitolul I , Titlul VIII a fost modificat de Punctul 123, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

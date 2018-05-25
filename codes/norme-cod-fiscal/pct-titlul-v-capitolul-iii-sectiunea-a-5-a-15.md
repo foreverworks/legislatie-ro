@@ -3,10 +3,16 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "15"
 path: ["Titlul V","Capitolul III","Secțiunea a 5-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Titlul V, Capitolul III, Secțiunea a 5-a, punctul 15
 
-În sensul art. 174 alin. (6) din Codul fiscal, pentru persoanele fizice care realizează venituri din activități independente, din agricultură, silvicultură sau piscicultură, precum și persoanele fizice care realizează venituri din cedarea folosinței bunurilor, cu excepția veniturilor din arendă, care în cursul anului fiscal își încetează activitatea sau intră în suspendare temporară a activității, se aplică, după caz, prevederile normelor metodologice de aplicare a art. 121 din Codul fiscal, precum și regulile reglementate prin procedura de aplicare a prevederilor art. 121 alin. (10) din Codul fiscal, stabilită prin ordin al președintelui Agenției Naționale de Administrare Fiscală.
+Abrogat.
+
+## Note
+
+> (la 25-05-2018, Sectiunea a 5-a din Capitolul III , Titlul V a fost abrogată de Punctul 71, Litera D, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
+
+> (la 25-05-2018, Punctul 15. din Sectiunea a 5-a, Capitolul III, Titlul V a fost abrogat de Punctul 71, Litera D, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "14"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 6-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 6-a, punctul 14
@@ -17,8 +17,8 @@ c) alte containere mai mari de 210 litri în volum.
 a) este realizat în scopul de a fi utilizat drept combustibil pentru încălzire sau combustibil pentru motor;
 b) este pus în vânzare drept combustibil pentru încălzire sau combustibil pentru motor;
 c) este utilizat drept combustibil pentru încălzire sau combustibil pentru motor.
-(3) Orice operator economic aflat în una dintre situațiile prevăzute la alin. (2) este obligat ca înainte de producția, vânzarea sau utilizarea produselor să adreseze o solicitare direcției de specialitate care asigură secretariatul comisiei, pentru încadrarea produselor respective din punctul de vedere al nivelului accizelor. Solicitarea este însoțită obligatoriu de încadrarea tarifară a produsului efectuată de autoritatea vamală centrală, precum și de avizul unui institut ori al unei societăți prevăzute la pct. 25 alin. (1), referitor la asimilarea produsului respectiv cu un produs energetic echivalent pentru care este stabilit un nivel al accizelor. Asimilarea unui produs cu un produs energetic echivalent pentru care este stabilit un nivel al accizelor produce efecte numai în ceea ce privește nivelul accizelor aplicabil pentru respectivul produs și nu are consecințe în ceea ce privește aplicarea secțiunilor a 9-a "Regimul de antrepozitare" și a 16-a "Deplasarea și primirea produselor accizabile aflate în regim suspensiv de accize".
-(4) Pe lângă documentele prevăzute la alin. (3), operatorul economic, altul decât antrepozitarul autorizat, va depune la autoritatea fiscală centrală - direcția de specialitate care asigură secretariatul comisiei și următoarele documente:
+(3) Orice operator economic aflat în una dintre situațiile prevăzute la alin. (2) este obligat ca înainte de producția, vânzarea sau utilizarea produselor să adreseze o solicitare către autoritatea fiscală teritorială, pentru încadrarea produselor respective din punctul de vedere al nivelului accizelor. Solicitarea este însoțită obligatoriu de încadrarea tarifară a produsului efectuată de autoritatea vamală centrală, precum și de avizul unui institut ori al unei societăți prevăzute la pct. 25 alin. (1), referitor la asimilarea produsului respectiv cu un produs energetic echivalent pentru care este stabilit un nivel al accizelor. Asimilarea unui produs cu un produs energetic echivalent pentru care este stabilit un nivel al accizelor produce efecte numai în ceea ce privește nivelul accizelor aplicabil pentru respectivul produs și nu are consecințe în ceea ce privește aplicarea secțiunilor a 9-a «Regimul de antrepozitare» și a 16-a «Deplasarea și primirea produselor accizabile aflate în regim suspensiv de accize».
+(4) Pe lângă documentele prevăzute la alin. (3), operatorul economic, altul decât antrepozitarul autorizat, va depune la autoritatea fiscală teritorială și următoarele documente:
 a) copia certificatului de înregistrare la oficiul registrului comerțului;
 b) certificatul constatator eliberat de oficiul registrului comerțului, din care să rezulte obiectul de activitate al operatorului economic;
 c) confirmarea organului fiscal cu privire la calitatea operatorului economic de plătitor de accize;
@@ -31,3 +31,9 @@ b) la nivelul prevăzut pentru motorină, în cazul combustibilului pentru înc�
 a) pentru produsele energetice de la art. 355 alin. (1) din Codul fiscal care nu sunt supuse regimului de antrepozitare, locul efectiv în care acestea sunt produse;
 b) pentru produsele energetice prevăzute la art. 355 alin. (2) din Codul fiscal, antrepozitul fiscal de producție de produse energetice;
 c) pentru gazul natural prevăzut la art. 355 alin. (3) lit. f) și cărbunele și cocsul prevăzute la art. 355 alin. (3) lit. h) din Codul fiscal, toate unitățile de producție fără personalitate juridică care aparțin operatorului economic.
+
+## Note
+
+> (la 25-05-2018, Alineatul (3) din Punctul 14., Subsectiunea 1, Sectiunea a 6-a, Capitolul I, Titlul VIII a fost modificat de Punctul 94, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
+
+> (la 25-05-2018, Alineatul (4) din Punctul 14., Subsectiunea 1, Sectiunea a 6-a , Capitolul I , Titlul VIII a fost modificat de Punctul 94, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "21"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 9-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 9-a, punctul 21
@@ -29,7 +29,7 @@ c) produse energetice.
 (15) Operatorii economici prevăzuți la alin. (14) au obligația, în conformitate cu prevederile art. 362 alin. (3) din Codul fiscal, să se înregistreze în calitate de mici producători de vinuri liniștite prin depunerea unei declarații potrivit modelului prevăzut în anexa nr. 7, care face parte integrantă din prezentele norme metodologice, la autoritatea vamală teritorială în raza căreia își desfășoară activitatea, înaintea desfășurării activității de producție.
 (16) Autoritatea vamală teritorială ține evidența micilor producători de vinuri liniștite, în care înscrie datele de identificare ale acestora, precum și informații privind capacitatea de producție și cantitățile de vinuri liniștite realizate.
 (17) Micii producători de vinuri liniștite au obligația să depună la autoritatea vamală teritorială o declarație privind cantitatea de vinuri liniștite produsă, precum și cantitățile de vinuri comercializate în perioada de raportare, potrivit situației al cărei model este prevăzut în anexa nr. 8, care face parte integrantă din prezentele norme metodologice. Declarația se depune semestrial, până pe data de 15 inclusiv a lunii imediat următoare încheierii unui semestru calendaristic.
-(18) În cazul în care în timpul anului micul producător de vinuri liniștite înregistrează o producție mai mare de 1.000 hl de vin și dorește să continue această activitate, este obligat ca în termen de 15 zile lucrătoare de la data înregistrării acestui fapt să depună cerere pentru autorizarea ca antrepozitar autorizat, potrivit prevederilor pct. 18 alin. (4). Până la obținerea autorizației producătorul poate desfășura numai activitate de producție, dar nu și de comercializare. După obținerea autorizației de antrepozit fiscal, indiferent de producția realizată în perioada următoare, producătorul nu mai poate reveni la statutul de mic producător de vinuri liniștite.
+(18) În cazul în care în timpul anului micul producător de vinuri liniștite înregistrează o producție mai mare de 1.000 hl de vin și dorește să continue această activitate, este obligat ca în termen de 15 zile lucrătoare de la data înregistrării acestui fapt să depună cerere la autoritatea vamală teritorială pentru autorizarea ca antrepozitar autorizat. Până la obținerea autorizației producătorul poate desfășura numai activitate de producție, dar nu și de comercializare. După obținerea autorizației de antrepozit fiscal, indiferent de producția realizată în perioada următoare, producătorul nu mai poate reveni la statutul de mic producător de vinuri liniștite.
 (19) În situația în care cererea de autorizare prevăzută la alin. (18) este respinsă, activitatea de producție încetează, iar valorificarea stocurilor se poate efectua numai cu aprobarea și sub supravegherea autorității vamale teritoriale.
 (20) În situația în care producătorul de vinuri liniștite nu respectă prevederile alin. (17) și (18), se consideră că producția de vinuri se realizează în afara unui antrepozit fiscal, fapt ce atrage oprirea activității și aplicarea măsurilor prevăzute de lege.
 (21) Micii producători de vinuri liniștite pot comercializa aceste produse în vrac numai către magazine specializate în vânzarea vinurilor, către unități de alimentație publică sau către antrepozite fiscale.
@@ -48,3 +48,7 @@ b) pentru producția de produse energetice, cu:
 (30) În afara antrepozitului fiscal pot fi deținute numai produsele accizabile pentru care acciza a fost înregistrată ca obligație de plată, iar prin circuitul economic se poate stabili de către autoritățile competente cu atribuții de control că produsele provin de la un antrepozitar autorizat, de la un destinatar înregistrat, de la un importator sau un importator autorizat, după caz.
 (31) Atunci când pentru produsele accizabile deținute în afara antrepozitului fiscal nu se poate stabili că acciza a fost înregistrată ca obligație de plată, intervine exigibilitatea accizei, obligația de plată revenind persoanei care nu poate justifica proveniența legală a produselor.
 (32) Producția de arome alimentare, extracte și concentrate alcoolice care au o concentrație alcoolică ce depășește 1,2% în volum și care utilizează ca materie primă alcool etilic pentru care accizele nu au fost percepute, intră sub incidența regimului de antrepozitare. În acest caz, sistemul informatizat se aplică numai pentru deplasările de astfel de produse pe teritoriul național. În cazul deplasării intracomunitare din România în alt stat membru de astfel de produse se aplică prevederile legislației statului membru de destinație.
+
+## Note
+
+> (la 25-05-2018, Alineatul (18) din Punctul 21. , Subsectiunea 1 , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 99, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

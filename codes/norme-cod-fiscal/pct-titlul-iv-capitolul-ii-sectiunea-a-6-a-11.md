@@ -3,15 +3,38 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "11"
 path: ["Titlul IV","Capitolul II","Secțiunea a 6-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Titlul IV, Capitolul II, Secțiunea a 6-a, punctul 11
 
-(1) Plătitorii veniturilor prevăzute la art. 72 alin. (1) din Codul fiscal au obligația de a calcula, de a reține și de a vira în cursul anului fiscal impozitul reprezentând plată anticipată în contul impozitului anual datorat de contribuabili. Plata anticipată se calculează prin aplicarea cotei de 10% asupra venitul brut. Reținerea impozitului reprezentând plată anticipată se efectuează din veniturile plătite în baza contractului încheiat în formă scrisă între plătitorul de venit și beneficiarul venitului, contribuabil potrivit titlului IV din Codul fiscal.
-Plătitorii de venituri din drepturi de proprietate intelectuală, cărora le revine obligația calculării și reținerii impozitului anticipat, sunt, după caz:
+(1) Plătitorii veniturilor prevăzute la art. 72 alin. (2) din Codul fiscal au obligația de a calcula, de a reține și de a vira în cursul anului fiscal impozitul datorat de contribuabili. Impozitul datorat se calculează prin aplicarea cotei de 10% asupra venitului net. Reținerea impozitului se efectuează din veniturile plătite.
+Plătitorii de venituri din drepturi de proprietate intelectuală, cărora le revine obligația calculării și reținerii impozitului, sunt, după caz:
 a) utilizatorii de opere, invenții, know-how și altele asemenea, în situația în care titularii de drepturi își exercită drepturile de proprietate intelectuală în mod personal, iar relația contractuală dintre titularul de drepturi de proprietate intelectuală și utilizatorul respectiv este directă;
 b) organismele de gestiune colectivă sau alte entități, care, conform dispozițiilor legale, au atribuții de gestiune a drepturilor de proprietate intelectuală, a căror gestiune le este încredințată de către titulari. În această situație se încadrează și producătorii și agenții mandatați de titularii de drepturi, prin intermediul cărora se colectează și se repartizează drepturile respective.
-(2) În sensul art. 72 din Codul fiscal, în situația în care sumele reprezentând venituri din exploatarea drepturilor de proprietate intelectuală se colectează prin mai multe organisme de gestiune colectivă sau prin alte entități asemănătoare, obligația calculării și reținerii impozitului anticipat revine organismului sau entității care efectuează plata către titularul de drepturi de proprietate intelectuală.
-(3) În cazul contribuabililor ale căror plăți anticipate sunt calculate în conformitate cu prevederile art. 72 alin. (1) din Codul fiscal pentru veniturile de această natură realizate în alte condiții, aceștia au obligația să le evidențieze în contabilitate separat și să efectueze în cursul anului plăți anticipate trimestriale, în conformitate cu art. 121 din Codul fiscal.
+(2) În sensul art. 72 alin. (2) din Codul fiscal, venitul brut din drepturi de proprietate intelectuală cuprinde atât sumele încasate în cursul anului, cât și echivalentul în lei al veniturilor în natură. Evaluarea veniturilor în natură se face la prețul pieței sau la prețul stabilit prin expertiză tehnică, la locul și la data primirii acestora.
+(3) Venitul net din drepturi de proprietate intelectuală se determină de către plătitorii de venituri prin deducerea din venitul brut a cheltuielilor determinate prin aplicarea cotei forfetare de 40% asupra venitului brut. În cheltuielile forfetare se includ, printre altele: contribuțiile sociale datorate, comisioanele, sume care revin organismelor de gestiune colectivă sau altor plătitori de venituri drept plată a serviciilor prestate pentru gestiunea drepturilor de către aceștia din urmă către titularii de drepturi.
+(4) Venitul net din drepturi de proprietate intelectuală se determină ca diferență între venitul brut și comisionul cuvenit organismelor de gestiune colectivă sau altor plătitori care, conform legii, au atribuții de colectare și de repartizare a veniturilor către titularii de drepturi, în următoarele situații:
+a) venituri din drepturi de proprietate intelectuală transmise prin succesiune;
+b) venituri din exercitarea dreptului de suită;
+c) venituri reprezentând remunerația compensatorie pentru copia privată.
+(5) În sensul art. 72 din Codul fiscal, în situația în care sumele reprezentând venituri din exploatarea drepturilor de proprietate intelectuală se colectează prin mai multe organisme de gestiune colectivă sau prin alte entități asemănătoare, obligația calculării și reținerii impozitului revine organismului sau entității care efectuează plata către titularul de drepturi de proprietate intelectuală.
+(6) Contribuabilii pot opta ca plătitorii de venituri să distribuie cota de 2% sau de 3,5%, după caz, din impozitul pe venit datorat pentru susținerea:
+a) entităților nonprofit care se înființează și funcționează în condițiile legii, a unităților de cult; sau
+b) acordarea de burse private; sau
+c) entităților nonprofit și a unităților de cult, care sunt furnizori de servicii sociale acreditați cu cel puțin un serviciu social licențiat, în condițiile legii.
+(7) Opțiunea se exercită, în scris, pentru susținerea entităților prevăzute la alin. (6) lit. a) și c) sau acordarea de burse private, astfel:
+a) la organul fiscal competent, prin depunerea unei cereri până la termenul legal de depunere a declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice, respectiv până la data de 15 martie inclusiv a anului următor celui de realizare a veniturilor;
+b) la plătitorul de venit, în urma solicitării beneficiarului de venit, exercitată în scris.
+(8) Pentru opțiunea de la alin. (7) lit. b), distribuirea cotei de 2% sau 3,5% din impozitul datorat se efectuează de către plătitorul de venit până la termenul de plată a impozitului, începând cu luna exercitării opțiunii.
+(9) Sfera de cuprindere a entităților nonprofit este cea prevăzută la pct. 15.
+(10) În aplicarea art. 72 alin. (10) în situația în care opțiunea se exercită potrivit alin. (6) lit. b) și alin. (7) lit. b), se aplică în mod corespunzător prevederile pct. 7^1 alin. (7).
+(11) În situația în care opțiunea se exercită conform alin. (6) lit. b) și alin. (7) lit. a), contribuabilii vor prezenta organului fiscal competent contractul privind bursa privată, în copie cu mențiunea «conform cu originalul», precum și documentele de plată pentru aceste burse.
+(12) Contribuabilii care optează pentru distribuirea cotei de 2% sau de 3,5% din impozitul datorat pentru susținerea entităților prevăzute la alin. (6) la plătitorii de venituri nu mai pot exercita aceeași opțiune și la organul fiscal competent, pentru aceeași sursă de venit.
+
+## Note
+
+> (la 25-05-2018, Sectiunea a 6-a din Capitolul II , Titlul IV a fost modificată de Punctul 21, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
+
+> (la 25-05-2018, Punctul 11. din Secțiunea a 6-a, Capitolul II , Titlul IV a fost modificat de Punctul 21, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

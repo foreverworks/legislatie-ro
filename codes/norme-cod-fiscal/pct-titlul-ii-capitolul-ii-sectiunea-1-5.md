@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "5"
 path: ["Titlul II","Capitolul II","Secțiunea 1"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Titlul II, Capitolul II, Secțiunea 1, punctul 5
@@ -26,8 +26,16 @@ d) pierderea înregistrată la data vânzării titlurilor de participare proprii
 e) pentru sumele transferate din contul 233 "Imobilizări necorporale în curs de execuție" în creditul contului 1176 "Rezultatul reportat provenit din trecerea la aplicarea reglementărilor contabile conforme cu directivele europene", potrivit reglementărilor contabile aplicabile, se au în vedere următoarele:
 (i) sumele de natura cheltuielilor specifice localizării, explorării, dezvoltării sau oricărei activități pregătitoare pentru exploatarea resurselor naturale reprezintă elemente similare cheltuielilor potrivit prevederilor art. 28 alin. (15) din Codul fiscal;
 (ii) sumele de natura cheltuielilor, altele decât cele prevăzute la pct. i), sunt elemente similare cheltuielilor numai dacă acestea sunt deductibile în conformitate cu prevederile art. 25 și 28 din Codul fiscal.
+(3^1) În perioada aplicării prevederilor art. 25 alin. (3) lit. n) din Codul fiscal, se au în vedere următoarele:
+a) sumele reprezentând reducerea sau anularea de provizioane specifice/ajustări pentru depreciere sau, după caz, valori ale pierderilor așteptate, aferente creanțelor înstrăinate, care au fost deductibile la determinarea rezultatului fiscal, în conformitate cu prevederile Codului fiscal, în cazul în care nu sunt înregistrate pe venituri, potrivit reglementărilor contabile aplicabile, sunt elemente similare veniturilor;
+b) sumele reprezentând prețul de cesiune al creanțelor, în cazul în care nu sunt înregistrate pe venituri, potrivit reglementărilor contabile aplicabile, sunt elemente similare veniturilor;
+c) sumele reprezentând valoarea creanțelor înstrăinate, în cazul în care nu sunt înregistrate pe cheltuieli, potrivit reglementărilor contabile aplicabile, sunt elemente similare cheltuielilor; în cazul în care cesionarul cedează creanța, valoarea creanței înstrăinate este costul de achiziție al acesteia.
 (4) La scoaterea din gestiune a titlurilor de participare se poate utiliza una dintre metodele folosite pentru scoaterea din evidență a stocurilor.
 (5) La calculul rezultatului fiscal al contribuabililor care plătesc trimestrial impozit pe profit, limitele cheltuielilor deductibile se aplică trimestrial, astfel încât, la finele anului acestea să se încadreze în prevederile titlului II din Codul fiscal. Pentru contribuabilii care plătesc impozitul pe profit anual, limitele cheltuielilor deductibile prevăzute de titlul II din Codul fiscal se aplică anual. În cazul contribuabililor care intră sub incidența art. 16 alin. (5) din Codul fiscal, pentru determinarea rezultatului fiscal al anului fiscal modificat care cuprinde atât perioade din anul 2015, cât și din anul 2016, se au în vedere următoarele:
 a) pentru veniturile, cheltuielile sau orice alte elemente, înregistrate până la data de 31 decembrie 2015, se aplică regimul fiscal prevăzut de Legea nr. 571/2003 privind Codul fiscal, cu modificările și completările ulterioare; pentru determinarea bazei de calcul a rezultatului fiscal se iau în considerare veniturile, cheltuielile și elementele înregistrate până la data de 31 decembrie 2015;
 b) pentru veniturile, cheltuielile sau orice alte elemente, înregistrate începând cu 1 ianuarie 2016, al căror regim fiscal, limită de deducere și/sau metodologie de calcul au fost modificate, se aplică prevederile în vigoare începând cu data de 1 ianuarie 2016 luând în considerare regimul fiscal, limită de deducere și/sau metodologia de calcul, astfel cum au fost reglementate începând cu această dată; pentru determinarea bazei de calcul a rezultatului fiscal se iau în considerare veniturile, cheltuielile și elementele înregistrate începând cu data de 1 ianuarie 2016.
 (6) Pentru calculul rezultatului fiscal, dobânzile penalizatoare/ penalitățile/daunele-interese contractuale anulate prin convenții încheiate între părțile contractante sunt cheltuieli deductibile/ venituri impozabile, în anul fiscal în care se înregistrează în evidența contabilă anularea acestora, în condițiile în care dobânzile penalizatoare/penalitățile/daunele-interese, stabilite în cadrul contractelor inițiale încheiate în derularea activității economice, pe măsura înregistrării lor, au reprezentat venituri impozabile/cheltuieli deductibile.
+
+## Note
+
+> (la 25-05-2018, Punctul 5. din Sectiunea 1 , Capitolul II , Titlul II a fost completat de Punctul 1, Litera A, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

@@ -3,10 +3,14 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "25"
 path: ["Titlul VI","Capitolul II","Secțiunea a 2-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Titlul VI, Capitolul II, Secțiunea a 2-a, punctul 25
 
-Potrivit art. 236 alin. (2) din Codul fiscal, în cazul persoanelor juridice străine care înființează o reprezentanță în România în cursul unei luni din anul de impunere, impozitul pentru anul de impunere se calculează începând cu data de 1 a lunii în care reprezentanța a fost înființată până la sfârșitul anului respectiv. Pentru reprezentanțele care se desființează în cursul anului de impunere impozitul anual se recalculează pentru perioada de activitate de la începutul anului până la data de 1 a lunii următoare celei în care a avut loc desființarea reprezentanței.
+Abrogat.
+
+## Note
+
+> (la 25-05-2018, Punctul 25. din Sectiunea a 2-a , Capitolul II , Titlul VI a fost abrogat de Punctul 88, Litera E, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

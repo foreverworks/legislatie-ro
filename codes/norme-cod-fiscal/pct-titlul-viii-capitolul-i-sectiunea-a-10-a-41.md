@@ -3,11 +3,16 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "41"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 10-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 10-a, punctul 41
 
-(1) Emiterea autorizației de destinatar înregistrat prevăzută la art. 370 alin. (1) din Codul fiscal intră în competența comisiei prevăzute la art. 359 alin. (1) din Codul fiscal. Destinatarul înregistrat este persoana prevăzută la art. 336 pct. 8 din Codul fiscal.
-(2) Autorizarea destinatarului înregistrat care primește doar ocazional produse accizabile care se deplasează în regim suspensiv de accize, prevăzut la art. 371 alin (2) din Codul fiscal, intră în competența autorității vamale teritoriale.
+Abrogat.
+
+## Note
+
+> (la 25-05-2018, Subsectiunea 1 din Sectiunea a 10-a , Capitolul I , Titlul VIII a fost abrogată de Punctul 111, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
+
+> (la 25-05-2018, Punctul 41. din Subsectiunea 1, Sectiunea a 10-a, Capitolul I, Titlul VIII a fost abrogat de Punctul 111, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

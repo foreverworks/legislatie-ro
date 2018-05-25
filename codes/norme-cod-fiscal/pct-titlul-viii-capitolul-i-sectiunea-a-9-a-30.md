@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "30"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 9-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 9-a, punctul 30
@@ -18,7 +18,7 @@ Exemplul nr. 3: Un antrepozit de producție țigarete poate fabrica filtre pentr
 (4) Antrepozitarul autorizat care intenționează să desfășoare în antrepozitul fiscal de producție și activități de producție prevăzute la alin. (3) anunță în scris această intenție la autoritatea vamală teritorială și depune la această autoritate manualul de procedură corespunzător produselor neaccizabile pe care intenționează să le realizeze în antrepozitul fiscal de producție pe care îl deține.
 (5) În antrepozitul fiscal de producție este permisă desfășurarea tuturor activităților care fac parte din procesul de producție a produselor accizabile înscrise în autorizația de antrepozit fiscal, inclusiv a activităților prevăzute la alin. (3), începând cu procesarea materiilor prime până la realizarea produsului finit, așa cum este acesta descris în manualul de procedură, depus la momentul autorizării antrepozitului fiscal de producție, sau la momentul în care antrepozitarul autorizat a anunțat că intenționează să desfășoare în antrepozitul fiscal de producție și activități de producție prevăzute la alin. (3).
 (6) În situația în care funcționarea instalației pentru îmbutelierea apei și a băuturilor nealcoolice, plate sau carbogazoase, influențează declarația prevăzută la pct. 22 alin. (5), aceasta va fi modificată în mod corespunzător de către antrepozitarul autorizat.
-(7) Autoritatea vamală teritorială transmite o copie a documentului prevăzut la alin. (4), precum și a oricăror altor documente anexate de către antrepozitarul autorizat direcției de specialitate care asigură secretariatul comisiei sau autorității teritoriale care asigură secretariatul comisiilor teritoriale.
+(7) Autoritatea vamală teritorială transmite o copie a documentului prevăzut la alin. (4), precum și a oricăror altor documente anexate de către antrepozitarul autorizat către autoritatea fiscală teritorială.
 (8) Un loc poate fi autorizat/reautorizat ca antrepozit fiscal de depozitare atunci când volumul mediu trimestrial al intrărilor/ieșirilor de produse accizabile estimate/depozitate la nivelul unui an calendaristic depășește următoarele limite:
 a) bere - 1.500 hl de produs;
 b) vinuri și băuturi fermentate - 1.500 hl de produs;
@@ -31,7 +31,7 @@ h) produse energetice - 3.500 tone, cu excepția antrepozitelor fiscale de depoz
 i) arome alimentare, extracte și concentrate alcoolice - 15 hl de alcool pur;
 j) antrepozitele fiscale autorizate în exclusivitate pentru a efectua operațiuni de distribuție a băuturilor alcoolice și de tutunuri prelucrate destinate consumului sau vânzării la bordul navelor și aeronavelor - o cantitate a cărei valoare la prețul de livrare să nu fie mai mică de 473.801 lei.
 (9) Nu intră sub incidența prevederilor alin. (8) lit. b) antrepozitarii autorizați care dețin atât antrepozite fiscale pentru producția de vinuri, cât și antrepozite fiscale pentru depozitarea vinurilor.
-(10) Până pe data de 31 iulie, respectiv 31 ianuarie a fiecărui an, inclusiv, autoritățile vamale teritoriale verifică și transmit direcției care asigură secretariatul comisiei o situație privind îndeplinirea condiției prevăzute la alin. (8) de către antrepozitarii autorizați pentru depozitarea produselor accizabile, precum și propuneri după caz.
+(10) Până pe data de 31 iulie, respectiv 31 ianuarie a fiecărui an, inclusiv, autoritățile vamale teritoriale verifică și transmit către autoritatea fiscală teritorială o situație privind îndeplinirea condiției prevăzute la alin. (8) de către antrepozitarii autorizați pentru depozitarea produselor accizabile, precum și propuneri, după caz.
 (11) Locurile destinate producției de vinuri sau de băuturi fermentate, altele decât berea și vinurile, trebuie să fie dotate cu vase litrate.
 (12) Locurile destinate producției de alcool etilic și de distilate ca materie primă și locurile destinate producției de băuturi alcoolice obținute exclusiv din prelucrarea alcoolului și a distilatelor trebuie să fie dotate cu mijloace de măsurare legală pentru determinarea concentrației alcoolice, avizate de Biroul Român de Metrologie Legală.
 (13) În cazul antrepozitelor fiscale de producție de alcool și de distilate, coloanele de distilare și rafinare trebuie să fie dotate cu contoare pentru determinarea cantității de produse obținute și a concentrației alcoolice avizate și sigilate conform reglementărilor specifice stabilite de Biroul Român de Metrologie Legală.
@@ -51,3 +51,9 @@ j) antrepozitele fiscale autorizate în exclusivitate pentru a efectua operațiu
 (27) Locurile destinate producerii de produse energetice pentru care nivelul accizelor este exprimat în lei/tonă se dotează cu mijloace de măsurare a masei.
 (28) Media ponderată a nivelurilor accizelor materiilor prime se calculează în funcție de valoarea totală a accizelor aferente materiilor prime achiziționate și utilizate în vederea obținerii produsului finit, în funcție de consumurile specifice, împărțită la cantitatea totală de materii prime folosite. Media ponderată a nivelurilor accizelor materiilor prime achiziționate și utilizate se stabilește de operatorul economic pe baza datelor privind cantitățile de materii prime utilizate pentru obținerea unei cantități de produs finit echivalente unității de măsură în care este exprimat nivelul accizelor.
 (29) Media ponderată prevăzută la alin. (28) nu se calculează atunci când pentru realizarea produsului finit se utilizează numai materii prime care nu sunt supuse reglementărilor privind regimul accizelor armonizate.
+
+## Note
+
+> (la 25-05-2018, Alineatul (7) din Punctul 30. , Subsectiunea a 3-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 101, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
+
+> (la 25-05-2018, Alineatul (10) din Punctul 30. , Subsectiunea a 3-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 101, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

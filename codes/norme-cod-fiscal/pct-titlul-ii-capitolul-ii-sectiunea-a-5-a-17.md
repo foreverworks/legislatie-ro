@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "17"
 path: ["Titlul II","Capitolul II","Secțiunea a 5-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Titlul II, Capitolul II, Secțiunea a 5-a, punctul 17
@@ -17,6 +17,8 @@ a) bunurile, mărfurile și serviciile acordate acționarilor sau asociaților, 
 b) cheltuielile cu chiria și întreținerea spațiilor puse la dispoziție acestora.
 (4^1) Exemplu privind aplicarea prevederilor art. 25 alin. (4) lit. e) din Codul fiscal:
 La sfârșitul anului 2017, societatea A prezintă următoarea situație financiară:
+| - venituri din vânzarea mărfurilor - venituri din prestări servicii - venituri din dividende primite de la o persoană juridică română - venituri din anularea provizioanelor pentru care nu s-a acordat deducere Total venituri - cheltuieli privind mărfurile - cheltuieli cu salariile personalului de conducere Total cheltuieli | = 3.000.000 = 2.000.000 = 1.000.000 = 300.000 ........... 6.300.000 = 1.500.000 = 500.000 .......... = 2.000.000 |
+| --- | --- |
 Societatea A nu are organizată o evidență contabilă distinctă care să asigure informația necesară identificării cheltuielilor pentru administrarea titlurilor de participare deținute la o altă persoană juridică română. Prin urmare, potrivit prevederilor art. 25 alin. (4) lit. e) din Codul fiscal, societatea A trebuie să aloce o parte din cheltuielile de conducere ca fiind aferente veniturilor din dividende, prin utilizarea unei metode raționale de alocare a acestora sau proporțional cu ponderea veniturilor neimpozabile respective în totalul veniturilor înregistrate de contribuabil. Pentru veniturile din anularea provizioanelor pentru care nu s-a acordat deducere nu se alocă cheltuieli de conducere.
 Pentru determinarea părții din cheltuielile de conducere ca fiind aferente veniturilor din dividende, în acest exemplu, se folosește regula de alocare «ponderea veniturilor neimpozabile în totalul veniturilor înregistrate de contribuabil».
 Astfel, pentru determinarea părții din cheltuielile cu salariile personalului de conducere ca fiind aferente veniturilor din dividende se parcurg următoarele etape:

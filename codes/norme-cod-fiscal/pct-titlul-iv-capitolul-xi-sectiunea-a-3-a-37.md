@@ -3,17 +3,26 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "37"
 path: ["Titlul IV","Capitolul XI","Secțiunea a 3-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Titlul IV, Capitolul XI, Secțiunea a 3-a, punctul 37
 
-(1) În aplicarea prevederilor art. 121 din Codul fiscal, plățile anticipate se stabilesc de către organul fiscal competent definit potrivit legislației în materie.
-Plata sumelor astfel stabilite se efectuează la organul fiscal competent.
-Pentru stabilirea plăților anticipate se va utiliza cota de impunere prevăzută la art. 64 alin. (1) din Codul fiscal.
-(2) Sumele reprezentând plăți anticipate se achită în 4 rate egale, până la data de 25 inclusiv a ultimei luni din fiecare trimestru, respectiv 25 martie, 25 iunie, 25 septembrie și 25 decembrie.
-(3) În cazul contribuabililor impuși pe bază de norme de venit, stabilirea plăților anticipate se face pe baza normelor de venit aprobate pentru anul de impunere, corespunzător activității desfășurate.
-(4) Solicitarea emiterii unei noi decizii de plată anticipată, potrivit art. 120 alin. (3) din Codul fiscal, se face prin depunerea de către contribuabil a unei declarații privind venitul estimat/ norma de venit.
-(5) În cazul contribuabililor care obțin venituri de aceeași natură, pentru care plățile anticipate se stabilesc atât de organul fiscal, cât și prin reținere la sursă, la stabilirea plăților anticipate de către organul fiscal se exclud din venitul net veniturile pentru care plățile anticipate se realizează prin reținere la sursă, proporțional cu ponderea acestora în totalul veniturilor brute.
-(6) În aplicarea prevederilor art. 121 alin. (8) și (9) din Codul fiscal, contribuabilii care reziliază contractele de închiriere în cursul anului au obligația să înștiințeze în scris în termen de 5 zile organul fiscal competent. În acest sens se vor anexa, în copie, documentele din care să rezulte rezilierea contractelor de închiriere, cum ar fi declarația pe propria răspundere.
+(1) În sensul art. 120^1 din Codul fiscal, impozitul pe veniturile realizate datorat în anul curent de către contribuabilii prevăzuți la pct. 36 se determină de către aceștia prin aplicarea cotei de impozit de 10% asupra venitului net anual estimat a se realiza în anul în curs.
+(2) Termenul de plată este până la data de 15 martie, inclusiv, a anului următor celui pentru care au fost estimate veniturile.
+(3) Plata impozitului se poate efectua oricând până la împlinirea termenului legal de plată prevăzut la alin. (2).
+(4) Prevederile alin. (1)-(3) nu se aplică contribuabililor care realizează venituri pentru care impozitul se reține la sursă.
+(5) Exemplu dat în aplicarea art. 120^1 din Codul fiscal:
+O persoană fizică încheie un contract de închiriere valabil începând cu data de 1 ianuarie 2018 pentru o chirie în valoare de 500 euro/lună (6.000 euro/an).
+Depune declarația prevăzută la art. 120 din Codul fiscal în data de 15 ianuarie 2018. Cursul de schimb comunicat de Banca Națională a României, valabil în ziua de 14 ianuarie 2018, este de 4,6377 lei/euro.
+Venitul brut estimat pentru anul 2018 este de 27.826 lei (6.000 euro x 4,6377 lei/euro).
+Venitul net estimat este de 16.696 lei (27.826 lei -27.826 lei x 40% cota forfetară de cheltuieli).
+Impozitul estimat datorat în cursul anului 2018 este în valoare de 1.670 lei. (16.696 lei x 10%).
+Termenul de plată al impozitului estimat este până la data de 15 martie 2019, inclusiv. Contribuabilul poate efectua, însă, plăți în cursul anului 2018.
+
+## Note
+
+> (la 25-05-2018, Sectiunea a 3-a din Capitolul XI , Titlul IV a fost modificată de Punctul 39, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
+
+> (la 25-05-2018, Punctul 37. din Sectiunea a-3-a, Capitolul XI, Titlul IV a fost modificat de Punctul 39, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

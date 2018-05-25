@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "8"
 path: ["Titlul VII","Capitolul IV","Secțiunea a 2-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Titlul VII, Capitolul IV, Secțiunea a 2-a, punctul 8
@@ -35,3 +35,11 @@ a) furnizarea de programe informatice software standard prin internet sau prin o
 b) furnizarea de licențe în cadrul unui contract de licență privind programele informatice software, care permite clientului instalarea programului software pe diverse stații de lucru, împreună cu furnizarea de programe software standard pe dischetă sau pe un alt purtător de date, conform art. 271 alin. (3) lit. b) din Codul fiscal;
 c) furnizarea de programe informatice software personalizate, chiar și în cazul în care programul software este furnizat pe dischetă sau pe un alt purtător de date. Programul software personalizat reprezintă orice program software creat sau adaptat nevoilor specifice ale clienților, conform cerințelor exprimate de aceștia;
 d) transferul cu plată al unui sportiv de la un club sportiv la altul. Sumele plătite drept compensație pentru încetarea contractului sau drept penalități pentru neîndeplinirea unor obligații prevăzute de părțile contractante nu sunt considerate prestări de servicii efectuate cu plată.
+(12) În aplicarea art. 271 din Codul fiscal, titularii drepturilor de reproducere nu efectuează o prestare de servicii, în sensul TVA, în favoarea producătorilor și a importatorilor de suporturi neînregistrate și de aparate de înregistrare și de reproducere de la care organismele de gestiune colectivă a drepturilor de autor și a drepturilor conexe percep pe seama acestor titulari, însă în nume propriu, remunerații compensatorii pentru vânzarea acestor aparate și suporturi. Prevederile art. 271 alin. (2) din Codul fiscal nu se aplică pentru colectarea remunerației compensatorii pentru copia privată, aceasta nereprezentând contravaloarea unei prestări de servicii în sfera TVA. Organismele de gestiune colectivă realizează o prestare de servicii în sfera taxei către titularii drepturilor de reproducere, a cărei contrapartidă este reprezentată de comisionul de gestiune reținut din sumele colectate.
+(13) Prevederile art. 271 alin. (2) din Codul fiscal sunt aplicabile pentru alte sume decât cele prevăzute la alin. (12), colectate de organismele de gestiune colectivă a drepturilor de autor și a drepturilor conexe, provenite din drepturile gestionate.
+
+## Note
+
+> (la 25-05-2018, Punctul 8. din Sectiunea a 2-a , Capitolul IV , Titlul VII a fost completat de Punctul 91, Litera F, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
+
+> (la 25-05-2018, Punctul 8. din Sectiunea a 2-a , Capitolul IV , Titlul VII a fost completat de Punctul 91, Litera F, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

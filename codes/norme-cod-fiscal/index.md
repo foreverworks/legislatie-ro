@@ -2,14 +2,14 @@
 code: "norme-cod-fiscal"
 title: "Normele metodologice de aplicare a Codului fiscal"
 act: "HG nr. 1/2016"
-consolidation: "2017-05-04"
-document_id: 188766
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+consolidation: "2018-05-25"
+document_id: 200819
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Normele metodologice de aplicare a Codului fiscal
 
-HG nr. 1/2016, consolidated form in force from 2017-05-04. Source: https://legislatie.just.ro/Public/DetaliiDocument/188766
+HG nr. 1/2016, consolidated form in force from 2018-05-25. Source: https://legislatie.just.ro/Public/DetaliiDocument/200819
 
 - [Titlul I, Capitolul I, Secțiunea 1, punctul 1](pct-titlul-i-capitolul-i-sectiunea-1-1.md)
 - [Titlul I, Capitolul I, Secțiunea a 2-a, punctul 2](pct-titlul-i-capitolul-i-sectiunea-a-2-a-2.md)
@@ -34,6 +34,7 @@ HG nr. 1/2016, consolidated form in force from 2017-05-04. Source: https://legis
 - [Titlul II, Capitolul II, Secțiunea a 5-a, punctul 14](pct-titlul-ii-capitolul-ii-sectiunea-a-5-a-14.md)
 - [Titlul II, Capitolul II, Secțiunea a 5-a, punctul 15](pct-titlul-ii-capitolul-ii-sectiunea-a-5-a-15.md)
 - [Titlul II, Capitolul II, Secțiunea a 5-a, punctul 16](pct-titlul-ii-capitolul-ii-sectiunea-a-5-a-16.md)
+- [Titlul II, Capitolul II, Secțiunea a 5-a, punctul 16^1](pct-titlul-ii-capitolul-ii-sectiunea-a-5-a-16_1.md)
 - [Titlul II, Capitolul II, Secțiunea a 5-a, punctul 17](pct-titlul-ii-capitolul-ii-sectiunea-a-5-a-17.md)
 - [Titlul II, Capitolul II, Secțiunea a 5-a, punctul 18](pct-titlul-ii-capitolul-ii-sectiunea-a-5-a-18.md)
 - [Titlul II, Capitolul II, Secțiunea a 6-a, punctul 19](pct-titlul-ii-capitolul-ii-sectiunea-a-6-a-19.md)
@@ -58,6 +59,7 @@ HG nr. 1/2016, consolidated form in force from 2017-05-04. Source: https://legis
 - [Titlul II, Capitolul III, Secțiunea a 2-a, punctul 38](pct-titlul-ii-capitolul-iii-sectiunea-a-2-a-38.md)
 - [Titlul II, Capitolul III, Secțiunea a 3-a, punctul 39](pct-titlul-ii-capitolul-iii-sectiunea-a-3-a-39.md)
 - [Titlul II, Capitolul III, Secțiunea a 4-a, punctul 40](pct-titlul-ii-capitolul-iii-sectiunea-a-4-a-40.md)
+- [Titlul II, Capitolul III^1, punctul 40^1](pct-titlul-ii-capitolul-iii_1-40_1.md)
 - [Titlul II, Capitolul IV, punctul 41](pct-titlul-ii-capitolul-iv-41.md)
 - [Titlul II, Capitolul V, punctul 42](pct-titlul-ii-capitolul-v-42.md)
 - [Titlul III, Secțiunea 1, punctul 1](pct-titlul-iii-sectiunea-1-1.md)
@@ -70,16 +72,19 @@ HG nr. 1/2016, consolidated form in force from 2017-05-04. Source: https://legis
 - [Titlul IV, Capitolul I, Secțiunea 1, punctul 1](pct-titlul-iv-capitolul-i-sectiunea-1-1.md)
 - [Titlul IV, Capitolul I, Secțiunea 1, punctul 2](pct-titlul-iv-capitolul-i-sectiunea-1-2.md)
 - [Titlul IV, Capitolul I, Secțiunea 1, punctul 2^1](pct-titlul-iv-capitolul-i-sectiunea-1-2_1.md)
+- [Titlul IV, Capitolul I, Secțiunea 1, punctul 2^2](pct-titlul-iv-capitolul-i-sectiunea-1-2_2.md)
 - [Titlul IV, Capitolul I, Secțiunea a 2-a, punctul 3](pct-titlul-iv-capitolul-i-sectiunea-a-2-a-3.md)
 - [Titlul IV, Capitolul I, Secțiunea a 3-a, punctul 4](pct-titlul-iv-capitolul-i-sectiunea-a-3-a-4.md)
 - [Titlul IV, Capitolul I, Secțiunea a 4-a, punctul 5](pct-titlul-iv-capitolul-i-sectiunea-a-4-a-5.md)
 - [Titlul IV, Capitolul II, Secțiunea 1, punctul 6](pct-titlul-iv-capitolul-ii-sectiunea-1-6.md)
 - [Titlul IV, Capitolul II, Secțiunea a 2-a, punctul 7](pct-titlul-iv-capitolul-ii-sectiunea-a-2-a-7.md)
+- [Titlul IV, Capitolul II, Secțiunea a 2^1-a, punctul 7^1](pct-titlul-iv-capitolul-ii-sectiunea-a-2_1-a-7_1.md)
 - [Titlul IV, Capitolul II, Secțiunea a 3-a, punctul 8](pct-titlul-iv-capitolul-ii-sectiunea-a-3-a-8.md)
+- [Titlul IV, Capitolul II, Secțiunea a 3^1-a, punctul 8^1](pct-titlul-iv-capitolul-ii-sectiunea-a-3_1-a-8_1.md)
 - [Titlul IV, Capitolul II, Secțiunea a 4-a, punctul 9](pct-titlul-iv-capitolul-ii-sectiunea-a-4-a-9.md)
 - [Titlul IV, Capitolul II, Secțiunea a 5-a, punctul 10](pct-titlul-iv-capitolul-ii-sectiunea-a-5-a-10.md)
 - [Titlul IV, Capitolul II, Secțiunea a 6-a, punctul 11](pct-titlul-iv-capitolul-ii-sectiunea-a-6-a-11.md)
-- [Titlul IV, Capitolul III, Secțiunea 1, punctul 12](pct-titlul-iv-capitolul-iii-sectiunea-1-12.md)
+- [Titlul IV, Capitolul II, Secțiunea a 7-a, punctul 11^1](pct-titlul-iv-capitolul-ii-sectiunea-a-7-a-11_1.md)
 - [Titlul IV, Capitolul III, Secțiunea a 2-a, punctul 13](pct-titlul-iv-capitolul-iii-sectiunea-a-2-a-13.md)
 - [Titlul IV, Capitolul III, Secțiunea a 3-a, punctul 14](pct-titlul-iv-capitolul-iii-sectiunea-a-3-a-14.md)
 - [Titlul IV, Capitolul III, Secțiunea a 4-a, punctul 15](pct-titlul-iv-capitolul-iii-sectiunea-a-4-a-15.md)
@@ -105,8 +110,9 @@ HG nr. 1/2016, consolidated form in force from 2017-05-04. Source: https://legis
 - [Titlul IV, Capitolul XI, Secțiunea 1, punctul 35](pct-titlul-iv-capitolul-xi-sectiunea-1-35.md)
 - [Titlul IV, Capitolul XI, Secțiunea a 2-a, punctul 36](pct-titlul-iv-capitolul-xi-sectiunea-a-2-a-36.md)
 - [Titlul IV, Capitolul XI, Secțiunea a 3-a, punctul 37](pct-titlul-iv-capitolul-xi-sectiunea-a-3-a-37.md)
+- [Titlul IV, Capitolul XI, Secțiunea a 3^1-a, punctul 37^1](pct-titlul-iv-capitolul-xi-sectiunea-a-3_1-a-37_1.md)
 - [Titlul IV, Capitolul XI, Secțiunea a 4-a, punctul 38](pct-titlul-iv-capitolul-xi-sectiunea-a-4-a-38.md)
-- [Titlul IV, Capitolul XI, Secțiunea a 5-a, punctul 39](pct-titlul-iv-capitolul-xi-sectiunea-a-5-a-39.md)
+- [Titlul IV, Capitolul XI, punctul 39](pct-titlul-iv-capitolul-xi-39.md)
 - [Titlul IV, Capitolul XI, Secțiunea a 6-a, punctul 40](pct-titlul-iv-capitolul-xi-sectiunea-a-6-a-40.md)
 - [Titlul IV, Capitolul XI, Secțiunea a 7-a, punctul 41](pct-titlul-iv-capitolul-xi-sectiunea-a-7-a-41.md)
 - [Titlul IV, Capitolul XII, Secțiunea 1, punctul 42](pct-titlul-iv-capitolul-xii-sectiunea-1-42.md)
@@ -118,6 +124,7 @@ HG nr. 1/2016, consolidated form in force from 2017-05-04. Source: https://legis
 - [Titlul V, Capitolul II, Secțiunea 1, punctul 2](pct-titlul-v-capitolul-ii-sectiunea-1-2.md)
 - [Titlul V, Capitolul II, Secțiunea a 2-a, punctul 3](pct-titlul-v-capitolul-ii-sectiunea-a-2-a-3.md)
 - [Titlul V, Capitolul II, Secțiunea a 2-a, punctul 4](pct-titlul-v-capitolul-ii-sectiunea-a-2-a-4.md)
+- [Titlul V, Capitolul II, Secțiunea a 2-a, punctul 4^1](pct-titlul-v-capitolul-ii-sectiunea-a-2-a-4_1.md)
 - [Titlul V, Capitolul II, Secțiunea a 2-a, punctul 5](pct-titlul-v-capitolul-ii-sectiunea-a-2-a-5.md)
 - [Titlul V, Capitolul II, Secțiunea a 3-a, punctul 6](pct-titlul-v-capitolul-ii-sectiunea-a-3-a-6.md)
 - [Titlul V, Capitolul II, Secțiunea a 4-a, punctul 7](pct-titlul-v-capitolul-ii-sectiunea-a-4-a-7.md)
@@ -125,15 +132,19 @@ HG nr. 1/2016, consolidated form in force from 2017-05-04. Source: https://legis
 - [Titlul V, Capitolul III, Secțiunea 1, punctul 9](pct-titlul-v-capitolul-iii-sectiunea-1-9.md)
 - [Titlul V, Capitolul III, Secțiunea 1, punctul 10](pct-titlul-v-capitolul-iii-sectiunea-1-10.md)
 - [Titlul V, Capitolul III, Secțiunea a 2-a, punctul 11](pct-titlul-v-capitolul-iii-sectiunea-a-2-a-11.md)
-- [Titlul V, Capitolul III, Secțiunea a 3-a, punctul 12](pct-titlul-v-capitolul-iii-sectiunea-a-3-a-12.md)
-- [Titlul V, Capitolul III, Secțiunea a 3-a, punctul 13](pct-titlul-v-capitolul-iii-sectiunea-a-3-a-13.md)
+- [Titlul V, Capitolul III, punctul 12](pct-titlul-v-capitolul-iii-12.md)
+- [Titlul V, Capitolul III, punctul 13](pct-titlul-v-capitolul-iii-13.md)
 - [Titlul V, Capitolul III, Secțiunea a 4-a, punctul 14](pct-titlul-v-capitolul-iii-sectiunea-a-4-a-14.md)
 - [Titlul V, Capitolul III, Secțiunea a 5-a, punctul 15](pct-titlul-v-capitolul-iii-sectiunea-a-5-a-15.md)
 - [Titlul V, Capitolul III, Secțiunea a 6-a, punctul 16](pct-titlul-v-capitolul-iii-sectiunea-a-6-a-16.md)
+- [Titlul V, Capitolul III, Secțiunea a 6-a, punctul 16^1](pct-titlul-v-capitolul-iii-sectiunea-a-6-a-16_1.md)
 - [Titlul V, Capitolul III, Secțiunea a 6-a, punctul 17](pct-titlul-v-capitolul-iii-sectiunea-a-6-a-17.md)
-- [Titlul V, Capitolul III, Secțiunea 6^1, punctul 17^1](pct-titlul-v-capitolul-iii-sectiunea-6_1-17_1.md)
-- [Titlul V, Capitolul III, Secțiunea a 7-a, punctul 18](pct-titlul-v-capitolul-iii-sectiunea-a-7-a-18.md)
-- [Titlul V, Capitolul III, Secțiunea a 8-a, punctul 19](pct-titlul-v-capitolul-iii-sectiunea-a-8-a-19.md)
+- [Titlul V, Capitolul III, punctul 17^1](pct-titlul-v-capitolul-iii-17_1.md)
+- [Titlul V, Capitolul III, punctul 18](pct-titlul-v-capitolul-iii-18.md)
+- [Titlul V, Capitolul III, punctul 19](pct-titlul-v-capitolul-iii-19.md)
+- [Titlul V, Capitolul III, punctul 19^1](pct-titlul-v-capitolul-iii-19_1.md)
+- [Titlul V, Capitolul III, Secțiunea a 9-a, punctul 20^1](pct-titlul-v-capitolul-iii-sectiunea-a-9-a-20_1.md)
+- [Titlul V, Capitolul III, Secțiunea a 9-a, punctul 20^2](pct-titlul-v-capitolul-iii-sectiunea-a-9-a-20_2.md)
 - [Titlul V, Capitolul IV, Secțiunea 1, punctul 21](pct-titlul-v-capitolul-iv-sectiunea-1-21.md)
 - [Titlul V, Capitolul IV, Secțiunea a 2-a, punctul 22](pct-titlul-v-capitolul-iv-sectiunea-a-2-a-22.md)
 - [Titlul V, Capitolul V, Secțiunea 1, punctul 23](pct-titlul-v-capitolul-v-sectiunea-1-23.md)
@@ -143,6 +154,8 @@ HG nr. 1/2016, consolidated form in force from 2017-05-04. Source: https://legis
 - [Titlul V, Capitolul VI, Secțiunea 1, punctul 27](pct-titlul-v-capitolul-vi-sectiunea-1-27.md)
 - [Titlul V, Capitolul VI, Secțiunea a 2-a, punctul 28](pct-titlul-v-capitolul-vi-sectiunea-a-2-a-28.md)
 - [Titlul V, Capitolul VII, Secțiunea 1, punctul 29](pct-titlul-v-capitolul-vii-sectiunea-1-29.md)
+- [Titlul V, Capitolul VIII, Secțiunea 1, punctul 30](pct-titlul-v-capitolul-viii-sectiunea-1-30.md)
+- [Titlul V, Capitolul VIII, Secțiunea a 2-a, punctul 31](pct-titlul-v-capitolul-viii-sectiunea-a-2-a-31.md)
 - [Titlul VI, Capitolul I, Secțiunea 1, punctul 1](pct-titlul-vi-capitolul-i-sectiunea-1-1.md)
 - [Titlul VI, Capitolul I, Secțiunea 1, punctul 2](pct-titlul-vi-capitolul-i-sectiunea-1-2.md)
 - [Titlul VI, Capitolul I, Secțiunea 1, punctul 3](pct-titlul-vi-capitolul-i-sectiunea-1-3.md)
@@ -449,6 +462,8 @@ HG nr. 1/2016, consolidated form in force from 2017-05-04. Source: https://legis
 - [Titlul VIII, Capitolul II, Secțiunea a 2-a, punctul 168](pct-titlul-viii-capitolul-ii-sectiunea-a-2-a-168.md)
 - [Titlul VIII, Capitolul II, Secțiunea a 3-a, punctul 169](pct-titlul-viii-capitolul-ii-sectiunea-a-3-a-169.md)
 - [Titlul VIII, Capitolul II, Secțiunea a 3-a, punctul 170](pct-titlul-viii-capitolul-ii-sectiunea-a-3-a-170.md)
+- [Titlul VIII, Capitolul II, Secțiunea a 3-a, punctul 170^1](pct-titlul-viii-capitolul-ii-sectiunea-a-3-a-170_1.md)
+- [Titlul VIII, Capitolul II, Secțiunea a 3-a, punctul 170^2](pct-titlul-viii-capitolul-ii-sectiunea-a-3-a-170_2.md)
 - [Titlul VIII, Capitolul III, Secțiunea 1, punctul 171](pct-titlul-viii-capitolul-iii-sectiunea-1-171.md)
 - [Titlul VIII, Capitolul III, Secțiunea a 2-a, punctul 172](pct-titlul-viii-capitolul-iii-sectiunea-a-2-a-172.md)
 - [Titlul VIII, Capitolul III, Secțiunea a 3-a, punctul 173](pct-titlul-viii-capitolul-iii-sectiunea-a-3-a-173.md)
@@ -684,3 +699,4 @@ HG nr. 1/2016, consolidated form in force from 2017-05-04. Source: https://legis
 - [Anexa nr. 43 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-43.md)
 - [Anexa nr. 44 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-44.md)
 - [Anexa nr. 45 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-45.md)
+- [Anexa nr. 46 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-46.md)

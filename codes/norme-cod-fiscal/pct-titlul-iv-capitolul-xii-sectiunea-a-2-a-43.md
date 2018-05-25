@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "43"
 path: ["Titlul IV","Capitolul XII","Secțiunea a 2-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Titlul IV, Capitolul XII, Secțiunea a 2-a, punctul 43
@@ -20,26 +20,25 @@ b) În aplicarea prevederilor convenției de evitare a dublei impuneri încheiat
 (ii) salariul este suportat de un sediu permanent pe care angajatorul nerezident îl are în România (veniturile salariale reprezintă cheltuiala deductibilă a unui sediu permanent în România).
 c) Veniturile din salarii se impozitează începând cu prima zi de la data sosirii persoanei fizice, dovedită cu viza de intrare în România de pe pașaport, după caz.
 La determinarea impozitului se va avea în vedere principiul celor 183 de zile care sfârșesc în anul calendaristic în cauză. Modul de calcul al celor 183 de zile se va face aplicându-se metoda zilelor de prezență. Contribuabilul are posibilitatea să furnizeze dovezi referitoare la prezența sa, pe baza datelor din documentele de transport, pașaport și alte documente prin care se atestă intrarea în România. În calculul celor 183 de zile se includ: ziua de sosire, ziua de plecare și toate celelalte zile petrecute pe teritoriul României. Orice fracțiune de zi în care contribuabilul este prezent în România contează drept zi de prezență pentru calculul celor 183 de zile.
-(5) Contribuabilii prevăzuți la alin. (4) al prezentului punct sunt obligați ca în termen de 15 zile de la data începerii activității să se adreseze organului fiscal în a cărui rază teritorială se realizează venitul, în vederea stabilirii regimului fiscal aplicabil acestor venituri, în conformitate cu prevederile convențiilor de evitare a dublei impuneri, încheiate de România cu alte state.
-Astfel, contribuabilul va depune la organul fiscal, după caz, următoarele:
-a) cerere;
-b) copie de pe documentul care reglementează raportul de muncă și traducerea acestuia în limba română, certificată de traducători autorizați;
-c) certificatul de rezidență fiscală eliberat de autoritatea fiscală competentă a statului al cărui rezident este sau un alt document prin care se atestă rezidența fiscală, document vizat de organul fiscal al statului său de rezidență, tradus și legalizat de organul autorizat din România;
-d) documentele care atestă dreptul de muncă și de ședere, după caz, pe teritoriul României.
-Dacă persoanele fizice nerezidente nu prezintă în termenul stabilit documentele prevăzute la alineatul precedent, acestea datorează impozit pe veniturile din salarii din prima zi de desfășurare a activității. În situația în care persoanele respective depun ulterior documentele solicitate, organul fiscal va efectua regularizarea impozitului plătit.
-(6) Contribuabilii plătiți din străinătate de un angajator nerezident care își prelungesc perioada de ședere în România, precum și cei care, prin prezențe repetate în România, depășesc 183 de zile sau perioada menționată în convențiile de evitare a dublei impuneri sunt obligați să înștiințeze în scris organul fiscal competent despre depășirea acestui termen, caz în care datorează impozit din prima zi pentru veniturile realizate ca urmare a desfășurării activității în România.
+(5) Abrogat.
+(6) Contribuabilii plătiți din străinătate de un angajator nerezident care își prelungesc perioada de ședere în România, precum și cei care, prin prezențe repetate în România, depășesc 183 de zile sau perioada prevăzută în convențiile de evitare a dublei impuneri datorează impozit din prima zi pentru veniturile realizate ca urmare a desfășurării activității în România.
 (7) În situația în care persoanele fizice care au desfășurat activitatea în România într-o perioadă mai mică de 183 de zile în orice perioadă de 12 luni consecutive care se încheie în anul calendaristic în cauză ori în perioada și condițiile menționate în convențiile de evitare a dublei impuneri și au fost plătite din străinătate își prelungesc perioada de ședere în România peste 183 de zile sau peste perioada menționată în convenție, impozitul pe veniturile din salarii pentru activitatea desfășurată în România este datorat începând cu prima zi de sosire în România. În acest caz, contribuabilul depune la organul fiscal competent declarații lunare de impunere, care vor cuprinde veniturile lunare realizate în perioada anterioară prelungirii șederii în România, potrivit art. 82 alin. (3) din Codul fiscal.
 În situația în care beneficiarul venitului realizează salariul într-o sumă globală pe un interval de timp, după ce a expirat perioada de 183 de zile sau perioada menționată în convenție, sumele înscrise în declarații se pot stabili la nivelul unei medii lunare, respectiv suma globală a salariului declarat împărțită la numărul de luni din acea perioadă.
 (8) Sintagma activități dependente desfășurate în România include și activitățile desfășurate de persoane fizice nerezidente în cadrul transportului internațional efectuat de întreprinderi cu locul conducerii efective sau rezidentă în România.
 (9) Persoanele fizice care realizează venituri din România și care au rezidență într-un stat contractant cu care România are încheiată convenție de evitare a dublei impuneri se impun în România conform titlului IV din Codul fiscal pentru venituri, altele decât cele supuse impunerii potrivit titlului VI din Codul fiscal, atunci când nu prezintă certificatul de rezidență fiscală sau un alt document prin care se atestă rezidența fiscală.
 În aceleași condiții și pentru aceleași categorii de venituri se impun și persoanele fizice care realizează venituri din România și sunt rezidente ale unor state cu care România nu are încheiate convenții de evitare a dublei impuneri.
-(10) În situația în care există convenții de evitare a dublei impuneri, persoana fizică cu dublă rezidență - română și a unui stat cu care România are încheiată convenție de evitare a dublei impuneri -, cu domiciliul în România, se va impune în România, coroborat cu prevederile convențiilor de evitare a dublei impuneri.
-Pentru aplicarea prevederilor convențiilor de evitare a dublei impuneri persoana fizică respectivă va prezenta autorităților fiscale române certificatul de rezidență fiscală sau un alt document prin care se atestă rezidența fiscală, precum și traducerea acestuia în limba română, certificată de traducători autorizați.
-Pentru a stabili al cărui rezident este persoana fizică respectivă, contribuabilul va face dovada "centrului intereselor vitale", respectiv va prezenta organului fiscal documentele necesare prin care se atestă că veniturile obținute în celălalt stat sunt superioare celor realizate în România și autoritatea fiscală a statului respectiv își rezervă dreptul de a-l considera rezident fiscal din punct de vedere al impunerii veniturilor mondiale, caz în care impunerea acestui contribuabil în România se va face numai pentru veniturile din România.
-Prin documente necesare se înțelege: copiile declarațiilor de impunere din celălalt stat, declarația pe propria răspundere privind situația copiilor școlarizați, situația de avere, după caz, a familiei și altele asemenea. În situația în care veniturile din celălalt stat nu sunt la nivelul care să conducă la acordarea rezidenței fiscale în acest stat și autoritatea fiscală română apreciază că sunt întrunite condițiile pentru impunerea veniturilor în România, acestui contribuabil i se vor impune în România veniturile mondiale și, prin schimb de informații, autoritățile competente române și din celălalt stat se vor informa asupra acestui caz.
-(11) Contribuabilii persoane fizice române care locuiesc în străinătate și care își mențin domiciliul în România se impun în România pentru veniturile impozabile conform prevederilor titlului IV din Codul fiscal, realizate atât în România, cât și în străinătate, iar obligațiile fiscale se exercită direct sau, în situația în care nu își îndeplinesc obligațiile în mod direct, prin desemnarea unui împuternicit sau reprezentant fiscal.
+(10) Abrogat.
+(11) Abrogat.
 (12) Cetățenii străini refugiați și care sunt prezenți în România, potrivit autorizărilor specifice acordate, se impozitează pentru veniturile realizate pe teritoriul României.
 
 ## Note
 
+> (la 25-05-2018, Alineatul (5) din Punctul 43. , Sectiunea a 2-a , Capitolul XII , Titlul IV a fost abrogat de Punctul 47, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
+
+> (la 25-05-2018, Alineatul (6) din Punctul 43. , Sectiunea a 2-a , Capitolul XII , Titlul IV a fost modificat de Punctul 48, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
+
 > (la 04-05-2017, Alineatul (7) din Punctul 43. , Sectiunea a 2-a , Capitolul XII , Titlul IV a fost modificat de Punctul 10, Litera D, ARTICOL UNIC din HOTĂRÂREA nr. 284 din 27 aprilie 2017, publicată în MONITORUL OFICIAL nr. 319 din 04 mai 2017 )
+
+> (la 25-05-2018, Alineatul (10) din Punctul 43. , Sectiunea a 2-a , Capitolul XII , Titlul IV a fost abrogat de Punctul 49, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
+
+> (la 25-05-2018, Alineatul (11) din Punctul 43. , Sectiunea a 2-a , Capitolul XII , Titlul IV a fost abrogat de Punctul 49, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

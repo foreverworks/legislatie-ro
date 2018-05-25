@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "annex"
 article: "Anexa nr. 10"
 path: ["Titlul VIII"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Anexa nr. 10 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal
@@ -49,4 +49,4 @@ declar că datele înscrise în acest formular sunt corecte și complete.
 | Numele și prenumele .......... .............................. Semnătura solicitantului .............................. | Data .............. |
 | --- | --- |
 ----------
-Anexa 10 la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal a fost înlocuită cu anexa 1 din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016, potrivit art. III din același act normativ.
+Anexa nr. 10 la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal a fost înlocuită cu anexa nr. 1 din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016, potrivit art. III din același act normativ.

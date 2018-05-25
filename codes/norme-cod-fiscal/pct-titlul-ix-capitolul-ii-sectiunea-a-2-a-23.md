@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "23"
 path: ["Titlul IX","Capitolul II","Secțiunea a 2-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Titlul IX, Capitolul II, Secțiunea a 2-a, punctul 23
@@ -17,3 +17,11 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
 ----------
 Alin. (4^1) al pct. 23 din titlul IX din Codul fiscal a fost introdus de pct. 3 al lit. E a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 (5) În înțelesul art. 456 alin. (1) lit. v) din Codul fiscal, termenul "arhivă" se referă la arhiva notarială, în conformitate cu prevederile Legii notarilor publici și a activității notariale nr. 36/1995, republicată.
+(6) În aplicarea prevederilor art. 456 alin. (1) lit. x) din Codul fiscal, titularii dreptului de proprietate sau administrare a unei clădiri clasate ca monument istoric, de arhitectură sau arheologic depun la organul fiscal local următoarele documente:
+a) autorizația de construire, eliberată cu respectarea prevederilor Legii nr. 422/2001 privind protejarea monumentelor istorice, republicată, cu modificările și completările ulterioare, respectiv pe baza și în conformitate cu avizul Ministerului Culturii și Identității Naționale sau, după caz, al serviciilor publice deconcentrate ale Ministerului Culturii și Identității Naționale și cu celelalte avize, potrivit dispozițiilor legale în vigoare;
+b) procesul-verbal de recepție finală privind lucrările efectuate;
+c) actul prin care se face regularizarea taxei pentru autorizația de construire.
+
+## Note
+
+> (la 25-05-2018, Punctul 23. din Sectiunea a 2-a , Capitolul II , Titlul IX a fost completat de Punctul 128, Litera H, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

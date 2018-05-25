@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "3"
 path: ["Titlul VII","Capitolul II"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Titlul VII, Capitolul II, punctul 3
@@ -42,3 +42,8 @@ c) să înscrie livrarea efectuată către beneficiarul livrării din al treilea
 1. codul de înregistrare în scopuri de TVA, din al treilea stat membru, al beneficiarului livrării;
 2. codul T în rubrica corespunzătoare;
 3. valoarea livrării efectuate.
+(15) În sensul art. 268 alin. (10) din Codul fiscal, operațiunile efectuate în cadrul proiectelor de cercetare-dezvoltare și inovare nu se cuprind în sfera TVA dacă rezultatele cercetării nu sunt transferate altei persoane, în acest caz nefiind îndeplinită prima condiție prevăzută la art. 268 alin. (1) lit. a) din Codul fiscal pentru ca acestea să fie operațiuni impozabile din punct de vedere al TVA, respectiv să constituie sau să fie asimilate, conform prevederilor art. 270-272 din Codul fiscal, unor livrări de bunuri sau prestări de servicii, în sfera taxei. Persoanele impozabile care realizează activități de cercetare-dezvoltare în vederea desfășurării activității lor economice își pot exercita dreptul de deducere a taxei aferente achizițiilor destinate realizării acestor activități, în limitele și în condițiile prevăzute la art. 297-300 din Codul fiscal, chiar dacă rezultatele cercetării nu sunt transferate altei persoane. În situația în care rezultatele cercetării se transferă altei persoane, operațiunile respective reprezintă livrări de bunuri/prestări de servicii care sunt impozabile din punctul de vedere al TVA în măsura în care sunt îndeplinite condiția referitoare la plată prevăzută la art. 268 alin. (1) lit. a) din Codul fiscal și celelalte condiții de la art. 268 alin. (1) lit. c) și d) din Codul fiscal.
+
+## Note
+
+> (la 25-05-2018, Punctul 3. din Capitolul II , Titlul VII a fost completat de Punctul 89, Litera F, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

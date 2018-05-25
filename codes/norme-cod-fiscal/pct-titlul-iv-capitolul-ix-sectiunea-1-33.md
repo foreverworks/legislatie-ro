@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "33"
 path: ["Titlul IV","Capitolul IX","Secțiunea 1"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Titlul IV, Capitolul IX, Secțiunea 1, punctul 33
@@ -58,6 +58,7 @@ c) valoarea înscrisă în actul de transfer;
 d) valoarea stabilită în studiul de piață.
 (4^1) În cazul transferului unei proprietăți imobiliare deținute în coproprietate, venitul impozabil se stabilește pentru proprietatea imobiliară transferată prin deducerea din valoarea tranzacției reprezentând valoarea totală din actul de transfer a plafonului neimpozabil de 450.000 lei. Venitul impozabil ce revine coproprietarilor se atribuie fiecăruia, corespunzător cotei de deținere. În situația în care cotele de deținere nu sunt precizate, se prezumă că fiecare coproprietar deține o cotă egală cu a celorlalți.
 (4^2) În cazul transferului unei proprietăți imobiliare deținute în devălmășie, venitul impozabil se stabilește pentru proprietatea imobiliară transferată prin deducerea din valoarea tranzacției reprezentând valoarea totală din actul de transfer a plafonului neimpozabil de 450.000 lei. Venitul impozabil ce revine coproprietarilor devălmași se atribuie fiecăruia în cote egale.
+(4^3) În cazul în care sunt transferate mai multe proprietăți imobiliare din patrimoniul personal, printr-un singur act juridic între vii și indiferent de numărul proprietarilor, plafonul neimpozabil de 450.000 lei se deduce o singură dată din valoarea tranzacției reprezentând valoarea totală din actul de transfer. Venitul impozabil ce revine fiecărui proprietar se determină în funcție de valoarea cotei de proprietate înstrăinate așa cum rezultă din actul de transfer.
 (5) În aplicarea art. 111 alin. (6) din Codul fiscal, impozitul se va calcula și se va încasa de către notarul public, anterior autentificării actului sau semnării încheierii de finalizare a procedurii succesorale.
 Impozitul poate fi plătit de către contribuabil fie în numerar, pe chitanță, la sediul biroului notarului public, fie prin virament bancar, într-un cont al biroului notarial. În cazul plății impozitului prin virament bancar, dovada achitării se face cu ordinul de plată.
 Documentul de plată a impozitului de către contribuabil se va menționa în încheierea de autentificare, respectiv în încheierea de finalizare a procedurii succesorale și în certificatul de moștenitor.
@@ -66,6 +67,7 @@ Modelul chitanțelor ce vor fi utilizate de către notarii publici la încasarea
 În situația în care o hotărâre judecătorească sau documentația aferentă acesteia includ valoarea proprietății imobiliare, stabilită de un expert autorizat în condițiile legii, venitul impozabil pentru transferul proprietății imobiliare se determină ca diferență între valoarea tranzacției reprezentând valoarea proprietății imobiliare și suma neimpozabilă de 450.000 lei.
 În cazul în care în hotărârea judecătorească nu este precizată valoarea proprietății imobiliare stabilită de un expert autorizat în condițiile legii sau în documentația aferentă hotărârii nu este cuprinsă expertiza privind stabilirea valorii de circulație a imobilului, venitul impozabil se determină prin deducerea din valoarea tranzacției stabilită potrivit art. 111 alin. (5) din Codul fiscal a sumei neimpozabile de 450.000 lei.
 În cazul transferurilor prin executare silită, după expirarea termenului de 10 zile inclusiv, în care contribuabilul are obligația declarării venitului la organul fiscal competent, pentru transferurile prin alte modalități decât procedura notarială sau judecătorească, organul de executare silită trebuie să solicite organului fiscal competent stabilirea impozitului și emiterea deciziei de impunere, conform procedurilor legale, prin depunerea documentației aferente transferului.
+În cazul în care transferul proprietăților imobiliare se realizează prin procedura de executare silită la stabilirea venitului impozabil se deduce suma neimpozabilă de 450.000 lei.
 
 ## Note
 
@@ -91,6 +93,10 @@ Modelul chitanțelor ce vor fi utilizate de către notarii publici la încasarea
 
 > (la 04-05-2017, Punctul 33. din Sectiunea 1 , Capitolul IX , Titlul IV a fost completat de Punctul 7, Litera D, ARTICOL UNIC din HOTĂRÂREA nr. 284 din 27 aprilie 2017, publicată în MONITORUL OFICIAL nr. 319 din 04 mai 2017 )
 
-> (la 04-05-2017, Teza 6 din Alineatul (5) din Punctul 33. , Sectiunea 1 , Capitolul IX , Titlul IV a fost modificată de Punctul 8, Litera D, ARTICOL UNIC din HOTĂRÂREA nr. 284 din 27 aprilie 2017, publicată în MONITORUL OFICIAL nr. 319 din 04 mai 2017 )
+> (la 25-05-2018, Punctul 33. din Sectiunea 1 , Capitolul IX , Titlul IV a fost completat de Punctul 35, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
 
-> (la 04-05-2017, Teza 7 din Alineatul (5) Punctul 33. , Sectiunea 1 , Capitolul IX , Titlul IV a fost modificată de Punctul 8, Litera D, ARTICOL UNIC din HOTĂRÂREA nr. 284 din 27 aprilie 2017, publicată în MONITORUL OFICIAL nr. 319 din 04 mai 2017 )
+> (la 04-05-2017, Teza 8 din Alineatul (5) din Punctul 33. , Sectiunea 1 , Capitolul IX , Titlul IV a fost modificată de Punctul 8, Litera D, ARTICOL UNIC din HOTĂRÂREA nr. 284 din 27 aprilie 2017, publicată în MONITORUL OFICIAL nr. 319 din 04 mai 2017 )
+
+> (la 04-05-2017, Teza 9 din Alineatul (5) Punctul 33. , Sectiunea 1 , Capitolul IX , Titlul IV a fost modificată de Punctul 8, Litera D, ARTICOL UNIC din HOTĂRÂREA nr. 284 din 27 aprilie 2017, publicată în MONITORUL OFICIAL nr. 319 din 04 mai 2017 )
+
+> (la 25-05-2018, Alineatul (5) din Punctul 33. , Sectiunea 1 , Capitolul IX , Titlul IV a fost completat de Punctul 36, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "annex"
 article: "Anexa nr. 17"
 path: ["Titlul VIII"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-05-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 ---
 
 # Anexa nr. 17 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal
@@ -30,4 +30,4 @@ De exemplu: 1.000 hl bere de 12 grade Plato; 2.000 hl bere de 13 grade Plato; 3.
 | Data ............... | Conducătorul antrepozitului fiscal .......... Semnătura .............. |
 | --- | --- |
 ----------
-Anexa 17 la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal a fost înlocuită cu anexa 3 din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016, potrivit art. III din același act normativ.
+Anexa nr. 17 la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal a fost înlocuită cu anexa nr. 3 din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016, potrivit art. III din același act normativ.
