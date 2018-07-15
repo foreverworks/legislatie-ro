@@ -2,14 +2,14 @@
 code: "legea-31-1990"
 title: "Legea societăților"
 act: "Legea nr. 31/1990"
-consolidation: "2017-07-07"
-document_id: 169689
-source: "https://legislatie.just.ro/Public/DetaliiDocument/169689"
+consolidation: "2018-07-15"
+document_id: 202367
+source: "https://legislatie.just.ro/Public/DetaliiDocument/202367"
 ---
 
 # Legea societăților
 
-Legea nr. 31/1990, consolidated form in force from 2017-07-07. Source: https://legislatie.just.ro/Public/DetaliiDocument/169689
+Legea nr. 31/1990, consolidated form in force from 2018-07-15. Source: https://legislatie.just.ro/Public/DetaliiDocument/202367
 
 - [Articolul 1](art-1.md)
 - [Articolul 2 - Dacă prin lege nu se prevede altfel, societățile cu personalitate juridică se constituie în una dintre următoarele forme:](art-2.md)
