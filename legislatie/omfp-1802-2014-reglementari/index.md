@@ -2,14 +2,14 @@
 code: "omfp-1802-2014-reglementari"
 title: "Reglementările contabile privind situațiile financiare"
 act: "OMFP nr. 1802/2014, reglementări"
-consolidation: "2018-02-07"
-document_id: 197054
-source: "https://legislatie.just.ro/Public/DetaliiDocument/197054"
+consolidation: "2018-07-18"
+document_id: 202487
+source: "https://legislatie.just.ro/Public/DetaliiDocument/202487"
 ---
 
 # Reglementările contabile privind situațiile financiare
 
-OMFP nr. 1802/2014, reglementări, consolidated form in force from 2018-02-07. Source: https://legislatie.just.ro/Public/DetaliiDocument/197054
+OMFP nr. 1802/2014, reglementări, consolidated form in force from 2018-07-18. Source: https://legislatie.just.ro/Public/DetaliiDocument/202487
 
 - [Capitolul 1, punctul 1](pct-capitolul-1-1.md)
 - [Capitolul 1, punctul 2](pct-capitolul-1-2.md)

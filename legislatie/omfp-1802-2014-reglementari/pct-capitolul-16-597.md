@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "597"
 path: ["Capitolul 16"]
-since: "2018-01-23"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/197052"
+since: "2018-07-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/202487"
 ---
 
 # Capitolul 16, punctul 597
@@ -1291,13 +1291,13 @@ Contul 438 "Alte datorii și creanțe sociale" este un cont bifuncțional.
 Soldul creditor al contului reprezintă sumele ce urmează a fi plătite pentru contribuția unității la fondurile de pensii facultative, primele de asigurare voluntară de sănătate și asigurările de viață, precum și sumele datorate bugetului asigurărilor sociale, iar soldul debitor, sumele ce urmează a se încasa de la bugetul asigurărilor sociale.
 GRUPA 44 "BUGETUL STATULUI, FONDURI SPECIALE ȘI CONTURI ASIMILATE"
 Din grupa 44 "Bugetul statului, fonduri speciale și conturi asimilate" fac parte:
-Contul 441 "Impozitul pe profit/venit"
+Contul 441 "Impozitul pe profit și alte impozite"
 Cu ajutorul acestui cont se ține evidența decontărilor cu bugetul statului/bugetele locale privind impozitul pe profit/venit.
-Contul 441 "Impozitul pe profit/venit" este un cont de pasiv.
-În creditul contului 441 "Impozitul pe profit/venit" se înregistrează:
+Contul 441 "Impozitul pe profit și alte impozite" este un cont de pasiv.
+În creditul contului 441 "Impozitul pe profit și alte impozite" se înregistrează:
 - sumele datorate de entitate către bugetul statului/bugetele locale, reprezentând impozitul pe profit/impozitul pe venit (691, 698);
 - impozitul pe profit/venit aferent exercițiilor financiare anterioare, în cazul corectării erorilor contabile reflectate pe seama rezultatului reportat (117).
-În debitul contului 441 "Impozitul pe profit/venit" se înregistrează:
+În debitul contului 441 "Impozitul pe profit și alte impozite" se înregistrează:
 - sumele virate bugetului de stat/bugetelor locale reprezentând impozitul pe profit/venit (512);
 - sume reprezentând impozitul pe profit/venit, prescrise, scutite sau anulate, potrivit legii (758).
 Soldul creditor al contului reprezintă sumele datorate de entitate, iar soldul debitor, sumele vărsate în plus.
@@ -2566,6 +2566,14 @@ Cu ajutorul acestui cont se asigură închiderea tuturor conturilor.
 ## Note
 
 > (la 01-02-2017, Capitolul 16 a fost modificat de Punctul 16, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
+
+> (la 18-07-2018, Denumirea contului 441 a fost modificată de Punctul 1, Articolul 8 din ORDINUL nr. 2.531 din 11 iulie 2018, publicat în MONITORUL OFICIAL nr. 623 din 18 iulie 2018 )
+
+> (la 18-07-2018, Denumirea contului 441 a fost modiifcată de Punctul 1, Articolul 8 din ORDINUL nr. 2.531 din 11 iulie 2018, publicat în MONITORUL OFICIAL nr. 623 din 18 iulie 2018 )
+
+> (la 18-07-2018, Denumirea contului 441 a fost modificată de Punctul 1, Articolul 8 din ORDINUL nr. 2.531 din 11 iulie 2018, publicat în MONITORUL OFICIAL nr. 623 din 18 iulie 2018 )
+
+> (la 18-07-2018, Denumirea contului 441 a fost modificată de Punctul 1, Articolul 8 din ORDINUL nr. 2.531 din 11 iulie 2018, publicat în MONITORUL OFICIAL nr. 623 din 18 iulie 2018 )
 
 > (la 23-01-2018, Elementul „valoarea dobânzilor repartizate pe cheltuieli pentru operațiunile de cumpărare cu plata în rate (471)“ din funcțiunea contului 666 din cadrul Capitolului 16 a fost eliminat de Punctul 7, Articolul 13 din ORDINUL nr. 470 din 11 ianuarie 2018, publicat în MONITORUL OFICIAL nr. 66 din 23 ianuarie 2018 )
 

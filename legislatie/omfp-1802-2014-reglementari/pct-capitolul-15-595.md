@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "595"
 path: ["Capitolul 15"]
-since: "2017-11-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/194310"
+since: "2018-07-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/202487"
 ---
 
 # Capitolul 15, punctul 595
@@ -305,7 +305,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/194310"
 | 4381 | Alte datorii sociale | 4381 | Alte datorii sociale |
 | 4382 | Alte creanțe sociale | 4382 | Alte creanțe sociale |
 | GRUPA 44 - BUGETUL STATULUI, FONDURI SPECIALE ȘI CONTURI ASIMILATE |  |  |  |
-| 441 | Impozitul pe profit/venit | 441 | Impozitul pe profit/venit |
+| 441 | Impozitul pe profit și alte impozite | 441 | Impozitul pe profit/venit |
 | 4411 | Impozitul pe profit | 4411 | Impozitul pe profit |
 | 4418 | Impozitul pe venit | 4418 | Impozitul pe venit |
 | 442 | Taxa pe valoarea adăugată | 442 | Taxa pe valoarea adăugată |
@@ -627,4 +627,4 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/194310"
 
 ## Note
 
-> (la 01-02-2017, Tabelul de la capitolul 15 a fost modificat de Punctul 14, Articolul 12 ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
+> (la 18-07-2018, Denumirea contului 441 din Tabelul de la capitolul 15 a fost modificată de Punctul 1, Articolul 8 din ORDINUL nr. 2.531 din 11 iulie 2018, publicat în MONITORUL OFICIAL nr. 623 din 18 iulie 2018 )
