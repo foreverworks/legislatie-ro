@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "30"
 path: ["Titlul III","Capitolul I"]
-since: "2018-01-21"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/196562"
+since: "2018-07-19"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/202482"
 ---
 
 # Articolul 30 - Competența materială și teritorială a organului fiscal central
@@ -19,3 +19,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/196562"
 ## Note
 
 > (la 21-01-2018, Articolul 30 din Capitolul I , Titlul III a fost completat de Articolul I din LEGEA nr. 30 din 15 ianuarie 2018, publicată în MONITORUL OFICIAL nr. 49 din 18 ianuarie 2018 )
+
+> Conform art. II din LEGEA nr. 30 din 15 ianuarie 2018, publicată în MONITORUL OFICIAL nr. 49 din 18 ianuarie 2018, prevederile art. 30 alin. (3^1) din Legea nr. 207/2015 privind Codul de procedură fiscală, cu modificările și completările ulterioare, se aplică începând cu prima zi a trimestrului următor intrării în vigoare a prezentei legi.
+> Potrivit art. XI din ORDONANȚĂ DE URGENȚĂ nr. 25 din 29 martie 2018, publicată în MONITORUL OFICIAL nr. 291 din 30 martie 2018, termenul prevăzut la art. II din Legea nr. 30/2018 pentru completarea art. 30 din Legea nr. 207/2015 privind Codul de procedură fiscală, publicată în Monitorul Oficial al României, Partea I, nr. 49 din 18 ianuarie 2018, se prorogă până la data de 1 august 2018.
+> Potrivit art. 1 din ORDONANȚA DE URGENȚĂ nr. 71 din 17 iulie 2018, publicată în Monitorul Oficial nr. 625 din 19 iulie 2018, termenul prevăzut la art. II din Legea nr. 30/2018 pentru completarea art. 30 din Legea nr. 207/2015 privind Codul de procedură fiscală, publicată în Monitorul Oficial al României, Partea I, nr. 49 din 18 ianuarie 2018, se prorogă până la data de 1 noiembrie 2018.
