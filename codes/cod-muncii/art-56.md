@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "56"
 path: ["Titlul II","Capitolul V","Secțiunea 1"]
-since: "2018-03-16"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/198372"
+since: "2018-07-24"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/202859"
 ---
 
 # Articolul 56
@@ -29,3 +29,7 @@ j) retragerea acordului părinților sau al reprezentanților legali, în cazul 
 > Prin DECIZIA CURȚII CONSTITUȚIONALE nr. 759 din 23 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 108 din 5 februarie 2018, s-a admis excepția de neconstituționalitate a prevederilor art. 56 alin. (1) lit. c) teza a doua, prima ipoteză din Legea nr. 53/2003 - Codul muncii, constatându-se că acestea sunt neconstituționale.
 > Conform art. 147 alin. (1) din CONSTITUȚIA ROMÂNIEI republicată în MONITORUL OFICIAL nr. 767 din 31 octombrie 2003 dispozițiile din legile și ordonanțele în vigoare, precum și cele din regulamente, constatate ca fiind neconstituționale, își încetează efectele juridice la 45 de zile de la publicarea deciziei Curții Constituționale dacă, în acest interval, Parlamentul sau Guvernul, după caz, nu pun de acord prevederile neconstituționale cu dispozițiile Constituției. Pe durata acestui termen, dispozițiile constatate ca fiind neconstituționale sunt suspendate de drept.
 > Prin urmare, în intervalul 5 februarie 2018-21 martie 2018, prevederile art. 56 alin. (1) lit. c) teza a doua, prima ipoteză din Legea nr. 53/2003 - Codul muncii au fost suspendate de drept, încetându-și efectele juridice, în data de 22 martie 2018, întrucât legiuitorul nu a intervenit pentru modificarea prevederilor atacate.
+
+> Prin DECIZIA CURȚII CONSTITUȚIONALE nr. 387 din 5 iunie 2018, publicată în MONITORUL OFICIAL nr. 642 din 24 iulie 2018, s-a admis exceptia de neconstitutionalitate a dispozițiilor art. 56 alin. (1) lit. c) teza întâi din Legea nr. 53/2003 - Codul muncii, constatându-se că acestea sunt constituționale în măsura în care sintagma „condiții de vârstă standard“ nu exclude posibilitatea femeii de a solicita continuarea executării contractului individual de muncă, în condiții identice cu bărbatul, respectiv până la împlinirea vârstei de 65 de ani.
+> Conform art. 147 alin. (1) din CONSTITUȚIA ROMÂNIEI, republicată în MONITORUL OFICIAL nr. 767 din 31 octombrie 2003, dispozițiile din legile și ordonantele în vigoare, precum și cele din regulamente, constatate ca fiind neconstituționale, își încetează efectele juridice la 45 de zile de la publicarea deciziei Curții Constituționale dacă, în acest interval, Parlamentul sau Guvernul, după caz, nu pun de acord prevederile neconstițutionale cu dispozițiile Constituției. Pe durata acestui termen, dispozițiile constatate ca fiind neconstițutionale sunt suspendate de drept.
+> Prin urmare, începând cu data 24 iulie 2018, dispozițiile art. 56 alin. (1) lit. c) teza întâi din Legea nr. 53/2003 - Codul muncii, în măsura în care sintagma „condiții de vârstă standard“ exclude posibilitatea femeii de a solicita continuarea executării contractului individual de muncă, în condiții identice cu bărbatul, respectiv până la împlinirea vârstei de 65 de ani, se suspendă de drept, urmând să-și înceteze efectele juridice incepând cu data de 7 septembrie 2018, dacă legiuitorul nu intervine pentru modificarea prevederilor atacate.
