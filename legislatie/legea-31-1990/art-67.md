@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "67"
 path: ["Titlul III","Capitolul I"]
-since: "2018-07-15"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/202367"
+since: "2018-08-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/202991"
 ---
 
 # Articolul 67
@@ -16,8 +16,6 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/202367"
 (3) Nu se vor putea distribui dividende decât din profituri determinate potrivit legii.
 (4) Dividendele plătite contrar dispozițiilor alin. (2), (2^1), (2^2) și (3) se restituie, dacă societatea dovedește că asociații au cunoscut neregularitatea distribuirii sau, în împrejurările existente, trebuia să o cunoască.
 (5) Dreptul la acțiunea de restituire a dividendelor, plătite contrar prevederilor alin. (2) și (3), se prescrie în termen de 3 ani de la data distribuirii lor.
-----------
-Alin. (5) a art. 67 a fost modificat de pct. 36 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
 (6) Dividendele care se cuvin după data transmiterii acțiunilor aparțin cesionarului, în afară de cazul în care părțile au convenit altfel.
 
 ## Note
@@ -29,3 +27,5 @@ Alin. (5) a art. 67 a fost modificat de pct. 36 al art. I din LEGE nr. 441 din 2
 > (la 15-07-2018, Articolul 67 din Capitolul I , Titlul III a fost completat de Punctul 2, Articolul II din LEGEA nr. 163 din 10 iulie 2018, publicată în MONITORUL OFICIAL nr. 595 din 12 iulie 2018 )
 
 > (la 15-07-2018, Alineatul (4) din Articolul 67 , Capitolul I , Titlul III a fost modificat de Punctul 3, Articolul II din LEGEA nr. 163 din 10 iulie 2018, publicată în MONITORUL OFICIAL nr. 595 din 12 iulie 2018 )
+
+> (la 01-12-2006, Alin. (5) a art. 67 a fost modificat de pct. 36 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006. )

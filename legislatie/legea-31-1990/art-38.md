@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "38"
 path: ["Titlul II","Capitolul III"]
-since: "2013-02-15"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/141163"
+since: "2018-08-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/202991"
 ---
 
 # Articolul 38
@@ -12,7 +12,9 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/141163"
 (1) La societățile pe acțiuni, dacă există aporturi în natură, avantaje rezervate oricărei persoane care a participat la constituirea societății sau la tranzacții conducând la acordarea autorizației, operațiuni încheiate de fondatori pe seama societății ce se constituie și pe care aceasta urmează să le ia asupra sa, judecătorul-delegat numește, în termen de 5 zile de la înregistrarea cererii, unul sau mai mulți experți din lista experților autorizați. Aceștia vor întocmi un raport cuprinzând descrierea și modul de evaluare a fiecărui bun aportat și vor evidenția dacă valoarea acestuia corespunde numărului și valorii acțiunilor acordate în schimb, precum și alte elemente indicate de judecătorul-delegat.
 (2) Fondatorii vor depune raportul în termen de 15 zile de la data aprobării sale la oficiul registrului comerțului. Registrul comerțului va transmite o notificare cu privire la această depunere către Regia Autonomă «Monitorul Oficial», pentru a fi publicată pe cheltuiala societății.
 (3) În cazul societăților constituite prin fuziune sau divizare nu este necesară întocmirea raportului prevăzut la alin. (1) și depunerea sa la oficiul registrului comerțului în condițiile dispozițiilor alin. (2), dacă proiectul de fuziune sau divizare a fost supus examinării unui expert independent potrivit dispozițiilor art. 243^3 alin. (1)-(4).
-----------
-Alin. (3) al art. 38 a fost modificat de pct. 31 al art. 18, Titlul IV din LEGEA nr. 76 din 24 mai 2012, publicată în MONITORUL OFICIAL nr. 365 din 30 mai 2012, prin înlocuirea sintagmei "societăți comerciale" cu termenul "societăți".
-----------
-Art. 38 a fost modificat de pct. 27 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006.
+
+## Note
+
+> (la 02-06-2012, Alin. (3) al art. 38 a fost modificat de pct. 31 al art. 18, Titlul IV din LEGEA nr. 76 din 24 mai 2012, publicată în MONITORUL OFICIAL nr. 365 din 30 mai 2012, prin înlocuirea sintagmei "societăți comerciale" cu termenul "societăți". )
+
+> (la 01-12-2006, Art. 38 a fost modificat de pct. 27 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006. )

@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "60"
 path: ["Titlul II","Capitolul V"]
-since: "2013-02-15"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/141163"
+since: "2018-08-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/202991"
 ---
 
 # Articolul 60
@@ -14,5 +14,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/141163"
 (3) Apelul se depune și se menționează în registrul comerțului unde s-a făcut înregistrarea. În termen de 3 zile de la data depunerii, oficiul registrului comerțului înaintează apelul curții de apel în a cărei rază teritorială se află sediul societății, iar în cazul sucursalelor înființate în alt județ, curții de apel în a cărei rază teritorială se află sediul sucursalei.
 (4) Dispozițiile Codului de procedură civilă cu privire la procedura scrisă prealabilă judecării apelului se aplică în mod corespunzător.
 (5) În cazul admiterii apelului, decizia instanței de apel va fi menționată în registrul comerțului, fiind aplicabile dispozițiile art. 48, 49 și 56-59.
-----------
-Art. 60 a fost modificat de pct. 8 al art. 18, Titlul IV din LEGEA nr. 76 din 24 mai 2012, publicată în MONITORUL OFICIAL nr. 365 din 30 mai 2012.
+
+## Note
+
+> (la 02-06-2012, Art. 60 a fost modificat de pct. 8 al art. 18, Titlul IV din LEGEA nr. 76 din 24 mai 2012, publicată în MONITORUL OFICIAL nr. 365 din 30 mai 2012. )
