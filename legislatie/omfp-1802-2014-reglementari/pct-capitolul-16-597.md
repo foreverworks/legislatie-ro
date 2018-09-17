@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "597"
 path: ["Capitolul 16"]
-since: "2018-07-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/202487"
+since: "2018-09-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/204674"
 ---
 
 # Capitolul 16, punctul 597
@@ -1581,6 +1581,15 @@ Contul 462 "Creditori diverși" este un cont de pasiv.
 - diferențele favorabile de curs valutar aferente datoriilor către creditori diverși, înregistrate la decontarea acestora sau cu ocazia evaluării lor la finele lunii, respectiv la închiderea exercițiului financiar (765);
 - diferențele favorabile aferente creditorilor cu decontare în funcție de cursul unei valute, înregistrate la decontarea acestora sau cu ocazia evaluării lor la finele lunii, respectiv la închiderea exercițiului financiar (768).
 Soldul contului reprezintă sumele datorate creditorilor diverși.
+Contul 463 «Creanțe reprezentând dividende repartizate în cursul exercițiului financiar»
+Cu ajutorul acestui cont se ține evidența dividendelor repartizate, conform legii, în cursul exercițiului financiar și care urmează să se regularizeze după aprobarea situațiilor financiare anuale.
+Contul 463 «Creanțe reprezentând dividende repartizate în cursul exercițiului financiar» este un cont de activ.
+În debitul contului 463 «Creanțe reprezentând dividende repartizate în cursul exercițiului financiar» se înregistrează:
+- suma dividendelor repartizate în cursul exercițiului financiar (456).
+În creditul contului 463 «Creanțe reprezentând dividende repartizate în cursul exercițiului financiar» se înregistrează:
+- suma dividendelor repartizate în cursul exercițiului financiar și regularizate pe seama dividendelor anuale (457);
+- sumele încasate reprezentând restituiri de dividende datorate, conform legii (512, 531).
+Soldul contului reprezintă sumele repartizate ca dividende, conform legii, în cursul exercițiului financiar.
 Contul 466 «Decontări din operațiuni de fiducie»
 Cu ajutorul acestui cont se ține evidența datoriilor, respectiv a creanțelor rezultate din operațiuni de fiducie.
 Contul 466 «Decontări din operațiuni de fiducie» este un cont bifuncțional.
@@ -2574,6 +2583,8 @@ Cu ajutorul acestui cont se asigură închiderea tuturor conturilor.
 > (la 18-07-2018, Denumirea contului 441 a fost modificată de Punctul 1, Articolul 8 din ORDINUL nr. 2.531 din 11 iulie 2018, publicat în MONITORUL OFICIAL nr. 623 din 18 iulie 2018 )
 
 > (la 18-07-2018, Denumirea contului 441 a fost modificată de Punctul 1, Articolul 8 din ORDINUL nr. 2.531 din 11 iulie 2018, publicat în MONITORUL OFICIAL nr. 623 din 18 iulie 2018 )
+
+> (la 17-09-2018, Funcțiunea contului 463 din Capitolul 16 a fost introdusă de Punctul 3, Articolul I din ORDINUL nr. 3.067 din 10 septembrie 2018, publicat în MONITORUL OFICIAL nr. 792 din 17 septembrie 2018 )
 
 > (la 23-01-2018, Elementul „valoarea dobânzilor repartizate pe cheltuieli pentru operațiunile de cumpărare cu plata în rate (471)“ din funcțiunea contului 666 din cadrul Capitolului 16 a fost eliminat de Punctul 7, Articolul 13 din ORDINUL nr. 470 din 11 ianuarie 2018, publicat în MONITORUL OFICIAL nr. 66 din 23 ianuarie 2018 )
 

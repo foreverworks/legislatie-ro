@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "4.4.3"
 path: ["Capitolul 4","Secțiunea 4.4"]
-since: "2017-11-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/194310"
+since: "2018-09-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/204674"
 ---
 
 # Capitolul 4, Secțiunea 4.4, punctul 4.4.3
@@ -146,7 +146,7 @@ Cheltuieli ulterioare
 (1) Componentele unor elemente de imobilizări corporale pot necesita înlocuirea la intervale regulate de timp.
 ----------
 Alin. (1) al pct. 229 a fost modificat de pct. 13 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
-(2) Entitatea recunoaște în valoarea contabilă a unui element de imobilizări corporale costul părții înlocuite a unui astfel de element când acel cost este suportat de entitate, dacă sunt îndeplinite criteriile de recunoaștere pentru imobilizările corporale. Cu această ocazie sunt avute în vedere prevederile pct. 242alin. (2).
+(2) Entitatea recunoaște în valoarea contabilă a unui element de imobilizări corporale costul părții înlocuite a unui astfel de element când acel cost este suportat de entitate, dacă sunt îndeplinite criteriile de recunoaștere pentru imobilizările corporale. Cu această ocazie sunt avute în vedere prevederile pct. 242 alin. (2).
 230. - (1) În cazul inspecțiilor sau reviziilor generale regulate, efectuate de entitate pentru depistarea defecțiunilor, la momentul efectuării fiecărei inspecții generale, costul acesteia poate fi recunoscut drept cheltuială sau în valoarea contabilă a elementului de imobilizări corporale ca o înlocuire, dacă sunt respectate criteriile de recunoaștere. În cazul recunoașterii costului inspecției ca o componentă a activului, valoarea componentei se amortizează pe perioada dintre două inspecții planificate.
 (2) Prevederile referitoare la posibilitatea recunoașterii costurilor cu revizii și inspecții drept componente ale imobilizărilor corporale se aplică în cazul imobilizărilor corporale ale căror costuri de inspecție și revizie sunt semnificative, cum ar fi avioane, nave maritime și fluviale, echipamente complexe, conform politicilor contabile aprobate.
 (3) Costul reviziilor și inspecțiilor curente, altele decât cele recunoscute ca o componentă a imobilizării, reprezintă cheltuieli ale perioadei.
