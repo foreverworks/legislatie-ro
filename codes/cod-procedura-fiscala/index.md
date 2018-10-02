@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2018-08-24"
-document_id: 202945
-source: "https://legislatie.just.ro/Public/DetaliiDocument/202945"
+consolidation: "2018-10-02"
+document_id: 205295
+source: "https://legislatie.just.ro/Public/DetaliiDocument/205295"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2018-08-24. Source: https://legislatie.just.ro/Public/DetaliiDocument/202945
+Legea nr. 207/2015, consolidated form in force from 2018-10-02. Source: https://legislatie.just.ro/Public/DetaliiDocument/205295
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
@@ -276,6 +276,7 @@ Legea nr. 207/2015, consolidated form in force from 2018-08-24. Source: https://
 - [Articolul 262 - Judecarea contestației](art-262.md)
 - [Articolul 263 - Darea în plată](art-263.md)
 - [Articolul 264 - Conversia în acțiuni a obligațiilor fiscale](art-264.md)
+- [Articolul 264^1 - Cesiunea creanțelor bugetare](art-264_1.md)
 - [Articolul 265 - Conduita organului fiscal în cazul insolvabilității și al deschiderii procedurii insolvenței potrivit Legii nr. 85/2014](art-265.md)
 - [Articolul 266 - Anularea creanțelor fiscale](art-266.md)
 - [Articolul 266^1 - Sfera de aplicare](art-266_1.md)
