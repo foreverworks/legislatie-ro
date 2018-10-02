@@ -2,14 +2,14 @@
 code: "cod-insolventei"
 title: "Codul insolvenței"
 act: "Legea nr. 85/2014"
-consolidation: "2017-02-01"
-document_id: 185284
-source: "https://legislatie.just.ro/Public/DetaliiDocument/185284"
+consolidation: "2018-10-02"
+document_id: 205289
+source: "https://legislatie.just.ro/Public/DetaliiDocument/205289"
 ---
 
 # Codul insolvenței
 
-Legea nr. 85/2014, consolidated form in force from 2017-02-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/185284
+Legea nr. 85/2014, consolidated form in force from 2018-10-02. Source: https://legislatie.just.ro/Public/DetaliiDocument/205289
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
@@ -146,6 +146,7 @@ Legea nr. 85/2014, consolidated form in force from 2017-02-01. Source: https://l
 - [Articolul 133](art-133.md)
 - [Articolul 134](art-134.md)
 - [Articolul 135](art-135.md)
+- [Articolul 135^1](art-135_1.md)
 - [Articolul 136](art-136.md)
 - [Articolul 137](art-137.md)
 - [Articolul 138](art-138.md)
@@ -268,6 +269,7 @@ Legea nr. 85/2014, consolidated form in force from 2017-02-01. Source: https://l
 - [Articolul 249](art-249.md)
 - [Articolul 250](art-250.md)
 - [Articolul 251](art-251.md)
+- [Articolul 251^1](art-251_1.md)
 - [Articolul 252](art-252.md)
 - [Articolul 253](art-253.md)
 - [Articolul 254](art-254.md)

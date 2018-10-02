@@ -3,8 +3,8 @@ code: "cod-insolventei"
 kind: "article"
 article: "67"
 path: ["Titlul II","Capitolul I","Secțiunea a 3-a"]
-since: "2015-12-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/173886"
+since: "2018-10-02"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/205289"
 ---
 
 # Articolul 67
@@ -24,4 +24,8 @@ k) un certificat de admitere la tranzacționare pe o piață reglementată a val
 l) o declarație prin care debitorul arată dacă este membru al unui grup de societăți, cu precizarea acestora;
 m) dovada codului unic de înregistrare;
 n) dovada notificării organului fiscal competent.
-(2) Documentele prevăzute la alin. (1) se depun odată cu cererea de deschidere a procedurii sau, cel mai târziu, până la termenul de judecată stabilit de judecătorul-sindic. Nedepunerea documentelor prevăzute la alin. (1) lit. a)-g), k), l), m) atrage respingerea cererii de deschidere a procedurii, cu excepția cazurilor prevăzute la art. 38 alin. (2) lit. c) și d), precum și a cazului în care cererea de deschidere a procedurii este formulată de lichidatorul numit în procedura de lichidare prevăzută de Legea nr. 31/1990, republicată, cu modificările și completările ulterioare. Nedepunerea documentelor prevăzute la lit. h), i) și j) este sancționată cu decăderea din dreptul de a depune un plan de reorganizare.
+(2) Documentele prevăzute la alin. (1) se depun odată cu cererea de deschidere a procedurii sau, cel mai târziu, până la termenul de judecată stabilit de judecătorul-sindic. Nedepunerea documentelor prevăzute la alin. (1) lit. a)-g) și k)-n) atrage respingerea cererii de deschidere a procedurii, cu excepția cazurilor prevăzute la art. 38 alin. (2) lit. c) și d), precum și a cazului în care cererea de deschidere a procedurii este formulată de lichidatorul numit în procedura de lichidare prevăzută de Legea nr. 31/1990, republicată, cu modificările și completările ulterioare. Nedepunerea documentelor prevăzute la alin. (1) lit. h)-j) este sancționată cu decăderea din dreptul de a depune un plan de reorganizare.
+
+## Note
+
+> (la 02-10-2018, Alineatul (2) din Articolul 67 , Sectiunea a 3-a , Capitolul I , Titlul II a fost modificat de Punctul 7, Articolul I din ORDONANȚA DE URGENȚĂ nr. 88 din 27 septembrie 2018, publicată în MONITORUL OFICIAL nr. 840 din 02 octombrie 2018 )
