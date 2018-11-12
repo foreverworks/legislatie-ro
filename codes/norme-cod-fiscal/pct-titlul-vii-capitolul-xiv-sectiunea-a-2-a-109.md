@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "109"
 path: ["Titlul VII","Capitolul XIV","Secțiunea a 2-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul VII, Capitolul XIV, Secțiunea a 2-a, punctul 109
@@ -37,14 +37,8 @@ c) deșeurile de echipamente electrice și electronice prevăzute de Ordonanța 
 (10) În categoria telefoanelor mobile prevăzute la alin. (10) nu se includ dispozitivele utilizate exclusiv pentru transmiterea datelor, fără implementarea acestora în semnale acustice, cum ar fi de exemplu: dispozitive pentru navigație, computerele, în măsura în care acestea nu permit transmiterea de voce prin rețele mobile fără fir, MP3-Playere, console pentru jocuri, dispozitive walkie-talkie, stații radio CB.
 (11) Taxarea inversă se aplică potrivit art. 331 alin. (2) lit. i) din Codul fiscal și pentru telefoanele mobile livrate cu accesorii, cum ar fi încărcătorul, bateria sau kitul hands-free, ca un singur pachet, la un preț total, dar nu se aplică pentru accesoriile telefoanelor mobile care sunt livrate separat de acestea.
 (12) În sensul art. 331 alin. (2) lit. j) din Codul fiscal, prin dispozitive cu circuite integrate se înțelege bunurile care se încadrează la codul NC 8542.
-----------
-Alin. (12) al pct. 109 din titlul VII din Codul fiscal a fost modificat de pct. 18 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 (13) Abrogat.
-----------
-Alin. (13) al pct. 109 din titlul VII din Codul fiscal a fost abrogat de pct. 19 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 (14) Abrogat.
-----------
-Alin. (14) al pct. 109 din titlul VII din Codul fiscal a fost abrogat de pct. 19 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 (15) Pentru furnizarea de dispozitive cu circuite integrate se aplică taxarea inversă conform art. 331 alin. (2) lit. j) din Codul fiscal dacă la data livrării acestea nu sunt încă integrate în produse destinate utilizatorului final și sunt vândute separat, nu ca și părți ale unor bunuri care le încorporează.
 Exemplu:
 O societate A cu sediul în București, producătoare de dispozitive cu circuite integrate, vinde microprocesoare în valoare de 55.000 lei unei societăți B, cu sediul în Brașov. Bunurile se transportă din București la sediul lui B din Brașov și sunt vândute fără a fi încorporate de A în produsele lui B.
@@ -55,8 +49,6 @@ Toate societățile sunt înregistrate în scopuri de TVA conform art. 316 din C
 Pentru livrarea microprocesoarelor de la A la B se aplică taxarea inversă, obligația plății TVA revenind societății B, nefiind relevantă destinația ulterioară a procesoarelor.
 Pentru livrarea ulterioară a microprocesoarelor de la B la C, la prețul de 35.000 lei, se aplică de asemenea taxarea inversă, nefiind nici în acest caz relevantă utilizarea viitoare a procesoarelor de către C.
 Pentru livrarea de la B la D a calculatoarelor cu microprocesoare încorporate se aplică regimul normal de taxare, persoana obligată la plata taxei fiind B, întrucât livrarea are ca obiect calculatoare și nu microprocesoare.
-----------
-Exemplul de la alin. (15) al pct. 109 din titlul VII din Codul fiscal a fost modificat de pct. 20 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 (16) În aplicarea prevederilor art. 331 alin. (2) lit. j) din Codul fiscal:
 a) Consolele de jocuri sunt cele cuprinse la codul NC 95045000. Acestea reprezintă, în principiu, computere sau dispozitive similare computerelor care au ca destinație principală utilizarea acestora pentru jocurile video, dar care pot oferi, în plus, și alte funcții precum DVD-uri video, CD-uri audio, discuri Blu-ray.
 b) Tabletele PC și laptopurile sunt cele cuprinse la codul NC 8471 30 00. Tabletele PC sunt, în principiu, computere portabile, plate, acoperite în întregime de un ecran tactil, iar laptopurile sunt dispozitive portabile de procesare automată a datelor, formate cel puțin dintr-o unitate centrală de procesare și un monitor.
@@ -86,5 +78,15 @@ Valoarea livrărilor efectuate în luna februarie 2016 se prezintă astfel:
 - camere video - 8.200 lei.
 Având în vedere că valoarea telefoanelor mobile, consolelor de jocuri și dispozitivelor cu circuite integrate înscrise în factură este de 22.700 lei (7.900 lei + 9.000 lei + 5.800 lei), deci mai mult de 22.500 lei, pentru livrarea acestor bunuri se aplică taxarea inversă.
 Pentru imprimantele și camerele video înscrise în factură se aplică regimul normal de taxare.
-----------
-Alin. (19) al pct. 109 din titlul VII din Codul fiscal a fost introdus de pct. 21 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
+
+## Note
+
+> (la 21-03-2016, Alin. (12) al pct. 109 din titlul VII din Codul fiscal a fost modificat de pct. 18 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
+
+> (la 21-03-2016, Alin. (13) al pct. 109 din titlul VII din Codul fiscal a fost abrogat de pct. 19 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
+
+> (la 21-03-2016, Alin. (14) al pct. 109 din titlul VII din Codul fiscal a fost abrogat de pct. 19 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
+
+> (la 21-03-2016, Exemplul de la alin. (15) al pct. 109 din titlul VII din Codul fiscal a fost modificat de pct. 20 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
+
+> (la 21-03-2016, Alin. (19) al pct. 109 din titlul VII din Codul fiscal a fost introdus de pct. 21 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

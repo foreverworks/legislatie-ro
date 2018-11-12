@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "19"
 path: ["Titlul IX","Capitolul II","Secțiunea 1"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul IX, Capitolul II, Secțiunea 1, punctul 19
@@ -33,13 +33,15 @@ C. În cazul unui contract care prevede închirierea unei clădiri aflate în pr
 Taxa = (valoarea clădirii/365 zile) x (2 h/24 h) x cota taxei.
 În cazul în care contractul de închiriere privește doar o anumită suprafață dintr-o clădire, valoarea corespunzătoare acestei suprafețe se determină proporțional cu cota-parte pe care aceasta o reprezintă în suprafața totală a clădirii.
 Locatarul plătește locatorului taxa pe clădiri, iar acesta din urmă o varsă la bugetul local până la data de 26 septembrie 2016, care este prima zi lucrătoare următoare termenului de 25 septembrie 2016.
-----------
-Exemplul de la lit. C a pct. 19 din titlul IX din Codul fiscal a fost modificat de pct. 2 al lit. E a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 D. În cazul unui contract care prevede închirierea unei clădiri aflată în proprietatea unității administrativ-teritoriale, pe o perioadă de câte două ore în 3 zile pe săptămână, pe durata a 5 săptămâni, începând cu data de 1 octombrie 2016, locatorul trebuie să depună la organul fiscal local, până la data de 25 noiembrie 2016, o declarație în vederea stabilirii taxei pe clădiri, însoțită de o copie a contractului de închiriere în care este menționată valoarea clădirii.
 În cazul în care clădirea nu este folosită pentru activități economice sau de agrement, nu se datorează taxa pe clădiri, în conformitate cu prevederile art. 456 alin. (1) lit. a) din Codul fiscal.
 În cazul în care clădirea este folosită pentru activități economice sau de agrement, taxa se calculează astfel:
 Taxa = (valoarea clădirii/365 zile) x (3 zile x 5) x (2 h/24 h) x cota taxei.
 În cazul în care contractul de închiriere privește doar o anumită suprafață dintr-o clădire, valoarea corespunzătoare acestei suprafețe se determină proporțional cu cota-parte pe care aceasta o reprezintă în suprafața totală a clădirii.
 Locatarul plătește, lunar, locatorului taxa pe clădiri, iar acesta din urmă o varsă la bugetul local până la data de 25 noiembrie 2016, respectiv până la data de 27 decembrie 2016, care este prima zi lucrătoare următoare termenului de 25 decembrie 2016.
-----------
-Exemplul de la lit. D a pct. 19 din titlul IX din Codul fiscal a fost modificat de pct. 2 al lit. E a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
+
+## Note
+
+> (la 21-03-2016, Exemplul de la lit. C a pct. 19 din titlul IX din Codul fiscal a fost modificat de pct. 2 al lit. E a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
+
+> (la 21-03-2016, Exemplul de la lit. D a pct. 19 din titlul IX din Codul fiscal a fost modificat de pct. 2 al lit. E a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

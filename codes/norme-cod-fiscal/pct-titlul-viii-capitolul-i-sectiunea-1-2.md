@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "2"
 path: ["Titlul VIII","Capitolul I","Secțiunea 1"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea 1, punctul 2
@@ -28,5 +28,7 @@ b) la nivelul prevăzut pentru motorină, în cazul în care pentru respectivul 
 (6) În cazul pierderilor de bioetanol aflat sub regim suspensiv de accize, destinat utilizării în producția de produse energetice, pe care autoritatea vamală teritorială le consideră impozabile, se datorează accize la nivelul prevăzut pentru benzina fără plumb, dacă acesta este denaturat potrivit pct. 78, respectiv la nivelul prevăzut pentru alcoolul etilic, dacă acesta este nedenaturat.
 (7) În toate situațiile în care distrugerea sau pierderea produselor accizabile nu se admite ca neimpozabilă, accizele devin exigibile la data emiterii deciziei de impunere de către autoritatea vamală teritorială și se plătesc în termen de 5 zile de la această dată. Autoritatea vamală teritorială stabilește cuantumul accizelor datorate și emite decizia de impunere potrivit procedurii stabilite prin ordin al președintelui Agenției Naționale de Administrare Fiscală.
 (8) Abrogat.
-----------
-Alin. (8) al pct. 2 din titlul VIII din Codul fiscal a fost abrogat de pct. 1 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
+
+## Note
+
+> (la 21-03-2016, Alin. (8) al pct. 2 din titlul VIII din Codul fiscal a fost abrogat de pct. 1 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

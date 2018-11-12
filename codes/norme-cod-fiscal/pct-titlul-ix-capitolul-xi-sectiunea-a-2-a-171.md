@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "171"
 path: ["Titlul IX","Capitolul XI","Secțiunea a 2-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul IX, Capitolul XI, Secțiunea a 2-a, punctul 171
@@ -23,7 +23,9 @@ d) persoanele juridice care dețin în proprietate clădiri au obligația să de
 (ii) procesul-verbal de recepție finală, din care reiese valoarea clădirii, în cazul unei clădiri finalizate în ultimii 3 ani;
 (iii) actul de dobândire a dreptului de proprietate asupra unei clădiri, în ultimii 3 ani, din care reiese valoarea clădirii; în cazul în care valoarea clădirii nu se evidențiază distinct, impozitul pe clădiri se va stabili la valoarea totală din actul respectiv;
 e) în cazul în care persoanele juridice nu depun declarația menționată la lit. d), se aplică prevederile art. 493 din Codul fiscal, iar clădirile vor fi considerate că au destinație nerezidențială, valoarea impozabilă a acestora fiind ultima valoare impozabilă înregistrată în evidențele organului fiscal.
-----------
-Alin. (1) al pct. 171 din titlul IX din Codul fiscal a fost modificat de pct. 27 al lit. E a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 (2) Formularele tipizate pentru activitatea de administrare a impozitelor și taxelor locale, aflate în stocul autorităților administrației publice locale până la data de 31 decembrie 2015, se vor utiliza până la epuizarea acestora.
 (3) Potrivit prevederilor art. V din Ordonanța Guvernului nr. 17/2015 privind reglementarea unor măsuri fiscal-bugetare și modificarea și completarea unor acte normative, aprobată cu modificări și completări prin Legea nr. 316/2015, se aplică în mod corespunzător, în sensul că atât persoanele fizice, cât și persoanele juridice de drept privat, precum și entitățile fără personalitate juridică nu au obligația de a aplica ștampila pe declarații, inclusiv pe cele fiscale, pe cereri sau pe orice alte documente depuse la organele fiscale locale.
+
+## Note
+
+> (la 21-03-2016, Alin. (1) al pct. 171 din titlul IX din Codul fiscal a fost modificat de pct. 27 al lit. E a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

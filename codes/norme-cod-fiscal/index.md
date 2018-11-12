@@ -2,14 +2,14 @@
 code: "norme-cod-fiscal"
 title: "Normele metodologice de aplicare a Codului fiscal"
 act: "HG nr. 1/2016"
-consolidation: "2018-06-22"
-document_id: 201601
-source: "https://legislatie.just.ro/Public/DetaliiDocument/201601"
+consolidation: "2018-11-12"
+document_id: 206558
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Normele metodologice de aplicare a Codului fiscal
 
-HG nr. 1/2016, consolidated form in force from 2018-06-22. Source: https://legislatie.just.ro/Public/DetaliiDocument/201601
+HG nr. 1/2016, consolidated form in force from 2018-11-12. Source: https://legislatie.just.ro/Public/DetaliiDocument/206558
 
 - [Titlul I, Capitolul I, Secțiunea 1, punctul 1](pct-titlul-i-capitolul-i-sectiunea-1-1.md)
 - [Titlul I, Capitolul I, Secțiunea a 2-a, punctul 2](pct-titlul-i-capitolul-i-sectiunea-a-2-a-2.md)
@@ -143,6 +143,7 @@ HG nr. 1/2016, consolidated form in force from 2018-06-22. Source: https://legis
 - [Titlul V, Capitolul III, punctul 18](pct-titlul-v-capitolul-iii-18.md)
 - [Titlul V, Capitolul III, punctul 19](pct-titlul-v-capitolul-iii-19.md)
 - [Titlul V, Capitolul III, punctul 19^1](pct-titlul-v-capitolul-iii-19_1.md)
+- [Titlul V, Capitolul III, Secțiunea a 9-a, punctul 20](pct-titlul-v-capitolul-iii-sectiunea-a-9-a-20.md)
 - [Titlul V, Capitolul III, Secțiunea a 9-a, punctul 20^1](pct-titlul-v-capitolul-iii-sectiunea-a-9-a-20_1.md)
 - [Titlul V, Capitolul III, Secțiunea a 9-a, punctul 20^2](pct-titlul-v-capitolul-iii-sectiunea-a-9-a-20_2.md)
 - [Titlul V, Capitolul IV, Secțiunea 1, punctul 21](pct-titlul-v-capitolul-iv-sectiunea-1-21.md)
@@ -289,6 +290,7 @@ HG nr. 1/2016, consolidated form in force from 2018-06-22. Source: https://legis
 - [Titlul VII, Capitolul XIII, Secțiunea a 7-a, punctul 104](pct-titlul-vii-capitolul-xiii-sectiunea-a-7-a-104.md)
 - [Titlul VII, Capitolul XIII, Secțiunea a 8-a, punctul 105](pct-titlul-vii-capitolul-xiii-sectiunea-a-8-a-105.md)
 - [Titlul VII, Capitolul XIII, Secțiunea a 9-a, punctul 106](pct-titlul-vii-capitolul-xiii-sectiunea-a-9-a-106.md)
+- [Titlul VII, Capitolul XIII, Secțiunea a 10-a, punctul 107](pct-titlul-vii-capitolul-xiii-sectiunea-a-10-a-107.md)
 - [Titlul VII, Capitolul XIV, Secțiunea 1, punctul 108](pct-titlul-vii-capitolul-xiv-sectiunea-1-108.md)
 - [Titlul VII, Capitolul XIV, Secțiunea a 2-a, punctul 109](pct-titlul-vii-capitolul-xiv-sectiunea-a-2-a-109.md)
 - [Titlul VII, Capitolul XV, punctul 110](pct-titlul-vii-capitolul-xv-110.md)
@@ -384,6 +386,7 @@ HG nr. 1/2016, consolidated form in force from 2018-06-22. Source: https://legis
 - [Titlul VIII, Capitolul I, Secțiunea a 14-a, punctul 90](pct-titlul-viii-capitolul-i-sectiunea-a-14-a-90.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 14-a, punctul 91](pct-titlul-viii-capitolul-i-sectiunea-a-14-a-91.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 14-a, punctul 92](pct-titlul-viii-capitolul-i-sectiunea-a-14-a-92.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 14-a, punctul 92^1](pct-titlul-viii-capitolul-i-sectiunea-a-14-a-92_1.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 14-a, punctul 93](pct-titlul-viii-capitolul-i-sectiunea-a-14-a-93.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 14-a, punctul 94](pct-titlul-viii-capitolul-i-sectiunea-a-14-a-94.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 14-a, punctul 95](pct-titlul-viii-capitolul-i-sectiunea-a-14-a-95.md)

@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "33"
 path: ["Titlul IV","Capitolul IX","Secțiunea 1"]
-since: "2018-05-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul IV, Capitolul IX, Secțiunea 1, punctul 33
@@ -25,6 +25,8 @@ c) prin terenul aferent construcțiilor se înțelege terenuri-curți, construc�
 d) prin terenuri de orice fel, fără construcții, se înțelege terenurile situate în intravilan sau extravilan, indiferent de categoria de folosință, cum ar fi: curți, grădini, teren arabil, pășune, fâneață, teren forestier, vii, livezi și altele asemenea pe care nu sunt amplasate construcții și nu pot fi încadrate în categoria terenurilor aferente construcțiilor în înțelesul lit. c);
 e) prin transferul dreptului de proprietate sau al dezmembrămintelor acestuia se înțelege înstrăinarea, prin acte juridice între vii, a dreptului de proprietate sau a dezmembrămintelor acestuia, indiferent de tipul sau natura actului prin care se realizează acest transfer: vânzare-cumpărare, donație, rentă viageră, întreținere, schimb, dare în plată, tranzacție, aport la capitalul social, inclusiv în cazul când transferul se realizează în baza unei hotărâri judecătorești și altele asemenea;
 f) nu constituie transfer impozabil constatarea prin hotărâre judecătorească definitivă și irevocabilă/hotărâre judecătorească definitivă și executorie a dobândirii dreptului de proprietate ca efect al uzucapiunii;
+g) abrogată;
+h) abrogată;
 (2) În aplicarea art. 111 alin. (2) din Codul fiscal, nu se datorează impozit la dobândirea dreptului de proprietate asupra terenurilor și construcțiilor de orice fel, prin reconstituirea dreptului de proprietate în temeiul următoarelor legi speciale: Legea nr. 18/1991, republicată, cu modificările și completările ulterioare, Legea nr. 1/2000, cu modificările și completările ulterioare, Legea nr. 112/1995, cu modificările ulterioare, Legea nr. 10/2001, republicată, cu modificările și completările ulterioare, și orice alte acte normative cu caracter reparatoriu.
 Este exceptată de la plata impozitului transmiterea dreptului de proprietate prin donație între rude ori afini până la gradul al III-lea inclusiv, precum și între soți. Dovada calității de soț, rudă sau afin se face cu acte de stare civilă.
 Înstrăinarea ulterioară a proprietăților imobiliare dobândite în condițiile prevăzute la paragrafele 1 și 2 va fi supusă impozitării, cu excepția transmiterii dreptului de proprietate prin donație între rude ori afini până la gradul al III-lea inclusiv, precum și între soți.

@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "8"
 path: ["Titlul VII","Capitolul IV","Secțiunea a 2-a"]
-since: "2018-05-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul VII, Capitolul IV, Secțiunea a 2-a, punctul 8
@@ -20,13 +20,9 @@ Exemplu: Societatea A prestează servicii de publicitate pentru produsele societ
 Exemplul nr. 1: O societate comercială care produce frigidere pe care le pune la dispoziția grădiniței de copii organizate în cadrul societății comerciale se consideră că utilizează în folosul propriu bunurile respective, pentru alte scopuri decât desfășurarea activității sale economice.
 Exemplul nr. 2: O societate comercială care distribuie apă minerală pune gratuit frigidere la dispoziția magazinelor care comercializează apa minerală. Având în vedere scopul urmărit de distribuitor, și anume expunerea mai bună a produselor sale și vânzarea acestora la o temperatură optimă consumului, operațiunea nu este asimilată unei prestări de servicii cu plată, fiind considerată o prestare legată de activitatea economică a acestuia, care nu intră în sfera de aplicare a taxei.
 Exemplul nr. 3: În cazul unor contracte prin care o persoană impozabilă pune la dispoziția altei persoane impozabile bunuri pe care aceasta din urmă le utilizează pentru livrarea de bunuri/prestarea de servicii în beneficiul persoanei care i-a pus bunurile la dispoziție, în măsura în care furnizorul/prestatorul utilizează bunurile exclusiv pentru livrarea de bunuri/prestarea de servicii în beneficiul persoanei care deține bunul, se consideră că are loc o prestare de servicii legată de activitatea economică a persoanei care a pus bunul gratuit la dispoziția altei persoane, care nu este asimilată unei prestări cu plată. Nu are loc transferul dreptului de proprietate a bunurilor către persoana care utilizează bunurile respective.
-----------
-Exemplul nr. 3 de la alin. (7) al pct. 8 din titlul VII din Codul fiscal a fost modificat de pct. 1 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 Exemplul nr. 4: În cazul contractelor prin care o persoană impozabilă având calitatea de furnizor de bunuri/prestator de servicii, pentru realizarea unor bunuri în beneficiul altei persoane, utilizează o matriță sau alte echipamente destinate realizării comenzilor clientului său, în funcție de natura contractului se pot distinge următoarele situații:
 a) dacă se face transferul de proprietate a matriței sau a echipamentelor de către furnizor/prestator către persoana cu care aceasta a contractat realizarea unor bunuri, are loc o livrare în sensul art. 270 din Codul fiscal. Achiziția acestor matrițe/ echipamente este considerată a fi efectuată în scopul desfășurării activității economice a persoanei impozabile care a contractat realizarea unor bunuri cu furnizorul/prestatorul, chiar dacă aceste bunuri sunt utilizate de furnizorul de bunuri/ prestatorul de servicii. Punerea acestora la dispoziția furnizorului/prestatorului este o prestare de servicii legată de activitatea economică a persoanei care a pus bunul gratuit la dispoziția altei persoane, care nu este asimilată unei prestări cu plată, în măsura în care furnizorul/prestatorul utilizează bunurile pentru livrarea de bunuri/prestarea de servicii exclusiv în beneficiul persoanei care deține bunul;
 b) dacă nu se face transferul de proprietate a matriței sau a echipamentelor de către furnizor/prestator, dar furnizorul/ prestatorul recuperează contravaloarea acestora de la persoana cu care aceasta a contractat realizarea unor bunuri, se consideră că recuperarea contravalorii matrițelor/ echipamentelor este accesorie operațiunii principale, respectiv livrarea de bunuri sau prestarea de servicii, care urmează același regim fiscal ca și operațiunea principală.
-----------
-Exemplul nr. 4 de la alin. (7) al pct. 8 din titlul VII din Codul fiscal a fost modificat de pct. 1 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 (8) În sensul art. 271 alin. (5) lit. a) din Codul fiscal, nu constituie prestare de servicii efectuată cu plată utilizarea bunurilor care fac parte din activele folosite în cadrul activității economice a persoanei impozabile sau prestarea de servicii în mod gratuit în cadrul acțiunilor de protocol în măsura în care acțiunile de protocol sunt realizate în scopuri legate de activitatea economică a persoanei impozabile, nefiind aplicabil plafonul prevăzut la pct. 7 alin. (12) lit. a). Prevederile pct. 7 alin. (12) lit. b) se aplică în mod corespunzător pentru utilizarea bunurilor care fac parte din activele folosite în cadrul activității economice a persoanei impozabile sau pentru prestarea de servicii în mod gratuit în cadrul acțiunilor de sponsorizare sau mecenat.
 (9) Prevederile pct. 7 alin. (10) și (11) se aplică corespunzător și pentru operațiunile prevăzute la art. 271 alin. (5) lit. b) din Codul fiscal.
 (10) Prevederile pct. 7 alin. (8) și (9) se aplică corespunzător și pentru prevederile art. 271 alin. (6) din Codul fiscal.
@@ -39,6 +35,10 @@ d) transferul cu plată al unui sportiv de la un club sportiv la altul. Sumele p
 (13) Prevederile art. 271 alin. (2) din Codul fiscal sunt aplicabile pentru alte sume decât cele prevăzute la alin. (12), colectate de organismele de gestiune colectivă a drepturilor de autor și a drepturilor conexe, provenite din drepturile gestionate.
 
 ## Note
+
+> (la 21-03-2016, Exemplul nr. 3 de la alin. (7) al pct. 8 din titlul VII din Codul fiscal a fost modificat de pct. 1 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
+
+> (la 21-03-2016, Exemplul nr. 4 de la alin. (7) al pct. 8 din titlul VII din Codul fiscal a fost modificat de pct. 1 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
 
 > (la 25-05-2018, Punctul 8. din Sectiunea a 2-a , Capitolul IV , Titlul VII a fost completat de Punctul 91, Litera F, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
 

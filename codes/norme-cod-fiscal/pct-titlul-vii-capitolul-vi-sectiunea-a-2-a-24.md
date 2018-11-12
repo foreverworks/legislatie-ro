@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "24"
 path: ["Titlul VII","Capitolul VI","Secțiunea a 2-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul VII, Capitolul VI, Secțiunea a 2-a, punctul 24
@@ -27,5 +27,7 @@ b) dacă contractul nu prevede o anumită dată pentru plata serviciilor, ci pre
 3. dacă factura nu este achitată în termenul de 20 de zile prevăzut, faptul generator de taxă intervine la expirarea acestui termen, respectiv pe data de 9 ianuarie 2016 și se regularizează factura inițială pentru a aplica cota de TVA de 20%;
 c) aceleași reguli precum cele menționate la lit. b) se aplică și în situația în care contractul nu prevede o anumită dată pentru plata serviciilor, nici un termen de plată de la data emiterii unei facturi, factura fiind emisă la anumite intervale și termenul de plată fiind înscris numai în factură;
 d) în alte situații decât cele menționate la lit. a)-c), dacă contractul prevede doar data la care se emite factura, iar factura este emisă, de exemplu, pe data de 21 decembrie 2015, fără să fie menționat un termen de plată, faptul generator de taxă intervine pe data de 21 decembrie 2015, aplicându-se cota de TVA de 24%. Indiferent de data la care se face plata facturii nu se mai fac regularizări de cotă de TVA.
-----------
-Alin. (7) al pct. 24 din titlul VII din Codul fiscal a fost modificat de pct. 2 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
+
+## Note
+
+> (la 21-03-2016, Alin. (7) al pct. 24 din titlul VII din Codul fiscal a fost modificat de pct. 2 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

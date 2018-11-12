@@ -3,16 +3,14 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "43"
 path: ["Titlul IV","Capitolul XII","Secțiunea a 2-a"]
-since: "2018-05-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul IV, Capitolul XII, Secțiunea a 2-a, punctul 43
 
 (1) În sensul prevederilor art. 127 din Codul fiscal, veniturile obținute de persoanele fizice nerezidente din România din activități dependente se impozitează separat pe fiecare sursă/loc de realizare, impozitul lunar calculat fiind impozit final. După încheierea anului fiscal, organul fiscal va elibera documentul care atestă venitul realizat și impozitul plătit pentru anul fiscal respectiv, la cererea contribuabilului.
 (2) Profesorii și cercetătorii nerezidenți care desfășoară o activitate în România ce depășește perioada de scutire stabilită prin convențiile de evitare a dublei impuneri încheiate de România cu diverse state se impun pentru veniturile realizate în intervalul de timp ce depășește perioada de scutire, potrivit titlului IV sau art. 223 alin. (1) și (2) al titlului VI, după caz, din Codul fiscal.
-----------
-Alin. (2) al pct. 43 din titlul IV din Codul fiscal a fost modificat de pct. 3 al lit. B a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 (3) Veniturile din activități dependente obținute ca urmare a desfășurării activității în România de persoane fizice rezidente ale unor state cu care România nu are încheiate convenții de evitare a dublei impuneri și plătite de angajatori rezidenți sau nerezidenți se impozitează în România din prima zi de desfășurare a activității. De asemenea, se impun din prima zi de desfășurare a activității dependente în România și veniturile obținute de persoanele fizice care nu fac dovada rezidenței într-un stat cu care România are încheiată convenție de evitare a dublei impuneri.
 (4) a) În aplicarea prevederilor convenției de evitare a dublei impuneri încheiate de România cu un stat străin, veniturile din activități dependente realizate de persoane fizice nerezidente care își desfășoară activitatea în România se impun dacă persoana fizică este prezentă în România una sau mai multe perioade de timp ce depășesc în total 183 de zile în orice perioadă de 12 luni consecutive care se încheie în anul calendaristic în cauză sau în perioada și condițiile menționate în convenția de evitare a dublei impuneri încheiată de România cu statul străin și numai dacă respectiva persoană fizică face dovada rezidenței în statul cu care România are încheiată convenție de evitare a dublei impuneri.
 b) În aplicarea prevederilor convenției de evitare a dublei impuneri încheiate de România cu un stat străin, veniturile din activități dependente realizate de persoane fizice nerezidente care își desfășoară activitatea în România și sunt prezente în România o perioadă mai mică de 183 de zile în orice perioadă de 12 luni consecutive care se încheie în anul calendaristic în cauză sau în perioada și condițiile menționate în convenția de evitare a dublei impuneri încheiată de România cu statul străin se impun în România dacă este îndeplinită cel puțin una dintre următoarele condiții:
@@ -32,6 +30,8 @@ La determinarea impozitului se va avea în vedere principiul celor 183 de zile c
 (12) Cetățenii străini refugiați și care sunt prezenți în România, potrivit autorizărilor specifice acordate, se impozitează pentru veniturile realizate pe teritoriul României.
 
 ## Note
+
+> (la 21-03-2016, Alin. (2) al pct. 43 din titlul IV din Codul fiscal a fost modificat de pct. 3 al lit. B a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
 
 > (la 25-05-2018, Alineatul (5) din Punctul 43. , Sectiunea a 2-a , Capitolul XII , Titlul IV a fost abrogat de Punctul 47, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
 

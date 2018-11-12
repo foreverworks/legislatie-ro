@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "102"
 path: ["Titlul VII","Capitolul XIII","Secțiunea a 5-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul VII, Capitolul XIII, Secțiunea a 5-a, punctul 102
@@ -35,8 +35,6 @@ c) pentru bunurile de capital pe care membrii asociați le aduc ca aport la asoc
 (15) Asociatul administrator trebuie să păstreze copie de pe registrul bunurilor de capital pe perioada prevăzută la art. 305 alin. (8) din Codul fiscal și va menționa ajustările pe care le-a efectuat în perioada de existență a asocierii.
 (16) Atunci când asocierea își încetează existența sau unul ori mai mulți asociați se retrag din asociere, asociatul administrator are dreptul să ajusteze taxa aferentă bunurilor de capital prevăzute la alin. (13) lit. c) restituite membrului asocierii căruia i-au aparținut, în cazul în care pe perioada existenței asocierii a fost necesară efectuarea unei ajustări negative efectuate de asociatul administrator. În cazul bunurilor de capital, ajustarea se va realiza pentru perioada rămasă din perioada de ajustare. Se consideră, din perspectiva asociatului administrator, că bunurile/serviciile restituite membrului asociat căruia îi aparțin sunt alocate unei activități cu drept de deducere, pentru a permite continuarea ajustării de către acesta din urmă în funcție de activitățile pe care le va realiza după încetarea existenței asocierii.
 (17) În cazul operațiunilor realizate de o asociere pentru care nu sunt îndeplinite condițiile prevăzute la alin. (1), nu se aplică regulile asocierii prevăzute la alin. (3)-(16).
-----------
-Alin. (17) al pct. 102 din titlul VII din Codul fiscal a fost modificat de pct. 16 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 (18) Exemple privind asocierile:
 Exemplul nr. 1: Două societăți încheie un contract de asociere în participațiune al cărei scop este prestarea de servicii de consultanță în domeniul imobiliar, operațiuni taxabile care dau drept de deducere integrală a taxei. Prin contract se prevede că procentele în care se vor împărți veniturile și cheltuielile sunt de 40% pentru asociatul secund și 60% pentru asociatul administrator, calculate pe baza aportului la asociere. Cheltuielile aferente realizării scopului asocierii efectuate de asociatul secund se transmit pe bază de decont asociatului administrator. Ulterior, asociatul administrator va împărți cheltuielile respective conform cotei de participare a fiecărui asociat.
 Exemplul nr. 2: Într-o asociere formată din trei persoane impozabile, unul dintre asociați aduce ca aport la asociere, conform contractului, un utilaj pentru care a dedus TVA. Operațiunea de aport la asociere nu este o operațiune în sfera de aplicare a TVA în limita cotei de participare stabilite prin contract. Scopul asocierii este realizarea unor produse care vor fi livrate de către asociatul administrator. Operațiunile respective sunt taxabile. În consecință, asociatul administrator nu are obligația să ajusteze TVA pentru utilajul respectiv pe perioada de existență a asocierii.
@@ -47,5 +45,9 @@ Exemplul nr. 6: O persoană fizică se asociază cu o societate înregistrată �
 - asociatul administrator trebuie să colecteze TVA pentru suma de bani încasată drept aport la asociere, aceasta fiind tratată ca un avans la livrarea unei clădiri noi,
 - la finalizarea clădirii, când va transfera proprietatea unei părți din apartamente asociatului, asociatul administrator va colecta TVA pentru livrarea de părți ale unei construcții noi, regularizând avansul încasat.
 Exemplul nr. 7: O persoană fizică se asociază cu o societate înregistrată în scopuri de TVA în vederea construirii unei clădiri. Persoana fizică aduce drept aport la asociere terenul, construcția urmând a fi executată de persoana juridică care este asociatul administrator. Prin contractul de asociere se prevede că o parte din apartamentele din clădire vor fi livrate către terți și o altă parte va reveni persoanei fizice care a adus terenul în asociere. La finalizarea clădirii, când se va transfera proprietatea unei părți din apartamente asociatului persoană fizică, asociatul administrator va colecta TVA pentru livrarea de părți ale unei construcții noi. Livrarea unei părți din construcție către unul din asociați nu exclude aplicarea regulilor referitoare la asocierea în participațiune pentru apartamentele care sunt livrate către terți de asociatul administrator. Contravaloarea terenului adus ca aport de persoana fizică nu este considerat avans pentru livrarea apartamentelor care îi sunt transferate de către asociatul administrator.
-----------
-Exemplul nr. 7 de la alin. (18) al pct. 102 din titlul VII din Codul fiscal a fost introdus de pct. 17 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
+
+## Note
+
+> (la 21-03-2016, Alin. (17) al pct. 102 din titlul VII din Codul fiscal a fost modificat de pct. 16 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
+
+> (la 21-03-2016, Exemplul nr. 7 de la alin. (18) al pct. 102 din titlul VII din Codul fiscal a fost introdus de pct. 17 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "113"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 14-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 14-a, punctul 113
@@ -26,13 +26,15 @@ c) fundamentarea cantităților de biocombustibil, respectiv biocarburant ce urm
 (12) Cantitățile de biocarburant înscrise în notificare se estimează pe baza datelor determinate în funcție de consumul mediu al vehiculelor deținute și de numărul de kilometri estimați a fi efectuați, pentru o perioadă de un an. Cantitățile de biocarburant înscrise în notificare pot fi suplimentate în situații bine justificate, în cadrul termenului de valabilitate a notificării.
 (13) Autoritățile vamale teritoriale țin evidența operatorilor economici care au transmis notificări, prin înscrierea acestora în registre speciale, și asigură publicarea pe pagina web a autorității vamale a listei cuprinzând acești operatori economici, listă care se actualizează lunar până la data de 15 a fiecărei luni.
 (14) Prevederile alin. (6) nu se aplică operatorilor economici autorizați potrivit art. 435 alin. (4) din Codul fiscal care achiziționează biocarburanți.
-----------
-Alin. (14) al pct. 113 din titlul VIII din Codul fiscal a fost modificat de pct. 23 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 (15) Operatorii economici autorizați potrivit art. 435 alin. (4) din Codul fiscal achiziționează biocarburanții în scutire directă de la plata accizelor în baza declarației pe propria răspundere referitoare la obligațiile de a asigura:
 a) comercializarea biocarburanților în stare pură, și
 b) afișarea de avertismente în atenția clienților referitoare la obligația acestora de a utiliza biocarburanții achiziționați în stare pură, fără a fi amestecați cu carburanți tradiționali.
-----------
-Alin. (15) al pct. 113 din titlul VIII din Codul fiscal a fost modificat de pct. 23 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 (16) Operatorii economici autorizați potrivit art. 435 alin. (4) din Codul fiscal care comercializează biocarburanți trebuie să se asigure că sunt respectate condițiile prevăzute la art. 394 alin. (3) lit. c) din Codul fiscal. În acest sens, aceștia au obligația de a afișa avertismente în atenția clienților.
-----------
-Alin. (16) al pct. 113 din titlul VIII din Codul fiscal a fost modificat de pct. 23 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
+
+## Note
+
+> (la 21-03-2016, Alin. (14) al pct. 113 din titlul VIII din Codul fiscal a fost modificat de pct. 23 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
+
+> (la 21-03-2016, Alin. (15) al pct. 113 din titlul VIII din Codul fiscal a fost modificat de pct. 23 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
+
+> (la 21-03-2016, Alin. (16) al pct. 113 din titlul VIII din Codul fiscal a fost modificat de pct. 23 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

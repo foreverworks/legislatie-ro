@@ -3,13 +3,14 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "22"
 path: ["Titlul VI","Capitolul I","Secțiunea a 8-a"]
-since: "2018-05-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul VI, Capitolul I, Secțiunea a 8-a, punctul 22
 
 (1) În aplicarea art. 231 alin. (1) din Codul fiscal, modelul și conținutul declarației informative privind impozitul reținut pentru veniturile cu regim de reținere la sursă/venituri scutite, pe beneficiari de venit nerezidenți, se aprobă prin ordin al președintelui Agenției Naționale de Administrare Fiscală, potrivit Codului de procedură fiscală.
+(2) Abrogat.
 (3) Abrogat.
 
 ## Note

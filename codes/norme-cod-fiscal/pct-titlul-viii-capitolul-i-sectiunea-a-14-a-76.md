@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "76"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 14-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 14-a, punctul 76
@@ -22,8 +22,10 @@ b) copia facturilor de livrare către beneficiarul scutirii, în care este însc
 c) dovada plății accizelor în vamă;
 d) copia certificatului de scutire, aferent fiecărei operațiuni.
 Nedepunerea în termen a documentelor prevăzute la lit. a)-d) nu conduce la pierderea dreptului de restituire, cu condiția ca acestea să fie depuse în cadrul termenului de prescripție prevăzut la art. 219 din Codul de procedură fiscală.
-----------
-Alin. (8) al pct. 76 din titlul VIII din Codul fiscal a fost modificat de pct. 17 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 (9) Modelul cererii de restituire a accizei este prevăzut în anexa nr. 27.
 (10) Autoritatea fiscală teritorială analizează documentația depusă de importator și va decide asupra dreptului de restituire a accizelor prin întocmirea unui proces-verbal în care se înscriu cuantumul sumelor reprezentând accize aprobate la restituire, pentru care se emite și o decizie de admitere, sau după caz, motivele de fapt și de drept, în cazul respingerii totale sau parțiale a cererii de restituire.
 (11) În cazul deciziei de admitere în totalitate sau în parte, autoritatea fiscală teritorială procedează la restituirea accizelor în condițiile art. 168 din Codul de procedură fiscală.
+
+## Note
+
+> (la 21-03-2016, Alin. (8) al pct. 76 din titlul VIII din Codul fiscal a fost modificat de pct. 17 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

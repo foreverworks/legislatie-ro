@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "20^1"
 path: ["Titlul V","Capitolul III","Secțiunea a 9-a"]
-since: "2018-05-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul V, Capitolul III, Secțiunea a 9-a, punctul 20^1
@@ -22,7 +22,5 @@ e) determinarea contribuției de asigurări sociale de sănătate
 15.200 lei x 10% = 1.520 lei
 
 ## Note
-
-> (la 04-05-2017, Punctul 20. din Sectiunea a 9-a , Capitolul III , Titlul V a fost abrogat de Punctul 6, Litera E, ARTICOL UNIC din HOTĂRÂREA nr. 284 din 27 aprilie 2017, publicată în MONITORUL OFICIAL nr. 319 din 04 mai 2017 )
 
 > (la 25-05-2018, Sectiunea a 9-a din Capitolul III , Titlul V a fost completata de Punctul 79, Litera D, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

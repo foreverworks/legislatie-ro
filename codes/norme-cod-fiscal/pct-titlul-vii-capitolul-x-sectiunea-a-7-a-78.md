@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "78"
 path: ["Titlul VII","Capitolul X","Secțiunea a 7-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul VII, Capitolul X, Secțiunea a 7-a, punctul 78
@@ -25,8 +25,6 @@ c) în cazul bunurilor/serviciilor neutilizate la data înregistrării în scopu
 (7) În cazul bunurilor/serviciilor prevăzute la alin. (1) achiziționate de persoane impozabile care aplică sistemul TVA la încasare, altele decât achizițiile intracomunitare de bunuri, importurile și achizițiile de bunuri/servicii pentru care se aplică taxare inversă potrivit prevederilor art. 307 alin. (2)-(6) sau art. 331 din Codul fiscal, precum și cele achiziționate de beneficiari de la persoane impozabile care aplică sistemul TVA la încasare, altele decât cele prevăzute la art. 282 alin. (6) lit. a)-d) din Codul fiscal, se realizează ajustări pozitive sau negative, după caz, în situațiile prevăzute la art. 304 alin. (1) din Codul fiscal, la data la care intervine evenimentul care generează ajustarea, pentru taxa deductibilă, respectiv pentru taxa care a fost plătită furnizorului/prestatorului. În situația în care la data la care intervine evenimentul care generează ajustarea nu a fost achitată integral taxa aferentă achiziției, pe măsură ce se plătește diferența de taxă, persoana impozabilă își exercită dreptul de deducere a taxei respective, cu excepția situației în care la data plății bunurile/serviciile nu sunt utilizate pentru operațiuni care dau drept de deducere a taxei. Taxa aferentă achizițiilor intracomunitare de bunuri, importurilor și achizițiilor de bunuri/servicii pentru care se aplică taxare inversă potrivit prevederilor art. 307 alin. (2)-(6) sau art. 331 din Codul fiscal, efectuate de persoane impozabile care aplică sistemul TVA la încasare, precum și taxa aferentă achizițiilor de bunuri/servicii prevăzute la art. 282 alin. (6) lit. a)-d) din Codul fiscal efectuate de beneficiari de la persoane impozabile care aplică sistemul TVA la încasare se ajustează, dacă intervin situațiile de la art. 304 alin. (1) din Codul fiscal, indiferent dacă sunt aferente unor facturi neachitate total sau parțial.
 (8) În cazul în care persoana impozabilă care aplică regimul special de scutire, prevăzut la art. 310 din Codul fiscal se înregistrează potrivit legii în scopuri de TVA conform art. 316 din Codul fiscal precum și în cazul în care persoana înregistrată în scopuri de TVA conform art. 316 din Codul fiscal solicită scoaterea din evidența persoanelor înregistrate în scopuri de TVA, conform art. 310 alin. (7) din Codul fiscal, se aplică ajustările de taxă prevăzute la pct. 83 și 84. Persoanele care aplică sistemul TVA la încasare, precum și cele care au achiziționat bunuri/servicii de la persoane impozabile care aplică sistemul TVA și trec la regimul special de scutire prevăzut la art. 310 din Codul fiscal aplică în mod corespunzător prevederile alin. (7).
 (9) În cazul persoanelor impozabile a căror înregistrare în scopuri de TVA a fost anulată de organele fiscale competente, conform art. 316 alin. (11) lit. a) - e) și h) din Codul fiscal, nu se fac ajustări ale taxei aferente serviciilor neutilizate, bunurilor de natura stocurilor, activelor corporale fixe în curs de execuție, prevăzute la alin. (1), fiind supuse obligației de plată a TVA colectate conform art. 11 alin. (6) și (8) din Codul fiscal.
-----------
-Alin. (9) al pct. 78 din titlul VII din Codul fiscal a fost modificat de pct. 11 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 (10) În sensul art. 304 alin. (2) lit. a) din Codul fiscal, persoana impozabilă nu are obligația ajustării taxei deductibile în cazul bunurilor de natura celor prevăzute la alin. (1) distruse, pierdute sau furate, în condițiile în care aceste situații sunt demonstrate sau confirmate în mod corespunzător, în situații cum ar fi, de exemplu, următoarele, dar fără a se limita la acestea:
 a) calamitățile naturale și cauzele de forță majoră, demonstrate sau confirmate în mod corespunzător;
 b) furtul bunurilor demonstrat pe baza actelor doveditoare emise de organele judiciare;
@@ -43,3 +41,5 @@ f) perisabilitățile, în limitele stabilite prin lege.
 > (la 04-05-2017, Litera b) din Alineatul (6) , Punctul 78. , Sectiunea a 7-a , Capitolul X , Titlul VII a fost modificată de Punctul 7, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 284 din 27 aprilie 2017, publicată în MONITORUL OFICIAL nr. 319 din 04 mai 2017 )
 
 > (la 04-05-2017, Litera c) din Alineatul (6) , Punctul 78. , Sectiunea a 7-a , Capitolul X , Titlul VII a fost modificată de Punctul 7, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 284 din 27 aprilie 2017, publicată în MONITORUL OFICIAL nr. 319 din 04 mai 2017 )
+
+> (la 21-03-2016, Alin. (9) al pct. 78 din titlul VII din Codul fiscal a fost modificat de pct. 11 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

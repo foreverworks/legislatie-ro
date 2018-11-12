@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "139"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 17-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 139
@@ -27,8 +27,6 @@ b) contractul de reprezentare încheiat cu vânzătorul.
 (14) Termenul de plată a accizelor îl constituie ziua lucrătoare imediat următoare celei în care a avut loc recepția mărfurilor de către destinatar.
 (15) În aplicarea art. 417 alin. (4) din Codul fiscal, vânzătorul sau reprezentantul fiscal înregistrează lunar în evidențele proprii toate operațiunile efectuate cu produse accizabile.
 (16) Vânzătorii sau reprezentanții fiscali, după caz, depun în format letric, la autoritatea vamală teritorială în raza căreia își au sediul social, o situație centralizatoare, până la data de 15 inclusiv a lunii următoare celei la care se referă situația.
-----------
-Alin. (16) al pct. 139 din titlul VIII din Codul fiscal a fost modificat de pct. 24 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 (17) Modelul situației centralizatoare prevăzute la alin. (16) este prevăzut în anexa nr. 19.
 (18) Reprezintă o vânzare la distanță din România în alt stat membru livrarea de produsele accizabile deja eliberate pentru consum în România destinate vânzării unei persoane din alt stat membru care nu este antrepozitar autorizat sau destinatar înregistrat și nu desfășoară o activitate economică independentă. Vânzătorul din România sau reprezentantul său fiscal stabilit în acel alt stat membru trebuie să respecte legislația din statul membru respectiv.
 (19) Persoanele menționate la alin. (16) trebuie să țină o evidență strictă a tuturor livrărilor de produse în cazul vânzării la distanță din România în alt stat membru, în care trebuie să înregistreze pentru fiecare livrare:
@@ -46,10 +44,14 @@ k) data solicitării restituirii accizelor.
 (20) Vânzătorul depune la autoritatea fiscală teritorială în raza căreia își are sediul o cerere de restituire, potrivit modelului prevăzut în anexa nr. 39, care face parte integrantă din prezentele norme metodologice, menționând livrările efectuate în cadrul vânzării la distanță, pentru care s-au plătit accizele pe teritoriul statelor membre de destinație, pe parcursul unui trimestru.
 (21) Cererea se depune până la data de 25 inclusiv a lunii următoare încheierii trimestrului în care au fost plătite accizele în statele membre de destinație și cuprinde informații referitoare la cantitățile de produse accizabile și numerele de ordine corespunzătoare livrărilor pentru care se solicită restituirea, precum și suma totală de restituit.
 Nedepunerea în termen a cererii nu conduce la pierderea dreptului de restituire, cu condiția ca aceasta să fie depusă în cadrul termenului de prescripție prevăzut la art. 219 din Codul de procedură fiscală.
-----------
-Alin. (21) al pct. 139 din titlul VIII din Codul fiscal a fost modificat de pct. 24 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 (22) Momentul plății accizelor în statul membru de destinație reprezintă momentul de la care persoanele menționate la alin. (16) beneficiază de dreptul de restituire a accizelor.
 (23) Vânzătorul are obligația să păstreze la dispoziția autorității fiscale teritoriale, pe o perioadă de cel puțin 5 ani, facturile și toate documentele care atestă atât plata accizelor pe teritoriul național pentru produsele expediate, cât și plata accizelor în statele membre de destinație.
 (24) Autoritatea fiscală teritorială transmite cererea și documentația depuse de vânzător autorității vamale teritoriale, care în urma analizei transmite un punct de vedere asupra dreptului de restituire a accizelor, precum și asupra cuantumului accizei de restituit. După analiza documentației, inclusiv a punctului de vedere transmis de autoritatea vamală teritorială, autoritatea fiscală teritorială emite decizia de admitere, în totalitate sau în parte, ori de respingere a cererii de restituire.
 (25) În cazul în care se emite o decizie de admitere în totalitate sau în parte, autoritatea fiscală teritorială procedează la restituirea accizelor în condițiile art. 168 din Codul de procedură fiscală.
 (26) Cuantumul accizelor restituite nu poate depăși valoarea accizelor plătite prin prețul de achiziție al produselor accizabile.
+
+## Note
+
+> (la 21-03-2016, Alin. (16) al pct. 139 din titlul VIII din Codul fiscal a fost modificat de pct. 24 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
+
+> (la 21-03-2016, Alin. (21) al pct. 139 din titlul VIII din Codul fiscal a fost modificat de pct. 24 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "43"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 10-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 10-a, punctul 43
@@ -20,6 +20,8 @@ b) amplasarea și capacitatea maximă de depozitare a locurilor unde se recepți
 c) tipurile de produse accizabile, identificate prin încadrarea în nomenclatorul codurilor de produse accizabile ce urmează a fi recepționate în fiecare locație;
 d) capacitatea acesteia de a asigura garanția conform prevederilor pct. 8 alin. (20) și (21).
 (7) Destinatarii înregistrați care primesc produse energetice în vrac potrivit pct. 14 alin. (1) trebuie să facă dovada deținerii, sub orice formă, de rezervoare fixe, standardizate, calibrate de Biroul Român de Metrologie Legală, în locul în care urmează a fi recepționate produsele energetice.
-----------
-Alin. (7) al pct. 43 din titlul VIII din Codul fiscal a fost modificat de pct. 6 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 (8) În acțiunea de verificare, autoritatea vamală teritorială poate solicita sprijinul organelor cu atribuții de control pentru furnizarea unor elemente de preinvestigare în ceea ce privește îndeplinirea condițiilor de autorizare a fiecărui solicitant.
+
+## Note
+
+> (la 21-03-2016, Alin. (7) al pct. 43 din titlul VIII din Codul fiscal a fost modificat de pct. 6 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

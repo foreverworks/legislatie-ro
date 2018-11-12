@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "52"
 path: ["Titlul VII","Capitolul IX","Secțiunea 1"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul VII, Capitolul IX, Secțiunea 1, punctul 52
@@ -14,8 +14,6 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
 (3) Printre altele, se cuprind în sfera operațiunilor scutite conform art. 292 alin. (2) lit. a) pct. 1 din Codul fiscal și împrumuturile acordate de asociați/acționari societăților în vederea asigurării resurselor financiare ale societății, împrumuturile garantate cu bunuri imobile, inclusiv împrumuturile ipotecare, împrumuturile garantate cu bunuri mobile corporale, inclusiv împrumuturile acordate de casele de amanet.
 (4) Componentele de finanțare din cadrul operațiunilor de leasing nu se cuprind în sfera operațiunilor scutite conform art. 292 alin. (2) lit. a) pct. 1 din Codul fiscal, aceste componente reprezentând o parte a remunerației pentru respectivele bunuri sau servicii. În înțelesul art. 292 alin. (2) lit. a) pct. 1 din Codul fiscal, un furnizor de bunuri sau servicii care își autorizează clientul să amâne plata prețului după data livrării sau prestării, în schimbul plății unei dobânzi, efectuează o acordare de credit scutită. Dacă un furnizor de bunuri sau servicii acordă clientului său o amânare a plății prețului, în schimbul plății unei dobânzi, doar până la momentul livrării sau prestării, acea dobândă nu reprezintă plată pentru acordarea creditului, ci este o parte din contrapartida obținută pentru furnizarea bunurilor sau serviciilor în înțelesul art. 286 alin. (1) lit. a) din Codul fiscal. În acest sens a fost dată și decizia Curții Europene de Justiție în Cazul C281/91 - Muys' en De Winter's Bouw - en Aannemingsbedrijf BV.
 (5) Se cuprind în sfera operațiunilor scutite conform art. 292 alin. (2) lit. a) pct. 3 din Codul fiscal servicii precum depozitarea, transferul și retragerea banilor către sau din conturile bancare, inclusiv prin mijloace electronice.
-----------
-Alin. (5) al pct. 52 din titlul VII din Codul fiscal a fost modificat de pct. 7 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 (6) În sfera operațiunilor scutite conform art. 292 alin. (2) lit. a) pct. 3 din Codul fiscal se cuprind și servicii auxiliare, precum verificarea plăților, eliberarea extraselor de cont duplicat, punerea la dispoziția clienților băncii, la cererea acestora, a copiilor mesajelor SWIFT legate de plățile acestora.
 (7) Excepția prevăzută la art. 292 alin. (2) lit. a) pct. 3 din Codul fiscal referitoare la neaplicarea scutirii de TVA pentru recuperarea de creanțe se aplică în funcție de natura operațiunii, indiferent de terminologia utilizată, respectiv recuperare de creanțe sau factoring.
 (8) În situația în care, conform contractului, scopul operațiunii la care se face referire la alin. (7) nu îl constituie recuperarea de creanțe, ci acordarea unui credit, societatea care preia creanțele aferente unui credit acordat asumându-și poziția creditorului, operațiunea este scutită de taxa pe valoarea adăugată, nefăcând obiectul excepției prevăzute la art. 292 alin. (2) lit. a) pct. 3 din Codul fiscal.
@@ -44,3 +42,7 @@ b) cesionarul se consideră că nu efectuează o prestare de servicii de recuper
 a) organismele de plasament colectiv definite conform legislației în vigoare care reglementează aceste organisme;
 b) fondurile de pensii administrate privat și fondurile de pensii facultative;
 c) fondurile comune de garantare a creanțelor.
+
+## Note
+
+> (la 21-03-2016, Alin. (5) al pct. 52 din titlul VII din Codul fiscal a fost modificat de pct. 7 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

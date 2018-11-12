@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "75"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 14-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 14-a, punctul 75
@@ -17,8 +17,10 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
 a) cererea de restituire, potrivit modelului prevăzut în anexa nr. 27 care face parte integrantă din prezentele norme metodologice;
 b) un centralizator în care vor fi enumerate bonurile fiscale și cantitățile de carburanți achiziționate în luna pentru care se face solicitarea, la care atașează bonurile fiscale certificate în mod corespunzător de vânzător.
 Nedepunerea în termen a documentelor prevăzute la lit. a) și b) nu conduce la pierderea dreptului de restituire, cu condiția ca acestea să fie depuse în cadrul termenului de prescripție prevăzut la art. 219 din Codul de procedură fiscală.
-----------
-Alin. (5) al pct. 75 din titlul VIII din Codul fiscal a fost modificat de pct. 16 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 (6) După verificarea concordanței dintre informațiile din cererea de restituire și datele cuprinse în bonurile fiscale, compartimentul de specialitate din cadrul autorității fiscale teritoriale care deservește beneficiarul determină suma de restituit reprezentând accize.
 (7) Restituirea accizelor se efectuează în termen de 45 de zile de la data depunerii documentației complete.
 (8) După soluționarea cererii, documentele originale se restituie beneficiarului.
+
+## Note
+
+> (la 21-03-2016, Alin. (5) al pct. 75 din titlul VIII din Codul fiscal a fost modificat de pct. 16 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

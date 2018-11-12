@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "171"
 path: ["Titlul VIII","Capitolul III","Secțiunea 1"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul VIII, Capitolul III, Secțiunea 1, punctul 171
@@ -14,8 +14,6 @@ a) neînscrierea distinctă în facturi și/sau în avize de însoțire a valori
 b) nerespectarea de către gospodăriile individuale a obligațiilor prevăzute la pct. 12 alin. (5)-(7);
 c) depunerea cu date incomplete sau incorecte a situațiilor lunare centralizatoare prevăzute la pct. 39 alin. (2), pct. 46 alin. (2), pct. 52 alin. (3), pct. 58 alin. (3);
 d) nedepunerea la autoritatea vamală teritorială ori depunerea cu date incomplete sau incorecte a situațiilor lunare centralizatoare prevăzute la pct. 63, pct. 85, pct. 92 alin. (14), (16) și (18), pct. 93 alin. (9) și (11), pct. 97 alin. (1), pct. 102, pct. 110 alin. (1), pct. 139 alin. (16);
-----------
-Alin. (1) al pct. 171 din titlul VIII din Codul fiscal a fost modificat de pct. 30 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 (2) Următoarele fapte constituie contravenții, dacă nu au fost săvârșite în astfel de condiții încât să fie considerate potrivit legii infracțiuni:
 a) neutilizarea documentelor fiscale prevăzute la pct. 7;
 b) amplasarea mijloacelor de măsurare a producției și a concentrației alcoolice pentru alcool etilic și distilate în alte locuri decât cele prevăzute la pct. 30 alin. (14) și (15);
@@ -29,5 +27,9 @@ h) utilizarea biocombustibililor și biocarburanților în amestec cu combustibi
 a) confiscarea produselor, iar în situația când acestea au fost vândute, confiscarea sumelor rezultate din această vânzare, în cazurile prevăzute la lit. a), c), d), e) și h);
 b) suspendarea activității de producție a produselor accizabile prin sigilarea instalației, pentru situațiile prevăzute la lit. e) și f).
 (4) La propunerea organului de control, pentru situațiile prevăzute la alin. (2) lit. b), d), e) și f), autorizațiile de antrepozit fiscal, destinatar înregistrat, expeditor înregistrat sau importator autorizat, după caz, pot fi suspendate de către autoritatea care le-a emis.
-----------
-Alin. (4) al pct. 171 din titlul VIII din Codul fiscal a fost modificat de pct. 30 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
+
+## Note
+
+> (la 21-03-2016, Alin. (1) al pct. 171 din titlul VIII din Codul fiscal a fost modificat de pct. 30 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
+
+> (la 21-03-2016, Alin. (4) al pct. 171 din titlul VIII din Codul fiscal a fost modificat de pct. 30 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

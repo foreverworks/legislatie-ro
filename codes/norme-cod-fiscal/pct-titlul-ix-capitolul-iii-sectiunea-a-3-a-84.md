@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "84"
 path: ["Titlul IX","Capitolul III","Secțiunea a 3-a"]
-since: "2018-05-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul IX, Capitolul III, Secțiunea a 3-a, punctul 84
@@ -224,8 +224,6 @@ b) suprafața de 0,0600 ha a terenului prevăzut în tabelul de la lit. a) la nr
 c) suprafețele de teren prevăzute în tabelul de la lit. a), respectiv 0,0230 ha de la categoria de folosință «Teren arabil» și de 0,0280 ha de la categoria de folosință «Pășune» se impozitează/taxează potrivit prevederilor art. 465 alin. (3)-(5) din Codul fiscal.
 d) abrogata.
 (12) În cazul coproprietarilor, pentru punerea în aplicare a prevederilor art. 465 alin. (2)-(5) din Codul fiscal, pentru determinarea impozitului pe teren, se iau în calcul suprafețele de teren potrivit cotelor-părți deținute de fiecare coproprietar în parte.
-----------
-Pct. 84 din titlul IX din Codul fiscal a fost modificat de pct. 14 al lit. E a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 
 ## Note
 
@@ -246,3 +244,5 @@ Pct. 84 din titlul IX din Codul fiscal a fost modificat de pct. 14 al lit. E a a
 > (la 25-05-2018, Litera d) din Alineatul (11) , Punctul 84. , Sectiunea a 3-a , Capitolul III , Titlul IX a fost abrogată de Punctul 133, Litera H, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
 
 > (la 25-05-2018, Alineatul (12) din Punctul 84. , Sectiunea a 3-a , Capitolul III , Titlul IX a fost modificat de Punctul 134, Litera H, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
+
+> (la 21-03-2016, Pct. 84 din titlul IX din Codul fiscal a fost modificat de pct. 14 al lit. E a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

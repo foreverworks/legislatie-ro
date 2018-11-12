@@ -3,13 +3,15 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "11"
 path: ["Titlul V","Capitolul III","Secțiunea a 2-a"]
-since: "2018-05-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul V, Capitolul III, Secțiunea a 2-a, punctul 11
 
 (1) Sumele care se includ în câștigul brut realizat din salarii și în veniturile asimilate salariilor, care reprezintă baza lunară de calcul al contribuției de asigurări sociale de sănătate, sunt cele prevăzute la art. 157 alin. (1) din Codul fiscal, inclusiv cele prevăzute în normele metodologice de aplicare a art. 76 alin. (1)-(3) din Codul fiscal, cu excepția veniturilor asupra cărora nu există obligația plății contribuției de asigurări sociale de sănătate potrivit prevederilor art. 157 alin. (2) din Codul fiscal.
+(2) Abrogat.
+(3) Abrogat.
 (4) În categoria sumelor prevăzute la art. 157 alin. (1) lit. c) din Codul fiscal se includ indemnizațiile persoanelor alese în consiliul de administrație/comitetul director/consiliul superior, comitetul executiv/biroul permanent, comisia de disciplină și altele, cu excepția indemnizațiilor cenzorilor, care se încadrează la art. 157 alin. (1) lit. g) din Codul fiscal.
 (5) În categoria persoanelor prevăzute la art. 157 alin. (1) lit. e) din Codul fiscal se includ administratorii, membrii consiliului de administrație, consiliului de supraveghere și comitetului consultativ, precum și reprezentanții statului sau reprezentanții membrilor consiliului de administrație, fie în adunarea generală a acționarilor, fie în consiliul de administrație, după caz.
 (6) Sumele care depășesc limita prevăzută la art. 157 alin. (1) lit. m)-p) din Codul fiscal reprezintă venit asimilat salariilor și se cuprind în baza de calcul al contribuției de asigurări sociale de sănătate, determinată prin cumularea cu veniturile din salarii și asimilate salariilor aferente lunii respective.

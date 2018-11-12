@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "79"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 14-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 14-a, punctul 79
@@ -22,6 +22,8 @@ b) fie prin adăugarea în cantitatea de alcool ce urmează a fi denaturată a u
 a) în baza autorizației de utilizator final, în cazul operatorilor economici care achiziționează produsul în regim de scutire directă, sau
 b) în baza declarației pe propria răspundere întocmită potrivit modelului prevăzut în anexa nr. 22 care face parte integrantă din prezentele norme metodologice, în cazul operatorilor economici care achiziționează produsul în regim de scutire indirectă de la plata accizelor potrivit pct. 90 alin. (1).
 Prin livrare în vrac a alcoolului etilic denaturat se înțelege transportul produsului în stare vărsată, potrivit pct. 12 alin. (1).
-----------
-Alin. (8) al pct. 79 din titlul VIII din Codul fiscal a fost modificat de pct. 18 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 (9) Deplasarea intracomunitară a alcoolului complet denaturat este însoțită de documentul de însoțire prevăzut la art. 416 din Codul fiscal.
+
+## Note
+
+> (la 21-03-2016, Alin. (8) al pct. 79 din titlul VIII din Codul fiscal a fost modificat de pct. 18 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

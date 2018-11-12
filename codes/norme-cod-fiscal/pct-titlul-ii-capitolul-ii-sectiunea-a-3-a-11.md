@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "11"
 path: ["Titlul II","Capitolul II","Secțiunea a 3-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul II, Capitolul II, Secțiunea a 3-a, punctul 11
@@ -52,6 +52,7 @@ Pentru determinarea scutirii de impozit pe profit aferent profitului reinvestit 
 - determinarea sumei profitului scutit care va fi repartizat la rezerve:
 220.000 - 11.000 = 209.000 lei.
 Valoarea fiscală a activelor respective se amortizează linear sau degresiv potrivit art. 28 din Codul fiscal. Pentru aceste active contribuabilul nu poate opta pentru amortizarea accelerată.
+(4) Abrogat.
 (5) În înțelesul prevederilor art. 22 alin. (7) din Codul fiscal, activele considerate noi sunt cele care nu au fost utilizate anterior datei achiziției.
 
 ## Note

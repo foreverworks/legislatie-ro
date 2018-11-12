@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "79"
 path: ["Titlul VII","Capitolul X","Secțiunea a 8-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul VII, Capitolul X, Secțiunea a 8-a, punctul 79
@@ -171,6 +171,7 @@ Anul 2019
 - deja dedusă: 3.840 lei;
 - ajustare în favoarea statului: 3.840 lei - 3.360 lei = 480 lei - nu se efectuează, fiind sub nivelul minim de 1.000 lei.
 În ultimul an al perioadei de ajustare, respectiv anul 2020, ajustarea se va efectua similar celei de la sfârșitul anului 2019.
+(21) Abrogat.
 
 ## Note
 

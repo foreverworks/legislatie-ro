@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "97"
 path: ["Titlul VII","Capitolul XIII","Secțiunea a 4-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2018-11-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 ---
 
 # Titlul VII, Capitolul XIII, Secțiunea a 4-a, punctul 97
@@ -16,17 +16,19 @@ b) în cazul în care factura este emisă în data în care a avut loc livrarea/
 c) în cazul în care factura este emisă ulterior datei livrării/prestării sau a încasării unui avans, pe factură se menționează atât data emiterii facturii, cât și data livrării/prestării ori a încasării unui avans. Exigibilitatea taxei intervine, în această situație, la data livrării/prestării ori a încasării unui avans, indiferent de data la care este emisă factura, cu excepția situațiilor în care se aplică prevederile referitoare la TVA la încasare și cu excepția livrărilor intracomunitare de bunuri.
 (3) Conform prevederilor art. 319 alin. (20) lit. d) din Codul fiscal, factura cuprinde obligatoriu denumirea/numele, adresa și codul de înregistrare în scopuri de TVA sau, după caz, codul de identificare fiscală ale persoanei impozabile care a livrat bunurile sau a prestat serviciile, iar în situația prevăzută la art. 319 alin. (20) lit. e) din Codul fiscal factura cuprinde obligatoriu denumirea/numele furnizorului/prestatorului care nu este stabilit în România și care și-a desemnat un reprezentant fiscal, precum și denumirea/numele, adresa și codul de înregistrare în scopuri de TVA, conform art. 316 din Codul fiscal, ale reprezentantului fiscal. În ce privește informațiile privind adresa furnizorului/ prestatorului, aceasta trebuie să cuprindă cel puțin următoarele informații:
 a) în cazul persoanelor impozabile care au sediul activității economice în România: județul/sectorul, localitatea, strada și numărul. Dacă aceste persoane au sedii secundare fără personalitate juridică pe teritoriul României, pe facturile emise se înscrie adresa sediului activității economice a persoanei juridice și, opțional, se poate înscrie și adresa sediului secundar prin care au fost livrate bunurile și/sau au fost prestate serviciile;
-----------
-Lit. a) a alin. (3) al pct. 97 din titlul VII din Codul fiscal a fost modificată de pct. 14 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 b) în cazul persoanelor impozabile cu sediul activității economice în afara României, care au sedii fixe pe teritoriul României, pe facturile emise se înscrie adresa sediului activității economice, precum și adresa sediului fix din România pentru livrările de bunuri și/sau prestările de servicii la care sediul fix participă conform prevederilor pct. 1 alin. (6);
 c) în cazul persoanelor impozabile cu sediul activității economice în afara României, dar în interiorul Uniunii Europene, înregistrate direct în România, în scopuri de taxă conform prevederilor pct. 88 alin. (7) lit. a), pe facturile emise se înscrie adresa sediului activității economice din afara României;
 d) în cazul persoanelor impozabile cu sediul activității economice în afara României, înregistrate prin reprezentant fiscal potrivit prevederilor pct. 89, pe facturile emise se înscrie adresa reprezentantului fiscal din România.
 (4) Conform prevederilor art. 319 alin. (20) lit. f) din Codul fiscal factura cuprinde obligatoriu denumirea/numele și adresa beneficiarului bunurilor sau serviciilor, precum și codul de înregistrare în scopuri de TVA sau codul de identificare fiscală al beneficiarului, dacă acesta este o persoană impozabilă ori o persoană juridică neimpozabilă, iar în situația prevăzută la art. 319 alin. (20) lit. g) factura cuprinde obligatoriu denumirea/numele beneficiarului care nu este stabilit în România și care șia desemnat un reprezentant fiscal, precum și denumirea/numele, adresa și codul de înregistrare prevăzut la art. 316 din Codul fiscal ale reprezentantului fiscal. În ce privește informațiile privind adresa beneficiarului, aceasta trebuie să cuprindă cel puțin următoarele informații:
 a) în cazul persoanelor impozabile care au sediul activității economice în România: județul/sectorul, localitatea, strada și numărul. Dacă aceste persoane au sedii secundare fără personalitate juridică pe teritoriul României, pe facturile emise se înscrie adresa sediului activității economice a persoanei juridice și, opțional, se poate înscrie și adresa sediului secundar către care au fost livrate bunurile și/sau au fost prestate serviciile;
-----------
-Lit. a) a alin. (4) al pct. 97 din titlul VII din Codul fiscal a fost modificată de pct. 15 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016.
 b) în cazul persoanelor impozabile cu sediul activității economice în afara României, care au sedii fixe pe teritoriul României, pe facturile emise se înscrie adresa sediului activității economice, precum și adresa sediului fix din România către care au fost efectuate livrările de bunuri și/sau prestările de servicii;
 c) în cazul persoanelor impozabile cu sediul activității economice în afara României dar în interiorul Uniunii Europene, înregistrate direct în România în scopuri de taxă conform prevederilor pct. 88 alin. (7) lit. a), pe facturile emise se înscrie adresa sediului activității economice din afara României;
 d) în cazul persoanelor impozabile cu sediul activității economice în afara României, înregistrate prin reprezentant fiscal potrivit prevederilor pct. 89, pe facturile emise se înscrie adresa reprezentantului fiscal din România.
 (5) Prevederile art. 319 alin. (20) lit. r) din Codul fiscal cu privire la alte facturi sau documente emise anterior, atunci când se emit facturi de avans ori facturi parțiale pentru aceeași operațiune, se aplică atunci când se efectuează regularizările prevăzute la pct. 95 alin. (2) și (3).
 (6) În aplicarea prevederilor art. 319 alin. (20) lit. i) și j) din Codul fiscal, baza de impozitare poate fi înscrisă în valută, dar, dacă operațiunea este taxabilă și nu se aplică taxare inversă, suma taxei trebuie înscrisă și în lei. Pentru înregistrarea în jurnalele de vânzări, baza impozabilă se convertește în lei, utilizând cursul de schimb prevăzut la art. 290 din Codul fiscal.
+
+## Note
+
+> (la 21-03-2016, Lit. a) a alin. (3) al pct. 97 din titlul VII din Codul fiscal a fost modificată de pct. 14 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
+
+> (la 21-03-2016, Lit. a) a alin. (4) al pct. 97 din titlul VII din Codul fiscal a fost modificată de pct. 15 al lit. C a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
