@@ -3,23 +3,25 @@ code: "cod-procedura-penala"
 kind: "article"
 article: "36"
 path: ["Partea GENERALĂ","Titlul III","Capitolul II","Secțiunea 1"]
-since: "2017-03-24"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/187311"
+since: "2018-11-13"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206583"
 ---
 
 # Articolul 36 - Competența tribunalului
 
 (1) Tribunalul judecă în primă instanță:
 a) infracțiunile prevăzute de Codul penal la art. 188-191, art. 209-211, art. 254, 256^1, 263, 282, art. 289-294, art. 303, 304, 306, 307, 309, 345, 346, 354 și art. 360-367;
-----------
-Lit. a) a alin. (1) al art. 36 a fost modificată de pct. 3 al art. II din ORDONANȚA DE URGENȚĂ nr. 18 din 18 mai 2016, publicată în MONITORUL OFICIAL nr. 389 din 23 mai 2016.
 b) infracțiunile săvârșite cu intenție depășită care au avut ca urmare moartea unei persoane;
-----------
-Lit. b) a alin. (1) al art. 36 a fost modificată de pct. 19 al art. 102, Titlul III din LEGEA nr. 255 din 19 iulie 2013, publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013.
 c) infracțiunile cu privire la care urmărirea penală a fost efectuată de către Direcția de Investigare a Infracțiunilor de Criminalitate Organizată și Terorism sau Direcția Națională Anticorupție, dacă nu sunt date prin lege în competența altor instanțe ierarhic superioare;
 c^1) infracțiunile de spălare a banilor și infracțiunile de evaziune fiscală prevăzute de art. 9 din Legea nr. 241/2005 pentru prevenirea și combaterea evaziunii fiscale, cu modificările ulterioare;
-----------
-Lit. c^1) a alin. (1) al art. 36 a fost introdusă de pct. 20 al art. 102, Titlul III din LEGEA nr. 255 din 19 iulie 2013, publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013.
 d) alte infracțiuni date prin lege în competența sa.
 (2) Tribunalul soluționează conflictele de competență ivite între judecătoriile din circumscripția sa, precum și contestațiile formulate împotriva hotărârilor pronunțate de judecătorie în cazurile prevăzute de lege.
 (3) Tribunalul soluționează și alte cauze anume prevăzute de lege.
+
+## Note
+
+> (la 23-05-2016, Lit. a) a alin. (1) al art. 36 a fost modificată de pct. 3 al art. II din ORDONANȚA DE URGENȚĂ nr. 18 din 18 mai 2016, publicată în MONITORUL OFICIAL nr. 389 din 23 mai 2016. )
+
+> (la 01-02-2014, Lit. b) a alin. (1) al art. 36 a fost modificată de pct. 19 al art. 102, Titlul III din LEGEA nr. 255 din 19 iulie 2013, publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013. )
+
+> (la 01-02-2014, Lit. c^1) a alin. (1) al art. 36 a fost introdusă de pct. 20 al art. 102, Titlul III din LEGEA nr. 255 din 19 iulie 2013, publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013. )

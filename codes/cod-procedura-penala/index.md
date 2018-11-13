@@ -2,14 +2,14 @@
 code: "cod-procedura-penala"
 title: "Codul de procedură penală"
 act: "Legea nr. 135/2010"
-consolidation: "2018-08-23"
-document_id: 204898
-source: "https://legislatie.just.ro/Public/DetaliiDocument/204898"
+consolidation: "2018-11-13"
+document_id: 206583
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206583"
 ---
 
 # Codul de procedură penală
 
-Legea nr. 135/2010, consolidated form in force from 2018-08-23. Source: https://legislatie.just.ro/Public/DetaliiDocument/204898
+Legea nr. 135/2010, consolidated form in force from 2018-11-13. Source: https://legislatie.just.ro/Public/DetaliiDocument/206583
 
 - [Articolul 1 - Normele de procedură penală și scopul acestora](art-1.md)
 - [Articolul 2 - Legalitatea procesului penal](art-2.md)
@@ -102,7 +102,7 @@ Legea nr. 135/2010, consolidated form in force from 2018-08-23. Source: https://
 - [Articolul 89 - Asistența juridică a suspectului sau a inculpatului](art-89.md)
 - [Articolul 90 - Asistența juridică obligatorie a suspectului sau a inculpatului](art-90.md)
 - [Articolul 91 - Avocatul din oficiu](art-91.md)
-- [Articolul 92](art-92.md)
+- [Articolul 92 - Drepturile avocatului suspectului și inculpatului](art-92.md)
 - [Articolul 93 - Asistența juridică a persoanei vătămate, a părții civile și a părții responsabile civilmente](art-93.md)
 - [Articolul 94 - Consultarea dosarului](art-94.md)
 - [Articolul 95 - Dreptul de a formula plângere](art-95.md)
@@ -155,7 +155,7 @@ Legea nr. 135/2010, consolidated form in force from 2018-08-23. Source: https://
 - [Articolul 142 - Punerea în executare a mandatului de supraveghere tehnică](art-142.md)
 - [Articolul 142^1](art-142_1.md)
 - [Articolul 143 - Consemnarea activităților de supraveghere tehnică](art-143.md)
-- [Articolul 144](art-144.md)
+- [Articolul 144 - Prelungirea măsurii supravegherii tehnice](art-144.md)
 - [Articolul 145 - Informarea persoanei supravegheate](art-145.md)
 - [Articolul 146 - Conservarea materialelor rezultate din supravegherea tehnică](art-146.md)
 - [Articolul 146^1 - Obținerea datelor privind tranzacțiile financiare ale unei persoane](art-146_1.md)
@@ -164,7 +164,7 @@ Legea nr. 135/2010, consolidated form in force from 2018-08-23. Source: https://
 - [Articolul 149 - Măsurile de protecție a investigatorilor sub acoperire și a colaboratorilor](art-149.md)
 - [Articolul 150 - Participarea autorizată la anumite activități](art-150.md)
 - [Articolul 151 - Livrarea supravegheată](art-151.md)
-- [Articolul 152](art-152.md)
+- [Articolul 152 - Obținerea datelor de trafic și de localizare prelucrate de către furnizorii de rețele publice de comunicații electronice ori furnizorii de servicii de comunicații electronice destinate publicului](art-152.md)
 - [Articolul 153 - Obținerea de date privind situația financiară a unei persoane](art-153.md)
 - [Articolul 154 - Conservarea datelor informatice](art-154.md)
 - [Articolul 155](art-155.md)
@@ -180,7 +180,7 @@ Legea nr. 135/2010, consolidated form in force from 2018-08-23. Source: https://
 - [Articolul 165 - Cazurile și condițiile în care se efectuează percheziția corporală](art-165.md)
 - [Articolul 166 - Efectuarea percheziției corporale](art-166.md)
 - [Articolul 167 - Percheziția unui vehicul](art-167.md)
-- [Articolul 168](art-168.md)
+- [Articolul 168 - Percheziția informatică](art-168.md)
 - [Articolul 168^1 - Efectuarea percheziției informatice de lucrători de poliție](art-168_1.md)
 - [Articolul 169 - Ridicarea de obiecte și înscrisuri](art-169.md)
 - [Articolul 170 - Predarea obiectelor, înscrisurilor sau a datelor informatice](art-170.md)
@@ -206,10 +206,10 @@ Legea nr. 135/2010, consolidated form in force from 2018-08-23. Source: https://
 - [Articolul 189 - Examinarea medico-legală a persoanei](art-189.md)
 - [Articolul 190 - Examinarea fizică](art-190.md)
 - [Articolul 191 - Expertiza genetică judiciară](art-191.md)
-- [Articolul 192](art-192.md)
+- [Articolul 192 - Cercetarea la fața locului](art-192.md)
 - [Articolul 193 - Reconstituirea](art-193.md)
-- [Articolul 194](art-194.md)
-- [Articolul 195](art-195.md)
+- [Articolul 194 - Prezența altor persoane la cercetarea la fața locului și la reconstituire](art-194.md)
+- [Articolul 195 - Procesul-verbal de cercetare la fața locului sau de reconstituire](art-195.md)
 - [Articolul 196 - Fotografierea și luarea amprentelor suspectului, inculpatului sau ale altor persoane](art-196.md)
 - [Articolul 197 - Obiectele ca mijloace de probă](art-197.md)
 - [Articolul 198 - Mijloacele de probă scrise](art-198.md)
@@ -289,7 +289,7 @@ Legea nr. 135/2010, consolidated form in force from 2018-08-23. Source: https://
 - [Articolul 264 - Comunicarea altor acte procedurale](art-264.md)
 - [Articolul 265 - Mandatul de aducere](art-265.md)
 - [Articolul 266](art-266.md)
-- [Articolul 267](art-267.md)
+- [Articolul 267 - Accesul la bazele electronice de date](art-267.md)
 - [Articolul 268 - Consecințele nerespectării termenului](art-268.md)
 - [Articolul 269 - Calculul termenelor procedurale](art-269.md)
 - [Articolul 270 - Acte considerate ca făcute în termen](art-270.md)
@@ -376,7 +376,7 @@ Legea nr. 135/2010, consolidated form in force from 2018-08-23. Source: https://
 - [Articolul 350 - Locul unde se desfășoară judecata](art-350.md)
 - [Articolul 351 - Oralitatea, nemijlocirea și contradictorialitatea](art-351.md)
 - [Articolul 352 - Publicitatea ședinței de judecată](art-352.md)
-- [Articolul 353](art-353.md)
+- [Articolul 353 - Citarea la judecată](art-353.md)
 - [Articolul 354 - Compunerea instanței](art-354.md)
 - [Articolul 355 - Judecata de urgență în cauzele cu arestați preventiv sau aflați în arest la domiciliu](art-355.md)
 - [Articolul 356 - Asigurarea apărării](art-356.md)
@@ -514,13 +514,13 @@ Legea nr. 135/2010, consolidated form in force from 2018-08-23. Source: https://
 - [Articolul 485 - Soluțiile instanței](art-485.md)
 - [Articolul 486 - Soluționarea acțiunii civile](art-486.md)
 - [Articolul 487 - Cuprinsul sentinței](art-487.md)
-- [Articolul 488*) - Calea de atac](art-488.md)
-- [Articolul 488^1*) - Introducerea contestației](art-488_1.md)
-- [Articolul 488^2*) - Competența de soluționare](art-488_2.md)
-- [Articolul 488^3*) - Conținutul contestației](art-488_3.md)
-- [Articolul 488^4*) - Procedura de soluționare a contestației](art-488_4.md)
-- [Articolul 488^5*) - Soluționarea contestației](art-488_5.md)
-- [Articolul 488^6*) - Soluții](art-488_6.md)
+- [Articolul 488 - Calea de atac](art-488.md)
+- [Articolul 488^1 - Introducerea contestației](art-488_1.md)
+- [Articolul 488^2 - Competența de soluționare](art-488_2.md)
+- [Articolul 488^3 - Conținutul contestației](art-488_3.md)
+- [Articolul 488^4 - Procedura de soluționare a contestației](art-488_4.md)
+- [Articolul 488^5 - Soluționarea contestației](art-488_5.md)
+- [Articolul 488^6 - Soluții](art-488_6.md)
 - [Articolul 489 - Dispoziții generale](art-489.md)
 - [Articolul 490 - Obiectul acțiunii penale](art-490.md)
 - [Articolul 491 - Reprezentarea persoanei juridice](art-491.md)
@@ -551,6 +551,7 @@ Legea nr. 135/2010, consolidated form in force from 2018-08-23. Source: https://
 - [Articolul 515 - Punerea în executare a internării într-un centru de detenție](art-515.md)
 - [Articolul 516 - Schimbările privind măsura educativă a internării într-un centru educativ](art-516.md)
 - [Articolul 517 - Schimbările privind măsura educativă a internării într-un centru de detenție](art-517.md)
+- [Articolul 158 - Schimbarea regimului de executare](art-158-2.md)
 - [Articolul 519 - Amânarea sau întreruperea executării măsurilor privative de libertate](art-519.md)
 - [Articolul 520 - Dispoziții privind apelul](art-520.md)
 - [Articolul 521 - Darea în urmărire](art-521.md)
@@ -590,7 +591,7 @@ Legea nr. 135/2010, consolidated form in force from 2018-08-23. Source: https://
 - [Articolul 554 - Judecătorul delegat cu executarea](art-554.md)
 - [Articolul 555 - Punerea în executare a pedepsei închisorii sau a detențiunii pe viață și a pedepsei accesorii](art-555.md)
 - [Articolul 556 - Trimiterea spre executare a mandatului](art-556.md)
-- [Articolul 557](art-557.md)
+- [Articolul 557 - Executarea mandatului de executare a pedepsei și a ordinului de interzicere a părăsirii țării. Acordul instanței de părăsire a țării](art-557.md)
 - [Articolul 558 - Încunoștințarea despre arestare în vederea executării mandatului](art-558.md)
 - [Articolul 559 - Punerea în executare a amenzii penale](art-559.md)
 - [Articolul 560 - Înlocuirea pedepsei amenzii cu prestarea unei munci neremunerate în folosul comunității](art-560.md)
