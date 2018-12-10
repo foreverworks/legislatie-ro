@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "51"
 path: ["Titlul II","Capitolul IV"]
-since: "2016-08-12"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/179907"
+since: "2018-12-10"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/208423"
 ---
 
 # Articolul 51
@@ -17,6 +17,8 @@ d) concediu pentru formare profesională;
 e) exercitarea unor funcții elective în cadrul organismelor profesionale constituite la nivel central sau local, pe toată durata mandatului;
 f) participarea la grevă.
 g) concediu de acomodare.
-----------
-Lit. g) a alin. (1) al art. 51 a fost introdusă de art. XII din LEGEA nr. 57 din 11 aprilie 2016 publicată în MONITORUL OFICIAL nr. 283 din 14 aprilie 2016.
 (2) Contractul individual de muncă poate fi suspendat în situația absențelor nemotivate ale salariatului, în condițiile stabilite prin contractul colectiv de muncă aplicabil, contractul individual de muncă, precum și prin regulamentul intern.
+
+## Note
+
+> (la 12-08-2016, Lit. g) a alin. (1) al art. 51 a fost introdusă de art. XII din LEGEA nr. 57 din 11 aprilie 2016 publicată în MONITORUL OFICIAL nr. 283 din 14 aprilie 2016. )

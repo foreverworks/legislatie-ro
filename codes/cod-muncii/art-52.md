@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "52"
 path: ["Titlul II","Capitolul IV"]
-since: "2017-08-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/191867"
+since: "2018-12-10"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/208423"
 ---
 
 # Articolul 52
@@ -14,8 +14,6 @@ a) încetat efectele juridice;*)
 b) în cazul în care angajatorul a formulat plângere penală împotriva salariatului sau acesta a fost trimis în judecată pentru fapte penale incompatibile cu funcția deținută, până la rămânerea definitivă a hotărârii judecătorești*);
 c) în cazul întreruperii sau reducerii temporare a activității, fără încetarea raportului de muncă, pentru motive economice, tehnologice, structurale sau similare;
 c^1) în cazul în care împotriva salariatului s-a luat, în condițiile Codului de procedură penală, măsura controlului judiciar ori a controlului judiciar pe cauțiune, dacă în sarcina acestuia au fost stabilite obligații care împiedică executarea contractului de muncă, precum și în cazul în care salariatul este arestat la domiciliu, iar conținutul măsurii împiedică executarea contractului de muncă;
-----------
-Lit. c^1) a alin. (1) al art. 52 a fost introdusă de pct. 1 al art. 61 din LEGEA nr. 255 din 19 iulie 2013 publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013.
 d) pe durata detașării;
 e) pe durata suspendării de către autoritățile competente a avizelor, autorizațiilor sau atestărilor necesare pentru exercitarea profesiilor.
 (2) În cazurile prevăzute la alin. (1) lit. a) și b), dacă se constată nevinovăția celui în cauză, salariatul își reia activitatea anterioară și i se plătește, în temeiul normelor și principiilor răspunderii civile contractuale, o despăgubire egală cu salariul și celelalte drepturi de care a fost lipsit pe perioada suspendării contractului.
@@ -30,3 +28,5 @@ e) pe durata suspendării de către autoritățile competente a avizelor, autori
 > Prin DECIZIA CURȚII CONSTITUȚIONALE nr. 279 din 23 aprilie 2015, publicată în MONITORUL OFICIAL nr. 431 din 17 iunie 2015, s-a admis excepția de neconstituționalitate a prevederilor art. 52 alin. (1) lit. b) teza întâi din Legea nr. 53/2003 - Codul muncii, constatându-se că acestea sunt neconstituționale.
 > Conform art. 147 alin. (1) din CONSTITUȚIA ROMÂNIEI republicată în MONITORUL OFICIAL nr. 767 din 31 octombrie 2003 dispozițiile din legile și ordonanțele în vigoare, precum și cele din regulamente, constatate ca fiind neconstituționale, își încetează efectele juridice la 45 de zile de la publicarea deciziei Curții Constituționale dacă, în acest interval, Parlamentul sau Guvernul, după caz, nu pun de acord prevederile neconstituționale cu dispozițiile Constituției. Pe durata acestui termen, dispozițiile constatate ca fiind neconstituționale sunt suspendate de drept.
 > Prin urmare, începând cu data de 2 august 2015, prevederile art. 52 alin. (1) lit. b) teza întâi din Legea nr. 53/2003 - Codul muncii își încetează efectele juridice, legiuitorul neintervenind pentru modificarea prevederilor atacate.
+
+> (la 01-02-2014, Lit. c^1) a alin. (1) al art. 52 a fost introdusă de pct. 1 al art. 61 din LEGEA nr. 255 din 19 iulie 2013 publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013. )
