@@ -3,8 +3,8 @@ code: "cod-penal"
 kind: "article"
 article: "85"
 path: ["Partea GENERALĂ","Titlul III","Capitolul V","Secțiunea a 4-a"]
-since: "2014-02-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/143710"
+since: "2018-12-20"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/208895"
 ---
 
 # Articolul 85 - Măsurile de supraveghere și obligațiile
@@ -27,9 +27,11 @@ h) să nu dețină, să nu folosească și să nu poarte nicio categorie de arme
 i) să nu părăsească teritoriul României fără acordul instanței;
 j) să nu ocupe sau să nu exercite funcția, profesia, meseria ori activitatea de care s-a folosit pentru săvârșirea infracțiunii.
 (3) Pentru stabilirea obligației prevăzute la alin. (2) lit. b), instanța va consulta informațiile puse la dispoziție periodic de către serviciul de probațiune cu privire la posibilitățile concrete de executare existente la nivelul serviciului de probațiune și la nivelul instituțiilor din comunitate.
------------
-Alin. (3) al art. 85 a fost modificat de pct. 9 al art. 245 din LEGEA nr. 187 din 24 octombrie 2012, publicată în MONITORUL OFICIAL nr. 757 din 12 noiembrie 2012.
 (4) Când stabilește obligația prevăzută la alin. (2) lit. e)-g), instanța individualizează, în concret, conținutul acestei obligații, ținând seama de împrejurările cauzei.
------------
-Alin. (4) al art. 85 a fost modificat de pct. 9 al art. 245 din LEGEA nr. 187 din 24 octombrie 2012, publicată în MONITORUL OFICIAL nr. 757 din 12 noiembrie 2012.
 (5) Persoana supravegheată trebuie să îndeplinească integral obligațiile civile stabilite prin hotărâre, cel mai târziu cu 3 luni înainte de expirarea termenului de supraveghere.
+
+## Note
+
+> (la 01-02-2014, Alin. (3) al art. 85 a fost modificat de pct. 9 al art. 245 din LEGEA nr. 187 din 24 octombrie 2012, publicată în MONITORUL OFICIAL nr. 757 din 12 noiembrie 2012. )
+
+> (la 01-02-2014, Alin. (4) al art. 85 a fost modificat de pct. 9 al art. 245 din LEGEA nr. 187 din 24 octombrie 2012, publicată în MONITORUL OFICIAL nr. 757 din 12 noiembrie 2012. )

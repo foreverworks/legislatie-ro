@@ -3,8 +3,8 @@ code: "cod-penal"
 kind: "article"
 article: "83"
 path: ["Partea GENERALĂ","Titlul III","Capitolul V","Secțiunea a 4-a"]
-since: "2014-02-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/143710"
+since: "2018-12-20"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/208895"
 ---
 
 # Articolul 83 - Condițiile amânării aplicării pedepsei
@@ -17,5 +17,7 @@ d) în raport de persoana infractorului, de conduita avută anterior săvârșir
 (2) Nu se poate dispune amânarea aplicării pedepsei dacă pedeapsa prevăzută de lege pentru infracțiunea săvârșită este de 7 ani sau mai mare sau dacă infractorul s-a sustras de la urmărire penală ori judecată sau a încercat zădărnicirea aflării adevărului ori a identificării și tragerii la răspundere penală a autorului sau a participanților.
 (3) Amânarea aplicării pedepsei închisorii atrage și amânarea aplicării amenzii care însoțește pedeapsa închisorii în condițiile art. 62.
 (4) Sunt obligatorii prezentarea motivelor care au determinat amânarea aplicării pedepsei și atenționarea infractorului asupra conduitei sale viitoare și a consecințelor la care se expune dacă va mai comite infracțiuni sau nu va respecta măsurile de supraveghere ori nu va executa obligațiile ce îi revin pe durata termenului de supraveghere.
------------
-Alin. (4) al art. 83 a fost modificat de pct. 8 al art. 245 din LEGEA nr. 187 din 24 octombrie 2012, publicată în MONITORUL OFICIAL nr. 757 din 12 noiembrie 2012.
+
+## Note
+
+> (la 01-02-2014, Alin. (4) al art. 83 a fost modificat de pct. 8 al art. 245 din LEGEA nr. 187 din 24 octombrie 2012, publicată în MONITORUL OFICIAL nr. 757 din 12 noiembrie 2012. )

@@ -3,8 +3,8 @@ code: "cod-penal"
 kind: "article"
 article: "80"
 path: ["Partea GENERALĂ","Titlul III","Capitolul V","Secțiunea a 3-a"]
-since: "2014-02-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/143710"
+since: "2018-12-20"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/208895"
 ---
 
 # Articolul 80 - Condițiile renunțării la aplicarea pedepsei
@@ -17,6 +17,8 @@ a) infractorul a mai suferit anterior o condamnare, cu excepția cazurilor prev�
 b) față de același infractor s-a mai dispus renunțarea la aplicarea pedepsei în ultimii 2 ani anteriori datei comiterii infracțiunii pentru care este judecat;
 c) infractorul s-a sustras de la urmărire penală ori judecată sau a încercat zădărnicirea aflării adevărului ori a identificării și tragerii la răspundere penală a autorului sau a participanților;
 d) pedeapsa prevăzută de lege pentru infracțiunea săvârșită este închisoarea mai mare de 5 ani.
------------
-Lit. d) a alin. (2) al art. 80 a fost modificată de pct. 6 al art. 245 din LEGEA nr. 187 din 24 octombrie 2012, publicată în MONITORUL OFICIAL nr. 757 din 12 noiembrie 2012.
 (3) În caz de concurs de infracțiuni, renunțarea la aplicarea pedepsei se poate dispune dacă pentru fiecare infracțiune concurentă sunt îndeplinite condițiile prevăzute în alin. (1) și alin. (2).
+
+## Note
+
+> (la 01-02-2014, Lit. d) a alin. (2) al art. 80 a fost modificată de pct. 6 al art. 245 din LEGEA nr. 187 din 24 octombrie 2012, publicată în MONITORUL OFICIAL nr. 757 din 12 noiembrie 2012. )
