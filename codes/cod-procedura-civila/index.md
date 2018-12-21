@@ -2,14 +2,14 @@
 code: "cod-procedura-civila"
 title: "Codul de procedură civilă"
 act: "Legea nr. 134/2010"
-consolidation: "2018-09-06"
-document_id: 206761
-source: "https://legislatie.just.ro/Public/DetaliiDocument/206761"
+consolidation: "2018-12-21"
+document_id: 208822
+source: "https://legislatie.just.ro/Public/DetaliiDocument/208822"
 ---
 
 # Codul de procedură civilă
 
-Legea nr. 134/2010, consolidated form in force from 2018-09-06. Source: https://legislatie.just.ro/Public/DetaliiDocument/206761
+Legea nr. 134/2010, consolidated form in force from 2018-12-21. Source: https://legislatie.just.ro/Public/DetaliiDocument/208822
 
 - [Articolul 1 - Obiectul și scopul Codului de procedură civilă](art-1.md)
 - [Articolul 2 - Aplicabilitatea generală a Codului de procedură civilă](art-2.md)
@@ -115,7 +115,7 @@ Legea nr. 134/2010, consolidated form in force from 2018-09-06. Source: https://
 - [Articolul 102 - Cererea de plată parțială](art-102.md)
 - [Articolul 103 - Cererea privind prestații succesive](art-103.md)
 - [Articolul 104 - Cererile în materie imobiliară](art-104.md)
-- [Articolul 105 - Cererile în materie de moștenire](art-105.md)
+- [Articolul 105](art-105.md)
 - [Articolul 106 - Dispoziții speciale](art-106.md)
 - [Articolul 107 - Regula generală](art-107.md)
 - [Articolul 108 - Cazul pârâtului cu domiciliul sau sediul necunoscut](art-108.md)
@@ -482,10 +482,11 @@ Legea nr. 134/2010, consolidated form in force from 2018-09-06. Source: https://
 - [Articolul 469 - Întreruperea termenului de apel](art-469.md)
 - [Articolul 470 - Cererea de apel](art-470.md)
 - [Articolul 471 - Depunerea cererii de apel](art-471.md)
+- [Articolul 471^1 - Pregătirea judecății apelului](art-471_1.md)
 - [Articolul 472 - Apelul incident](art-472.md)
 - [Articolul 473 - Apelul provocat](art-473.md)
 - [Articolul 474 - Depunerea apelului incident și a celui provocat](art-474.md)
-- [Articolul 475 - Pregătirea judecății apelului](art-475.md)
+- [Articolul 475](art-475.md)
 - [Articolul 476 - Efectul devolutiv al apelului](art-476.md)
 - [Articolul 477 - Limitele efectului devolutiv determinate de ceea ce s-a apelat](art-477.md)
 - [Articolul 478 - Limitele efectului devolutiv determinate de ceea ce s-a supus judecății la prima instanță](art-478.md)
@@ -503,7 +504,7 @@ Legea nr. 134/2010, consolidated form in force from 2018-09-06. Source: https://
 - [Articolul 490 - Depunerea recursului](art-490.md)
 - [Articolul 491 - Recursul incident și recursul provocat](art-491.md)
 - [Articolul 492 - Probe noi în recurs](art-492.md)
-- [Articolul 493 - Procedura de filtrare a recursurilor](art-493.md)
+- [Articolul 493](art-493.md)
 - [Articolul 494 - Reguli privind judecata](art-494.md)
 - [Articolul 495 - Ordinea cuvântului în ședință](art-495.md)
 - [Articolul 496 - Soluțiile pe care le poate pronunța instanța de recurs](art-496.md)

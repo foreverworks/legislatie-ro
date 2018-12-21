@@ -3,13 +3,19 @@ code: "cod-procedura-civila"
 kind: "article"
 article: "64"
 path: ["Cartea I","Titlul II","Capitolul II","Secțiunea a 3-a"]
-since: "2014-10-24"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/162561"
+since: "2018-12-21"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/208822"
 ---
 
 # Articolul 64 - Procedura de judecată. Căi de atac
 
 (1) Instanța va comunica părților cererea de intervenție și copii de pe înscrisurile care o însoțesc.
 (2) După ascultarea intervenientului și a părților, instanța se va pronunța asupra admisibilității în principiu a intervenției, printr-o încheiere motivată.
-(3) Încheierea de admitere în principiu nu se poate ataca decât odată cu fondul.
-(4) Încheierea de respingere ca inadmisibilă a cererii de intervenție poate fi atacată în termen de 5 zile, care curge de la pronunțare pentru partea prezentă, respectiv de la comunicare pentru partea lipsă. Calea de atac este numai apelul, dacă încheierea a fost dată în prima instanță, respectiv numai recursul la instanța ierarhic superioară, în cazul în care încheierea a fost pronunțată în apel. Dosarul se înaintează, în copie certificată pentru conformitate cu originalul, instanței competente să soluționeze calea de atac în 24 de ore de la expirarea termenului. Întâmpinarea nu este obligatorie. Apelul sau, după caz, recursul se judecă în termen de cel mult 10 zile de la înregistrare. Judecarea cererii principale se suspendă până la soluționarea căii de atac exercitate împotriva încheierii de respingere ca inadmisibilă a cererii de intervenție.
+(3) Încheierea nu se poate ataca decât odată cu fondul.
+(4) În cazul admiterii căii de atac exercitate împotriva încheierii prin care instanța a respins ca inadmisibilă cererea de intervenție, hotărârea pronunțată este desființată de drept, iar cauza se va rejudeca de instanța în fața căreia s-a formulat cererea de intervenție de la momentul discutării admisibilității în principiu a acesteia.
+
+## Note
+
+> (la 21-12-2018, Alineatul (3) din Articolul 64 , Sectiunea a 3-a , Capitolul II , Titlul II , Cartea I a fost modificat de Punctul 3, Articolul I din LEGEA nr. 310 din 17 decembrie 2018, publicată în MONITORUL OFICIAL nr. 1074 din 18 decembrie 2018 )
+
+> (la 21-12-2018, Alineatul (4) din Articolul 64 , Sectiunea a 3-a , Capitolul II , Titlul II , Cartea I a fost modificat de Punctul 3, Articolul I din LEGEA nr. 310 din 17 decembrie 2018, publicată în MONITORUL OFICIAL nr. 1074 din 18 decembrie 2018 )
