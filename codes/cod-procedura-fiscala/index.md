@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2018-10-02"
-document_id: 205295
-source: "https://legislatie.just.ro/Public/DetaliiDocument/205295"
+consolidation: "2018-12-29"
+document_id: 209174
+source: "https://legislatie.just.ro/Public/DetaliiDocument/209174"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2018-10-02. Source: https://legislatie.just.ro/Public/DetaliiDocument/205295
+Legea nr. 207/2015, consolidated form in force from 2018-12-29. Source: https://legislatie.just.ro/Public/DetaliiDocument/209174
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
@@ -73,6 +73,7 @@ Legea nr. 207/2015, consolidated form in force from 2018-10-02. Source: https://
 - [Articolul 60 - Obligații declarative cu privire la rezidenții altor state membre ale Uniunii Europene](art-60.md)
 - [Articolul 61 - Obligația instituțiilor de credit de a furniza informații](art-61.md)
 - [Articolul 62 - Obligația instituțiilor financiare de a furniza informații privind contribuabilii nerezidenți](art-62.md)
+- [Articolul 62^1 - Accesul organului fiscal central la informații privind combaterea spălării banilor](art-62_1.md)
 - [Articolul 63 - Expertiza](art-63.md)
 - [Articolul 64 - Prezentarea de înscrisuri](art-64.md)
 - [Articolul 65 - Constatarea la fața locului](art-65.md)
