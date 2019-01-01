@@ -3,15 +3,15 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "492"
 path: ["Capitolul 7"]
-since: "2018-01-23"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/197052"
+since: "2019-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206473"
 ---
 
 # Capitolul 7, punctul 492
 
 - Microentitățile și entitățile mici nu sunt obligate să prezinte informațiile nefinanciare prevăzute la pct. 491 alin. (1).
 Declarația nefinanciară
-492^1. - (1) Entitățile de interes public care, la data bilanțului, depășesc criteriul de a avea un număr mediu de 500 de salariați în cursul exercițiului financiar includ în raportul administratorilor o declarație nefinanciară care conține, în măsura în care acestea sunt necesare pentru înțelegerea dezvoltării, performanței și poziției entității și a impactului activității sale, informații privind cel puțin aspectele de mediu, sociale și de personal, respectarea drepturilor omului, combaterea corupției și a dării de mită, inclusiv:
+492^1. - (1) Entitățile care, la data bilanțului, depășesc criteriul de a avea un număr mediu de 500 de salariați în cursul exercițiului financiar includ în raportul administratorilor o declarație nefinanciară care conține, în măsura în care acestea sunt necesare pentru înțelegerea dezvoltării, performanței și poziției entității și a impactului activității sale, informații privind cel puțin aspectele de mediu, sociale și de personal, respectarea drepturilor omului, combaterea corupției și a dării de mită, inclusiv:
 a) o descriere succintă a modelului de afaceri al entității;
 b) o descriere a politicilor adoptate de entitate în legătură cu aceste aspecte, inclusiv a procedurilor de diligență necesară aplicate;
 c) rezultatele politicilor respective;
@@ -44,5 +44,7 @@ Pct. 492^5 a fost introdus de pct. 2 al art. I din ORDINUL nr. 1.938 din 17 augu
 492^6. - La prezentarea informațiilor nefinanciare este avută în vedere Comunicarea Comisiei Europene «Ghid privind raportarea informațiilor nefinanciare (metodologia de raportare a informațiilor nefinanciare) (2017/C 215/01)», publicată în Jurnalul Oficial al Uniunii Europene, seria C, nr. 215 din data de 5 iulie 2017.
 
 ## Note
+
+> (la 01-01-2019, Partea introductivă a Alineatului (1), Punctul 492^1. din Capitolul 7 a fost modificată de Punctul 7, Articolul I din ORDINUL nr. 3.456 din 1 noiembrie 2018, publicat în MONITORUL OFICIAL nr. 942 din 07 noiembrie 2018 )
 
 > (la 23-01-2018, Capitolul 7 a fost completat de Punctul 3, Articolul 13 din ORDINUL nr. 470 din 11 ianuarie 2018, publicat în MONITORUL OFICIAL nr. 66 din 23 ianuarie 2018 )

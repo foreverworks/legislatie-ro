@@ -3,15 +3,15 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "2.5.1"
 path: ["Capitolul 2","Secțiunea 2.5"]
-since: "2017-11-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/194310"
+since: "2019-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206473"
 ---
 
 # Capitolul 2, Secțiunea 2.5, punctul 2.5.1
 
 Politici contabile
 60. - (1) Politicile contabile reprezintă principiile, bazele, convențiile, regulile și practicile specifice aplicate de o entitate la întocmirea și prezentarea situațiilor financiare anuale.
-(2) Exemple de politici contabile sunt următoarele: alegerea metodei de amortizare a imobilizărilor; reevaluarea imobilizărilor corporale sau păstrarea costului istoric al acestora; înregistrarea, pe perioada în care imobilizările corporale sunt trecute în conservare, a unei cheltuieli cu amortizarea sau a unei cheltuieli corespunzătoare ajustării pentru deprecierea constatată; alegerea metodei de evaluare a stocurilor; contabilitatea stocurilor prin inventarul permanent sau intermitent etc.
+(2) Exemple de politici contabile sunt următoarele: reevaluarea imobilizărilor corporale sau păstrarea costului istoric al acestora; înregistrarea, pe perioada în care imobilizările corporale sunt trecute în conservare, a unei cheltuieli cu amortizarea sau a unei cheltuieli corespunzătoare ajustării pentru deprecierea constatată; alegerea metodei de evaluare a stocurilor; contabilitatea stocurilor prin inventarul permanent sau intermitent etc.
 61. - (1) Administratorii entității trebuie să aprobe politici contabile pentru operațiunile derulate, inclusiv proceduri proprii pentru situațiile prevăzute de legislație. În cazul entităților care nu au administratori, politicile contabile se aprobă de persoanele care au obligația gestionării entității respective.
 (2) Aceste politici trebuie elaborate având în vedere specificul activității, de către specialiști în domeniul economic și tehnic, cunoscători ai activității desfășurate și ai strategiei adoptate de entitate.
 (3) La elaborarea politicilor contabile trebuie respectate prevederile cuprinse în prezentele reglementări.
@@ -46,3 +46,7 @@ Pct. 62^1 a fost introdus de pct. 2 al art. I din ORDINUL nr. 4.160 din 31 decem
 (4) În cazul modificării politicilor contabile pentru o perioadă anterioară, entitățile trebuie să ia în considerare efectele fiscale ale acestora.
 64. - (1) Modificarea politicilor contabile este permisă doar dacă este cerută de lege sau are ca rezultat informații mai relevante sau mai credibile referitoare la operațiunile entității.
 (2) În cazul modificării unei politici contabile, entitatea trebuie să menționeze în notele explicative natura modificării politicii contabile, precum și motivele pentru care aplicarea noii politici contabile oferă informații credibile și mai relevante, pentru ca utilizatorii să poată aprecia dacă noua politică contabilă a fost aleasă în mod adecvat, efectul modificării asupra rezultatelor raportate ale perioadei și tendința reală a rezultatelor activității entității.
+
+## Note
+
+> (la 01-01-2019, Alineatul (2) din Punctul 60. , Punctul 2.5.1. , Sectiunea 2.5 , Capitolul 2 a fost modificat de Punctul 3, Articolul I din ORDINUL nr. 3.456 din 1 noiembrie 2018, publicat în MONITORUL OFICIAL nr. 942 din 07 noiembrie 2018 )

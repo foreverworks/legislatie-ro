@@ -3,13 +3,13 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "556^1"
 path: ["Capitolul 8","Secțiunea 8.14"]
-since: "2017-11-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/194310"
+since: "2019-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206473"
 ---
 
 # Capitolul 8, Secțiunea 8.14, punctul 556^1
 
-- (1) Entitățile de interes public care sunt societăți-mamă ale unui grup, care, la data bilanțului pe o bază consolidată, depășesc criteriul de a avea un număr mediu de 500 de salariați în cursul exercițiului financiar, includ în raportul consolidat al administratorilor o declarație nefinanciară consolidată care conține, în măsura în care acestea sunt necesare pentru înțelegerea dezvoltării, performanței și poziției grupului și a impactului activității sale, informații privind cel puțin aspectele de mediu, sociale și de personal, respectarea drepturilor omului, combaterea corupției și a dării de mită, inclusiv:
+- (1) Entitățile care sunt societăți-mamă ale unui grup, care, la data bilanțului pe o bază consolidată, depășesc criteriul de a avea un număr mediu de 500 de salariați în cursul exercițiului financiar, includ în raportul consolidat al administratorilor o declarație nefinanciară consolidată care conține, în măsura în care acestea sunt necesare pentru înțelegerea dezvoltării, performanței și poziției grupului și a impactului activității sale, informații privind cel puțin aspectele de mediu, sociale și de personal, respectarea drepturilor omului, combaterea corupției și a dării de mită, inclusiv:
 a) o descriere succintă a modelului de afaceri al grupului;
 b) o descriere a politicilor adoptate de grup în legătură cu aceste aspecte, inclusiv a procedurilor de diligență necesară aplicate;
 c) rezultatele politicilor respective;
@@ -22,3 +22,7 @@ e) indicatori-cheie de performanță nefinanciară relevanți pentru activităț
 (6) Informațiile solicitate potrivit prevederilor prezentului punct nu sunt limitative.
 ----------
 Pct. 556^1 a fost introdus de pct. 3 al art. I din ORDINUL nr. 1.938 din 17 august 2016, publicat în MONITORUL OFICIAL nr. 680 din 2 septembrie 2016.
+
+## Note
+
+> (la 01-01-2019, Partea introductivă a Alineatului (1) din Punctul 556^1., Sectiunea 8.14 , Capitolul 8 a fost modificată de Punctul 8, Articolul I din ORDINUL nr. 3.456 din 1 noiembrie 2018, publicat în MONITORUL OFICIAL nr. 942 din 07 noiembrie 2018 )

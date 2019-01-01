@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "4.4.3"
 path: ["Capitolul 4","Secțiunea 4.4"]
-since: "2018-09-17"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/204674"
+since: "2019-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/206473"
 ---
 
 # Capitolul 4, Secțiunea 4.4, punctul 4.4.3
@@ -193,7 +193,7 @@ c) amortizarea accelerată, care constă în includerea, în primul an de funcț
 d) amortizare calculată pe unitate de produs sau serviciu, atunci când natura imobilizării justifică utilizarea unei asemenea metode de amortizare.
 (2) Metoda de amortizare folosită trebuie să reflecte modul în care beneficiile economice viitoare ale unui activ se așteaptă să fie consumate de entitate.
 (3) Metoda de amortizare se aplică de o manieră consecventă pentru toate activele de aceeași natură și având condiții de utilizare identice, elemente stabilite în funcție de politica contabilă adoptată.
-(4) Metoda de amortizare se poate modifica doar atunci când aceasta este determinată de o eroare în estimarea modului de consumare a beneficiilor aferente respectivei imobilizări corporale.
+(4) Abrogat.
 (5) Amortizarea aferentă imobilizărilor corporale se înregistrează în contabilitate pe seama conturilor de cheltuieli.
 241. - (1) Terenurile nu se amortizează.
 (2) Investițiile efectuate pentru amenajarea lacurilor, bălților, iazurilor, terenurilor și pentru alte lucrări similare se recuperează pe calea amortizării, prin includerea în cheltuielile de exploatare potrivit politicilor contabile aprobate, pe baza duratelor de viață utilă ale acestora.
@@ -216,3 +216,5 @@ b) sume acordate de Guvern, în schimbul unor imobilizări corporale, de exemplu
 > (la 01-02-2017, Litera g) din Sectiunea 4.4 , Capitolul 4 a fost modificată de Punctul 4, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
 
 > (la 01-02-2017, Sectiunea 4.4 din Capitolul 4 a fost completata de Punctul 5, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
+
+> (la 01-01-2019, Alineatul (4) din Punctul 240. , Punctul 4.4.3. , Sectiunea 4.4 , Capitolul 4 a fost abrogat de Punctul 9, Articolul I din ORDINUL nr. 3.456 din 1 noiembrie 2018, publicat în MONITORUL OFICIAL nr. 942 din 07 noiembrie 2018 )
