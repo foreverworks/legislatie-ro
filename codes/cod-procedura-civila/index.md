@@ -2,14 +2,14 @@
 code: "cod-procedura-civila"
 title: "Codul de procedură civilă"
 act: "Legea nr. 134/2010"
-consolidation: "2018-12-21"
-document_id: 208822
-source: "https://legislatie.just.ro/Public/DetaliiDocument/208822"
+consolidation: "2019-01-03"
+document_id: 209224
+source: "https://legislatie.just.ro/Public/DetaliiDocument/209224"
 ---
 
 # Codul de procedură civilă
 
-Legea nr. 134/2010, consolidated form in force from 2018-12-21. Source: https://legislatie.just.ro/Public/DetaliiDocument/208822
+Legea nr. 134/2010, consolidated form in force from 2019-01-03. Source: https://legislatie.just.ro/Public/DetaliiDocument/209224
 
 - [Articolul 1 - Obiectul și scopul Codului de procedură civilă](art-1.md)
 - [Articolul 2 - Aplicabilitatea generală a Codului de procedură civilă](art-2.md)
@@ -1146,20 +1146,3 @@ Legea nr. 134/2010, consolidated form in force from 2018-12-21. Source: https://
 - [Articolul 1.132 - Forța probantă](art-1132.md)
 - [Articolul 1.133 - Examinarea fondului cauzei](art-1133.md)
 - [Articolul 1.134 - Intrare în vigoare](art-1134.md)
-- [Cartea I, Titlul II, Capitolul II, Secțiunea a 3-a, punctul I](pct-cartea-i-titlul-ii-capitolul-ii-sectiunea-a-3-a-i.md)
-- [Cartea I, Titlul II, Capitolul II, Secțiunea a 3-a, punctul II](pct-cartea-i-titlul-ii-capitolul-ii-sectiunea-a-3-a-ii.md)
-- [Cartea I, Titlul II, Capitolul II, Secțiunea a 3-a, punctul III](pct-cartea-i-titlul-ii-capitolul-ii-sectiunea-a-3-a-iii.md)
-- [Cartea I, Titlul II, Capitolul II, Secțiunea a 3-a, punctul IV](pct-cartea-i-titlul-ii-capitolul-ii-sectiunea-a-3-a-iv.md)
-- [Cartea a II-a, Titlul I, Capitolul II, Secțiunea a 2-a, punctul I](pct-cartea-a-ii-a-titlul-i-capitolul-ii-sectiunea-a-2-a-i.md)
-- [Cartea a II-a, Titlul I, Capitolul II, Secțiunea a 2-a, punctul II](pct-cartea-a-ii-a-titlul-i-capitolul-ii-sectiunea-a-2-a-ii.md)
-- [Cartea a II-a, Titlul I, Capitolul II, Secțiunea a 2-a, punctul III](pct-cartea-a-ii-a-titlul-i-capitolul-ii-sectiunea-a-2-a-iii.md)
-- [Cartea a II-a, Titlul I, Capitolul II, Secțiunea a 2-a, punctul IV](pct-cartea-a-ii-a-titlul-i-capitolul-ii-sectiunea-a-2-a-iv.md)
-- [Cartea a II-a, Titlul I, Capitolul II, Secțiunea a 2-a, punctul V](pct-cartea-a-ii-a-titlul-i-capitolul-ii-sectiunea-a-2-a-v.md)
-- [Cartea a II-a, Titlul I, Capitolul II, Secțiunea a 2-a, punctul VI](pct-cartea-a-ii-a-titlul-i-capitolul-ii-sectiunea-a-2-a-vi.md)
-- [Cartea a II-a, Titlul I, Capitolul II, Secțiunea a 2-a, punctul VII](pct-cartea-a-ii-a-titlul-i-capitolul-ii-sectiunea-a-2-a-vii.md)
-- [Cartea a II-a, Titlul I, Capitolul II, Secțiunea a 2-a, punctul VIII](pct-cartea-a-ii-a-titlul-i-capitolul-ii-sectiunea-a-2-a-viii.md)
-- [Cartea a II-a, Titlul I, Capitolul II, Secțiunea a 2-a, punctul IX](pct-cartea-a-ii-a-titlul-i-capitolul-ii-sectiunea-a-2-a-ix.md)
-- [Cartea a II-a, Titlul I, Capitolul II, Secțiunea a 2-a, punctul I](pct-cartea-a-ii-a-titlul-i-capitolul-ii-sectiunea-a-2-a-i-2.md)
-- [Cartea a II-a, Titlul I, Capitolul II, Secțiunea a 2-a, punctul II](pct-cartea-a-ii-a-titlul-i-capitolul-ii-sectiunea-a-2-a-ii-2.md)
-- [Cartea a II-a, Titlul I, Capitolul II, Secțiunea a 2-a, punctul I](pct-cartea-a-ii-a-titlul-i-capitolul-ii-sectiunea-a-2-a-i-3.md)
-- [Cartea a II-a, Titlul I, Capitolul II, Secțiunea a 2-a, punctul II](pct-cartea-a-ii-a-titlul-i-capitolul-ii-sectiunea-a-2-a-ii-3.md)

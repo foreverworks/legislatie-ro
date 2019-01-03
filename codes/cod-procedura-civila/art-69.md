@@ -2,9 +2,9 @@
 code: "cod-procedura-civila"
 kind: "article"
 article: "69"
-path: ["Cartea I","Titlul II","Capitolul II","Secțiunea a 3-a"]
-since: "2014-10-24"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/162561"
+path: ["Cartea I","Titlul II","Capitolul II","Secțiunea a 3-a","I."]
+since: "2019-01-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/209224"
 ---
 
 # Articolul 69 - Comunicarea cererii
