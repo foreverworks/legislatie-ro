@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "26"
 path: ["Titlul II","Capitolul II"]
-since: "2018-12-29"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/209174"
+since: "2019-01-20"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/209853"
 ---
 
 # Articolul 26 - Dispoziții speciale privind stabilirea răspunderii
@@ -25,7 +25,5 @@ e) temeiul legal și motivele în fapt ale angajării răspunderii, inclusiv opi
 (9) Procedura de atragere a răspunderii solidare se aprobă astfel:
 a) prin ordin al președintelui A.N.A.F., în cazul creanțelor fiscale administrate de organul fiscal central;
 b) prin ordin al ministrului dezvoltării regionale și administrației publice, cu avizul Ministerului Finanțelor Publice, în cazul creanțelor fiscale administrate de organele fiscale locale.
-
-## Note
-
-> (la 01-01-2016, Lit. b) a alin. (9) al art. 26 a fost modificată de pct. 2 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin modificarea unei sintagme. )
+----------
+Lit. b) a alin. (9) al art. 26 a fost modificată de pct. 2 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin modificarea unei sintagme.

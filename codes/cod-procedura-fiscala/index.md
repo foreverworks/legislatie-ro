@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2018-12-29"
-document_id: 209174
-source: "https://legislatie.just.ro/Public/DetaliiDocument/209174"
+consolidation: "2019-01-20"
+document_id: 209853
+source: "https://legislatie.just.ro/Public/DetaliiDocument/209853"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2018-12-29. Source: https://legislatie.just.ro/Public/DetaliiDocument/209174
+Legea nr. 207/2015, consolidated form in force from 2019-01-20. Source: https://legislatie.just.ro/Public/DetaliiDocument/209853
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
@@ -243,6 +243,7 @@ Legea nr. 207/2015, consolidated form in force from 2018-12-29. Source: https://
 - [Articolul 228 - Obligația de informare](art-228.md)
 - [Articolul 229 - Precizarea naturii debitului](art-229.md)
 - [Articolul 230 - Somația](art-230.md)
+- [Articolul 230^1 - Procedura de mediere](art-230_1.md)
 - [Articolul 231 - Drepturi și obligații ale terțului](art-231.md)
 - [Articolul 232 - Evaluarea bunurilor supuse executării silite](art-232.md)
 - [Articolul 233 - Suspendarea executării silite](art-233.md)
