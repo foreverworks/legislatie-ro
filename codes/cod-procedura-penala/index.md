@@ -2,14 +2,14 @@
 code: "cod-procedura-penala"
 title: "Codul de procedură penală"
 act: "Legea nr. 135/2010"
-consolidation: "2018-12-28"
-document_id: 209235
-source: "https://legislatie.just.ro/Public/DetaliiDocument/209235"
+consolidation: "2019-02-03"
+document_id: 210279
+source: "https://legislatie.just.ro/Public/DetaliiDocument/210279"
 ---
 
 # Codul de procedură penală
 
-Legea nr. 135/2010, consolidated form in force from 2018-12-28. Source: https://legislatie.just.ro/Public/DetaliiDocument/209235
+Legea nr. 135/2010, consolidated form in force from 2019-02-03. Source: https://legislatie.just.ro/Public/DetaliiDocument/210279
 
 - [Articolul 1 - Normele de procedură penală și scopul acestora](art-1.md)
 - [Articolul 2 - Legalitatea procesului penal](art-2.md)
@@ -551,7 +551,7 @@ Legea nr. 135/2010, consolidated form in force from 2018-12-28. Source: https://
 - [Articolul 515 - Punerea în executare a internării într-un centru de detenție](art-515.md)
 - [Articolul 516 - Schimbările privind măsura educativă a internării într-un centru educativ](art-516.md)
 - [Articolul 517 - Schimbările privind măsura educativă a internării într-un centru de detenție](art-517.md)
-- [Articolul 158 - Schimbarea regimului de executare](art-158-2.md)
+- [Articolul 518 - Schimbarea regimului de executare](art-518.md)
 - [Articolul 519 - Amânarea sau întreruperea executării măsurilor privative de libertate](art-519.md)
 - [Articolul 520 - Dispoziții privind apelul](art-520.md)
 - [Articolul 521 - Darea în urmărire](art-521.md)
