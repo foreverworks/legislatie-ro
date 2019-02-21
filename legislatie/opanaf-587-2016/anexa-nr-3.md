@@ -3,12 +3,13 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 3"
 path: []
-since: "2018-12-17"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/208787"
+since: "2019-02-21"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/210781"
 ---
 
-# Anexa nr. 3 - Nomenclatorul obligațiilor de plată la bugetul de stat
+# Anexa nr. 3
 
+Nomenclatorul obligațiilor de plată la bugetul de stat
 | Nr. crt. | Denumirea creanței fiscale | Temeiul legal |
 | --- | --- | --- |
 | 1. | Plăți anticipate, în contul impozitului pe profit anual, datorate de instituții de credit, persoane juridice române, și de sucursalele din România ale instituțiilor de credit, persoane juridice străine | art. 13 și 41 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
@@ -62,19 +63,19 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/208787"
 | 49. | Accize pentru energie electrică | art. 346 și 358 din Legea nr. 227/2015, cu modificările și completările ulterioare |
 | 50. | Accize pentru produse din tutun încălzit | art. 439 alin. (2) lit. a) și 446 din Legea nr. 227/2015, cu modificările și completările ulterioare |
 | 51. | Accize pentru lichidele cu conținut de nicotină destinate inhalării cu ajutorul unui dispozitiv electronic tip Țigareta electronică | art. 439 alin. (2) lit. b) și 446 din Legea nr. 227/2015, cu modificările și completările ulterioare |
-| 52. | Contribuția pentru finanțarea unor cheltuieli de sănătate din activități publicitare la produsele din tutun și băuturi alcoolice | Legea nr. 95/2006 privind reforma în domeniul sănătății, republicată, cu modificările ulterioare, și Ordinul ministrului sănătății publice și al ministrului finanțelor publice nr. 577/909/2006 privind aprobarea Normelor de aplicare a prevederilor titlului XI "Finanțarea unor cheltuieli de sănătate" din Legea nr. 95/ 2006 privind reforma în domeniul sănătății |
-| 53. | Contribuția pentru finanțarea unor cheltuieli de sănătate pentru produsele din tutun din producția internă | Legea nr. 95/2006, republicată, cu modificările ulterioare, și Ordinul ministrului sănătății publice și al ministrului finanțelor publice nr. 577/909/2006 |
-| 54. | Contribuția pentru finanțarea unor cheltuieli de sănătate pentru produsele din tutun din achiziții intracomunitare/import | Legea nr. 95/2006, republicată, cu modificările ulterioare, și Ordinul ministrului sănătății publice și al ministrului finanțelor publice nr. 577/909/2006 |
-| 55. | Contribuția pentru finanțarea unor cheltuieli de sănătate pentru băuturile alcoolice din producția internă | Legea nr. 95/2006, republicată, cu modificările ulterioare, și Ordinul ministrului sănătății publice și al ministrului finanțelor publice nr. 577/909/2006 |
-| 56. | Contribuția pentru finanțarea unor cheltuieli de sănătate pentru băuturile alcoolice din achiziții intracomunitare/import | Legea nr. 95/2006, republicată, cu modificările ulterioare, și Ordinul ministrului sănătății publice și al ministrului finanțelor publice nr. 577/909/2006 |
+| 52. | Eliminată. | Eliminată. |
+| 53. | Eliminată. | Eliminată. |
+| 54. | Eliminată. | Eliminată. |
+| 55. | Eliminată. | Eliminată. |
+| 56. | Eliminată. | Eliminată. |
 | 57. | Contribuție trimestrială datorată pentru medicamentele suportate din Fondul național unic de asigurări sociale de sănătate și din bugetul Ministerului Sănătății | art. 5 alin. (3) din Ordonanța de urgență a Guvernului nr. 77/2011 privind stabilirea unei contribuții pentru finanțarea unor cheltuieli în domeniul sănătății, aprobată prin Legea nr. 184/2015 |
-| 58. | Contribuție trimestrială datorată pentru contractele cost-volum/cost-volum-rezultat | art. 14 din Ordonanța de urgență a Guvernului nr. 77/2011, cu modificările și completările ulterioare |
+| 58. | Contribuție trimestrială datorată pentru contractele cost- volum/cost-volum-rezultat | art. 14 din Ordonanța de urgență a Guvernului nr. 77/2011, cu modificările și completările ulterioare |
 | 59. | Contribuție datorată pentru volume de medicamente consumate care depășesc volumele stabilite prin contracte | art. 14 din Ordonanța de urgență a Guvernului nr. 77/2011, cu modificările și completările ulterioare |
 | 60. | Redevențe rezultate din contractele de concesiune, arendă și alte contracte de exploatare eficientă a terenurilor cu destinație agricolă | Legea nr. 268/2001 privind privatizarea societăților comerciale ce dețin în administrare terenuri proprietate publică și privată a statului cu destinație agricolă și înființarea Agenției Domeniilor Statului, cu modificările și completările ulterioare |
 | 61. | Impozit pe monopolul natural din sectorul energiei electrice și al gazului natural | Ordonanța Guvernului nr. 5/2013 privind stabilirea unor măsuri speciale de impozitare a activităților cu caracter de monopol natural din sectorul energiei electrice și al gazului natural, cu modificările ulterioare |
-| 62. | Impozit pe veniturile din activitățile de exploatare a resurselor naturale, altele decât gazele naturale | Ordonanța Guvernului nr. 6/2013 privind instituirea unor măsuri speciale pentru impozitarea exploatării resurselor naturale, altele decât gazele naturale, aprobată cu modificări și completări prin Legea nr. 261/2013, cu modificările ulterioare |
+| 62. | Impozit pe veniturile din activitățile de exploatare a resurselor naturale, altele decât gazele naturale | Ordonanța Guvernului nr. 6/2013 privind instituirea unor măsuri speciale pentru impozitarea exploatării resurselor naturale, altele decât gazele naturale, aprobată cu modificări și completări prin Legea nr. 261/2013,cu modificările ulterioare |
 | 63. | Impozit asupra veniturilor suplimentare obținute ca urmare a dereglementării prețurilor din sectorul gazelor naturale | Ordonanța Guvernului nr. 7/2013 privind instituirea impozitului asupra veniturilor suplimentare obținute ca urmare a dereglementării prețurilor din sectorul gazelor naturale, cu modificările și completările ulterioare |
-| 64. | Abrogat |  |
+| 64. | Abrogat | Abrogat |
 | 65. | Taxa anuală de autorizare a jocurilor de noroc, regularizată periodic, în funcție de realizări | art. 14 alin. (2) din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare |
 | 66. | Taxa pentru obținerea licenței de organizare a jocurilor de noroc | art. 14 alin. (2) și (4) din Ordonanța de urgență a Guvernului nr. 77/2009, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare; art. 13 alin. (1) lit. b) și c) din Normele metodologice de punere în aplicare a Ordonanței de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobate prin Hotărârea Guvernului nr. 111/2016 |
 | 67. | Taxa anuală pentru obținerea autorizației de exploatare a jocurilor de noroc | art. 14 alin. (2) și (4) din Ordonanța de urgență a Guvernului nr. 77/2009, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare; art. 13 alin. (1) lit. b) și c) din Normele metodologice de punere în aplicare a Ordonanței de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobate prin Hotărârea Guvernului nr. 111/2016 |
@@ -87,9 +88,9 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/208787"
 | 74. | Impozit asupra veniturilor suplimentare offshore | Legea nr. 256/2018 privind unele măsuri necesare pentru implementarea operațiunilor petroliere de către titularii de acorduri petroliere referitoare la perimetre petroliere offshore |
 | 75. | Compensații aferente dreptului de trecere în schimbul limitărilor aduse dreptului de folosință | Legea nr. 256/2018 privind unele măsuri necesare pentru implementarea operațiunilor petroliere de către titularii de acorduri petroliere referitoare la perimetre petroliere offshore |
 | 76. | Despăgubiri acordate pentru toate pagubele cauzate prin exercitarea dreptului de trecere | Legea nr. 256/2018 privind unele măsuri necesare pentru implementarea operațiunilor petroliere de către titularii de acorduri petroliere referitoare la perimetre petroliere offshore“ |
-| 77. | Eliminat | Eliminat |
-| 78. | Eliminat | Eliminat |
+| 77. | Taxa lunară calculată la totalul taxelor de participare încasate lunar, datorată de organizatorii de jocuri de noroc online prevăzuți în Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare | Art. 53 din Ordonanța de urgență a Guvernului nr. 114/2018 privind instituirea unor măsuri în domeniul investițiilor publice și a unor măsuri fiscal-bugetare, modificarea și completarea unor acte normative și prorogarea unor termene |
+| 78. | Taxa pe activele financiare | Art. 88 din Ordonanța de urgență a Guvernului nr. 114/2018 privind instituirea unor măsuri în domeniul investițiilor publice și a unor măsuri fiscal-bugetare, modificarea și completarea unor acte normative și prorogarea unor termene |
 
 ## Note
 
-> (la 17-12-2018, Anexa nr. 3 a fost modificată de Punctul 1, Articolul I din ORDINUL nr. 3.105 din 11 decembrie 2018, publicat în MONITORUL OFICIAL nr. 1067 din 17 decembrie 2018 )
+> (la 21-02-2019, Anexa nr. 3 a fost modificată de Punctul 1, Articolul I din ORDINUL nr. 426 din 20 februarie 2019, publicat în MONITORUL OFICIAL nr. 140 din 21 februarie 2019 )
