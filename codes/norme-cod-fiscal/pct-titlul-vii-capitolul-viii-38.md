@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "38"
 path: ["Titlul VII","Capitolul VIII"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2019-04-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/212504"
 ---
 
 # Titlul VII, Capitolul VIII, punctul 38
@@ -20,3 +20,9 @@ d) la calculul suprafeței maxime de 250 mp se cuprind și suprafețele anexelor
 (5) Cumpărătorul trebuie să pună la dispoziția vânzătorului, cel mai târziu până la momentul livrării bunului imobil, o declarație pe propria răspundere, autentificată de un notar, din care să rezulte că sunt îndeplinite condițiile stabilite la art. 291 alin. (3) lit. c) pct. 3 subpct. (i) și (ii) din Codul fiscal, care se păstrează de vânzător pentru justificarea aplicării cotei reduse de TVA de 5%.
 (6) Persoanele impozabile care livrează locuințe vor aplica cota de 5%, inclusiv pentru avansurile aferente acestor livrări, dacă din contractele încheiate rezultă că la momentul livrării vor fi îndeplinite toate condițiile impuse de art. 291 alin. (3) lit. c) din Codul fiscal și sunt în posesia declarației prevăzute la alin. (5). În situația în care avansurile au fost facturate prin aplicarea cotei standard de TVA, datorită neprezentării de către cumpărător a declarației prevăzute la alin. (5) sau din alte motive obiective, la livrarea bunului imobil se efectuează regularizările prevăzute la art. 291 alin. (4) din Codul fiscal în vederea aplicării cotei de 5%, dacă toate condițiile impuse de art. 291 alin. (3) lit. c) din Codul fiscal, astfel cum sunt detaliate și de prezentele norme metodologice, sunt îndeplinite la data livrării.
 (7) Pentru clădirile prevăzute la art. 291 alin. (3) lit. c) pct. 1, 2 și 4 din Codul fiscal, cumpărătorul va pune la dispoziția vânzătorului o declarație pe propria răspundere, autentificată de un notar, din care să rezulte că va utiliza aceste clădiri conform destinației prevăzute de lege, care se păstrează de vânzător pentru justificarea aplicării cotei reduse de TVA de 5%. Declarația trebuie prezentată cel mai târziu până la momentul livrării clădirii respective. Prevederile art. 291 alin. (3) lit. c) pct. 1, 2 și 4 din Codul fiscal se aplică și în cazul livrării de părți dintr-o clădire destinate scopurilor respective.
+(8) În situația în care se comercializează un pachet care cuprinde bunuri/servicii supuse atât cotei reduse de TVA, cât și cotei standard de TVA și se poate stabili o operațiune principală, cota de TVA aplicabilă pachetului este cota de TVA aplicabilă operațiunii principale, conform pct. 23 alin. (1) lit. b), chiar dacă prețul fiecărui element care compune prețul total plătit de un consumator pentru a putea beneficia de această prestație poate fi identificat, astfel cum s-a pronunțat și Curtea Europeană de Justiție în Cauza C-463/16 Stadion Amsterdam CV.
+Exemplu: O persoană impozabilă înregistrată în scopuri de TVA oferă posibilitatea achiziționării unui pachet de bunuri și servicii constând în acces la un eveniment sportiv și facilități în cadrul evenimentului sportiv, precum: servicii de catering/ restaurant, produse alimentare, acces la parcare. În această situație, chiar dacă prețul fiecărui element care compune prețul total plătit de un consumator pentru a putea beneficia de această prestație ar putea fi identificat, cota de TVA aplicabilă pachetului este de 5%, respectiv cota de TVA aferentă accesului la evenimentul sportiv care reprezintă prestația principală.
+
+## Note
+
+> (la 12-04-2019, Punctul 38 din Capitolul VIII, Titlul VII a fost completat de Punctul 3, ARTICOLUL UNIC din HOTĂRÂREA nr. 213 din 10 aprilie 2019, publicată în MONITORUL OFICIAL nr. 282 din 12 aprilie 2019 )
