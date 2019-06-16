@@ -3,24 +3,18 @@ code: "cod-procedura-fiscala"
 kind: "annex"
 article: "Anexa nr. 1"
 path: []
-since: "2019-01-20"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/209853"
+since: "2019-06-16"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/214496"
 ---
 
 # Anexa nr. 1 - NORME
 
 de raportare și de diligență fiscală pentru schimbul
 de informații referitoare la conturile financiare
-----------
-Titlul anexei 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme.
 Prezenta anexă stabilește normele de raportare și de diligență fiscală care trebuie să fie aplicate de către Instituțiile Financiare Raportoare pentru a permite României să comunice, prin schimb automat, informațiile prevăzute la art. 291 alin. (4). Prezenta anexă prevede, de asemenea, normele și procedurile administrative care trebuie să fie în vigoare în România pentru a se asigura punerea în aplicare eficace și respectarea procedurilor de raportare și de diligență fiscală, prezentate în continuare.
-----------
-Preambulul anexei 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme.
 Secțiunea I Cerințe generale de raportare
 A. Sub rezerva dispozițiilor lit. C-E ale prezentei secțiuni, fiecare Instituție Financiară Raportoare trebuie să raporteze autorității competente din România următoarele informații cu privire la fiecare Cont care face obiectul raportării al respectivelor Instituții Financiare Raportoare:
 1. numele, adresa, statul membru (statele membre) de rezidență, numărul (numerele) de identificare fiscală (NIF) și data și locul nașterii (în cazul unei persoane fizice) ale fiecărei Persoane care face obiectul raportării, care este Titular de cont al respectivului cont și, în cazul unei Entități care este Titular de cont și care, după aplicarea procedurilor de diligență fiscală în conformitate cu secțiunile V, VI și VII, este identificată ca având una sau mai multe Persoane care exercită controlul care sunt Persoane care fac obiectul raportării, numele, adresa, statul membru (statele membre) de rezidență și numărul (numerele) de identificare fiscală (NIF) ale Entității, precum și numele, adresa, statul membru (statele membre) de rezidență și numărul (numerele) de identificare fiscală (NIF) și data și locul nașterii fiecărei Persoane care face obiectul raportării;
-----------
-Pct. 1 al lit. A, secțiunea I din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme.
 2. numărul de cont (sau echivalentul său funcțional în absența unui număr de cont);
 3. numele și numărul de identificare, dacă este cazul, al Instituției Financiare Raportoare;
 4. soldul sau valoarea contului, inclusiv Valoarea de răscumpărare în cazul unui Contract de asigurare cu valoare de răscumpărare sau al unui Contract de rentă viageră, valabilă la sfârșitul anului calendaristic relevant sau la sfârșitul altei perioade de raportare adecvate sau, în cazul în care contul a fost închis în cursul anului sau al perioadei în cauză, închiderea contului;
@@ -39,19 +33,11 @@ Secțiunea a II-a Cerințe generale de diligență fiscală
 ----------
 Titlul secțiunii a II-a din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme.
 A. Un cont este considerat drept Cont care face obiectul raportării începând de la data la care este identificat ca atare în conformitate cu procedurile de diligență fiscală prevăzute în secțiunile II-VII și, cu excepția cazului în care se prevede altfel, informațiile cu privire la un Cont care face obiectul raportării trebuie raportate anual, în anul calendaristic următor anului la care se referă informațiile.
-----------
-Lit. A, secțiunea II din anexa 1 a fost modificată de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme.
 B. Soldul sau valoarea unui cont se stabilește ca fiind cel/cea valabil/valabilă în ultima zi a anului calendaristic sau a unei alte perioade de raportare adecvate.
 C. În cazul în care soldul sau pragul valorii urmează să se stabilească în ultima zi a unui an calendaristic, soldul sau valoarea în cauză trebuie stabilit/stabilită în ultima zi a perioadei de raportare care se încheie cu sau în anul calendaristic respectiv.
 D. Instituțiile Financiare Raportoare pot să utilizeze prestatori de servicii în scopul îndeplinirii obligațiilor de raportare și de diligență fiscală impuse respectivelor Instituții Financiare Raportoare, prevăzute de legislația națională, dar responsabilitatea pentru respectivele obligații revine în continuare Instituțiilor Financiare Raportoare.
-----------
-Lit. D, secțiunea II din anexa 1 a fost modificată de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme.
 E. Instituțiile Financiare Raportoare pot să aplice procedurile de diligență fiscală pentru Conturile Noi în cazul Conturilor Preexistente, precum și procedurile de precauție pentru Conturile cu Valoare Mare în cazul Conturilor cu Valoare Mai Mică. Dispozițiile privind Conturile Preexistente sunt aplicabile în mod corespunzător.
-----------
-Lit. E, secțiunea II din anexa 1 a fost modificată de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme.
 Secțiunea a III-a Diligență fiscală în ceea ce privește conturile de persoană fizică preexistente
-----------
-Titlul secțiunii a III-a din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme.
 A. Introducere. Următoarele proceduri se aplică în scopul identificării Conturilor care fac obiectul raportării dintre Conturile de Persoană Fizică Preexistente.
 B. Conturi cu Valoare Mai Mică. În cazul Conturilor cu Valoare Mai Mică se aplică procedurile prezentate în continuare.
 1. Adresa de rezidență. În cazul în care Instituția Financiară Raportoare deține în registrele sale o adresă actuală de rezidență pentru Titularul de cont persoană fizică, bazată pe Documente Justificative, Instituția Financiară Raportoare poate considera Titularul de cont persoană fizică ca având rezidența fiscală în România sau într-o altă jurisdicție în care este situată adresa, pentru a stabili dacă respectivul Titular de cont persoană fizică este o Persoană care face obiectul raportării.
@@ -99,15 +85,11 @@ c) În cazul în care, în urma examinării aprofundate, este descoperită o adr
 D. Examinarea Conturilor de Persoană Fizică cu Valoare Mare Preexistente trebuie finalizată până la 31 decembrie 2016. Examinarea Conturilor de Persoană Fizică cu Valoare Mai Mică Preexistente trebuie finalizată până la 31 decembrie 2017.
 E. Orice Cont de Persoană Fizică Preexistent, care a fost identificat drept Cont ce face obiectul raportării în temeiul prezentei secțiuni, trebuie considerat drept Cont care face obiectul raportării în toți anii următori, cu excepția cazului în care Titularul de cont încetează să mai fie o Persoană care face obiectul raportării.
 Secțiunea a IV-a Diligență fiscală în ceea ce privește conturile de persoană fizică noi
-----------
-Titlul secțiunii a IV-a din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme.
 Următoarele proceduri se aplică în scopul identificării Conturilor care fac obiectul raportării dintre Conturile de Persoană Fizică Noi.
 A. În ceea ce privește Conturile de Persoană Fizică Noi, în momentul deschiderii contului, Instituția Financiară Raportoare trebuie să obțină o autocertificare, care poate face parte din documentația de deschidere a contului, care permite Instituției Financiare Raportoare să stabilească rezidența fiscală (rezidențele fiscale) a/ale Titularului de cont și să confirme caracterul rezonabil al respectivei autocertificări pe baza informațiilor obținute de Instituția Financiară Raportoare în legătură cu deschiderea contului, inclusiv eventualele documente colectate în conformitate cu Procedurile AML/KYC.
 B. În cazul în care autocertificarea stabilește că Titularul de cont este rezident fiscal într-un stat membru, Instituția Financiară Raportoare trebuie să considere contul drept Cont care face obiectul raportării și autocertificarea trebuie să includă, de asemenea, NIF al Titularului de cont pentru respectivul stat membru (sub rezerva secțiunii I lit. D) și data nașterii acestuia.
 C. În cazul în care intervine o modificare a circumstanțelor cu privire la un Cont de Persoană Fizică Nou în urma căreia Instituția Financiară Raportoare află sau are motive să afle că autocertificarea inițială este incorectă sau nefiabilă, Instituția Financiară Raportoare nu se poate baza pe autocertificarea inițială și trebuie să obțină o autocertificare valabilă care să stabilească rezidența fiscală (rezidențele fiscale) a/ale Titularului de cont.
 Secțiunea a V-a Diligență fiscală în ceea ce privește conturile de entitate preexistente
-----------
-Titlul secțiunii a V-a din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme.
 Următoarele proceduri se aplică în scopul identificării Conturilor care fac obiectul raportării dintre Conturile de Entitate Preexistente.
 A. Conturi de Entitate care nu fac obiectul obligației de examinare, identificare sau raportare. Cu excepția cazului în care Instituția Financiară Raportoare decide altfel, fie cu privire la toate Conturile de Entitate Preexistente, fie separat, cu privire la orice grup clar identificat de astfel de conturi, un Cont de Entitate Preexistent cu un sold agregat sau o valoare agregată a contului care nu depășește, la data de 31 decembrie 2015, echivalentul în lei a 250.000 USD nu face obiectul obligației de examinare, identificare sau raportare drept un Cont care face obiectul raportării, până în momentul în care soldul agregat sau valoarea agregată a contului depășește cuantumul respectiv în ultima zi din orice an calendaristic ulterior.
 B. Conturi de entitate care fac obiectul examinării. Un Cont de Entitate Preexistent cu un sold sau o valoare agregată a contului care depășește echivalentul în lei a 250.000 USD, la data de 31 decembrie 2015 și un Cont de Entitate Preexistent care nu depășește echivalentul în lei a 250.000 USD, la data de 31 decembrie 2015, dar cu un sold sau o valoare agregată a contului care depășește acest cuantum în ultima zi din orice an calendaristic ulterior, trebuie examinate în conformitate cu procedurile prevăzute la lit. D.
@@ -127,8 +109,6 @@ E. Calendarul punerii în aplicare a examinării și proceduri suplimentare apli
 2. Examinarea Conturilor de Entitate Preexistente cu un sold sau o valoare agregată a contului care nu depășește, la data de 31 decembrie 2015, echivalentul în lei a 250.000 USD, dar depășește cuantumul respectiv la data de 31 decembrie a unui an ulterior trebuie finalizată în anul calendaristic următor anului în care soldul sau valoarea agregată a contului depășește acest cuantum.
 3. În cazul în care intervine o modificare a circumstanțelor cu privire la un Cont de Entitate Preexistent în urma căreia Instituția Financiară Raportoare află sau are motive să afle că autocertificarea sau alte documente asociate cu un cont sunt incorecte sau nefiabile, Instituția Financiară Raportoare trebuie să stabilească din nou statutul contului în conformitate cu procedurile prevăzute la lit. D.
 Secțiunea a VI-a Diligență fiscală în ceea ce privește conturile de entitate noi
-----------
-Titlul secțiunii a VI-a din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme.
 Următoarele proceduri se aplică în scopul identificării Conturilor care fac obiectul raportării dintre Conturile de Entitate Noi.
 Proceduri de examinare pentru identificarea Conturilor de entitate care fac obiectul obligației de raportare. Pentru Conturile de Entitate Noi, o Instituție Financiară Raportoare trebuie să aplice următoarele proceduri de examinare pentru a stabili dacă contul este deținut de una sau mai multe Persoane care fac obiectul raportării sau de ENFS pasive cu una sau mai multe Persoane care exercită controlul care sunt Persoane care fac obiectul raportării:
 1. Să stabilească dacă Entitatea este o Persoană care face obiectul raportării:
@@ -139,11 +119,7 @@ a) Să stabilească dacă Titularul de cont este o ENFS pasivă. În scopul de a
 b) Să stabilească Persoanele care exercită controlul asupra unui Titular de cont. În scopul stabilirii Persoanelor care exercită controlul asupra unui Titular de cont, o Instituție Financiară Raportoare se poate baza pe informațiile colectate și păstrate în conformitate cu Procedurile AML/KYC.
 c) Să stabilească dacă o Persoană care exercită controlul asupra unei ENFS pasive este o Persoană care face obiectul raportării. Pentru a stabili dacă o Persoană care exercită controlul asupra unei ENFS pasive este o Persoană care face obiectul raportării, o Instituție Financiară Raportoare se poate baza pe o autocertificare din partea Titularului de cont sau a respectivei Persoane care exercită controlul.
 Secțiunea a VII-a Norme speciale de diligență fiscală
-----------
-Titlul secțiunii a VII-a din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme.
 Se aplică următoarele norme suplimentare în punerea în aplicare a procedurilor de diligență fiscală menționate anterior:
-----------
-Partea introductivă a primului alineat al secțiunii a VII-a din anexa 1 a fost modificată de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme.
 A. Recurgerea la autocertificări și Documente Justificative. O Instituție Financiară Raportoare nu se poate baza pe autocertificare sau pe Documente Justificative în cazul în care Instituția Financiară Raportoare știe sau are motive să știe că autocertificarea sau Documentele Justificative sunt incorecte sau nefiabile.
 B. Proceduri alternative pentru Conturile Financiare deținute de beneficiari persoane fizice ai unui Contract de asigurare cu valoare de răscumpărare sau ai unui Contract de rentă viageră și pentru Contractele de asigurare cu valoare de răscumpărare de grup sau pentru Contractele de rentă viageră de grup. O Instituție Financiară Raportoare poate presupune că un beneficiar persoană fizică (altul decât deținătorul) al unui Contract de asigurare cu valoare de răscumpărare sau al unui Contract de rentă viageră care beneficiază de o indemnizație de deces nu este o Persoană care face obiectul raportării și poate considera un astfel de Cont Financiar ca nefiind un Cont care face obiectul raportării, cu excepția cazului în care Instituția Financiară Raportoare știe sau are motive să știe că beneficiarul este o Persoană care face obiectul raportării. O Instituție Financiară Raportoare are motive să știe că beneficiarul unui Contract de asigurare cu valoare de răscumpărare sau al unui Contract de rentă viageră este o Persoană care face obiectul raportării dacă informațiile colectate de către Instituția Financiară Raportoare și asociate respectivului beneficiar conțin indicii conform celor prevăzute la secțiunea a III-a lit. B. În cazul în care o Instituție Financiară Raportoare deține informații concrete sau are motive să știe că beneficiarul este o Persoană care face obiectul raportării, Instituția Financiară Raportoare trebuie să respecte procedurile de la Secțiunea a III-a lit. B. O Instituție Financiară Raportoare poate considera un Cont Financiar care constă în participația de care beneficiază un membru în cadrul unui Contract de asigurare cu valoare de răscumpărare de grup sau al unui Contract de rentă viageră de grup ca fiind un Cont Financiar care este un cont care nu face obiectul raportării până la data la care suma respectivă trebuie plătită angajatului/deținătorului unui certificat sau beneficiarului, în cazul în care Contul Financiar care constă în participația de care beneficiază un membru în cadrul unui Contract de asigurare cu valoare de răscumpărare de grup sau al unui Contract de rentă viageră de grup îndeplinește următoarele cerințe:
 (i) contractul de asigurare cu valoare de răscumpărare de grup sau Contractul de rentă viageră de grup îi este emis unui angajator și asigură cel puțin 25 de angajați/deținători de certificate;
@@ -214,8 +190,6 @@ Simplul fapt că organismul de plasament colectiv a emis acțiuni fizice la purt
 a) organismul de plasament colectiv să nu fi emis și să nu emită niciun fel de acțiuni fizice la purtător ulterior datei de 31 decembrie 2015;
 b) organismul de plasament colectiv să retragă toate acțiunile respective în caz de răscumpărare;
 c) organismul de plasament colectiv să îndeplinească procedurile de diligență fiscală prevăzute în secțiunile II-VII și să raporteze orice informații solicitate care trebuie raportate cu privire la orice astfel de acțiuni atunci când respectivele acțiuni sunt prezentate pentru răscumpărare sau alte forme de plată; și
-----------
-Lit. c) a pct. 9, lit. B a secțiunii a VIII-a din anexa 1 a fost modificată de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme.
 d) organismul de plasament colectiv să fi instituit politici și proceduri pentru a se asigura că astfel de acțiuni sunt răscumpărate sau imobilizate cât mai curând posibil și, în orice caz, anterior datei de 1 ianuarie 2018.
 C. Cont Financiar
 1. Termenul "Cont Financiar" înseamnă un cont administrat de o Instituție Financiară și include un Cont de Depozit, un Cont de Custodie și:
@@ -285,8 +259,6 @@ f) un Cont de Depozit care îndeplinește următoarele cerințe:
 g) orice alt cont care prezintă un risc scăzut de a fi utilizat pentru evaziune fiscală are caracteristici în mod substanțial similare cu oricare dintre conturile prevăzute la lit. C pct. 17 lit. a)-f) și este inclus pe lista Conturilor excluse menționată la art. 291 alin. (7), cu condiția ca statutul respectivului cont drept Cont exclus să nu aducă atingere obiectivelor cap. I al titlului X;
 D. Cont care face obiectul raportării
 1. Termenul "Cont care face obiectul raportării" înseamnă un Cont Financiar care este administrat de o Instituție Financiară Raportoare a României și este deținut de una sau mai multe Persoane care fac obiectul raportării sau de o ENFS pasivă cu una sau mai multe Persoane care exercită controlul care sunt Persoane care fac obiectul raportării, cu condiția ca aceasta să fi fost identificată ca atare în temeiul procedurilor de diligență fiscală prevăzute la Secțiunile II-VII.
-----------
-Pct. 1, lit. D a secțiunii a VIII-a din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme.
 2. Termenul "Persoană care face obiectul raportării" înseamnă o Persoană din România care nu este: (i) o companie al cărei capital este tranzacționat în mod regulat pe una sau mai multe piețe ale titlurilor de valoare reglementate; (ii) orice companie care este o Entitate afiliată unei companii prevăzute la teza (i); (iii) o Entitate guvernamentală; (iv) o Organizație internațională; (v) o Bancă centrală; sau (vi) o Instituție Financiară.
 3. Termenul "Persoană dintr-un alt stat membru", din perspectiva României, înseamnă o persoană fizică sau o Entitate care are rezidența în orice alt stat membru în temeiul legislației fiscale din jurisdicția respectivului stat membru sau patrimoniul succesoral al unei persoane decedate care era rezidentă a oricărui alt stat membru. În acest sens, o Entitate precum o societate civilă, o societate cu răspundere limitată sau o construcție juridică similară care nu are rezidență fiscală este considerată ca fiind rezidentă în jurisdicția în care se află sediul conducerii efective.
 4. Termenul "Jurisdicție Participantă" cu privire la România înseamnă:
@@ -313,12 +285,8 @@ h) ENFS îndeplinește toate condițiile următoare:
 E. Diverse
 1. Termenul "Titular de cont" înseamnă persoana inclusă pe o listă sau identificată drept titularul unui Cont Financiar de către Instituția Financiară care ține contul. O persoană, alta decât o Instituție Financiară, care deține un Cont Financiar în beneficiul sau în numele altei persoane, în calitate de agent, custode, mandatar, semnatar, consilier de investiții sau intermediar, nu este considerată drept deținătoare a contului în sensul cap. I al titlului X, ci cealaltă persoană este considerată drept titulară a contului. În cazul unui Contract de asigurare cu valoare de răscumpărare sau al unui Contract de rentă viageră, Titularul de cont este orice persoană care are dreptul să acceseze valoarea de răscumpărare sau să modifice beneficiarul contractului. În cazul în care nicio persoană nu poate să aibă acces la valoarea de răscumpărare sau să modifice beneficiarul, Titularul de cont este orice persoană desemnată în calitate de proprietar în contract și orice persoană cu un drept la plată în conformitate cu termenii contractuali. La scadența unui Contract de asigurare cu valoare de răscumpărare sau a unui Contract de rentă viageră, fiecare persoană care are dreptul să primească o plată în conformitate cu contractul este considerată ca fiind un Titular de cont.
 2. Termenul "Proceduri AML/KYC" ("anti-money laundering" - combaterea spălării banilor/"know-your-client" - cunoașterea clientelei) înseamnă procedurile de diligență fiscală referitoare la clientela unei Instituții Financiare Raportoare în conformitate cu cerințele privind combaterea spălării banilor sau cu cerințe similare care se aplică respectivei Instituții Financiare Raportoare.
-----------
-Pct. 2, lit. E a secțiunii a VIII-a din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme.
 3. Termenul "Entitate" înseamnă o persoană juridică sau o construcție juridică, de exemplu, o companie, un parteneriat, o fiducie sau o fundație.
 4. O Entitate este o "Entitate afiliată" unei alte Entități dacă: (i) oricare dintre cele două Entități deține controlul asupra celeilalte; (ii) cele două Entități se află sub control comun; sau (iii) cele două Entități sunt Entități de investiții prevăzute la lit. A pct. 6 lit. b) din prezenta secțiune, se află sub o conducere comună și respectiva conducere este cea care asigură respectarea cerințelor de diligență fiscală care revine unor astfel de Entități de investiții. În acest sens, noțiunea de "control" include deținerea directă sau indirectă a peste 50% din voturi și din valoarea unei Entități.
-----------
-Pct. 4, lit. E a secțiunii a VIII-a din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme.
 5. Termenul "NIF" înseamnă număr de identificare fiscală (sau echivalentul său funcțional dacă nu există un număr de identificare fiscală).
 6. Termenul "Documente Justificative" include oricare dintre următoarele:
 a) un certificat de rezidență emis de un organism guvernamental autorizat al statului membru sau a unei alte jurisdicții în care beneficiarul plății afirmă că este rezident;
@@ -328,17 +296,51 @@ d) orice situație financiară auditată, raport de credit efectuat de o parte t
 Cu privire la un Cont de Entitate Preexistent, Instituția Financiară Raportoare poate utiliza ca Documente Justificative orice clasificare care figurează în registrele Instituției Financiare Raportoare cu privire la Titularul de cont care a fost determinată pe baza unui sistem standardizat de codificare a segmentelor de activitate, care a fost înregistrată de către Instituția Financiară Raportoare în conformitate cu practicile sale obișnuite de afaceri în scopul aplicării Procedurilor AML/KYC sau în alte scopuri de reglementare (altele decât fiscale) și care a fost pusă în aplicare de către Instituția Financiară Raportoare înainte de data utilizată pentru a clasifica Contul Financiar drept un Cont Preexistent, cu condiția ca respectiva Instituție Financiară Raportoare să nu fi aflat sau să nu aibă motive de a fi aflat că respectiva clasificare este incorectă sau nefiabilă. Termenul "Sistem standardizat de codificare a segmentelor de activitate" înseamnă un sistem de codificare utilizat pentru a clasifica unitățile în funcție de tipul activității lor în alte scopuri decât în scopuri fiscale.
 Secțiunea a IX-a Punerea în aplicare efectivă
 În conformitate cu art. 291 alin. (4), România trebuie să dispună de norme și proceduri administrative menite să asigure punerea în aplicare eficace și respectarea procedurilor de raportare și de diligență fiscală menționate anterior, inclusiv:
-----------
-Partea introductivă a secțiunii a IX-a din anexa 1 a fost modificată de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme.
 1. norme care să împiedice orice Instituții Financiare, persoane sau intermediari, să adopte practici destinate să eludeze procedurile de raportare și de diligență fiscală;
-----------
-Pct. 1 al secțiunii a IX-a din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme.
 2. norme care impun Instituțiilor Financiare Raportoare să păstreze evidența măsurilor întreprinse și orice dovezi pe care s-au bazat în desfășurarea procedurilor sus-menționate, precum și să dispună de măsuri adecvate pentru obținerea acestor evidențe;
 3. proceduri administrative pentru a verifica respectarea de către Instituția Financiară Raportoare a procedurilor de raportare și de diligență fiscală; proceduri administrative pentru a monitoriza o Instituție Financiară Raportoare în cazul în care sunt raportate conturi nedocumentate;
-----------
-Pct. 3 al secțiunii a IX-a din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme.
 4. proceduri administrative pentru a se asigura că Entitățile și conturile definite în legislația națională drept Instituții Financiare care nu fac obiectul raportării și, respectiv, Conturi excluse prezintă, în continuare, un risc scăzut de a fi utilizate pentru evaziune fiscală; și
 5. dispoziții eficace de asigurare a respectării, pentru abordarea cazurilor de neconformitate.
 Secțiunea a X-a Date de punere în aplicare în ceea ce privește instituțiile financiare raportoare situate în Austria
 În cazul Instituțiilor Financiare Raportoare situate în Austria, toate trimiterile la "2016" și "2017" în prezenta anexă se interpretează drept trimiteri la "2017" și, respectiv, "2018".
 În cazul Conturilor preexistente deținute de Instituții Financiare Raportoare situate în Austria, toate trimiterile la "31 decembrie 2015" în prezenta anexă se interpretează drept trimiteri la "31 decembrie 2016".
+
+## Note
+
+> (la 01-01-2016, Titlul anexei 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme. )
+
+> (la 01-01-2016, Preambulul anexei 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme. )
+
+> (la 01-01-2016, Pct. 1 al lit. A, secțiunea I din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme. )
+
+> (la 01-01-2016, Lit. A, secțiunea II din anexa 1 a fost modificată de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme. )
+
+> (la 01-01-2016, Lit. D, secțiunea II din anexa 1 a fost modificată de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme. )
+
+> (la 01-01-2016, Lit. E, secțiunea II din anexa 1 a fost modificată de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme. )
+
+> (la 01-01-2016, Titlul secțiunii a III-a din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme. )
+
+> (la 01-01-2016, Titlul secțiunii a IV-a din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme. )
+
+> (la 01-01-2016, Titlul secțiunii a V-a din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme. )
+
+> (la 01-01-2016, Titlul secțiunii a VI-a din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme. )
+
+> (la 01-01-2016, Titlul secțiunii a VII-a din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme. )
+
+> (la 01-01-2016, Partea introductivă a primului alineat al secțiunii a VII-a din anexa 1 a fost modificată de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme. )
+
+> (la 01-01-2016, Lit. c) a pct. 9, lit. B a secțiunii a VIII-a din anexa 1 a fost modificată de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme. )
+
+> (la 01-01-2016, Pct. 1, lit. D a secțiunii a VIII-a din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme. )
+
+> (la 01-01-2016, Pct. 2, lit. E a secțiunii a VIII-a din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme. )
+
+> (la 01-01-2016, Pct. 4, lit. E a secțiunii a VIII-a din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme. )
+
+> (la 01-01-2016, Partea introductivă a secțiunii a IX-a din anexa 1 a fost modificată de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme. )
+
+> (la 01-01-2016, Pct. 1 al secțiunii a IX-a din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme. )
+
+> (la 01-01-2016, Pct. 3 al secțiunii a IX-a din anexa 1 a fost modificat de pct. 1 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin înlocuirea unei sintagme. )
