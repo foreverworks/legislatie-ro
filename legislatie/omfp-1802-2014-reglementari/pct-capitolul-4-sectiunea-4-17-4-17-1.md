@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "4.17.1"
 path: ["Capitolul 4","Secțiunea 4.17"]
-since: "2017-11-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/194310"
+since: "2019-07-19"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/215879"
 ---
 
 # Capitolul 4, Secțiunea 4.17, punctul 4.17.1
@@ -48,8 +48,6 @@ g) alte venituri financiare.
 (2) În cazul vânzării imobilizărilor financiare, pe seama veniturilor se înregistrează prețul de vânzare al acestora.
 (3) În cazul vânzării investițiilor pe termen scurt la un preț de cesiune mai mare decât valoarea lor contabilă, pe seama veniturilor se înregistrează câștigul rezultat din vânzarea acestora.
 (4) Pe seama veniturilor financiare (contul 768 «Alte venituri financiare») se recunosc diferența dintre valoarea imobilizărilor financiare dobândite și valoarea neamortizată a imobilizărilor care au constituit obiectul participării în natură la capitalul altor entități, precum și diferența dintre valoarea participațiilor primite ca urmare a participării cu creanțe la capitalul altor entități și valoarea nominală a creanțelor care fac obiectul participației, la data dobândirii acelor titluri. Similar se înregistrează și valoarea titlurilor primite fără plată, potrivit legii, acestea fiind recunoscute la valoarea justă.
-----------
-Alin. (4) al pct. 438 a fost modificat de pct. 24 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 Dispoziții tranzitorii
 439. - Sumele care, potrivit Reglementărilor contabile conforme cu directivele europene, aprobate prin Ordinul ministrului finanțelor publice nr. 3.055/2009, cu modificările și completările ulterioare, au fost reflectate în contul 106 "Rezerve", reprezentând diferența dintre valoarea acțiunilor dobândite și valoarea neamortizată a imobilizărilor care au constituit obiectul participării în natură la capitalul entităților la care se dețin respectivele titluri se reiau la venituri (contul 768 "Alte venituri financiare") la data scoaterii din evidență a respectivelor titluri.
 Venituri din vânzări de bunuri
@@ -77,3 +75,7 @@ a) dobânzile se recunosc periodic, în mod proporțional, pe măsura generării
 b) redevențele și chiriile se recunosc pe baza contabilității de angajamente, conform contractului;
 c) dividendele se recunosc atunci când este stabilit dreptul acționarului de a le încasa.
 (2) În cazul chiriilor se aplică, de asemenea, prevederile pct. 221-224.
+
+## Note
+
+> (la 12-01-2016, Alin. (4) al pct. 438 a fost modificat de pct. 24 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )

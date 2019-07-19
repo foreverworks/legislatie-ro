@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "4.5.4"
 path: ["Capitolul 4","Secțiunea 4.5"]
-since: "2017-11-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/194310"
+since: "2019-07-19"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/215879"
 ---
 
 # Capitolul 4, Secțiunea 4.5, punctul 4.5.4
@@ -20,11 +20,7 @@ Contabilitatea certificatelor verzi
 301. - (1) Prin excepție de la prevederile pct. 298 alin. (1), contravaloarea certificatelor verzi a căror tranzacționare este amânată conform prevederilor Legii nr. 220/2008 pentru stabilirea sistemului de promovare a producerii energiei din surse regenerabile de energie, republicată, cu modificările și completările ulterioare, se înregistrează în contul 266 "Certificate verzi amânate", pe seama veniturilor înregistrate în avans (contul 472 "Venituri înregistrate în avans"/analitic distinct). Evidențierea în contabilitate a contravalorii certificatelor verzi a căror tranzacționare este amânată se efectuează la data constatării dreptului de a le primi, la valoarea determinată în funcție de numărul de certificate verzi și prețul de tranzacționare al certificatelor verzi, publicat de operatorul pieței de energie electrică (S.C. OPCOM - S.A.).
 (2) Prin excepție de la regulile generale de înregistrare a deprecierilor, la sfârșitul exercițiului financiar, eventuala pierdere de valoare aferentă certificatelor verzi prevăzute la alin. (1) se recunoaște pe seama veniturilor înregistrate în avans (articol contabil 472 "Venituri înregistrate în avans"/analitic distinct = 266 "Certificate verzi amânate").
 (3) La sfârșitul exercițiului financiar, entitățile beneficiare de certificate verzi amânate, reflectate în contul 266 «Certificate verzi amânate», nu înregistrează în contabilitate eventualul plus de valoare aferent acestora, determinat în funcție de prețul de tranzacționare publicat de operatorul pieței de energie electrică (S.C. OPCOM - S.A.) pentru ultima tranzacție.
-----------
-Alin. (3) al pct. 301 a fost introdus de pct. 18 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 (4) La primirea certificatelor verzi, veniturile amânate se transferă în venituri ale perioadei (articol contabil 472 «Venituri înregistrate în avans»/analitic distinct = 7411 «Venituri din subvenții de exploatare aferente cifrei de afaceri»), la valoarea acestora rezultată în urma aplicării prevederilor alin. (2), cu reflectarea concomitentă a certificatelor verzi (articol contabil 507 «Certificate verzi primite» = 266 «Certificate verzi amânate»), la aceeași valoare rezultată în urma aplicării prevederilor alin. (2). Diferența dintre valoarea certificatelor verzi astfel determinată și valoarea stabilită în funcție de prețul de tranzacționare de la data primirii acestora reprezintă venit financiar (contul 768 «Alte venituri financiare») sau cheltuială financiară (contul 668 «Alte cheltuieli financiare»), după caz.
-----------
-Alin. (4) al pct. 301 a fost introdus de pct. 18 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 301^1.
 (1) Prevederile prezentei subsecțiuni, referitoare la contabilizarea certificatelor verzi primite de producătorii de energie electrică din surse regenerabile, potrivit legii, sunt aplicabile până la data de 31 martie 2017.
 (2) Începând cu data de 1 aprilie 2017 tratamentul contabil al certificatelor verzi se modifică conform alin. (3)-(6).
@@ -34,5 +30,9 @@ Alin. (4) al pct. 301 a fost introdus de pct. 18 al art. I din ORDINUL nr. 4.160
 (6) Certificatele verzi amânate de la tranzacționare și existente la data de 1 aprilie 2017 în soldul contului 266 «Certificate verzi amânate», respectiv 472 «Venituri înregistrate în avans»/analitic distinct, se evidențiază numeric în debitul contului 804 «Certificate verzi» și concomitent se efectuează operațiunea de stornare a contravalorii acestora (articol contabil 472 «Venituri înregistrate în avans»/analitic distinct = 266 «Certificate verzi amânate»).
 
 ## Note
+
+> (la 12-01-2016, Alin. (3) al pct. 301 a fost introdus de pct. 18 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
+
+> (la 12-01-2016, Alin. (4) al pct. 301 a fost introdus de pct. 18 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
 
 > (la 21-06-2017, Sectiunea 4.5 din Capitolul 4 a fost completata de Punctul 1, Articolul 8 din ORDINUL nr. 895 din 16 iunie 2017, publicat în MONITORUL OFICIAL nr. 463 din 21 iunie 2017 )

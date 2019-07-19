@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "2.5.1"
 path: ["Capitolul 2","Secțiunea 2.5"]
-since: "2019-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/206473"
+since: "2019-07-19"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/215879"
 ---
 
 # Capitolul 2, Secțiunea 2.5, punctul 2.5.1
@@ -38,8 +38,6 @@ b) entitățile care au avut ca politică contabilă transferul rezervei din ree
 (2) Entitățile care modifică politica contabilă aplicabilă imobilizărilor corporale în sensul că decid să treacă de la metoda reevaluării la metoda costului aplică prevederile alin. (1), prin excepție de la cerințele pct. 63 alin. (1).
 (3) Entitățile care, în baza prevederilor de la pct. 62, decid ca în cazul imobilizărilor corporale să treacă de la metoda reevaluării la metoda costului, vor urmări ca aplicarea acestei opțiuni să nu conducă la subevaluarea activelor respective, față de valoarea care ar fi fost recunoscută în bilanț dacă acele imobilizări corporale nu ar fi fost reevaluate.
 (4) Prevederile prezentului punct se aplică indiferent dacă reevaluarea a fost efectuată prin aplicarea unui indice sau prin recalcularea valorii nete a imobilizării.
-----------
-Pct. 62^1 a fost introdus de pct. 2 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 63. - (1) Efectele modificării politicilor contabile aferente exercițiilor financiare precedente se înregistrează pe seama rezultatului reportat (contul 1173 "Rezultatul reportat provenit din modificările politicilor contabile"), dacă efectele modificării pot fi cuantificate.
 (2) Efectele modificării politicilor contabile aferente exercițiului financiar curent se contabilizează pe seama conturilor de cheltuieli și venituri ale perioadei.
 (3) Dacă efectul modificării politicii contabile este imposibil de stabilit pentru perioadele trecute, modificarea politicilor contabile se efectuează pentru perioadele viitoare, începând cu exercițiul financiar curent și exercițiile financiare următoare celui în care s-a luat decizia modificării politicii contabile.
@@ -50,3 +48,5 @@ Pct. 62^1 a fost introdus de pct. 2 al art. I din ORDINUL nr. 4.160 din 31 decem
 ## Note
 
 > (la 01-01-2019, Alineatul (2) din Punctul 60. , Punctul 2.5.1. , Sectiunea 2.5 , Capitolul 2 a fost modificat de Punctul 3, Articolul I din ORDINUL nr. 3.456 din 1 noiembrie 2018, publicat în MONITORUL OFICIAL nr. 942 din 07 noiembrie 2018 )
+
+> (la 12-01-2016, Pct. 62^1 a fost introdus de pct. 2 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )

@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "4.13.2"
 path: ["Capitolul 4","Secțiunea 4.13"]
-since: "2017-11-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/194310"
+since: "2019-07-19"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/215879"
 ---
 
 # Capitolul 4, Secțiunea 4.13, punctul 4.13.2
@@ -17,5 +17,7 @@ Prime legate de capital
 (5) Prima de aport se calculează ca diferență între valoarea bunurilor aportate și valoarea nominală a capitalului social cu care au fost remunerate aceste aporturi.
 (6) Prima de conversie a obligațiunilor în acțiuni se calculează ca diferență între valoarea nominală a obligațiunilor corespunzătoare împrumuturilor obligatare și valoarea acțiunilor emise potrivit prevederilor contractuale, atunci când valoarea obligațiunilor depășește valoarea acțiunilor corespunzătoare.
 417^1. - Entitățile care participă la operațiuni de reorganizare, potrivit legii, și decid să păstreze rezervele constituite pentru scopuri fiscale, pot repune rezervele respective pe seama primelor de capital (articol contabil 1042 «Prime de fuziune/divizare» = 1068 «Alte rezerve»), în limita primelor aferente operațiunilor respective.
-----------
-Pct. 417^1 a fost introdus de pct. 22 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
+
+## Note
+
+> (la 12-01-2016, Pct. 417^1 a fost introdus de pct. 22 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )

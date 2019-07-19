@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "4.10.2"
 path: ["Capitolul 4","Secțiunea 4.10"]
-since: "2017-11-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/194310"
+since: "2019-07-19"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/215879"
 ---
 
 # Capitolul 4, Secțiunea 4.10, punctul 4.10.2
@@ -68,8 +68,10 @@ Provizioane pentru contracte cu titlu oneros
 Alte provizioane
 386. - (1) În categoria altor provizioane se includ provizioane constituite pentru:
 - alte beneficii pe care entitatea urmează să le plătească angajaților sau persoanelor dependente de aceștia, care nu sunt legate de restructurare, pensii sau terminarea contractului de muncă;
-----------
-Prima liniuță a alin. (1) al pct. 386 a fost modificată de pct. 21 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 - cheltuielile legate de protecția mediului înconjurător pentru: protejarea aerului; gestiunea apelor uzate; gestiunea deșeurilor, protejarea solului, a apelor subterane și a apelor de suprafață; protejarea biodiversității și a peisajului; alte activități de protejare a mediului înconjurător;
 - obligații asumate în comun cu o terță parte etc.
 (2) Provizioanele incluse la "Alte provizioane" trebuie descrise în notele explicative, dacă acestea sunt semnificative.
+
+## Note
+
+> (la 12-01-2016, Prima liniuță a alin. (1) al pct. 386 a fost modificată de pct. 21 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )

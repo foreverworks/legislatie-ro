@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "492"
 path: ["Capitolul 7"]
-since: "2019-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/206473"
+since: "2019-07-19"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/215879"
 ---
 
 # Capitolul 7, punctul 492
@@ -24,27 +24,27 @@ e) indicatori-cheie de performanță nefinanciară relevanți pentru activitatea
 (6) Declarația nefinanciară trebuie să conțină, în ceea ce privește aspectele legate de mediu, detalii privind impactul actual și previzibil al operațiunilor entității asupra mediului și, după caz, asupra sănătății și a siguranței, utilizarea de energie regenerabilă și neregenerabilă, emisiile de gaze cu efect de seră, utilizarea apei și poluarea aerului. În ceea ce privește aspectele sociale și de personal, informațiile furnizate în declarația nefinanciară se pot referi la acțiunile întreprinse pentru a asigura egalitatea de gen, punerea în aplicare a convențiilor fundamentale ale Organizației Internaționale a Muncii, condițiile de muncă, dialogul social, respectarea dreptului lucrătorilor de a fi informați și consultați, respectarea drepturilor sindicale, sănătatea și siguranța la locul de muncă, dialogul cu comunitățile locale și/sau acțiunile întreprinse pentru a asigura protecția și dezvoltarea acestor comunități. În ceea ce privește drepturile omului, combaterea corupției și a dării de mită, declarația nefinanciară poate include informații privind prevenirea abuzurilor în materie de drepturile omului și/sau privind instrumentele instituite pentru combaterea corupției și a dării de mită.
 (7) Declarația nefinanciară include, de asemenea, consecințele asupra schimbării climatice pe care le au activitatea entității și utilizarea bunurilor și serviciilor pe care aceasta le produce, ca și asupra angajamentelor sale în favoarea dezvoltării durabile, a luptei împotriva risipei alimentare și în favoarea luptei împotriva discriminării și a promovării diversității.
 (8) Informațiile solicitate potrivit prevederilor prezentului punct nu sunt limitative.
-----------
-Pct. 492^1 a fost introdus de pct. 2 al art. I din ORDINUL nr. 1.938 din 17 august 2016, publicat în MONITORUL OFICIAL nr. 680 din 2 septembrie 2016.
 492^2. - Se consideră că entitățile care îndeplinesc obligația prevăzută la pct. 492^1 și-au îndeplinit obligația legată de analiza informațiilor nefinanciare prevăzută la pct. 491 alin. (1).
-----------
-Pct. 492^2 a fost introdus de pct. 2 al art. I din ORDINUL nr. 1.938 din 17 august 2016, publicat în MONITORUL OFICIAL nr. 680 din 2 septembrie 2016.
 492^3. - O entitate care este filială este scutită de obligația prevăzută la pct. 492^1 dacă entitatea respectivă și filialele sale sunt incluse în raportul consolidat al administratorilor sau în raportul separat al unei alte entități, întocmit în conformitate cu prevederile pct. 492^1-492^5 și pct. 554-556.
-----------
-Pct. 492^3 a fost introdus de pct. 2 al art. I din ORDINUL nr. 1.938 din 17 august 2016, publicat în MONITORUL OFICIAL nr. 680 din 2 septembrie 2016.
 492^4. - (1) Dacă o entitate întocmește un raport separat corespunzător aceluiași exercițiu financiar, indiferent dacă acest raport se bazează sau nu pe cadrele naționale, ale Uniunii sau internaționale, care cuprinde informațiile cerute pentru declarația nefinanciară, așa cum se prevede la pct. 492^1, entitatea respectivă este scutită de obligația de a întocmi declarația nefinanciară prevăzută la pct. 492^1, cu condiția ca acest raport separat:
 a) să fie publicat împreună cu raportul administratorilor, în conformitate cu prevederile secțiunii 9.1. «Obligația generală de publicare»; sau
 b) să fie pus la dispoziția publicului într-un termen rezonabil care să nu depășească 6 luni de la data bilanțului, pe site-ul entității, și să fie menționat în raportul administratorilor.
 (2) Prevederile pct. 492^2 se aplică similar și entităților care elaborează un raport separat, astfel cum se prevede la alin. (1).
-----------
-Pct. 492^4 a fost introdus de pct. 2 al art. I din ORDINUL nr. 1.938 din 17 august 2016, publicat în MONITORUL OFICIAL nr. 680 din 2 septembrie 2016.
 492^5. - Auditorul statutar sau firma de audit statutar verifică dacă s-a furnizat declarația nefinanciară menționată la pct. 492^1 sau raportul separat menționat la pct. 492^4.
-----------
-Pct. 492^5 a fost introdus de pct. 2 al art. I din ORDINUL nr. 1.938 din 17 august 2016, publicat în MONITORUL OFICIAL nr. 680 din 2 septembrie 2016.
 492^6. - La prezentarea informațiilor nefinanciare este avută în vedere Comunicarea Comisiei Europene «Ghid privind raportarea informațiilor nefinanciare (metodologia de raportare a informațiilor nefinanciare) (2017/C 215/01)», publicată în Jurnalul Oficial al Uniunii Europene, seria C, nr. 215 din data de 5 iulie 2017.
 
 ## Note
 
 > (la 01-01-2019, Partea introductivă a Alineatului (1), Punctul 492^1. din Capitolul 7 a fost modificată de Punctul 7, Articolul I din ORDINUL nr. 3.456 din 1 noiembrie 2018, publicat în MONITORUL OFICIAL nr. 942 din 07 noiembrie 2018 )
+
+> (la 01-01-2017, Pct. 492^1 a fost introdus de pct. 2 al art. I din ORDINUL nr. 1.938 din 17 august 2016, publicat în MONITORUL OFICIAL nr. 680 din 2 septembrie 2016. )
+
+> (la 01-01-2017, Pct. 492^2 a fost introdus de pct. 2 al art. I din ORDINUL nr. 1.938 din 17 august 2016, publicat în MONITORUL OFICIAL nr. 680 din 2 septembrie 2016. )
+
+> (la 01-01-2017, Pct. 492^3 a fost introdus de pct. 2 al art. I din ORDINUL nr. 1.938 din 17 august 2016, publicat în MONITORUL OFICIAL nr. 680 din 2 septembrie 2016. )
+
+> (la 01-01-2017, Pct. 492^4 a fost introdus de pct. 2 al art. I din ORDINUL nr. 1.938 din 17 august 2016, publicat în MONITORUL OFICIAL nr. 680 din 2 septembrie 2016. )
+
+> (la 01-01-2017, Pct. 492^5 a fost introdus de pct. 2 al art. I din ORDINUL nr. 1.938 din 17 august 2016, publicat în MONITORUL OFICIAL nr. 680 din 2 septembrie 2016. )
 
 > (la 23-01-2018, Capitolul 7 a fost completat de Punctul 3, Articolul 13 din ORDINUL nr. 470 din 11 ianuarie 2018, publicat în MONITORUL OFICIAL nr. 66 din 23 ianuarie 2018 )

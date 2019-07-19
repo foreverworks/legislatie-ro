@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "314"
 path: ["Capitolul 4","Secțiunea 4.6"]
-since: "2017-11-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/194310"
+since: "2019-07-19"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/215879"
 ---
 
 # Capitolul 4, Secțiunea 4.6, punctul 314
@@ -21,8 +21,6 @@ Dispoziții tranzitorii
 316. - (1) La aplicarea pentru prima dată a prezentelor reglementări, sumele reprezentând avansuri acordate pentru imobilizări corporale, respectiv necorporale, se preiau în conturile 4093 "Avansuri acordate pentru imobilizări corporale" și 4094 "Avansuri acordate pentru imobilizări necorporale", la valoarea rezultată din evaluarea efectuată la 31 decembrie 2014, potrivit Reglementărilor contabile conforme cu directivele europene, aprobate prin Ordinul ministrului finanțelor publice nr. 3.055/2009, cu modificările și completările ulterioare.
 (2) Începând cu data de 1 ianuarie 2015, sumele înregistrate în conturile menționate la alin. (1), precum și cele reflectate în conturile 409 "Furnizori - debitori" și 419 "Clienți - creditori", nu mai fac obiectul evaluării în funcție de cursul valutar, la finele lunii, respectiv la finele exercițiului financiar.
 316^1. - Prevederile pct. 316 alin. (2) se aplică, de asemenea, avansurilor în valută acordate entităților afiliate, asociate și entităților controlate în comun, respectiv încasate de la acestea.
-----------
-Pct. 316^1 a fost introdus de pct. 19 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 Operațiuni în valută
 317. - (1) În înțelesul prezentelor reglementări, o tranzacție în valută este o tranzacție care este exprimată sau necesită decontarea într-o altă monedă decât moneda națională (leu), inclusiv tranzacțiile rezultate atunci când o entitate:
 a) cumpără sau vinde bunuri sau servicii al căror preț este exprimat în valută;
@@ -76,8 +74,6 @@ b) poate fi făcută o estimare certă a obligației.
 338. - (1) Sumele datorate și neachitate personalului până la sfârșitul exercițiului financiar (concediile de odihnă și alte drepturi de personal), respectiv eventualele sume care urmează să fie încasate de la acesta, aferente exercițiului în curs, dar care urmează a fi plătite/încasate în exercițiul financiar următor, se înregistrează ca alte datorii și creanțe în legătură cu personalul.
 (2) Concediile de odihnă se înregistrează pe seama datoriilor atunci când suma lor este comensurată în baza statelor de salarii sau a altor documente care să justifice suma respectivă. În lipsa acestora, sumele reprezentând concedii de odihnă se recunosc pe seama provizioanelor. Prevederile prezentului alineat referitoare la recunoașterea unor obligații față de salariați, pe seama datoriilor sau a provizioanelor, se aplică și în cazul bonusurilor acordate angajaților.
 (2^1) La înregistrarea în contabilitate a concediilor de odihnă sunt avute în vedere prevederile legislației în vigoare, referitoare la modalitatea de efectuare a acestora.
-----------
-Alin. (2^1) al pct. 338 a fost introdus de pct. 20 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 (3) Debitele provenite din avansuri de trezorerie nedecontate, din distribuiri de uniforme și echipamente de lucru, precum și debitele provenite din pagube materiale, amenzile și penalitățile stabilite în baza unor hotărâri ale instanțelor judecătorești, și alte creanțe față de personalul entității se înregistrează ca alte creanțe în legătură cu personalul.
 339. - (1) Beneficiile sub forma acțiunilor proprii ale entității (sau alte instrumente de capitaluri proprii), acordate angajaților sunt înregistrate distinct (contul 643 "Cheltuieli cu remunerarea în instrumente de capitaluri proprii"), în contrapartida conturilor de capitaluri proprii (1031 "Beneficii acordate angajaților sub forma instrumentelor de capitaluri proprii"), la valoarea justă a respectivelor instrumente de capitaluri proprii, de la data acordării acelor beneficii. Recunoașterea cheltuielilor aferente muncii prestate de angajați are loc în momentul prestării acesteia.
 (2) Data acordării beneficiilor reprezintă data la care entitatea și angajații beneficiari ai respectivelor instrumente înțeleg și acceptă termenii și condițiile tranzacției, cu mențiunea că, dacă respectivul acord face obiectul unui proces de aprobare ulterioară (de exemplu, de către acționari), data acordării beneficiilor este data la care este obținută respectiva aprobare.
@@ -117,5 +113,9 @@ Dacă la sfârșitul lunii sau perioadei de raportare, conturile de datorii faț
 353. - Pentru deprecierea creanțelor din conturile de clienți, decontări în cadrul grupului și debitori, cu ocazia inventarierii la sfârșitul exercițiului financiar, se reflectă ajustări pentru pierdere de valoare.
 
 ## Note
+
+> (la 12-01-2016, Pct. 316^1 a fost introdus de pct. 19 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
+
+> (la 12-01-2016, Alin. (2^1) al pct. 338 a fost introdus de pct. 20 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
 
 > (la 01-02-2017, Sectiunea 4.6 din Capitolul 4 a fost completata de Punctul 8, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )

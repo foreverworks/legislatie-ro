@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "4.5.2"
 path: ["Capitolul 4","Secțiunea 4.5"]
-since: "2017-11-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/194310"
+since: "2019-07-19"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/215879"
 ---
 
 # Capitolul 4, Secțiunea 4.5, punctul 4.5.2
@@ -18,8 +18,6 @@ c) sub formă de materii prime, materiale și alte consumabile care urmează să
 (3) În cazul în care construcțiile sunt realizate în scopul exploatării pe termen lung, de către entitatea care le-a realizat, ele reprezintă imobilizări.
 (4) Terenurile cumpărate în scopul construirii pe acestea de construcții destinate vânzării, se înregistrează la stocuri.
 273. - Abrogat.
-----------
-Pct. 273 a fost abrogat de pct. 17 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 274. - (1) În cazul în care un activ care a fost inițial recunoscut la terenuri este folosit ulterior pentru construirea de ansambluri de locuințe destinate vânzării, valoarea terenului se evidențiază distinct la stocuri, la valoarea de înregistrare în contabilitate.
 (2) Dacă terenul a fost reevaluat, concomitent cu schimbarea naturii activului, rezerva din reevaluare corespunzătoare acestuia se transferă în contul 1175 "Rezultatul reportat reprezentând surplusul realizat din rezerve din reevaluare".
 275. - În cazul activelor de natura ansamblurilor sau complexurilor de locuințe care inițial erau destinate vânzării și care ulterior își schimbă destinația, urmând a fi folosite de entitate pe o perioadă îndelungată sau să fie închiriate unor terți, în contabilitate se înregistrează un transfer de la stocuri la imobilizări corporale. Transferul se efectuează la data schimbării destinației, la valoarea la care activele erau înregistrate în contabilitate (reprezentată de cost).
@@ -105,6 +103,8 @@ Acest coeficient se înmulțește cu valoarea bunurilor ieșite din gestiune la 
 292. - Activele de natura stocurilor nu trebuie reflectate în bilanț la o valoare mai mare decât valoarea care se poate obține prin utilizarea sau vânzarea lor. În acest scop, valoarea stocurilor se diminuează până la valoarea realizabilă netă, prin reflectarea unei ajustări pentru depreciere.
 
 ## Note
+
+> (la 12-01-2016, Pct. 273 a fost abrogat de pct. 17 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
 
 > (la 01-02-2017, Sectiunea 4.5 din Capitolul 4 a fost completata de Punctul 6, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
 

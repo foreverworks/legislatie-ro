@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "597"
 path: ["Capitolul 16"]
-since: "2018-09-17"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/204674"
+since: "2019-07-19"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/215879"
 ---
 
 # Capitolul 16, punctul 597
@@ -821,8 +821,6 @@ Contul 345 «Produse finite» este un cont de activ.
 - valoarea la preț de înregistrare a produselor finite trimise la terți (354);
 - valoarea produselor finite donate sau distruse prin calamități (658).
 Soldul contului reprezintă valoarea la preț de înregistrare a produselor finite existente în stoc la sfârșitul perioadei.
-----------
-Funcțiunea contului 345 din Cap. 16 a fost modificată de art. 9 din ORDINUL nr. 773 din 1 iulie 2015, publicat în MONITORUL OFICIAL nr. 509 din 9 iulie 2015.
 Contul 346 "Produse reziduale"
 Cu ajutorul acestui cont se ține evidența existenței și mișcării stocurilor de produse reziduale (rebuturi, materiale recuperabile sau deșeuri).
 Contul 346 "Produse reziduale" este un cont de activ.
@@ -847,8 +845,6 @@ Contul 347 «Produse agricole» este un cont de activ.
 - valoarea la preț de înregistrare a produselor agricole trimise la terți (354);
 - valoarea produselor agricole donate sau distruse prin calamități (658).
 Soldul contului reprezintă valoarea la preț de înregistrare a produselor agricole existente în stoc la sfârșitul perioadei.
-----------
-Funcțiunea contului 347 din Cap. 16 a fost modificată de art. 9 din ORDINUL nr. 773 din 1 iulie 2015, publicat în MONITORUL OFICIAL nr. 509 din 9 iulie 2015.
 Contul 348 «Diferențe de preț la produse»*26)
 Cu ajutorul acestui cont se ține evidența diferențelor între prețul standard (prestabilit) și costul de producție al produselor.
 Contul 348 «Diferențe de preț la produse» este un cont rectificativ al valorii de înregistrare a produselor.
@@ -859,8 +855,6 @@ Contul 348 «Diferențe de preț la produse» este un cont rectificativ al valor
 - diferențele de preț în minus sau favorabile aferente produselor intrate în gestiune din producție proprie (711);
 - diferențele de preț în plus sau nefavorabile repartizate asupra produselor ieșite din gestiune (711).
 Soldul contului reprezintă diferențele de preț aferente produselor existente în stoc.
-----------
-Funcțiunea contului 348 din Cap. 16 a fost modificată de art. 9 din ORDINUL nr. 773 din 1 iulie 2015, publicat în MONITORUL OFICIAL nr. 509 din 9 iulie 2015.
 GRUPA 35 "STOCURI AFLATE LA TERȚI"
 Din grupa 35 "Stocuri aflate la terți" fac parte:
 Contul 351 "Materii și materiale aflate la terți"
@@ -902,8 +896,6 @@ Contul 361 «Active biologice de natura stocurilor» este un cont de activ.
 - valoarea la preț de înregistrare a activelor biologice de natura stocurilor vândute ca atare (371);
 - valoarea pierderilor din calamități (658).
 Soldul contului reprezintă valoarea la preț de înregistrare a activelor biologice de natura stocurilor existente în stoc la sfârșitul perioadei.
-----------
-Funcțiunea contului 361 din Cap. 16 a fost modificată de art. 9 din ORDINUL nr. 773 din 1 iulie 2015, publicat în MONITORUL OFICIAL nr. 509 din 9 iulie 2015.
 Contul 368 «Diferențe de preț la active biologice de natura stocurilor»*27)
 Cu ajutorul acestui cont se ține evidența diferențelor, în plus sau nefavorabile, respectiv în minus sau favorabile, între prețul standard (prestabilit) și costul de achiziție, respectiv costul de producție.
 Contul 368 «Diferențe de preț la active biologice de natura stocurilor» este un cont rectificativ al valorii de înregistrare a activelor biologice de natura stocurilor.
@@ -919,8 +911,6 @@ Contul 368 «Diferențe de preț la active biologice de natura stocurilor» este
 - diferențele de preț în plus sau nefavorabile aferente activelor biologice de natura stocurilor incluse pe cheltuieli (606);
 - diferențele de preț în plus sau nefavorabile repartizate asupra activelor biologice de natura stocurilor ieșite din gestiune, din producție proprie (711).
 Soldul contului reprezintă diferențele de preț aferente activelor biologice de natura stocurilor existente în stoc.
-----------
-Funcțiunea contului 368 din Cap. 16 a fost modificată de art. 9 din ORDINUL nr. 773 din 1 iulie 2015, publicat în MONITORUL OFICIAL nr. 509 din 9 iulie 2015.
 GRUPA 37 "MĂRFURI"
 Din grupa 37 "Mărfuri" fac parte:
 Contul 371 "Mărfuri"
@@ -1594,8 +1584,6 @@ Contul 466 «Decontări din operațiuni de fiducie»
 Cu ajutorul acestui cont se ține evidența datoriilor, respectiv a creanțelor rezultate din operațiuni de fiducie.
 Contul 466 «Decontări din operațiuni de fiducie» este un cont bifuncțional.
 Soldul creditor al contului reprezintă sume datorate din operațiuni de fiducie, iar soldul debitor, sume reprezentând creanțe din operațiuni de fiducie.
-----------
-Funcțiunea contului 466 de la cap. 16 a fost introdusă de pct. 36 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 GRUPA 47 "CONTURI DE SUBVENȚII, REGULARIZARE ȘI ASIMILATE"
 Din grupa 47 "Conturi de subvenții, regularizare și asimilate" fac parte:
 Contul 471 "Cheltuieli înregistrate în avans"
@@ -1666,6 +1654,14 @@ Contul 482 "Decontări între subunități" este un cont bifuncțional.
 Soldul debitor reprezintă sumele de încasat de la alte subunități, iar soldul creditor, sumele datorate pentru operațiuni față de subunități ale aceleiași entități.
 GRUPA 49 "AJUSTĂRI PENTRU DEPRECIEREA CREANȚELOR"
 Din grupa 49 "Ajustări pentru deprecierea creanțelor" fac parte:
+Contul 490 «Ajustări pentru deprecierea creanțelor reprezentând avansuri acordate furnizorilor»
+Cu ajutorul acestui cont se ține evidența ajustărilor constituite pentru deprecierea creanțelor reprezentând avansuri acordate furnizorilor.
+Contul 490 «Ajustări pentru deprecierea creanțelor reprezentând avansuri acordate furnizorilor» este un cont de pasiv.
+În creditul contului 490 «Ajustări pentru deprecierea creanțelor reprezentând avansuri acordate furnizorilor» se înregistrează:
+- valoarea ajustărilor constituite pentru deprecierea creanțelor reprezentând avansuri acordate furnizorilor (681).
+În debitul contului 490 «Ajustări pentru deprecierea creanțelor reprezentând avansuri acordate furnizorilor» se înregistrează:
+- diminuarea sau anularea ajustărilor constituite pentru deprecierea creanțelor reprezentând avansuri acordate furnizorilor (781).
+Soldul contului reprezintă ajustările pentru depreciere constituite.
 Contul 491 "Ajustări pentru deprecierea creanțelor - clienți"
 Cu ajutorul acestui cont se ține evidența ajustărilor constituite pentru deprecierea creanțelor din conturile de clienți.
 Contul 491 "Ajustări pentru deprecierea creanțelor - clienți" este un cont de pasiv.
@@ -2146,8 +2142,6 @@ GRUPA 65 "ALTE CHELTUIELI DE EXPLOATARE"
 Din grupa 65 "Alte cheltuieli de exploatare" fac parte:
 Contul 651 «Cheltuieli din operațiuni de fiducie»
 Cu ajutorul acestui cont se ține evidența cheltuielilor rezultate din operațiuni de fiducie.
-----------
-Funcțiunea contului 651 de la cap. 16 a fost introdusă de pct. 36 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 Contul 652 "Cheltuieli cu protecția mediului înconjurător"
 Cu ajutorul acestui cont se ține evidența cheltuielilor cu protecția mediului înconjurător, aferente perioadei.
 În debitul contului 652 "Cheltuieli cu protecția mediului înconjurător" se înregistrează:
@@ -2232,6 +2226,7 @@ Cu ajutorul acestui cont se ține evidența cheltuielilor de exploatare privind 
 - valoarea ajustărilor pentru deprecierea fondului comercial (2071);
 - valoarea ajustărilor pentru deprecierea stocurilor și a producției în curs de execuție, constituite sau majorate (391 la 398);
 - valoarea ajustărilor pentru deprecierea creanțelor neîncasabile și a clienților dubioși, rău-platnici sau în litigiu, constituite sau majorate (491, 496).
+- valoarea ajustărilor pentru deprecierea creanțelor reprezentând avansuri acordate furnizorilor (490)
 Contul 686 «Cheltuieli financiare privind amortizările, provizioanele și ajustările pentru pierdere de valoare»
 Cu ajutorul acestui cont se ține evidența cheltuielilor financiare cu amortizările, provizioanele și ajustările pentru pierdere de valoare.
 În debitul contului 686 «Cheltuieli financiare privind amortizările, provizioanele și ajustările pentru pierdere de valoare» se înregistrează:
@@ -2241,8 +2236,6 @@ Cu ajutorul acestui cont se ține evidența cheltuielilor financiare cu amortiz�
 - valoarea ajustărilor pentru pierderea de valoare a investițiilor pe termen scurt, constituite sau majorate (591, 595, 596, 598);
 - valoarea diferenței dintre suma plătită la achiziția titlurilor de stat și suma rambursată la scadență, aferente titlurilor de stat, amortizată (471);
 - valoarea primelor de rambursare a obligațiunilor și a altor datorii, amortizate (169).
-----------
-Funcțiunea contului 686 din cap. 16 a fost modificată de pct. 37 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 GRUPA 69 "CHELTUIELI CU IMPOZITUL PE PROFIT ȘI ALTE IMPOZITE"
 Din grupa 69 "Cheltuieli cu impozitul pe profit și alte impozite" fac parte:
 Contul 691 "Cheltuieli cu impozitul pe profit"
@@ -2344,8 +2337,6 @@ Cu ajutorul acestui cont se ține evidența costului de producție al produselor
 - diferențele de preț în plus sau nefavorabile aferente activelor biologice de natura stocurilor ieșite din gestiune, din producție proprie (368);
 - diferențele de preț în minus sau favorabile aferente produselor intrate în gestiune (348);
 - diferențele de preț în minus sau favorabile aferente activelor biologice de natura stocurilor intrate în gestiune, din producție proprie (368).
-----------
-Funcțiunea contului 711 din Cap. 16 a fost modificată de art. 9 din ORDINUL nr. 773 din 1 iulie 2015, publicat în MONITORUL OFICIAL nr. 509 din 9 iulie 2015.
 Contul 712 "Venituri aferente costurilor serviciilor în curs de execuție"
 Cu ajutorul acestui cont se ține evidența costului de producție al serviciilor în curs de execuție, precum și variația acestuia.
 În creditul contului 712 "Venituri aferente costurilor serviciilor în curs de execuție" se înregistrează:
@@ -2378,8 +2369,6 @@ GRUPA 75 "ALTE VENITURI DIN EXPLOATARE"
 Din grupa 75 "Alte venituri din exploatare" fac parte:
 Contul 751 «Venituri din operațiuni de fiducie»
 Cu ajutorul acestui cont se ține evidența veniturilor rezultate din operațiuni de fiducie.
-----------
-Funcțiunea contului 751 de la cap. 16 a fost introdusă de pct. 36 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 Contul 754 "Venituri din creanțe reactivate și debitori diverși"
 Cu ajutorul acestui cont se ține evidența creanțelor reactivate privind clienții și debitorii diverși.
 În creditul contului 754 "Venituri din creanțe reactivate și debitori diverși" se înregistrează:
@@ -2456,11 +2445,7 @@ Contul 768 "Alte venituri financiare" funcționează similar celorlalte conturi 
 - diferențele favorabile din evaluarea, la încheierea exercițiului financiar, a valorilor mobiliare pe termen scurt admise la tranzacționare pe o piață reglementată (501, 506);
 - partea cuvenită investitorului din profitul înregistrat în exercițiul financiar curent de entitățile asociate și entitățile controlate în comun, cu ocazia consolidării prin metoda punerii în echivalență a participațiilor deținute de investitor în aceste entități (264).
 GRUPA 78 "VENITURI DIN PROVIZIOANE, AMORTIZĂRI ȘI AJUSTĂRI PENTRU DEPRECIERE SAU PIERDERE DE VALOARE"
-----------
-Denumirea grupei 78 a fost modificată de pct. 34 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 Din grupa 78 "Venituri din provizioane, amortizări și ajustări pentru depreciere sau pierdere de valoare" fac parte:
-----------
-Denumirea grupei 78 a fost modificată de pct. 34 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 Contul 781 "Venituri din provizioane și ajustări pentru depreciere privind activitatea de exploatare"
 Cu ajutorul acestui cont se ține evidența veniturilor obținute din diminuarea sau anularea provizioanelor, a ajustărilor pentru deprecierea imobilizărilor corporale și necorporale, a activelor circulante, precum și a veniturilor corespunzătoare fondului comercial negativ.
 În creditul contului 781 "Venituri din provizioane și ajustări pentru depreciere privind activitatea de exploatare" se înregistrează:
@@ -2469,6 +2454,7 @@ Cu ajutorul acestui cont se ține evidența veniturilor obținute din diminuarea
 - sumele reprezentând diminuarea sau anularea ajustărilor pentru deprecierea stocurilor și producției în curs de execuție (391 la 398);
 - sumele reprezentând diminuarea sau anularea ajustărilor pentru deprecierea creanțelor - clienți (491, 496);
 - cota-parte din fondul comercial negativ, transferată la venituri (2075).
+- sumele reprezentând diminuarea sau anularea ajustărilor pentru deprecierea creanțelor corespunzătoare avansurilor acordate furnizorilor (490).
 Funcțiunea contului 786 - eliminată
 ----------
 Funcțiunea contului 786 din cap. 16 a fost eliminată de pct. 36 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
@@ -2479,8 +2465,6 @@ Cu ajutorul acestui cont se ține evidența veniturilor financiare din amortizar
 - sumele reprezentând diminuarea sau anularea ajustărilor pentru deprecierea creanțelor - decontări în cadrul grupului și cu acționarii/asociații (495);
 - sumele reprezentând diminuarea sau anularea ajustărilor pentru pierderea de valoare a conturilor de trezorerie (591, 595, 596, 598);
 - valoarea diferențelor favorabile aferente titlurilor de stat achiziționate, amortizate (472).
-----------
-Funcțiunea contului 786 din cap. 16 a fost introdusă de pct. 36 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 CLASA 8 "CONTURI SPECIALE"
 Din clasa 8 "Conturi speciale" fac parte două grupe de conturi: grupa 80 "Conturi în afara bilanțului" și grupa 89 "Bilanț".
 Pentru grupa 80 "Conturi în afara bilanțului" se folosește metoda de înregistrare în partidă simplă, conform căreia înregistrările se fac în debitul și creditul unui singur cont, fără folosirea de conturi corespondente.
@@ -2509,8 +2493,6 @@ Contul 8033 «Valori materiale primite în păstrare sau custodie»
 Cu ajutorul acestui cont se ține evidența valorilor materiale (materii prime și materiale, mărfuri, imobilizări corporale etc.) primite temporar spre păstrare sau în custodie pe bază de act de predare-primire (scoatere) din custodie, încheiat în acest scop.
 În debitul contului 8033 «Valori materiale primite în păstrare sau custodie» se înregistrează, la prețurile prevăzute în documentele încheiate, valorile materiale primite în custodie sau păstrare temporară, iar în credit, la aceleași prețuri, valorile materiale ieșite din custodie sau păstrare ca urmare a restituirii, achiziționării pentru nevoile entității, distrugerii din cauza calamităților, lipsurile la inventar etc.
 Soldul contului reprezintă valoarea materialelor primite în păstrare sau custodie, existente la un moment dat.
-----------
-Funcțiunea contului 8033 din cap. 16 a fost modificată de pct. 37 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 Contul 8034 "Debitori scoși din activ, urmăriți în continuare"
 Cu ajutorul acestui cont se ține evidența debitorilor care au fost scoși din activul entității, ca insolvabili sau dispăruți, care, în conformitate cu dispozițiile legale, trebuie urmăriți în continuare până la reactivare ori împlinirea termenului de prescripție.
 În debitul contului 8034 "Debitori scoși din activ, urmăriți în continuare" se înregistrează sumele datorate de debitorii insolvabili sau dispăruți, scoși din activ, iar în credit, sumele reactivate ca urmare a revenirii debitorilor la starea de solvabilitate ori sumele ale căror termene de urmărire s-au prescris.
@@ -2574,6 +2556,16 @@ Cu ajutorul acestui cont se asigură închiderea tuturor conturilor.
 
 ## Note
 
+> (la 09-07-2015, Funcțiunea contului 345 din Cap. 16 a fost modificată de art. 9 din ORDINUL nr. 773 din 1 iulie 2015, publicat în MONITORUL OFICIAL nr. 509 din 9 iulie 2015. )
+
+> (la 09-07-2015, Funcțiunea contului 347 din Cap. 16 a fost modificată de art. 9 din ORDINUL nr. 773 din 1 iulie 2015, publicat în MONITORUL OFICIAL nr. 509 din 9 iulie 2015. )
+
+> (la 09-07-2015, Funcțiunea contului 348 din Cap. 16 a fost modificată de art. 9 din ORDINUL nr. 773 din 1 iulie 2015, publicat în MONITORUL OFICIAL nr. 509 din 9 iulie 2015. )
+
+> (la 09-07-2015, Funcțiunea contului 361 din Cap. 16 a fost modificată de art. 9 din ORDINUL nr. 773 din 1 iulie 2015, publicat în MONITORUL OFICIAL nr. 509 din 9 iulie 2015. )
+
+> (la 09-07-2015, Funcțiunea contului 368 din Cap. 16 a fost modificată de art. 9 din ORDINUL nr. 773 din 1 iulie 2015, publicat în MONITORUL OFICIAL nr. 509 din 9 iulie 2015. )
+
 > (la 01-02-2017, Capitolul 16 a fost modificat de Punctul 16, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
 
 > (la 18-07-2018, Denumirea contului 441 a fost modificată de Punctul 1, Articolul 8 din ORDINUL nr. 2.531 din 11 iulie 2018, publicat în MONITORUL OFICIAL nr. 623 din 18 iulie 2018 )
@@ -2586,13 +2578,43 @@ Cu ajutorul acestui cont se asigură închiderea tuturor conturilor.
 
 > (la 17-09-2018, Funcțiunea contului 463 din Capitolul 16 a fost introdusă de Punctul 3, Articolul I din ORDINUL nr. 3.067 din 10 septembrie 2018, publicat în MONITORUL OFICIAL nr. 792 din 17 septembrie 2018 )
 
+> (la 12-01-2016, Funcțiunea contului 466 de la cap. 16 a fost introdusă de pct. 36 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
+
+> (la 19-07-2019, Capitolul 16 a fost completat de Alineatul (2) al art. 8 din ORDINUL nr. 2.493 din 8 iulie 2019, publicat în MONITORUL OFICIAL nr. 596 din 19 iulie 2019 )
+
+> Potrivit art. 13 din ORDINUL nr. 2.493 din 8 iulie 2019, publicat în Monitorul Oficial nr. 596 din 19 iulie 2019, prevederile se aplică începând cu situațiile financiare ale exercițiului financiar al anului 2019.
+
+> (la 12-01-2016, Funcțiunea contului 651 de la cap. 16 a fost introdusă de pct. 36 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
+
 > (la 23-01-2018, Elementul „valoarea dobânzilor repartizate pe cheltuieli pentru operațiunile de cumpărare cu plata în rate (471)“ din funcțiunea contului 666 din cadrul Capitolului 16 a fost eliminat de Punctul 7, Articolul 13 din ORDINUL nr. 470 din 11 ianuarie 2018, publicat în MONITORUL OFICIAL nr. 66 din 23 ianuarie 2018 )
 
+> (la 19-07-2019, Ultima liniuță din funcțiunea contului 681 a fost introdusă de Alineatul (3) al art. 8 din ORDINUL nr. 2.493 din 8 iulie 2019, publicat în MONITORUL OFICIAL nr. 596 din 19 iulie 2019 )
+
+> Potrivit art. 13 din ORDINUL nr. 2.493 din 8 iulie 2019, publicat în Monitorul Oficial nr. 596 din 19 iulie 2019, prevederile se aplică începând cu situațiile financiare ale exercițiului financiar al anului 2019.
+
+> (la 12-01-2016, Funcțiunea contului 686 din cap. 16 a fost modificată de pct. 37 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
+
+> (la 09-07-2015, Funcțiunea contului 711 din Cap. 16 a fost modificată de art. 9 din ORDINUL nr. 773 din 1 iulie 2015, publicat în MONITORUL OFICIAL nr. 509 din 9 iulie 2015. )
+
+> (la 12-01-2016, Funcțiunea contului 751 de la cap. 16 a fost introdusă de pct. 36 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
+
 > (la 23-01-2018, Elementul „valoarea dobânzilor înregistrate pe venituri, pentru operațiunile de vânzare cu plata în rate (472)“ din funcțiunea contului 766 din cadrul Capitolului 16 a fost eliminat de Punctul 8, Articolul 13 din ORDINUL nr. 470 din 11 ianuarie 2018, publicat în MONITORUL OFICIAL nr. 66 din 23 ianuarie 2018 )
+
+> (la 12-01-2016, Denumirea grupei 78 a fost modificată de pct. 34 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
+
+> (la 12-01-2016, Denumirea grupei 78 a fost modificată de pct. 34 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
+
+> (la 19-07-2019, Ultima liniuță din funcțiunea contului 781 a fost introdusă de Alineatul (4) al art. 8 din ORDINUL nr. 2.493 din 8 iulie 2019, publicat în MONITORUL OFICIAL nr. 596 din 19 iulie 2019 )
+
+> Potrivit art. 13 din ORDINUL nr. 2.493 din 8 iulie 2019, publicat în Monitorul Oficial nr. 596 din 19 iulie 2019, prevederile se aplică începând cu situațiile financiare ale exercițiului financiar al anului 2019.
+
+> (la 12-01-2016, Funcțiunea contului 786 din cap. 16 a fost introdusă de pct. 36 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
 
 > (la 01-02-2017, Contul 8031 Imobilizări corporale luate cu chirie a fost eliminat de Punctul 15, Articolul 12 ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
 
 > (la 01-02-2017, Capitolul 16 a fost completat de Punctul 15, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
+
+> (la 12-01-2016, Funcțiunea contului 8033 din cap. 16 a fost modificată de pct. 37 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
 
 > (la 01-02-2017, Capitolul 16 a fost modificat de Punctul 16, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
 

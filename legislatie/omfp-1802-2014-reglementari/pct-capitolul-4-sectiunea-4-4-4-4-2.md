@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "4.4.2"
 path: ["Capitolul 4","Secțiunea 4.4"]
-since: "2017-11-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/194310"
+since: "2019-07-19"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/215879"
 ---
 
 # Capitolul 4, Secțiunea 4.4, punctul 4.4.2
@@ -128,11 +128,7 @@ Dispoziții tranzitorii
 175. - (1) La aplicarea pentru prima dată a prezentelor reglementări, soldul contului 233 "Imobilizări necorporale în curs de execuție" se transferă fie asupra contului 1176 "Rezultatul reportat provenit din trecerea la aplicarea reglementărilor contabile conforme cu directivele europene", fie în contul 203 "Cheltuieli de dezvoltare" sau contul 208 "Alte imobilizări necorporale", în funcție de stadiul realizării proiectului și de modul de îndeplinire a condițiilor de recunoaștere a acestuia ca activ.
 (2) Eventualele ajustări pentru deprecierea imobilizărilor necorporale în curs de execuție se transferă, de asemenea, fie asupra rezultatului reportat (articol contabil 2933 "Ajustări pentru deprecierea imobilizărilor necorporale în curs de execuție = 1176 "Rezultatul reportat provenit din trecerea la aplicarea reglementărilor contabile conforme cu directivele europene"), fie asupra contului 2903 "Ajustări pentru deprecierea cheltuielilor de dezvoltare" sau contului 2908 "Ajustări pentru deprecierea altor imobilizări necorporale". Concesiunile, brevetele, licențele, mărcile comerciale, drepturile și activele similare.
 (3) Entitățile a căror activitate presupune efectuarea de cheltuieli de explorare și evaluare a resurselor minerale care au fost înregistrate în contul 233 «Imobilizări necorporale în curs de execuție» transferă soldul contului respectiv în contul 206 «Active necorporale de explorare și evaluare a resurselor minerale». Ajustările pentru depreciere corespunzătoare acestora se transferă în contul 2906 «Ajustări pentru deprecierea activelor necorporale de explorare și evaluare a resurselor minerale».
-----------
-Alin. (3) al pct. 175 a fost introdus de pct. 9 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 (4) Sumele transferate în contul 1176 «Rezultatul reportat provenit din trecerea la aplicarea reglementărilor contabile conforme cu directivele europene» potrivit prezentului punct reprezintă acele sume care, la trecerea la aplicarea pentru prima dată a prezentelor reglementări, nu îndeplinesc condițiile de recunoaștere ca active.
-----------
-Alin. (4) al pct. 175 a fost introdus de pct. 9 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 176. - (1) Concesiunile, brevetele, licențele, mărcile comerciale, drepturile și activele similare reprezentând aport, achiziționate sau dobândite pe alte căi, se înregistrează în conturile de imobilizări necorporale la costul de achiziție sau valoarea de aport, după caz. În această situație valoarea de aport se asimilează valorii juste.
 (2) Concesiunile primite se reflectă ca imobilizări necorporale atunci când contractul de concesiune stabilește o durată și o valoare determinate pentru concesiune. Amortizarea valorii concesiunii urmează a fi înregistrată pe durata de folosire a acesteia, stabilită potrivit contractului. În cazul în care contractul prevede plata periodică a unei redevențe/chirii, și nu o valoare amortizabilă, în contabilitatea entității care primește concesiunea, se reflectă cheltuiala reprezentând redevența/ chiria, fără recunoașterea unei imobilizări necorporale.
 (3) Brevetele, licențele, mărcile comerciale, drepturile și alte active similare se amortizează pe durata prevăzută pentru utilizarea lor de către entitatea care le deține.
@@ -169,3 +165,9 @@ Cedarea
 188. - O imobilizare necorporală trebuie scoasă din evidență la cedare sau atunci când niciun beneficiu economic viitor nu mai este așteptat din utilizarea ori din cedarea sa.
 189. - (1) În cazul scoaterii din evidență a unei imobilizări necorporale, sunt evidențiate distinct veniturile din vânzare, cheltuielile reprezentând valoarea neamortizată a imobilizării și alte cheltuieli legate de cedarea acesteia.
 (2) În scopul prezentării în contul de profit și pierdere, câștigurile sau pierderile care apar odată cu încetarea utilizării sau ieșirea unei imobilizări necorporale se determină ca diferență între veniturile generate de ieșirea activului și valoarea sa neamortizată, inclusiv cheltuielile ocazionate de cedarea acestuia, și trebuie prezentate ca valoare netă, ca venituri sau cheltuieli, după caz, în contul de profit și pierdere, la elementul "Alte venituri din exploatare", respectiv "Alte cheltuieli de exploatare", după caz.
+
+## Note
+
+> (la 12-01-2016, Alin. (3) al pct. 175 a fost introdus de pct. 9 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
+
+> (la 12-01-2016, Alin. (4) al pct. 175 a fost introdus de pct. 9 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )

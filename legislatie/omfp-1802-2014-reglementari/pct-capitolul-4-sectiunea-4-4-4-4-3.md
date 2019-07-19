@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "4.4.3"
 path: ["Capitolul 4","Secțiunea 4.4"]
-since: "2019-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/206473"
+since: "2019-07-19"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/215879"
 ---
 
 # Capitolul 4, Secțiunea 4.4, punctul 4.4.3
@@ -23,8 +23,6 @@ b) sunt utilizate pe parcursul unei perioade mai mari de un an.
 193. - (1) Contabilitatea terenurilor se ține pe două categorii: terenuri și amenajări de terenuri.
 (2) În contabilitatea analitică, terenurile pot fi evidențiate pe următoarele subcategorii: terenuri agricole, terenuri silvice, terenuri fără construcții, terenuri cu zăcăminte, terenuri cu construcții și altele.
 194. - În categoria imobilizărilor corporale se urmăresc distinct: investițiile imobiliare, activele biologice productive, precum și activele corporale de explorare și evaluare a resurselor minerale. Pentru acestea se aplică regulile generale de recunoaștere, evaluare și amortizare, aplicabile imobilizărilor corporale.
-----------
-Pct. 194 a fost modificat de pct. 10 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 195. - Contabilitatea imobilizărilor în curs se ține distinct pentru imobilizările corporale, altele decât investițiile imobiliare, și investițiile imobiliare.
 196. - Sunt reflectate distinct în contabilitate acele imobilizări corporale cumpărate, pentru care s-au transferat riscurile și beneficiile aferente, dar care sunt în curs de aprovizionare (grupa 22 "Imobilizări corporale în curs de aprovizionare" din Planul de conturi general).
 Investiții imobiliare
@@ -50,15 +48,9 @@ c) proprietățile imobiliare utilizate de posesor, incluzând (printre altele) 
 204. - Transferurile în sau din categoria investițiilor imobiliare trebuie făcute dacă și numai dacă există o modificare a utilizării, evidențiată de:
 a) începerea utilizării de către posesor, pentru un transfer din categoria investițiilor imobiliare în categoria proprietăților imobiliare utilizate de posesor;
 b) abrogată;
-----------
-Lit. b) a pct. 204 a fost abrogată de pct. 11 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 c) încheierea utilizării de către posesor, pentru un transfer din categoria proprietăților imobiliare utilizate de posesor în categoria investițiilor imobiliare; sau
 d) abrogată.
-----------
-Lit. d) a pct. 204 a fost abrogată de pct. 11 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 205. - În cazul în care o entitate decide să cedeze o investiție imobiliară, cu sau fără amenajări suplimentare, entitatea continuă să trateze proprietatea imobiliară ca investiție imobiliară până în momentul în care aceasta este scoasă din evidență.
-----------
-Pct. 205 a fost modificat de pct. 12 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 Dispoziții tranzitorii
 206. - La aplicarea pentru prima dată a prezentelor reglementări, entitățile stabilesc, pe baza politicilor contabile și a raționamentului profesional, care dintre proprietățile imobiliare deținute îndeplinesc condițiile pentru a fi încadrate la investiții imobiliare.
 Active biologice productive
@@ -144,14 +136,10 @@ Cheltuieli ulterioare
 228. - Cheltuielile efectuate în legătură cu imobilizările corporale utilizate în baza unui contract de închiriere, locație de gestiune, administrare sau alte contracte similare se evidențiază în contabilitatea entității care le-a efectuat, la imobilizări corporale sau drept cheltuieli în perioada în care au fost efectuate, în funcție de beneficiile economice aferente, similar cheltuielilor efectuate în legătură cu imobilizările corporale proprii.
 229.
 (1) Componentele unor elemente de imobilizări corporale pot necesita înlocuirea la intervale regulate de timp.
-----------
-Alin. (1) al pct. 229 a fost modificat de pct. 13 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 (2) Entitatea recunoaște în valoarea contabilă a unui element de imobilizări corporale costul părții înlocuite a unui astfel de element când acel cost este suportat de entitate, dacă sunt îndeplinite criteriile de recunoaștere pentru imobilizările corporale. Cu această ocazie sunt avute în vedere prevederile pct. 242 alin. (2).
 230. - (1) În cazul inspecțiilor sau reviziilor generale regulate, efectuate de entitate pentru depistarea defecțiunilor, la momentul efectuării fiecărei inspecții generale, costul acesteia poate fi recunoscut drept cheltuială sau în valoarea contabilă a elementului de imobilizări corporale ca o înlocuire, dacă sunt respectate criteriile de recunoaștere. În cazul recunoașterii costului inspecției ca o componentă a activului, valoarea componentei se amortizează pe perioada dintre două inspecții planificate.
 (2) Prevederile referitoare la posibilitatea recunoașterii costurilor cu revizii și inspecții drept componente ale imobilizărilor corporale se aplică în cazul imobilizărilor corporale ale căror costuri de inspecție și revizie sunt semnificative, cum ar fi avioane, nave maritime și fluviale, echipamente complexe, conform politicilor contabile aprobate.
 (3) Costul reviziilor și inspecțiilor curente, altele decât cele recunoscute ca o componentă a imobilizării, reprezintă cheltuieli ale perioadei.
-----------
-Alin. (3) al pct. 230 a fost modificat de pct. 14 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 231. - (1) Imobilizările în curs de execuție reprezintă investițiile neterminate efectuate în regie proprie sau în antrepriză. Acestea se evaluează la costul de producție sau costul de achiziție, după caz.
 (2) Imobilizările în curs de execuție se trec în categoria imobilizărilor finalizate după recepția, darea în folosință sau punerea în funcțiune a acestora, după caz.
 (3) Costul unei imobilizări corporale construite în regie proprie este determinat folosind aceleași principii ca și pentru un activ achiziționat. Astfel, dacă entitatea produce active similare, în scopul comercializării, în cadrul unor tranzacții normale, atunci costul activului este, de obicei, același cu costul de construire a acelui activ destinat vânzării. Prin urmare, orice profituri interne sunt eliminate din calculul costului acestui activ. În mod similar, cheltuiala reprezentând rebuturi, manopera sau alte resurse peste limitele acceptate ca fiind normale, precum și pierderile care au apărut în cursul construcției în regie proprie a activului nu sunt incluse în costul activului.
@@ -168,8 +156,6 @@ c) dacă ajustarea generează o mărire a costului unui activ, entitatea trebuie
 236. - Dacă activul aferent este evaluat utilizându-se modelul reevaluării:
 a) modificările datoriei ajustează rezerva din reevaluare, astfel:
 (i) sub rezerva respectării condițiilor de la lit. b), o scădere a datoriei majorează rezerva din reevaluare din capitalurile proprii, cu excepția cazului în care ea trebuie recunoscută în contul de profit și pierdere în măsura în care reia o reducere din reevaluarea aceluiași activ, care a fost recunoscută anterior drept cheltuială;
-----------
-Lit. (i) de la lit. a) a pct. 236 a fost modificată de pct. 15 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016.
 (ii) o creștere a datoriei trebuie recunoscută în contul de profit și pierdere, exceptând cazul în care reduce rezerva din reevaluare din capitalurile proprii, în limita oricărui sold creditor existent pentru acel activ;
 b) în cazul în care o scădere a datoriei depășește valoarea contabilă care ar fi fost recunoscută dacă activul ar fi fost contabilizat conform modelului bazat pe cost, excedentul trebuie recunoscut imediat în contul de profit și pierdere;
 c) o modificare a datoriei este un indiciu că activul ar putea să necesite o reevaluare pentru a se asigura faptul că valoarea contabilă nu diferă semnificativ de cea care ar fi determinată utilizându-se valoarea justă la finalul perioadei de raportare. Dacă este necesară o reevaluare, toate activele din acea categorie trebuie reevaluate.
@@ -211,9 +197,23 @@ b) sume acordate de Guvern, în schimbul unor imobilizări corporale, de exemplu
 
 ## Note
 
+> (la 12-01-2016, Pct. 194 a fost modificat de pct. 10 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
+
+> (la 12-01-2016, Lit. b) a pct. 204 a fost abrogată de pct. 11 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
+
+> (la 12-01-2016, Lit. d) a pct. 204 a fost abrogată de pct. 11 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
+
+> (la 12-01-2016, Pct. 205 a fost modificat de pct. 12 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
+
 > (la 01-02-2017, Punctul 224 din Sectiunea 4.4 , Capitolul 4 a fost modificat de Punctul 3, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
 
 > (la 01-02-2017, Litera g) din Sectiunea 4.4 , Capitolul 4 a fost modificată de Punctul 4, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
+
+> (la 12-01-2016, Alin. (1) al pct. 229 a fost modificat de pct. 13 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
+
+> (la 12-01-2016, Alin. (3) al pct. 230 a fost modificat de pct. 14 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
+
+> (la 12-01-2016, Lit. (i) de la lit. a) a pct. 236 a fost modificată de pct. 15 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
 
 > (la 01-02-2017, Sectiunea 4.4 din Capitolul 4 a fost completata de Punctul 5, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
 
