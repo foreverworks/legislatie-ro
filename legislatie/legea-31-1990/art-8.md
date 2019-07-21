@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "8"
 path: ["Titlul II","Capitolul I"]
-since: "2018-08-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/202991"
+since: "2019-07-21"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/215842"
 ---
 
 # Articolul 8
@@ -15,7 +15,7 @@ b) forma, denumirea și sediul social;
 c) obiectul de activitate al societății, cu precizarea domeniului și a activității principale;
 d) capitalul social subscris și cel vărsat și, în cazul în care societatea are un capital autorizat, cuantumul acestuia;
 e) natura și valoarea bunurilor constituite ca aport în natură, numărul de acțiuni acordate pentru acestea și numele sau, după caz, denumirea persoanei care le-a adus ca aport;
-f) numărul și valoarea nominală a acțiunilor, cu specificarea dacă sunt nominative sau la purtător;
+f) numărul și valoarea nominală a acțiunilor;
 f^1) dacă sunt mai multe categorii de acțiuni, numărul, valoarea nominală și drepturile conferite fiecărei categorii de acțiuni;
 f^2) orice restricție cu privire la transferul de acțiuni;
 g) datele de identificare a primilor membri ai consiliului de administrație, respectiv a primilor membri ai consiliului de supraveghere;
@@ -41,7 +41,7 @@ p) modul de dizolvare și de lichidare a societății.
 
 > (la 01-12-2006, Lit. e) a art. 8 a fost modificată de pct. 4 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006. )
 
-> (la 01-12-2006, Lit. f) a art. 8 a fost modificată de pct. 4 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006. )
+> (la 21-07-2019, Litera f) din Articolul 8 , Capitolul I , Titlul II a fost modificată de Punctul 1, Articolul 54, Capitolul XI din LEGEA nr. 129 din 11 iulie 2019, publicată în MONITORUL OFICIAL nr. 589 din 18 iulie 2019 )
 
 > (la 01-12-2006, Lit. f^1) a art. 8 a fost introdusă de pct. 5 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006. )
 
