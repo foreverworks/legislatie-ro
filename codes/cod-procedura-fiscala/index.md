@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2019-07-21"
-document_id: 215844
-source: "https://legislatie.just.ro/Public/DetaliiDocument/215844"
+consolidation: "2019-08-25"
+document_id: 217053
+source: "https://legislatie.just.ro/Public/DetaliiDocument/217053"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2019-07-21. Source: https://legislatie.just.ro/Public/DetaliiDocument/215844
+Legea nr. 207/2015, consolidated form in force from 2019-08-25. Source: https://legislatie.just.ro/Public/DetaliiDocument/217053
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
@@ -303,6 +303,25 @@ Legea nr. 207/2015, consolidated form in force from 2019-07-21. Source: https://
 - [Articolul 281 - Comunicarea deciziei și calea de atac](art-281.md)
 - [Articolul 282 - Procedura amiabilă](art-282.md)
 - [Articolul 283 - Procedura pentru eliminarea dublei impuneri între persoane române afiliate](art-283.md)
+- [Articolul 283^1 - Obiect și domeniu de aplicare](art-283_1.md)
+- [Articolul 283^2 - Definiții](art-283_2.md)
+- [Articolul 283^3 - Plângeri](art-283_3.md)
+- [Articolul 283^4 - Decizia autorității competente cu privire la plângere](art-283_4.md)
+- [Articolul 283^5 - Procedura amiabilă](art-283_5.md)
+- [Articolul 283^6 - Soluționarea litigiilor de către comisia consultativă](art-283_6.md)
+- [Articolul 283^7 - Numirea de către instanțele competente sau de către organismul național împuternicit să facă numiri](art-283_7.md)
+- [Articolul 283^8 - Comisia consultativă](art-283_8.md)
+- [Articolul 283^9 - Lista persoanelor independente](art-283_9.md)
+- [Articolul 283^10 - Comisia de soluționare alternativă a litigiilor](art-283_10.md)
+- [Articolul 283^11 - Regulamentul de funcționare](art-283_11.md)
+- [Articolul 283^12 - Costurile procedurilor](art-283_12.md)
+- [Articolul 283^13 - Informații, elemente de probă și audieri](art-283_13.md)
+- [Articolul 283^14 - Avizul comisiei consultative sau al comisiei de soluționare alternativă a litigiilor](art-283_14.md)
+- [Articolul 283^15 - Decizia finală](art-283_15.md)
+- [Articolul 283^16 - Interacțiunea cu procedurile și derogările naționale](art-283_16.md)
+- [Articolul 283^17 - Dispoziții speciale pentru persoane fizice, microîntreprinderi și întreprinderi mici](art-283_17.md)
+- [Articolul 283^18 - Publicarea](art-283_18.md)
+- [Articolul 283^19 - Rolul Comisiei și sprijinul administrativ](art-283_19.md)
 - [Articolul 284 - Scopul](art-284.md)
 - [Articolul 285 - Sfera de aplicare](art-285.md)
 - [Articolul 286 - Definiții](art-286.md)
