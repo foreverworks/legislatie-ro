@@ -1,0 +1,96 @@
+---
+code: "cod-administrativ"
+kind: "annex"
+article: "Anexa nr. 5"
+path: []
+since: "2019-09-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/217750"
+---
+
+# Anexa nr. 5
+
+LISTA
+cuprinzând funcțiile publice
+I. Funcții publice generale
+A. Funcții publice corespunzătoare categoriei înalților funcționari publici
+1. secretar general din ministere și alte organe de specialitate ale administrației publice centrale;
+2. secretar general adjunct din ministere și alte organe de specialitate ale administrației publice centrale;
+3. prefect;
+4. subprefect;
+5. inspector guvernamental.
+B. Funcții publice de conducere
+1. director general;
+2. director general adjunct;
+3. director;
+4. director adjunct;
+5. director executiv;
+6. director executiv adjunct;
+7. șef serviciu;
+8. șef birou.
+C. Funcții publice de execuție
+1. consilier, consilier juridic, auditor, expert, inspector, consilier achiziții publice;
+2. referent de specialitate;
+3. referent.
+II. Funcții publice specifice
+A. Funcții publice de conducere
+1. secretar general al unității/subunității administrativ-teritoriale;
+2. arhitect-șef
+3. șef oficiu prefectural;
+4. comisar-șef;
+5. comisar-șef adjunct;
+6. comisar șef divizie;
+7. comisar șef secție;
+8. comisar șef secție adjunct;
+9. controlor financiar șef;
+10. controlor financiar șef adjunct;
+11. inspector general de stat;
+12. inspector general de stat adjunct;
+13. inspector-șef;
+14. inspector-șef adjunct;
+15. inspector general antifraudă;
+16. inspector general adjunct antifraudă;
+17. inspector-șef antifraudă (șef serviciu);
+18. inspector-șef antifraudă (director);
+19. inspector-șef antifraudă (șef birou);
+20. inspector-șef regional;
+21. inspector-șef județean;
+22. manager economic;
+23. președinte - consilier de soluționare a contestațiilor în domeniul achizițiilor publice;
+24. șef administrație;
+25. șef administrație adjunct;
+26. șef birou vamal;
+27. șef adjunct birou vamal;
+28. trezorier-șef;
+29. trezorier-șef adjunct;
+30. medic-șef;
+31. șef sector.
+B. Funcții publice de execuție
+1. agent ecolog;
+2. agent vamal;
+3. analist evaluare-examinare;
+4. referent casier;
+5. comisar;
+6. consilier de soluționare a contestațiilor în domeniul achizițiilor publice;
+7. consilier evaluare examinare;
+8. controlor delegat;
+9. controlor vamal;
+10. consilier sistem achiziții publice;
+11. expert în tehnologia informațiilor și a telecomunicațiilor;
+12. polițist local;
+13. inspector audiovizual;
+14. inspector de concurență;
+15. inspector de integritate;
+16. inspector de muncă;
+17. inspector ecolog;
+18. inspector social;
+19. inspector vamal;
+20. inspector antifraudă;
+21. inspector în construcții;
+22. inspector protecție civilă;
+23. inspector de urmărire și administrare bunuri;
+24. manager public;
+25. specialist antifraudă;
+26. ofițer de legătură la SELEC;
+27. inspector de monitorizare.
+NOTĂ:
+Funcțiile publice specifice, altele decât cele prevăzute la pct. II, se pot stabili de autoritățile și instituțiile publice, în condițiile art. 384 alin. (1) din prezentul cod.
