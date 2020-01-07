@@ -2,14 +2,14 @@
 code: "omfp-1802-2014"
 title: "Ordinul privind reglementările contabile"
 act: "OMFP nr. 1802/2014"
-consolidation: "2019-07-19"
-document_id: 215878
-source: "https://legislatie.just.ro/Public/DetaliiDocument/215878"
+consolidation: "2020-01-07"
+document_id: 221467
+source: "https://legislatie.just.ro/Public/DetaliiDocument/221467"
 ---
 
 # Ordinul privind reglementările contabile
 
-OMFP nr. 1802/2014, consolidated form in force from 2019-07-19. Source: https://legislatie.just.ro/Public/DetaliiDocument/215878
+OMFP nr. 1802/2014, consolidated form in force from 2020-01-07. Source: https://legislatie.just.ro/Public/DetaliiDocument/221467
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
