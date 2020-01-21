@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "11"
 path: ["Titlul I","Capitolul II"]
-since: "2019-01-20"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/209853"
+since: "2020-01-21"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/222153"
 ---
 
 # Articolul 11 - Secretul fiscal
@@ -27,10 +27,10 @@ b) succesorilor acestuia, precum și persoanelor cu vocație succesorală, calit
 a) ori de câte ori informațiile sunt calificate de lege ca fiind publice;
 b) ori de câte ori, prin acte administrative sau prin hotărâri judecătorești, definitive, se constată încălcări ale obligațiilor prevăzute de legislația fiscală.
 (9) Procedura de aducere la cunoștință publică a informațiilor deținute de organul fiscal central se aprobă prin ordin al președintelui A.N.A.F., iar procedura de aducere la cunoștință publică a informațiilor deținute de organul fiscal local se aprobă prin ordin al ministrului dezvoltării regionale și administrației publice, cu avizul Ministerului Finanțelor Publice.
-----------
-Alin. (9) al art. 11 a fost modificat de pct. 2 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin modificarea unei sintagme.
 (10) Prelucrarea datelor cu caracter personal de către organele fiscale centrale și locale se realizează cu respectarea prevederilor Legii nr. 677/2001 pentru protecția persoanelor cu privire la prelucrarea datelor cu caracter personal și libera circulație a acestor date, cu modificările și completările ulterioare.
 
 ## Note
 
 > (la 03-09-2017, Litera d) din Alineatul (3) , Articolul 11 , Capitolul II , Titlul I a fost modificată de Punctul 3, Articolul I din ORDONANȚA nr. 30 din 30 august 2017, publicată în MONITORUL OFICIAL nr. 708 din 31 august 2017 )
+
+> (la 01-01-2016, Alin. (9) al art. 11 a fost modificat de pct. 2 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin modificarea unei sintagme. )
