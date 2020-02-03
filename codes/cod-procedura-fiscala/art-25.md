@@ -3,15 +3,15 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "25"
 path: ["Titlul II","Capitolul II"]
-since: "2017-09-03"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/192623"
+since: "2020-02-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/222230"
 ---
 
 # Articolul 25 - Răspunderea solidară
 
 (1) Răspund solidar cu debitorul următoarele persoane:
 a) asociații din asocierile fără personalitate juridică, inclusiv membrii întreprinderilor familiale, pentru obligațiile fiscale datorate de acestea, în condițiile prevăzute la art. 20, alături de reprezentanții legali care, cu rea-credință, au determinat nedeclararea și/sau neachitarea obligațiilor fiscale la scadență;
-b) terții popriți, în situațiile prevăzute la art. 236 alin. (9), (11), (13), (14) și (18), în limita sumelor sustrase indisponibilizării;
+b) terții popriți, în situațiile prevăzute la art. 236 alin. (9), (11), (13), (14), (18), (20) și (21), în limita sumelor sustrase indisponibilizării;
 c) reprezentantul legal al contribuabilului care, cu rea-credință, declară băncii, potrivit art. 236 alin. (14) lit. a), că nu deține alte disponibilități bănești.
 d) emitentul scrisorii de garanție/poliței de asigurare de garanție ori instituția care a confirmat scrisoarea de garanție/polița de asigurare de garanție potrivit art. 211 lit. b), în cazul în care nu a virat, potrivit legii, sumele de bani în conturile de venituri bugetare la solicitarea organului fiscal. Dispozițiile art. 2.321 alin. (3) din Codul civil rămân aplicabile.
 (2) Pentru obligațiile de plată restante ale debitorului declarat insolvabil în condițiile prezentului cod, răspund solidar cu acesta următoarele persoane:
@@ -31,6 +31,8 @@ b) control indirect - activitatea prin care o persoană exercită controlul prin
 (5) Răspunderea persoanelor prevăzute de prezentul articol privește obligațiile fiscale principale și accesorii ale perioadei pentru care au avut calitatea ce a stat la baza atragerii răspunderii solidare.
 
 ## Note
+
+> (la 03-02-2020, Litera b) din Alineatul (1) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Punctul 1, Articolul I din ORDONANȚA nr. 5 din 28 ianuarie 2020, publicată în MONITORUL OFICIAL nr. 68 din 31 ianuarie 2020 )
 
 > (la 03-09-2017, Alineatul (1) din Articolul 25 , Capitolul II , Titlul II a fost completat de Punctul 5, Articolul I din ORDONANȚA nr. 30 din 30 august 2017, publicată în MONITORUL OFICIAL nr. 708 din 31 august 2017 )
 
