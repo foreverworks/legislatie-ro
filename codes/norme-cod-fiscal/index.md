@@ -2,14 +2,14 @@
 code: "norme-cod-fiscal"
 title: "Normele metodologice de aplicare a Codului fiscal"
 act: "HG nr. 1/2016"
-consolidation: "2019-07-25"
-document_id: 216380
-source: "https://legislatie.just.ro/Public/DetaliiDocument/216380"
+consolidation: "2020-02-03"
+document_id: 222259
+source: "https://legislatie.just.ro/Public/DetaliiDocument/222259"
 ---
 
 # Normele metodologice de aplicare a Codului fiscal
 
-HG nr. 1/2016, consolidated form in force from 2019-07-25. Source: https://legislatie.just.ro/Public/DetaliiDocument/216380
+HG nr. 1/2016, consolidated form in force from 2020-02-03. Source: https://legislatie.just.ro/Public/DetaliiDocument/222259
 
 - [Titlul I, Capitolul I, Secțiunea 1, punctul 1](pct-titlul-i-capitolul-i-sectiunea-1-1.md)
 - [Titlul I, Capitolul I, Secțiunea a 2-a, punctul 2](pct-titlul-i-capitolul-i-sectiunea-a-2-a-2.md)
@@ -85,6 +85,7 @@ HG nr. 1/2016, consolidated form in force from 2019-07-25. Source: https://legis
 - [Titlul IV, Capitolul II, Secțiunea a 5-a, punctul 10](pct-titlul-iv-capitolul-ii-sectiunea-a-5-a-10.md)
 - [Titlul IV, Capitolul II, Secțiunea a 6-a, punctul 11](pct-titlul-iv-capitolul-ii-sectiunea-a-6-a-11.md)
 - [Titlul IV, Capitolul II, Secțiunea a 7-a, punctul 11^1](pct-titlul-iv-capitolul-ii-sectiunea-a-7-a-11_1.md)
+- [Titlul IV, Capitolul III, Secțiunea 1, punctul 12](pct-titlul-iv-capitolul-iii-sectiunea-1-12.md)
 - [Titlul IV, Capitolul III, Secțiunea a 2-a, punctul 13](pct-titlul-iv-capitolul-iii-sectiunea-a-2-a-13.md)
 - [Titlul IV, Capitolul III, Secțiunea a 3-a, punctul 14](pct-titlul-iv-capitolul-iii-sectiunea-a-3-a-14.md)
 - [Titlul IV, Capitolul III, Secțiunea a 4-a, punctul 15](pct-titlul-iv-capitolul-iii-sectiunea-a-4-a-15.md)

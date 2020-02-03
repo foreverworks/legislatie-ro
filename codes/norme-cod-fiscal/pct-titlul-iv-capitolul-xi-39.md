@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "39"
 path: ["Titlul IV","Capitolul XI"]
-since: "2018-05-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
+since: "2020-02-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/222259"
 ---
 
 # Titlul IV, Capitolul XI, punctul 39
@@ -23,5 +23,23 @@ c) 3,5% pentru entitățile nonprofit și a unităților de cult, care sunt furn
 (9) Dreptul de a dispune asupra destinației unei sume din impozitul pe venit se exercită prin depunerea declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice, respectiv până la data de 15 martie, inclusiv, a anului următor celui de realizare a veniturilor.
 
 ## Note
+
+> Art. V din ORDONANȚA nr. 6 din 28 ianuarie 2020, publicată în Monitorul Oficial nr. 72 din 31 ianuarie 2020, în anul 2020, prevede:
+> Articolul V
+> (1) În anul 2020, termenul de 15 martie inclusiv prevăzut pentru depunerea Declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice, în situațiile reglementate de Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, denumit în continuare Cod fiscal, precum și în alte acte normative, se prorogă până la data de 25 mai 2020 inclusiv.
+> (2) În anul 2020, termenul de 15 martie inclusiv prevăzut pentru depunerea formularului 230 ”Cerere privind destinația sumei reprezentând 2% sau 3,5% din impozitul anual pe veniturile din salarii și din pensii”/”Cerere privind destinația sumei reprezentând până la 3,5% din impozitul anual datorat”, după caz, în situațiile reglementate de Hotărârea Guvernului nr. 1/2016 pentru aprobarea Normelor metodologice de aplicare a Legii nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, se prorogă până la data de 25 mai 2020 inclusiv.
+> (3) În anul 2020, termenul de 15 martie inclusiv prevăzut pentru plata impozitului pe venit și a contribuțiilor sociale obligatorii, datorate de persoanele fizice în situațiile reglementate de Codul fiscal, se prorogă până la data de 25 mai 2020 inclusiv.
+
+> Art. V din ORDONANȚA nr. 6 din 28 ianuarie 2020, publicată în Monitorul Oficial nr. 72 din 31 ianuarie 2020, în anul 2020, prevede:
+> Articolul V
+> (1) În anul 2020, termenul de 15 martie inclusiv prevăzut pentru depunerea Declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice, în situațiile reglementate de Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, denumit în continuare Cod fiscal, precum și în alte acte normative, se prorogă până la data de 25 mai 2020 inclusiv.
+> (2) În anul 2020, termenul de 15 martie inclusiv prevăzut pentru depunerea formularului 230 ”Cerere privind destinația sumei reprezentând 2% sau 3,5% din impozitul anual pe veniturile din salarii și din pensii”/”Cerere privind destinația sumei reprezentând până la 3,5% din impozitul anual datorat”, după caz, în situațiile reglementate de Hotărârea Guvernului nr. 1/2016 pentru aprobarea Normelor metodologice de aplicare a Legii nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, se prorogă până la data de 25 mai 2020 inclusiv.
+> (3) În anul 2020, termenul de 15 martie inclusiv prevăzut pentru plata impozitului pe venit și a contribuțiilor sociale obligatorii, datorate de persoanele fizice în situațiile reglementate de Codul fiscal, se prorogă până la data de 25 mai 2020 inclusiv.
+
+> Art. V din ORDONANȚA nr. 6 din 28 ianuarie 2020, publicată în Monitorul Oficial nr. 72 din 31 ianuarie 2020, în anul 2020, prevede:
+> Articolul V
+> (1) În anul 2020, termenul de 15 martie inclusiv prevăzut pentru depunerea Declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice, în situațiile reglementate de Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, denumit în continuare Cod fiscal, precum și în alte acte normative, se prorogă până la data de 25 mai 2020 inclusiv.
+> (2) În anul 2020, termenul de 15 martie inclusiv prevăzut pentru depunerea formularului 230 ”Cerere privind destinația sumei reprezentând 2% sau 3,5% din impozitul anual pe veniturile din salarii și din pensii”/”Cerere privind destinația sumei reprezentând până la 3,5% din impozitul anual datorat”, după caz, în situațiile reglementate de Hotărârea Guvernului nr. 1/2016 pentru aprobarea Normelor metodologice de aplicare a Legii nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, se prorogă până la data de 25 mai 2020 inclusiv.
+> (3) În anul 2020, termenul de 15 martie inclusiv prevăzut pentru plata impozitului pe venit și a contribuțiilor sociale obligatorii, datorate de persoanele fizice în situațiile reglementate de Codul fiscal, se prorogă până la data de 25 mai 2020 inclusiv.
 
 > (la 25-05-2018, Punctul 39. din Sectiunea a 5-a, Capitolul XI , Titlul IV a fost modificat de Punctul 42, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
