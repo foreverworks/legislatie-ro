@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2020-02-03"
-document_id: 222230
-source: "https://legislatie.just.ro/Public/DetaliiDocument/222230"
+consolidation: "2020-02-12"
+document_id: 222866
+source: "https://legislatie.just.ro/Public/DetaliiDocument/222866"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2020-02-03. Source: https://legislatie.just.ro/Public/DetaliiDocument/222230
+Legea nr. 207/2015, consolidated form in force from 2020-02-12. Source: https://legislatie.just.ro/Public/DetaliiDocument/222866
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
@@ -147,7 +147,7 @@ Legea nr. 207/2015, consolidated form in force from 2020-02-03. Source: https://
 - [Articolul 133 - Decizia de impunere provizorie](art-133.md)
 - [Articolul 134 - Obiectul controlului inopinat](art-134.md)
 - [Articolul 135 - Reguli privind desfășurarea controlului inopinat](art-135.md)
-- [Articolul 136 - Competența de efectuare a controlului operativ și inopinat](art-136.md)
+- [Articolul 136](art-136.md)
 - [Articolul 137 - Reguli privind controlul operativ și inopinat](art-137.md)
 - [Articolul 138 - Obiectul și regulile privind verificarea persoanelor fizice](art-138.md)
 - [Articolul 139 - Drepturile și obligațiile organului fiscal central](art-139.md)
