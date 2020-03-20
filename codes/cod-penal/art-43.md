@@ -3,8 +3,8 @@ code: "cod-penal"
 kind: "article"
 article: "43"
 path: ["Partea GENERALĂ","Titlul II","Capitolul V"]
-since: "2019-02-03"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/210277"
+since: "2020-03-20"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/223635"
 ---
 
 # Articolul 43 - Pedeapsa în caz de recidivă
@@ -18,6 +18,9 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/210277"
 (7) Dispozițiile alin. (6) se aplică și în cazul în care condamnarea la pedeapsa detențiunii pe viață a fost comutată sau înlocuită cu pedeapsa închisorii.
 
 ## Note
+
+> Decizie de admitere: HP nr. 22/2020, publicată în Monitorul Oficial nr. 907 din 6 octombrie 2020:
+> Stabilește că, în cazul în care o infracțiune (A) este concurentă atât cu infracțiunea ce reprezintă primul termen (B), cât și cu infracțiunea ce reprezintă al doilea termen (C) al unei recidive postcondamnatorii, operațiunea de stabilire a pedepsei rezultante implică aplicarea regulilor concursului de infracțiuni între pedepsele stabilite pentru infracțiunile (A) și (B), rezultantei fiindu-i aplicate ulterior regulile recidivei postcondamnatorii prin raportare la pedeapsa stabilită pentru infracțiunea (C).
 
 > Decizie de admitere: HP nr. 15/2014, publicată în Monitorul Oficial nr. 546 din 23 iulie 2014:
 > Stabilește că, în interpretarea dispozițiilor art. 6 alin. (1) din Codul penal, pentru ipoteza unei infracțiuni comise în stare de recidivă postexecutorie judecată definitiv înainte de intrarea în vigoare a noului Cod penal, pedeapsa aplicată prin hotărârea de condamnare se va compara cu maximul special prevăzut în legea nouă pentru infracțiunea săvârșită prin luarea în considerare a dispozițiilor art. 43 alin. (5) din Codul penal.

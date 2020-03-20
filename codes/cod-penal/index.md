@@ -2,14 +2,14 @@
 code: "cod-penal"
 title: "Codul penal"
 act: "Legea nr. 286/2009"
-consolidation: "2019-02-03"
-document_id: 210277
-source: "https://legislatie.just.ro/Public/DetaliiDocument/210277"
+consolidation: "2020-03-20"
+document_id: 223635
+source: "https://legislatie.just.ro/Public/DetaliiDocument/223635"
 ---
 
 # Codul penal
 
-Legea nr. 286/2009, consolidated form in force from 2019-02-03. Source: https://legislatie.just.ro/Public/DetaliiDocument/210277
+Legea nr. 286/2009, consolidated form in force from 2020-03-20. Source: https://legislatie.just.ro/Public/DetaliiDocument/223635
 
 - [Articolul 1 - Legalitatea incriminării](art-1.md)
 - [Articolul 2 - Legalitatea sancțiunilor de drept penal](art-2.md)
@@ -367,6 +367,7 @@ Legea nr. 286/2009, consolidated form in force from 2019-02-03. Source: https://
 - [Articolul 350 - Nerespectarea măsurilor legale de securitate și sănătate în muncă](art-350.md)
 - [Articolul 351 - Camăta](art-351.md)
 - [Articolul 352 - Zădărnicirea combaterii bolilor](art-352.md)
+- [Articolul 352^1 - Omisiunea declarării unor informații](art-352_1.md)
 - [Articolul 353 - Contaminarea venerică](art-353.md)
 - [Articolul 354 - Transmiterea sindromului imunodeficitar dobândit](art-354.md)
 - [Articolul 355 - Răspândirea bolilor la animale sau plante](art-355.md)
