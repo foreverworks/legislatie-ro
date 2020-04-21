@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 1"
 path: []
-since: "2018-05-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/200499"
+since: "2020-04-21"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/224199"
 ---
 
 # Anexa nr. 1
@@ -13,4 +13,4 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/200499"
 
 ## Note
 
-> (la 18-05-2018, Anexa nr. 1 a fost modificată de Punctul 3, Articolul I din ORDINUL nr. 1.203 din 10 mai 2018, publicat în MONITORUL OFICIAL nr. 424 din 18 mai 2018 )
+> (la 21-04-2020, Anexa nr. 1 a fost modificată de Punctul 1, Articolul I din ORDINUL nr. 935 din 14 aprilie 2020, publicat în MONITORUL OFICIAL nr. 325 din 21 aprilie 2020 )

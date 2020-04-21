@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 3"
 path: []
-since: "2019-02-21"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/210781"
+since: "2020-04-21"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/224199"
 ---
 
 # Anexa nr. 3
@@ -26,7 +26,7 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 | 12. | Impozit pe veniturile din alte surse | art. 114, 115 și 132 din Legea nr. 227/2015, cu modificările și completările ulterioare |
 | 13. | Impozit pe veniturile din dividende obținute din România de persoane nerezidente | art. 223 alin. (1) lit. a), art. 224 din Legea nr. 227/2015, cu modificările și completările ulterioare, sau convențiile de evitare a dublei impuneri încheiate de România cu alte state |
 | 14. | Impozit pe veniturile din dobânzi obținute din România de persoane nerezidente | art. 223 alin. (1) lit. b) și c), art. 224, 233 și 234 din Legea nr. 227/2015, cu modificările și completările ulterioare, sau convențiile de evitare a dublei impuneri încheiate de România cu alte state |
-| 15. | Impozit pe veniturile din redevențe obținute din România de persoane nerezidente | art. 223 alin. (1) lit. d) și e), art. 224, 233 și 234 din Legea nr. 227/2015, cu modificările și completările ulterioare, sau convențiile de evitare a dublei impuneri încheiate de România cu alte state |
+| 15. | Impozit pe veniturile din redevențe obținute din România de persoane nerezidente | art. 223 alin. (1) lit. d) și e), art. 224, 233 și 234 din Legea nr.227/2015, cu modificările și completările ulterioare, sau convențiile de evitare a dublei impuneri încheiate de România cu alte state |
 | 16. | Impozit pe veniturile din comisioane obținute din România de persoane nerezidente | art. 223 alin. (1) lit. f) și g), art. 224, art. 233 și 234 din Legea nr. 227/2015, cu modificările și completările ulterioare, sau convențiile de evitare a dublei impuneri încheiate de România cu alte state |
 | 17. | Impozit pe veniturile obținute din România de persoane nerezidente din activități sportive și de divertisment | art. 223 alin. (1) lit. h), art. 224, 227, 233 și 234 din Legea nr. 227/2015, cu modificările și completările ulterioare, sau convențiile de evitare a dublei impuneri încheiate de România cu alte state |
 | 18. | Impozit pe veniturile reprezentând remunerații primite de persoane juridice nerezidente care acționează în calitate de administrator, fondator sau membru al consiliului de administrație al unei persoane juridice române | art. 223 alin. (1) lit. j), art. 224 din Legea nr. 227/2015, cu modificările și completările ulterioare, sau convențiile de evitare a dublei impuneri încheiate de România cu alte state |
@@ -75,7 +75,7 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 | 61. | Impozit pe monopolul natural din sectorul energiei electrice și al gazului natural | Ordonanța Guvernului nr. 5/2013 privind stabilirea unor măsuri speciale de impozitare a activităților cu caracter de monopol natural din sectorul energiei electrice și al gazului natural, cu modificările ulterioare |
 | 62. | Impozit pe veniturile din activitățile de exploatare a resurselor naturale, altele decât gazele naturale | Ordonanța Guvernului nr. 6/2013 privind instituirea unor măsuri speciale pentru impozitarea exploatării resurselor naturale, altele decât gazele naturale, aprobată cu modificări și completări prin Legea nr. 261/2013,cu modificările ulterioare |
 | 63. | Impozit asupra veniturilor suplimentare obținute ca urmare a dereglementării prețurilor din sectorul gazelor naturale | Ordonanța Guvernului nr. 7/2013 privind instituirea impozitului asupra veniturilor suplimentare obținute ca urmare a dereglementării prețurilor din sectorul gazelor naturale, cu modificările și completările ulterioare |
-| 64. | Abrogat | Abrogat |
+| 64. | Abrogată | Abrogată |
 | 65. | Taxa anuală de autorizare a jocurilor de noroc, regularizată periodic, în funcție de realizări | art. 14 alin. (2) din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare |
 | 66. | Taxa pentru obținerea licenței de organizare a jocurilor de noroc | art. 14 alin. (2) și (4) din Ordonanța de urgență a Guvernului nr. 77/2009, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare; art. 13 alin. (1) lit. b) și c) din Normele metodologice de punere în aplicare a Ordonanței de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobate prin Hotărârea Guvernului nr. 111/2016 |
 | 67. | Taxa anuală pentru obținerea autorizației de exploatare a jocurilor de noroc | art. 14 alin. (2) și (4) din Ordonanța de urgență a Guvernului nr. 77/2009, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare; art. 13 alin. (1) lit. b) și c) din Normele metodologice de punere în aplicare a Ordonanței de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobate prin Hotărârea Guvernului nr. 111/2016 |
@@ -89,8 +89,8 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 | 75. | Compensații aferente dreptului de trecere în schimbul limitărilor aduse dreptului de folosință | Legea nr. 256/2018 privind unele măsuri necesare pentru implementarea operațiunilor petroliere de către titularii de acorduri petroliere referitoare la perimetre petroliere offshore |
 | 76. | Despăgubiri acordate pentru toate pagubele cauzate prin exercitarea dreptului de trecere | Legea nr. 256/2018 privind unele măsuri necesare pentru implementarea operațiunilor petroliere de către titularii de acorduri petroliere referitoare la perimetre petroliere offshore“ |
 | 77. | Taxa lunară calculată la totalul taxelor de participare încasate lunar, datorată de organizatorii de jocuri de noroc online prevăzuți în Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare | Art. 53 din Ordonanța de urgență a Guvernului nr. 114/2018 privind instituirea unor măsuri în domeniul investițiilor publice și a unor măsuri fiscal-bugetare, modificarea și completarea unor acte normative și prorogarea unor termene |
-| 78. | Taxa pe activele financiare | Art. 88 din Ordonanța de urgență a Guvernului nr. 114/2018 privind instituirea unor măsuri în domeniul investițiilor publice și a unor măsuri fiscal-bugetare, modificarea și completarea unor acte normative și prorogarea unor termene |
+| 78. | Abrogată | Abrogată |
 
 ## Note
 
-> (la 21-02-2019, Anexa nr. 3 a fost modificată de Punctul 1, Articolul I din ORDINUL nr. 426 din 20 februarie 2019, publicat în MONITORUL OFICIAL nr. 140 din 21 februarie 2019 )
+> (la 21-04-2020, Anexa nr. 3 a fost modificată de Punctul 3, Articolul I din ORDINUL nr. 935 din 14 aprilie 2020, publicat în MONITORUL OFICIAL nr. 325 din 21 aprilie 2020 )
