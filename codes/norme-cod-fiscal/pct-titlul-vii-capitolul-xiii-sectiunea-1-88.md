@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "88"
 path: ["Titlul VII","Capitolul XIII","Secțiunea 1"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2020-05-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/225157"
 ---
 
 # Titlul VII, Capitolul XIII, Secțiunea 1, punctul 88
@@ -39,3 +39,11 @@ b) prin desemnarea unui reprezentant fiscal, dacă persoana nu este stabilită �
 (17) Pentru situația prevăzută la art. 316 alin. (11) lit. f) din Codul fiscal, anularea înregistrării în scopuri de TVA se realizează la solicitarea persoanei impozabile sau din oficiu de către organele fiscale competente, după caz. Anularea înregistrării în scopuri de TVA este valabilă de la data comunicării deciziei de anulare de către organele fiscale competente.
 (18) În sensul art. 316 alin. (11) lit. c) din Codul fiscal, prin asociat majoritar se înțelege persoana fizică sau juridică ce deține părți sociale/acțiuni în cadrul unei societăți reglementate de Legea nr. 31/1990, republicată, cu modificările și completările ulterioare, în procent de minimum 50% din capitalul social al societății.
 (19) În situația în care persoana impozabilă îndeplinește condițiile pentru înregistrarea în scopuri de TVA prevăzute de art. 316 alin. (12) din Codul fiscal, organul fiscal atribuie codul de înregistrare în scopuri de TVA atribuit inițial, anterior anulării înregistrării în scopuri de TVA.
+(20) În aplicarea art. 316 alin. (9) și (12) din Codul fiscal, criteriile pentru evaluarea riscului fiscal în cazul persoanelor impozabile, societăți cu sediul activității economice în România, înființate în baza Legii nr. 31/1990, republicată, cu modificările și completările ulterioare, care solicită înregistrarea în scopuri de TVA potrivit art. 316 alin. (1) lit. a) și c) din Codul fiscal, precum și al persoanelor impozabile care solicită înregistrarea în scopuri de TVA potrivit art. 316 alin. (12) lit. e) din Codul fiscal și cărora le-a fost anulată înregistrarea în scopuri de TVA potrivit art. 316 alin. (11) lit. h) din Codul fiscal în baza procedurii de evaluare a intenției și capacității de a desfășura activități economice în sfera de aplicare a TVA, sunt prevăzute în anexa nr. 5, care face parte integrantă din prezentele norme metodologice.
+(21) În aplicarea art. 316 alin. (11) lit. h) și alin. (12) din Codul fiscal, criteriile pentru evaluarea riscului fiscal în cazul anulării înregistrării în scopuri de TVA potrivit art. 316 alin. (11) lit. h) din Codul fiscal, precum și pentru evaluarea riscului fiscal în cazul persoanelor impozabile, societăți cu sediul activității economice în România, înființate în baza Legii nr. 31/1990, republicată, cu modificările și completările ulterioare, care solicită înregistrarea în scopuri de TVA potrivit art. 316 alin. (12) lit. e) din Codul fiscal și cărora le-a fost anulată înregistrarea în scopuri de TVA potrivit art. 316 alin. (11) lit. h) din Codul fiscal în baza procedurii de evaluare a riscului fiscal, sunt prevăzute în anexa nr. 6, care face parte integrantă din prezentele norme metodologice.
+
+## Note
+
+> (la 06-05-2020, Punctul 88. din Sectiunea 1 , Capitolul XIII , Titlul VII a fost completat de Punctul 3, Articolul I din HOTĂRÂREA nr. 340 din 30 aprilie 2020, publicată în MONITORUL OFICIAL nr. 364 din 06 mai 2020 )
+
+> (la 06-05-2020, Punctul 88. din Sectiunea 1 , Capitolul XIII , Titlul VII a fost completat de Punctul 3, Articolul I din HOTĂRÂREA nr. 340 din 30 aprilie 2020, publicată în MONITORUL OFICIAL nr. 364 din 06 mai 2020 )

@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "86"
 path: ["Titlul VII","Capitolul XII","Secțiunea a 3-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2020-05-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/225157"
 ---
 
 # Titlul VII, Capitolul XII, Secțiunea a 3-a, punctul 86
@@ -15,10 +15,11 @@ a) aurul, argintul și platina prezentate sub formă de bare, plachete, lingouri
 b) aurul de investiții conform definiției prevăzute la art. 313 alin. (1) din Codul fiscal;
 c) monedele din argint sau platină care nu constituie obiecte de colecție în sensul art. 312 alin. (1) lit. b) din Codul fiscal;
 d) reziduuri de obiecte vechi formate din metale prețioase recuperate în scopul topirii și refolosirii ca materii prime;
-e) pietrele prețioase și semiprețioase și perlele, indiferent dacă sunt sau nu tăiate, sparte în lungul fibrei, gradate sau șlefuite, însă nu pe fir, montate sau fixate, ce pot fi utilizate pentru producerea de bijuterii clasice și fantezie, obiecte de aurărie și argintărie și similare;
+e) pietrele prețioase, indiferent dacă sunt sau nu tăiate, sparte în lungul fibrei, gradate sau șlefuite, însă nu montate sau fixate, ce pot fi utilizate pentru producerea de bijuterii clasice și fantezie, obiecte de aurărie și argintărie și similare;
 f) bunurile care se consumă la prima utilizare;
 g) bunurile ce nu mai pot fi refolosite în niciun fel;
-h) obiectele vechi care sunt executate din metale prețioase sau și cu pietre prețioase sau semiprețioase, cum ar fi bijuteriile (clasice și fantezie, obiectele de aurărie și argintărie și toate celelalte obiecte vechi, inclusiv uneltele, integral sau parțial formate din aur, argint, platină, pietre prețioase și/sau perle, indiferent de gradul de puritate a metalelor și pietrelor prețioase).
+h) obiectele vechi care sunt executate din metale prețioase sau și cu pietre prețioase, cum ar fi bijuteriile (clasice și fantezie), obiectele de aurărie și argintărie și toate celelalte obiecte vechi, inclusiv uneltele, integral sau parțial formate din aur, argint, platină, pietre prețioase, indiferent de gradul de puritate a metalelor și pietrelor prețioase, dacă aceste obiecte nu mai sunt apte să îndeplinească funcționalitatea lor inițială și nu au păstrat decât funcționalitățile inerente acestor metale și pietre.
+(2^1) În aplicarea prevederilor alin. (2) lit. h), pentru a determina dacă un obiect care conține metale prețioase sau pietre prețioase a avut o altă funcționalitate decât cea inerentă materialelor din care este compus, dacă a păstrat această funcționalitate și dacă poate fi reutilizat, în aceeași stare sau după reparații, trebuie avute în vedere toate circumstanțele obiective în care a avut loc revânzarea. În acest sens, pot fi luate în considerare elemente precum: prezentarea obiectelor, metoda de evaluare a valorii respectivelor obiecte și metoda de facturare, respectiv în vrac (brut/greutate) sau per unitate.
 (3) Opțiunea prevăzută la art. 312 alin. (3) din Codul fiscal:
 a) se exercită pentru toate categoriile de bunuri prevăzute la respectivul alineat;
 b) se notifică organului fiscal competent și rămâne în vigoare până la data de 31 decembrie a celui de-al doilea an calendaristic următor exercitării opțiunii.
@@ -46,3 +47,11 @@ d) va emite o factură prin autofacturare către fiecare furnizor de la care ach
 a) prețul bunurilor la licitația publică; și
 b) valoarea comisionului, inclusiv taxa aferentă, obținut sau care va fi obținut de organizatorul vânzării prin licitație publică de la comitentul său, în cadrul contractului de comision la vânzare.
 (10) Organizatorul vânzării prin licitație publică trebuie să emită cumpărătorului o factură sau, după caz, bon fiscal emis conform Ordonanței de urgență a Guvernului nr. 28/1999 privind obligația operatorilor economici de a utiliza aparate de marcat electronice fiscale, republicată, cu modificările și completările ulterioare, care nu trebuie să menționeze separat valoarea taxei.
+
+## Note
+
+> (la 06-05-2020, Litera e) din Alineatul (2) , Sectiunea a 3-a , Capitolul XII , Titlul VII a fost modificată de Punctul 1, Articolul I din HOTĂRÂREA nr. 340 din 30 aprilie 2020, publicată în MONITORUL OFICIAL nr. 364 din 06 mai 2020 )
+
+> (la 06-05-2020, Litera h) din Alineatul (2) , Sectiunea a 3-a , Capitolul XII , Titlul VII a fost modificată de Punctul 1, Articolul I din HOTĂRÂREA nr. 340 din 30 aprilie 2020, publicată în MONITORUL OFICIAL nr. 364 din 06 mai 2020 )
+
+> (la 06-05-2020, Sectiunea a 3-a din Capitolul XII , Titlul VII a fost completată de Punctul 2, Articolul I din HOTĂRÂREA nr. 340 din 30 aprilie 2020, publicată în MONITORUL OFICIAL nr. 364 din 06 mai 2020 )
