@@ -3,8 +3,8 @@ code: "cod-insolventei"
 kind: "article"
 article: "43"
 path: ["Titlul II","Capitolul I","Secțiunea a 2-a"]
-since: "2015-12-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/173886"
+since: "2020-05-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/225775"
 ---
 
 # Articolul 43
@@ -24,3 +24,10 @@ g) încheierea prin care a fost înlocuit practicianul în insolvență;
 h) sentința prin care s-au soluționat acțiunile în anulare prevăzute la art. 117-122.
 (6) Pentru toate cererile de apel formulate împotriva hotărârilor pronunțate de judecătorul-sindic în cadrul procedurii se constituie un singur dosar. Completul de apel căruia i s-a repartizat aleatoriu primul apel va fi cel care va soluționa toate apelurile următoare privind aceeași procedură, exercitate împotriva aceleiași hotărâri sau a hotărârilor succesive pronunțate de judecătorul-sindic în același dosar de insolvență.
 (7) Curtea de apel învestită cu soluționarea apelului declarat împotriva hotărârii judecătorului-sindic prin care s-a respins cererea de deschidere a procedurii insolvenței, admițând apelul, va anula hotărârea și va trimite cauza judecătorului-sindic, pentru deschiderea procedurii insolvenței.
+
+## Note
+
+> Reproducem mai jos prevederile art. 51, Secțiunea a 8-a, Capitolul II din LEGEA nr. 55 din 15 mai 2020, publicată în MONITORUL OFICIAL nr. 396 din 15 mai 2020:
+> (1) În cazul debitorului aflat în reorganizare judiciară la data intrării în vigoare a prezentei legi, durata executării planului de reorganizare judiciară se prelungește cu două luni.
+> (2) Debitorul aflat în reorganizare judiciară, care și-a întrerupt activitatea total ca efect al măsurilor adoptate de autoritățile publice competente potrivit legii, pentru prevenirea răspândirii pandemiei de COVID-19, poate solicita judecătorului sindic, în termen de 30 de zile de la intrarea în vigoare a prezentei legi, suspendarea executării planului pentru un termen care nu poate depăși două luni. Cererea se judecă de urgență, pe bază de înscrisuri, fără citarea părților. Încheierea pronunțată de judecătorul sindic poate fi atacată cu apel, potrivit art. 43 din Legea nr. 85/2014, cu modificările și completările ulterioare, termenele prevăzute reducându-se la jumătate.
+> (3) În cazul debitorului aflat în reorganizare judiciară la data intrării în vigoare a prezentei legi, care și-a întrerupt activitatea total sau parțial ca efect al măsurilor adoptate de autoritățile publice competente potrivit legii, pentru prevenirea răspândirii pandemiei de COVID-19, perioada de executare a planului de reorganizare se poate prelungi fără a depăși o durată totală a derulării sale de 5 ani, și se poate modifica, în mod corespunzător, dacă este cazul, în condițiile prevăzute la art. 139 alin. (5) din Legea nr. 85/2014, cu modificările și completările ulterioare.

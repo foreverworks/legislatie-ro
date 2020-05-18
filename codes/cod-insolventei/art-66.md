@@ -3,8 +3,8 @@ code: "cod-insolventei"
 kind: "article"
 article: "66"
 path: ["Titlul II","Capitolul I","Secțiunea a 3-a"]
-since: "2015-12-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/173886"
+since: "2020-05-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/225775"
 ---
 
 # Articolul 66
@@ -20,3 +20,10 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/173886"
 (9) Introducerea prematură, cu rea-credință, de către debitor a unei cereri de deschidere a procedurii atrage răspunderea patrimonială a debitorului persoană fizică sau juridică, pentru prejudiciile pricinuite.
 (10) Cererea debitorului se va judeca de urgență, în termen de 10 zile, în camera de consiliu, fără citarea părților. Prin excepție de la prevederile art. 200 din Codul de procedură civilă, judecătorul-sindic va stabili termenul de judecată în camera de consiliu, în termen de 10 zile de la depunere, chiar dacă cererea nu îndeplinește toate cerințele legale și nu sunt depuse toate documentele. În cazul în care la data depunerii cererii debitorului se găsesc înregistrate pe rol cereri ale creditorilor, se va proceda potrivit prevederilor alin. (6) teza a II-a.
 (11) După depunerea cererii de deschidere a procedurii, în cazuri urgente, care ar pune în pericol activele debitorului, judecătorul-sindic poate dispune de urgență, în camera de consiliu și fără citarea părților, suspendarea provizorie a oricăror proceduri de executare silită a bunurilor debitorului până la pronunțarea hotărârii cu privire la respectiva cerere.
+
+## Note
+
+> Reproducem mai jos prevederile art. 46, Secțiunea a 8-a, Capitolul II din LEGEA nr. 55 din 15 mai 2020, publicată în MONITORUL OFICIAL nr. 396 din 15 mai 2020:
+> Articolul 46
+> (1) Debitorul aflat în stare de insolvență la data intrării în vigoare a prezentei legi, sau care ajunge în stare de insolvență poate, pe durata stării de alertă, să adreseze tribunalului o cerere pentru a fi supus prevederilor Legii nr. 85/2014 privind procedurile de prevenire a insolvenței și de insolvență, cu modificările și completările ulterioare, fără a avea însă obligația de a introduce această cerere. La cererea adresată tribunalului va fi atașată dovada notificării organului fiscal competent cu privire la intenția de deschidere a procedurii insolvenței.
+> (2) Dispozițiile art. 66 alin. (1) din Legea nr. 85/2014, cu modificările și completările ulterioare, nu sunt aplicabile până la încetarea stării de alertă, dată de la care începe să curgă și termenul de 30 de zile pe care acestea îl prevăd. Corelativ până la aceeași dată, nu sunt aplicabile, în mod corespunzător, prevederile art. 66 alin. (2) și (3) din Legea nr. 85/2014, cu modificările și completările ulterioare.

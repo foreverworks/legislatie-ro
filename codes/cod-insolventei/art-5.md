@@ -3,8 +3,8 @@ code: "cod-insolventei"
 kind: "article"
 article: "5"
 path: ["Titlul PRELIMINAR","Capitolul II","Secțiunea a 2-a"]
-since: "2018-10-02"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/205289"
+since: "2020-05-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/225775"
 ---
 
 # Articolul 5
@@ -166,8 +166,7 @@ i) înstrăinarea de active imobilizate din patrimoniul societății la care deb
 
 > (la 02-10-2018, Punctul 72. din Alineatul (1) , Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost modificat de Punctul 1, Articolul I din ORDONANȚA DE URGENȚĂ nr. 88 din 27 septembrie 2018, publicată în MONITORUL OFICIAL nr. 840 din 02 octombrie 2018 )
 
-> Decizie de admitere: HP nr. 49/2019, publicată în Monitorul Oficial nr. 1010 din 16 decembrie 2019:
-> În interpretarea dispozițiilor art. 5 alin. (1) pct. 72 din Legea nr. 85/2014 privind procedurile de prevenire a insolvenței și de insolvență, astfel cum a fost modificat prin Ordonanța de urgență a Guvernului nr. 88/2018, publicată în Monitorul Oficial al României, Partea I, nr. 840 din 2 octombrie 2018, cerința referitoare la cuantumul creanțelor bugetare mai mic de 50% din totalul declarat al creanțelor debitorului nu este aplicabilă pentru cererile de deschidere a procedurii insolvenței formulate de lichidatorul numit în procedura de lichidare prevăzută de Legea nr. 31/1990.
+> Conform art. 47, Secțiunea a 8-a, Capitolul II din LEGEA nr. 55 din 15 mai 2020, publicată în MONITORUL OFICIAL nr. 396 din 15 mai 2020, pe durata stării de alertă se suspendă aplicabilitatea tezei finale a art. 5 pct. 72 și a tezei finale a art. 143 alin. (1) din Legea nr. 85/2014, cu modificările și completările ulterioare. Totodată potrivit alin. (2) din același act normativ, pe durata stării de alertă, în cazul debitorilor care și-au întrerupt activitatea total sau parțial ca efect al măsurilor adoptate pe perioada stării de urgență, instituită prin Decretul nr. 195/2020 și prelungită prin Decretul nr. 240/2020, de autoritățile publice competente potrivit legii, pentru prevenirea răspândirii virusului SARS-Cov-2, menținute, după caz, și în perioada stării de alertă, valoarea-prag prevăzută la art. 5 pct. 72 din Legea nr. 85/2014, cu modificările și completările ulterioare, este de 50.000 lei, atât pentru creditori, cât și pentru debitori.
 
 > (la 02-10-2018, Alineatul (1) din Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost completat de Punctul 2, Articolul I din ORDONANȚA DE URGENȚĂ nr. 88 din 27 septembrie 2018, publicată în MONITORUL OFICIAL nr. 840 din 02 octombrie 2018 )
 
