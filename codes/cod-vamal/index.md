@@ -2,14 +2,14 @@
 code: "cod-vamal"
 title: "Codul vamal"
 act: "Legea nr. 86/2006"
-consolidation: "2018-04-01"
-document_id: 197773
-source: "https://legislatie.just.ro/Public/DetaliiDocument/197773"
+consolidation: "2020-06-12"
+document_id: 226372
+source: "https://legislatie.just.ro/Public/DetaliiDocument/226372"
 ---
 
 # Codul vamal
 
-Legea nr. 86/2006, consolidated form in force from 2018-04-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/197773
+Legea nr. 86/2006, consolidated form in force from 2020-06-12. Source: https://legislatie.just.ro/Public/DetaliiDocument/226372
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
