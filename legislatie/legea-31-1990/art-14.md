@@ -3,13 +3,14 @@ code: "legea-31-1990"
 kind: "article"
 article: "14"
 path: ["Titlul II","Capitolul I"]
-since: "2005-10-30"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/35041"
+since: "2020-07-05"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/227224"
 ---
 
 # Articolul 14
 
-(1) O persoană fizică sau o persoană juridică nu poate fi asociat unic decât într-o singură societate cu răspundere limitată.
-(2) O societate cu răspundere limitată nu poate avea ca asociat unic o altă societate cu răspundere limitată, alcătuită dintr-o singură persoană.
-(3) În caz de încălcare a prevederilor alin. (1) și (2), statul, prin Ministerul Finanțelor Publice, precum și orice persoană interesată poate cere dizolvarea pe cale judecătorească a unei societăți astfel constituită.
-(4) Pe baza hotărârii de dizolvare, lichidarea se va face în condițiile prevăzute de prezenta lege pentru societățile cu răspundere limitată.
+Abrogat.
+
+## Note
+
+> (la 05-07-2020, Articolul 14 din Capitolul I , Titlul II a fost abrogat de Punctul 1, Articolul I din LEGEA nr. 102 din 2 iulie 2020, publicată în MONITORUL OFICIAL nr. 583 din 02 iulie 2020 )
