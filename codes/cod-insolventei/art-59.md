@@ -2,9 +2,9 @@
 code: "cod-insolventei"
 kind: "article"
 article: "59"
-path: ["Titlul II","Capitolul I","Secțiunea a 2-a"]
-since: "2018-10-02"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/205289"
+path: ["Titlul II","Capitolul I","Secțiunea a 2-a","Paragraful § 5."]
+since: "2020-07-11"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/227270"
 ---
 
 # Articolul 59

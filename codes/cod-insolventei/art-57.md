@@ -2,14 +2,14 @@
 code: "cod-insolventei"
 kind: "article"
 article: "57"
-path: ["Titlul II","Capitolul I","Secțiunea a 2-a"]
-since: "2018-10-02"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/205289"
+path: ["Titlul II","Capitolul I","Secțiunea a 2-a","Paragraful § 5."]
+since: "2020-07-11"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/227270"
 ---
 
 # Articolul 57
 
-(1) Practicienii în insolvență interesați vor depune la dosar o ofertă de preluare a poziției de administrator judiciar în dosarul respectiv, la care vor anexa dovada calității de practician în insolvență și o copie de pe polița de asigurare profesională. În ofertă, practicianul în insolvență interesat va arăta și disponibilitatea de timp și de resurse umane, precum și experiența generală sau specifică necesare preluării dosarului și bunei administrări a cazului. În cazul în care nu sunt oferte depuse la dosar, judecătorul-sindic va desemna provizoriu, până la prima adunare a creditorilor, un practician în insolvență ales în mod aleatoriu din Tabloul Uniunii Naționale a Practicienilor în Insolvență din România.
+(1) Practicienii în insolvență interesați vor depune la dosar o ofertă de preluare a poziției de administrator judiciar în dosarul respectiv, la care vor anexa dovada calității de practician în insolvență și o copie de pe polița de asigurare profesională. În ofertă, practicianul în insolvență interesat va putea arăta și disponibilitatea de timp și de resurse umane, precum și experiența generală sau specifică necesare preluării dosarului și bunei administrări a cazului. În cazul în care debitorul, respectiv creditorul/creditorii nu au formulat propuneri și nu sunt oferte depuse la dosar, judecătorul-sindic va desemna provizoriu, până la prima adunare a creditorilor, un practician în insolvență ales în mod aleatoriu din Tabloul Uniunii Naționale a Practicienilor în Insolvență din România.
 (2) În cadrul primei ședințe a adunării creditorilor, creditorii care dețin mai mult de 50% din valoarea totală a creanțelor cu drept de vot pot decide desemnarea unui administrator judiciar, stabilindu-i și onorariul. În cazul în care onorariul se va achita din fondul constituit potrivit prevederilor art. 39 alin. (4), acesta va fi stabilit pe baza criteriilor prevăzute în Ordonanța de urgență a Guvernului nr. 86/2006, republicată, cu modificările și completările ulterioare. Creditorii pot decide să confirme administratorul judiciar sau lichidatorul judiciar desemnat provizoriu, stabilindu-i onorariul. În această din urmă situație nu va mai fi necesară confirmarea judecătorului-sindic. Prima ședință a adunării creditorilor va avea în mod obligatoriu pe ordinea de zi atât confirmarea/desemnarea administratorului judiciar/lichidatorului judiciar, cât și stabilirea onorariului acestuia.
 (3) Creditorul care deține mai mult de 50% din valoarea totală a creanțelor poate să decidă, fără consultarea adunării creditorilor, desemnarea unui administrator judiciar ori lichidator judiciar în locul administratorului judiciar sau lichidatorului judiciar provizoriu ori să confirme administratorul judiciar provizoriu/lichidatorul judiciar provizoriu și să îi stabilească onorariul.
 (4) În orice stadiu al procedurii, judecătorul-sindic, din oficiu sau ca urmare a adoptării unei hotărâri a adunării creditorilor în acest sens, cu votul a mai mult de 50% din valoarea totală a creanțelor cu drept de vot, îl poate înlocui pe administratorul judiciar/lichidatorul judiciar, pentru motive temeinice. Înlocuirea se judecă în camera de consiliu, de urgență, cu citarea administratorului judiciar și a comitetului creditorilor. Împotriva încheierii se poate formula apel în termen de 5 zile de la comunicare.
@@ -26,4 +26,4 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/205289"
 
 ## Note
 
-> (la 02-10-2018, Alineatul (1) din Articolul 57 , Sectiunea a 2-a , Capitolul I , Titlul II a fost modificat de Punctul 4, Articolul I din ORDONANȚA DE URGENȚĂ nr. 88 din 27 septembrie 2018, publicată în MONITORUL OFICIAL nr. 840 din 02 octombrie 2018 )
+> (la 11-07-2020, Alineatul (1) din Articolul 57 , Sectiunea a 2-a , Capitolul I , Titlul II a fost modificat de Punctul 5, ARTICOLUL UNIC din LEGEA nr. 113 din 8 iulie 2020, publicată în MONITORUL OFICIAL nr. 600 din 08 iulie 2020 )

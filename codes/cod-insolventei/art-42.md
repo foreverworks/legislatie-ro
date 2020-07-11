@@ -2,9 +2,9 @@
 code: "cod-insolventei"
 kind: "article"
 article: "42"
-path: ["Titlul II","Capitolul I","Secțiunea a 2-a"]
-since: "2017-02-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/185284"
+path: ["Titlul II","Capitolul I","Secțiunea a 2-a","Paragraful § 1."]
+since: "2020-07-11"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/227270"
 ---
 
 # Articolul 42

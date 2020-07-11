@@ -2,9 +2,9 @@
 code: "cod-insolventei"
 kind: "article"
 article: "43"
-path: ["Titlul II","Capitolul I","Secțiunea a 2-a"]
-since: "2020-05-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/225775"
+path: ["Titlul II","Capitolul I","Secțiunea a 2-a","Paragraful § 1."]
+since: "2020-07-11"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/227270"
 ---
 
 # Articolul 43
@@ -26,6 +26,9 @@ h) sentința prin care s-au soluționat acțiunile în anulare prevăzute la art
 (7) Curtea de apel învestită cu soluționarea apelului declarat împotriva hotărârii judecătorului-sindic prin care s-a respins cererea de deschidere a procedurii insolvenței, admițând apelul, va anula hotărârea și va trimite cauza judecătorului-sindic, pentru deschiderea procedurii insolvenței.
 
 ## Note
+
+> Decizie de admitere: RIL nr. 4/2021, publicată în Monitorul Oficial nr. 426 din 22 aprilie 2021:
+> În aplicarea dispozițiilor art. 45 alin. (1) lit. a) și art. 43 alin. (7) din Legea nr. 85/2014 coroborate cu prevederile art. 480 alin. (2) și alin. (3) din Codul de procedură civilă, curtea de apel, învestită cu soluționarea apelului declarat împotriva hotărârii judecătorului-sindic prin care s-a respins o cerere de trecere a debitorului la procedura falimentului sau prin care confirmă un plan de reorganizare, admițând apelul, va anula hotărârea și va trimite cauza judecătorului-sindic, cu dispoziție obligatorie de trecere a debitorului în faliment.
 
 > Reproducem mai jos prevederile art. 51, Secțiunea a 8-a, Capitolul II din LEGEA nr. 55 din 15 mai 2020, publicată în MONITORUL OFICIAL nr. 396 din 15 mai 2020:
 > (1) În cazul debitorului aflat în reorganizare judiciară la data intrării în vigoare a prezentei legi, durata executării planului de reorganizare judiciară se prelungește cu două luni.

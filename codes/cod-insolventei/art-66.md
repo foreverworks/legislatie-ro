@@ -2,9 +2,9 @@
 code: "cod-insolventei"
 kind: "article"
 article: "66"
-path: ["Titlul II","Capitolul I","Secțiunea a 3-a"]
-since: "2020-05-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/225775"
+path: ["Titlul II","Capitolul I","Secțiunea a 3-a","Paragraful § 1."]
+since: "2020-07-11"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/227270"
 ---
 
 # Articolul 66

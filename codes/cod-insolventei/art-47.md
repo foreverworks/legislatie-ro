@@ -2,9 +2,9 @@
 code: "cod-insolventei"
 kind: "article"
 article: "47"
-path: ["Titlul II","Capitolul I","Secțiunea a 2-a"]
-since: "2015-12-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/173886"
+path: ["Titlul II","Capitolul I","Secțiunea a 2-a","Paragraful § 3."]
+since: "2020-07-11"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/227270"
 ---
 
 # Articolul 47

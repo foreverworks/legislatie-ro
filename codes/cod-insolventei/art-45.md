@@ -2,9 +2,9 @@
 code: "cod-insolventei"
 kind: "article"
 article: "45"
-path: ["Titlul II","Capitolul I","Secțiunea a 2-a"]
-since: "2015-12-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/173886"
+path: ["Titlul II","Capitolul I","Secțiunea a 2-a","Paragraful § 2."]
+since: "2020-07-11"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/227270"
 ---
 
 # Articolul 45
@@ -29,3 +29,12 @@ p) dispunerea convocării adunării creditorilor, cu o anumită ordine de zi;
 q) pronunțarea hotărârii de închidere a procedurii;
 r) orice alte atribuții prevăzute de lege.
 (2) Atribuțiile judecătorului-sindic sunt limitate la controlul judecătoresc al activității administratorului judiciar și/sau al lichidatorului judiciar și la procesele și cererile de natură judiciară aferente procedurii insolvenței. Atribuțiile manageriale aparțin administratorului judiciar ori lichidatorului judiciar sau, în mod excepțional, debitorului, dacă acestuia nu i s-a ridicat dreptul de a-și administra averea. Deciziile manageriale ale administratorului judiciar, lichidatorului judiciar sau debitorului care și-a păstrat dreptul de administrare pot fi controlate sub aspectul oportunității de către creditori, prin organele acestora.
+
+## Note
+
+> Decizie de admitere: RIL nr. 4/2021, publicată în Monitorul Oficial nr. 426 din 22 aprilie 2021:
+> În aplicarea dispozițiilor art. 45 alin. (1) lit. a) și art. 43 alin. (7) din Legea nr. 85/2014 coroborate cu prevederile art. 480 alin. (2) și alin. (3) din Codul de procedură civilă, curtea de apel, învestită cu soluționarea apelului declarat împotriva hotărârii judecătorului-sindic prin care s-a respins o cerere de trecere a debitorului la procedura falimentului sau prin care confirmă un plan de reorganizare, admițând apelul, va anula hotărârea și va trimite cauza judecătorului-sindic, cu dispoziție obligatorie de trecere a debitorului în faliment.
+
+> Decizie de admitere: RIL nr. 17/2020, publicată în Monitorul Oficial nr. 61 din 20 ianuarie 2021:
+> În interpretarea și aplicarea unitară a dispozițiilor art. 41 alin. (1) și art. 45 alin. (2) teza I din Legea nr. 85/2014 privind procedurile de prevenire a insolvenței și de insolvență, art. 260 alin. (1) și (4) din Codul de procedură fiscală, art. 651 alin. (1), art. 714 alin. (1) și art. 719 alin. (1) și (7) din Codul de procedură civilă, competența materială de soluționare a contestațiilor privind executarea silită începută de creditorii bugetari în temeiul dispozițiilor art. 143 alin. (1) teza finală din Legea nr. 85/2014 aparține judecătorului-sindic învestit cu procedura de insolvență în care se formulează respectivele contestații, potrivit art. 45 alin. (1) lit. r) și alin. (2) din Legea nr. 85/2014.
+> În interpretarea și aplicarea unitară a dispozițiilor art. 997 alin. (1) din Codul de procedură civilă, raportat la art. 233 alin. (1) lit. a) și art. 260 din Codul de procedură fiscală, sunt admisibile cererile adresate judecătorului-sindic pe calea ordonanței președințiale având ca obiect măsuri vremelnice privind ridicarea, suspendarea și suspendarea provizorie a măsurilor de executare silită luate de organele de executare fiscală, în cazurile în care executarea silită a fost începută de acestea în temeiul art. 143 alin. (1) teza finală din Legea nr. 85/2014.
