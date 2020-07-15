@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2020-07-11"
-document_id: 227273
-source: "https://legislatie.just.ro/Public/DetaliiDocument/227273"
+consolidation: "2020-07-15"
+document_id: 227328
+source: "https://legislatie.just.ro/Public/DetaliiDocument/227328"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2020-07-11. Source: https://legislatie.just.ro/Public/DetaliiDocument/227273
+Legea nr. 207/2015, consolidated form in force from 2020-07-15. Source: https://legislatie.just.ro/Public/DetaliiDocument/227328
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
@@ -71,7 +71,8 @@ Legea nr. 207/2015, consolidated form in force from 2020-07-11. Source: https://
 - [Articolul 58 - Obligația de a furniza informații](art-58.md)
 - [Articolul 59 - Furnizarea periodică de informații](art-59.md)
 - [Articolul 60 - Obligații declarative cu privire la rezidenții altor state membre ale Uniunii Europene](art-60.md)
-- [Articolul 61 - Obligația instituțiilor de credit de a furniza informații](art-61.md)
+- [Articolul 61 - Obligația instituțiilor de credit, instituțiilor de plată și instituțiilor emitente de monedă electronică de a furniza informații](art-61.md)
+- [Articolul 61^1 - Registrul central electronic pentru conturi de plăți și conturi bancare](art-61_1.md)
 - [Articolul 62 - Obligația instituțiilor financiare de a furniza informații privind contribuabilii nerezidenți](art-62.md)
 - [Articolul 62^1 - Accesul organului fiscal central la informații privind combaterea spălării banilor](art-62_1.md)
 - [Articolul 63 - Expertiza](art-63.md)
