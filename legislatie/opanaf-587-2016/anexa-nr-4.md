@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 4"
 path: []
-since: "2020-04-21"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/224199"
+since: "2020-07-23"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/228053"
 ---
 
 # Anexa nr. 4
@@ -116,7 +116,7 @@ Rândul 2 "Suma de plată" - se înscrie suma de la rândul 1.
 3.1.8. Obligația de la poziția 73 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, datorată la bugetul de stat, se declară de plătitorii de venituri din pensii în conformitate cu prevederile art. 132 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare.
 3.1.9. Abrogat.
 3.1.10. Prin excepție de la subpct. 3.1.1 și 3.1.2, pentru pozițiile 1-3 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, contribuabilii pot completa rândul 1 «Suma datorată» în conformitate cu prevederile art. VIII din Ordonanța de urgență a Guvernului nr. 29/2020 privind unele măsuri economice și fiscal-bugetare.
-3.1.11. Prin excepție de la subpunctele 3.1, 3.1.1, 3.1.2 și 3.1.3, contribuabilii care îndeplinesc condiția prevăzută la art. 1 din Ordonanța de urgență a Guvernului nr. 33/2020 privind unele măsuri fiscale și modificarea unor acte normative, cu modificările și completările ulterioare, completează suma reprezentând bonificația reglementată la art. 1 alin. (1) sau, după caz, alin. (4) din aceeași ordonanță, la rândul 1.2 «Bonificație
+3.1.11. Prin excepție de la subpunctele 3.1, 3.1.1, 3.1.2 și 3.1.3, contribuabilii care îndeplinesc condiția prevăzută la art. 1 din Ordonanța de urgență a Guvernului nr. 33/2020 privind unele măsuri fiscale și modificarea unor acte normative, aprobată cu completări prin Legea nr. 54/2020, cu modificările ulterioare, completează suma reprezentând bonificația reglementată la art. 1 din aceeași ordonanță, la rândul 1.2. «Bonificație
 3.2. Tabelul de la pct. II «Impozite, taxe și alte obligații care nu se plătesc în contul unic» din anexa nr. 1 la ordin se completează pentru declararea obligațiilor de plată prevăzute la pozițiile 11, 25-27, 29-51, 57-63, 65-71 și 74-77 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin.
 Rândul 1 "Suma datorată" - se înscrie suma reprezentând impozitul/taxa/contribuția datorat/datorată în perioada de raportare, conform legii.
 Rândul 2 "Suma deductibilă/datorată anterior" - se înscrie suma reprezentând suma deductibilă sau suma datorată anterior potrivit legii.
@@ -212,7 +212,7 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 
 > (la 21-04-2020, Punctul 3. din Capitolul II. , Anexa nr. 4 a fost completat de Litera c), Punctul 5, Articolul I din ORDINUL nr. 935 din 14 aprilie 2020, publicat în MONITORUL OFICIAL nr. 325 din 21 aprilie 2020 )
 
-> (la 21-04-2020, Punctul 3. din Capitolul II. , Anexa nr. 4 a fost completat de Litera c), Punctul 5, Articolul I din ORDINUL nr. 935 din 14 aprilie 2020, publicat în MONITORUL OFICIAL nr. 325 din 21 aprilie 2020 )
+> (la 23-07-2020, Punctul 3.1.11. din Punctul 3. , Capitolul II. , Anexa nr. 4 a fost modificat de Articolul I din ORDINUL nr. 3.011 din 21 iulie 2020, publicat în MONITORUL OFICIAL nr. 651 din 23 iulie 2020 )
 
 > (la 21-02-2019, Primul paragraf din Subpunctul 3.2. , Secțiunea B , Punctul 3. , Capitolul II. , Anexa nr. 4 a fost modificat de Litera c), Punctul 3, Articolul I din ORDINUL nr. 426 din 20 februarie 2019, publicat în MONITORUL OFICIAL nr. 140 din 21 februarie 2019 )
 
