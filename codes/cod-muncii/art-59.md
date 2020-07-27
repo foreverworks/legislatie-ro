@@ -3,12 +3,16 @@ code: "cod-muncii"
 kind: "article"
 article: "59"
 path: ["Titlul II","Capitolul V","Secțiunea a 2-a"]
-since: "2012-07-27"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/139946"
+since: "2020-07-27"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/228069"
 ---
 
 # Articolul 59
 
 Este interzisă concedierea salariaților:
-a) pe criterii de sex, orientare sexuală, caracteristici genetice, vârstă, apartenență națională, rasă, culoare, etnie, religie, opțiune politică, origine socială, handicap, situație sau responsabilitate familială, apartenență ori activitate sindicală;
+a) pe criterii de rasă, cetățenie, etnie, culoare, limbă, religie, origine socială, trăsături genetice, sex, orientare sexuală, vârstă, handicap, boală cronică necontagioasă, infectare HIV, opțiune politică, situație sau responsabilitate familială, apartenență ori activitate sindicală, apartenență la o categorie defavorizată;
 b) pentru exercitarea, în condițiile legii, a dreptului la grevă și a drepturilor sindicale.
+
+## Note
+
+> (la 27-07-2020, Litera a) din Articolul 59 , Sectiunea a 2-a , Capitolul V , Titlul II a fost modificată de Punctul 3, ARTICOLUL UNIC din LEGEA nr. 151 din 23 iulie 2020, publicată în MONITORUL OFICIAL nr. 658 din 24 iulie 2020 )
