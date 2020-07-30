@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "2.5.1"
 path: ["Capitolul 2","Secțiunea 2.5"]
-since: "2019-07-19"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/215879"
+since: "2020-07-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/228158"
 ---
 
 # Capitolul 2, Secțiunea 2.5, punctul 2.5.1
@@ -35,6 +35,7 @@ a) entitățile care au avut ca politică contabilă transferul rezervei din ree
 b) entitățile care au avut ca politică contabilă transferul rezervei din reevaluare în contul de rezultat reportat, la scoaterea din evidență a imobilizării pentru care s-a constituit rezerva respectivă, procedează astfel:
 - transferă din contul 105 «Rezerve din reevaluare» în contul 1175 «Rezultatul reportat reprezentând surplusul realizat din rezerve din reevaluare» rezerva corespunzătoare sumelor amortizate din valoarea imobilizării;
 - reduce valoarea imobilizării cu rezerva din reevaluare aferentă valorii care nu a fost amortizată (articol contabil 105 «Rezerve din reevaluare» = 21 x Imobilizări corporale).
+(1^1) În scopul determinării cheltuielilor cu amortizarea, costul imobilizărilor corporale la data schimbării de politică contabilă, în condițiile alin. (1), este valoarea rămasă în urma ajustărilor prevăzute la acel alineat.
 (2) Entitățile care modifică politica contabilă aplicabilă imobilizărilor corporale în sensul că decid să treacă de la metoda reevaluării la metoda costului aplică prevederile alin. (1), prin excepție de la cerințele pct. 63 alin. (1).
 (3) Entitățile care, în baza prevederilor de la pct. 62, decid ca în cazul imobilizărilor corporale să treacă de la metoda reevaluării la metoda costului, vor urmări ca aplicarea acestei opțiuni să nu conducă la subevaluarea activelor respective, față de valoarea care ar fi fost recunoscută în bilanț dacă acele imobilizări corporale nu ar fi fost reevaluate.
 (4) Prevederile prezentului punct se aplică indiferent dacă reevaluarea a fost efectuată prin aplicarea unui indice sau prin recalcularea valorii nete a imobilizării.
@@ -48,5 +49,7 @@ b) entitățile care au avut ca politică contabilă transferul rezervei din ree
 ## Note
 
 > (la 01-01-2019, Alineatul (2) din Punctul 60. , Punctul 2.5.1. , Sectiunea 2.5 , Capitolul 2 a fost modificat de Punctul 3, Articolul I din ORDINUL nr. 3.456 din 1 noiembrie 2018, publicat în MONITORUL OFICIAL nr. 942 din 07 noiembrie 2018 )
+
+> (la 30-07-2020, Punctul 62^1. din Punctul 2.5.1. , Sectiunea 2.5 , Capitolul 2 a fost completat de Punctul 1, Articolul 8 din ORDINUL nr. 2.206 din 24 iulie 2020, publicat în MONITORUL OFICIAL nr. 675 din 30 iulie 2020 )
 
 > (la 12-01-2016, Pct. 62^1 a fost introdus de pct. 2 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )

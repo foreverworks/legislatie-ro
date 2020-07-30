@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "4.4.1"
 path: ["Capitolul 4","Secțiunea 4.4"]
-since: "2019-07-19"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/215879"
+since: "2020-07-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/228158"
 ---
 
 # Capitolul 4, Secțiunea 4.4, punctul 4.4.1
@@ -18,6 +18,7 @@ a) perioada în care un activ este prevăzut a fi disponibil pentru utilizare de
 b) numărul unităților produse sau al unor unități similare ce se estimează că vor fi obținute de entitate prin folosirea activului respectiv.
 (4) Atunci când elementele care au stat la baza stabilirii inițiale a duratei de utilizare economică s-au modificat, entitatea stabilește o nouă perioadă de amortizare, cu respectarea prevederilor cuprinse în prezentele reglementări. Modificarea duratei de utilizare economică reprezintă modificare de estimare contabilă.
 (5) Entitatea revizuiește metoda de amortizare atunci când se constată o modificare semnificativă a modului preconizat de consumare a beneficiilor economice viitoare aduse de activele amortizabile. Modificarea metodei de amortizare reprezintă modificare de estimare contabilă.
+139^1. Pe perioada neutilizării activului, amortizarea nu este nici întreruptă, nici diminuată în funcție de utilizarea redusă a acestuia, cu excepția cazului în care activul este complet amortizat. Cu toate acestea, în cazul utilizării metodei de amortizare calculată pe unitate de produs sau serviciu, cheltuielile de amortizare pot fi zero atunci când nu există producție, amortizarea bazându-se în acest caz pe utilizarea activului.
 140. - Activele imobilizate amortizabile sunt prezentate în bilanț la valoarea contabilă, aceasta fiind reprezentată de costul de achiziție, costul de producție sau altă valoare care substituie costul, diminuată cu amortizarea cumulată până la acea dată, precum și cu ajustările cumulate din depreciere.
 141. - (1) Atunci când se constată pierderi de valoare pentru imobilizările financiare, trebuie constituite ajustări pentru pierdere de valoare, astfel încât acestea să fie evaluate la cea mai mică valoare atribuită acestora la data bilanțului.
 (2) Imobilizările trebuie să facă obiectul ajustărilor de valoare, astfel încât acestea să fie evaluate la cea mai mică valoare atribuibilă acestora la data bilanțului.
@@ -32,5 +33,7 @@ Dispoziții tranzitorii
 > (la 12-01-2016, Alin. (4) al pct. 139 a fost introdus de pct. 8 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
 
 > (la 01-01-2019, Punctul 139. din Punctul 4.4.1. , Sectiunea 4.4 , Capitolul 4 a fost completat de Punctul 5, Articolul I din ORDINUL nr. 3.456 din 1 noiembrie 2018, publicat în MONITORUL OFICIAL nr. 942 din 07 noiembrie 2018 )
+
+> (la 30-07-2020, Punctul 4.4.1. din Sectiunea 4.4 , Capitolul 4 a fost completat de Punctul 2, Articolul 8 din ORDINUL nr. 2.206 din 24 iulie 2020, publicat în MONITORUL OFICIAL nr. 675 din 30 iulie 2020 )
 
 > (la 01-02-2017, Alineatul (2) din Sectiunea 4.4 , Capitolul 4 a fost modificat de Punctul 2, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
