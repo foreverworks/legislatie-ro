@@ -1,13 +1,13 @@
 ---
 code: "omfp-1802-2014"
 kind: "annex"
-article: "Anexa"
+article: "ANEXĂ"
 path: []
-since: "2017-11-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/194309"
+since: "2020-07-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/228157"
 ---
 
-# Anexa
+# ANEXĂ
 
 REGLEMENTĂRI CONTABILE
 privind situațiile financiare anuale individuale și situațiile financiare anuale consolidate
