@@ -3,10 +3,14 @@ code: "opanaf-3769-2015"
 kind: "annex"
 article: "Anexa nr. 1"
 path: []
-since: "2016-08-08"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/180781"
+since: "2020-08-21"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/228905"
 ---
 
-# Anexa nr. 1 - ----------
+# Anexa nr. 1
 
-Anexa 1 a fost înlocuită cu anexa 1 din ORDINUL nr. 2.264 din 26 iulie 2016 publicat în MONITORUL OFICIAL nr. 578 din 29 iulie 2016, conform modificării aduse de pct. 2 al art. I din același act normativ.
+
+
+## Note
+
+> (la 21-08-2020, Anexa nr. 1 a fost modificată de Punctul 1, Articolul I din ORDINUL nr. 3.281 din 19 august 2020, publicat în MONITORUL OFICIAL nr. 764 din 21 august 2020 )
