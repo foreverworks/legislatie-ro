@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2020-07-15"
-document_id: 227328
-source: "https://legislatie.just.ro/Public/DetaliiDocument/227328"
+consolidation: "2020-09-04"
+document_id: 229404
+source: "https://legislatie.just.ro/Public/DetaliiDocument/229404"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2020-07-15. Source: https://legislatie.just.ro/Public/DetaliiDocument/227328
+Legea nr. 207/2015, consolidated form in force from 2020-09-04. Source: https://legislatie.just.ro/Public/DetaliiDocument/229404
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
@@ -83,6 +83,7 @@ Legea nr. 207/2015, consolidated form in force from 2020-07-15. Source: https://
 - [Articolul 68 - Obligația autorităților și instituțiilor publice de a furniza informații și de a prezenta acte](art-68.md)
 - [Articolul 69 - Colaborarea dintre autoritățile publice, instituțiile publice sau de interes public](art-69.md)
 - [Articolul 70 - Condiții și limite ale colaborării](art-70.md)
+- [Articolul 70^1 - Modalitatea de colaborare](art-70_1.md)
 - [Articolul 71 - Colaborarea interstatală dintre autoritățile publice](art-71.md)
 - [Articolul 72 - Forța probantă a documentelor justificative și evidențelor contabile](art-72.md)
 - [Articolul 73 - Sarcina probei în dovedirea situației de fapt fiscale](art-73.md)
