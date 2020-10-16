@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "83"
 path: ["Titlul VII","Capitolul XII","Secțiunea 1"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2020-10-16"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/230788"
 ---
 
 # Titlul VII, Capitolul XII, Secțiunea 1, punctul 83
@@ -12,7 +12,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
 (1) În sensul art. 310 alin. (1) și art. 316 alin. (1) lit. a) din Codul fiscal, persoana impozabilă cu sediul activității economice în România, care realizează sau intenționează să realizeze o activitate economică ce implică operațiuni taxabile scutite de taxa pe valoarea adăugată cu drept de deducere și/sau operațiuni rezultate din activități economice pentru care locul livrării/prestării se consideră ca fiind în străinătate, dacă taxa ar fi deductibilă, în cazul în care aceste operațiuni ar fi fost realizate în România, se consideră că aplică regimul special de scutire pentru întreprinderile mici, dacă nu solicită înregistrarea în scopuri de TVA la organul fiscal competent înainte de realizarea unor astfel de operațiuni, conform art. 316 alin. (1) lit. a) din Codul fiscal.
 (2) În sensul art. 310 alin. (2) din Codul fiscal, o operațiune este accesorie activității principale dacă se îndeplinesc cumulativ condițiile prevăzute la pct. 70 alin. (4). Operațiunile scutite fără drept de deducere prevăzute la art. 292 alin. (2) lit. a), b), e) și f) din Codul fiscal nu se includ în cifra de afaceri prevăzută la art. 310 alin. (2) din Codul fiscal dacă sunt accesorii activității principale, respectiv dacă se îndeplinesc cumulativ condițiile prevăzute la pct. 70 alin. (4).
 (3) La determinarea cifrei de afaceri prevăzute la art. 310 alin. (1) din Codul fiscal se cuprind inclusiv facturile emise pentru avansuri încasate sau neîncasate și alte facturi emise înainte de data livrării/prestării pentru operațiunile prevăzute la art. 310 alin. (2) din Codul fiscal.
-(4) Persoanele impozabile care, dacă ar fi înregistrate normal în scopuri de taxă conform art. 316 din Codul fiscal, ar aplica un regim special de taxă conform prevederilor art. 311 și 312 din Codul fiscal vor lua în calculul determinării cifrei de afaceri prevăzute la art. 310 alin. (1) din Codul fiscal numai baza impozabilă pentru respectivele operațiuni determinată în conformitate cu prevederile art. 311 și 312 din Codul fiscal.
+(4) Abrogat.
 (5) Activele corporale fixe prevăzute la art. 310 alin. (2) din Codul fiscal sunt cele definite la art. 266 alin. (1) pct. 3 din Codul fiscal, iar activele necorporale sunt cele definite de legislația contabilă și care din punctul de vedere al taxei sunt considerate servicii.
 (6) În sensul art. 310 alin. (3) din Codul fiscal, persoana impozabilă care optează pentru aplicarea regimului normal de taxă trebuie să solicite înregistrarea conform art. 316 din Codul fiscal și să aplice regimul normal de taxă începând cu data înregistrării.
 (7) Persoana impozabilă care solicită scoaterea din evidența persoanelor înregistrate în scopuri de TVA conform art. 316 din Codul fiscal în vederea aplicării regimului special de scutire are obligația să ajusteze taxa deductibilă aferentă:
@@ -34,3 +34,7 @@ d) achizițiilor de bunuri și servicii care urmează a fi obținute, respectiv 
 (13) Pentru ajustarea taxei prevăzute la alin. (11), persoana impozabilă trebuie să îndeplinească condițiile și formalitățile prevăzute la art. 297-306 din Codul fiscal. Prin excepție de la prevederile art. 319 alin. (20) din Codul fiscal, factura pentru achiziții de bunuri/servicii efectuate înainte de înregistrarea în scopuri de TVA a persoanei impozabile nu trebuie să conțină mențiunea referitoare la codul de înregistrare în scopuri de TVA atribuit persoanei impozabile conform art. 316 din Codul fiscal.
 (14) Persoanele impozabile care trec de la regimul de scutire la cel de taxare au dreptul sau, după caz, obligația de a efectua ajustările de taxă prevăzute la art. 270 alin. (4), art. 304, 305, 306 sau 332 din Codul fiscal, dacă intervin evenimente care generează ajustarea taxei ulterior înregistrării în scopuri de TVA a persoanei impozabile, conform art. 316 din Codul fiscal.
 (15) Persoana impozabilă care aplică regimul special de scutire pentru întreprinderile mici nu are voie să menționeze taxa pe valoarea adăugată pe factură sau pe alt document, în conformitate cu prevederile art. 310 alin. (10) lit. b) din Codul fiscal. În cazul în care o persoană impozabilă a facturat în mod eronat cu taxă livrări de bunuri și sau prestări de servicii scutite conform art. 310 din Codul fiscal, este obligată să storneze facturile emise în conformitate cu prevederile art. 330 din Codul fiscal. Beneficiarii unor astfel de operațiuni nu au dreptul de deducere sau de rambursare a taxei aplicate în mod eronat pentru o astfel de operațiune scutită. Aceștia trebuie să solicite furnizorului/prestatorului stornarea facturii cu taxă și emiterea unei noi facturi fără taxă.
+
+## Note
+
+> (la 16-10-2020, Alineatul (4) din Sectiunea 1 , Capitolul XII , Titlul VII a fost abrogat de Punctul 16, Litera B, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )

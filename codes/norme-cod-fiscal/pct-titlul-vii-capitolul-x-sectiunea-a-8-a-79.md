@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "79"
 path: ["Titlul VII","Capitolul X","Secțiunea a 8-a"]
-since: "2018-11-12"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
+since: "2020-10-16"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/230788"
 ---
 
 # Titlul VII, Capitolul X, Secțiunea a 8-a, punctul 79
@@ -36,6 +36,7 @@ b) persoanele impozabile cărora li se anulează înregistrarea în scopuri de T
 c) persoanele impozabile care se reînregistrează în scopuri de TVA după data de 1 ianuarie 2017, indiferent dacă înregistrarea în scopuri de TVA le-a fost anulată înainte sau după data de 1 ianuarie 2017, își pot exercita dreptul de deducere pentru achizițiile de bunuri de capital efectuate în perioada în care au avut codul de înregistrare în scopuri de TVA anulat, conform art. 11 alin. (6) și (8) din Codul fiscal, în limitele și în condițiile prevăzute la art. 297-302 din Codul fiscal, prin înscrierea taxei în primul decont de taxă prevăzut la art. 323 din Codul fiscal depus după înregistrare sau, după caz, într-un decont ulterior. În același decont de taxă, persoana impozabilă are obligația de a ajusta taxa pe valoarea adăugată dedusă, corespunzător perioadei în care a avut codul de înregistrare în scopuri de TVA anulat;
 d) persoanele impozabile care se reînregistrează în scopuri de TVA după data de 1 ianuarie 2017, indiferent dacă înregistrarea în scopuri de TVA le-a fost anulată înainte sau după data de 1 ianuarie 2017, care au efectuat în perioada în care nu au avut un cod valid de TVA, livrarea în regim de taxare a bunurilor de capital achiziționate în aceeași perioadă, pot ajusta taxa aferentă bunurilor de capital respective, proporțional cu perioada rămasă din perioada de ajustare, determinată în funcție de anul în care a avut loc livrarea bunurilor respective. Ajustarea pozitivă se înscrie în primul decont de taxă depus după reînregistrarea în scopuri de TVA sau, după caz, într-un decont ulterior. Valoarea suplimentară a taxei de dedus se limitează la valoarea taxei colectate pentru livrarea bunurilor de capital.
 În situația în care persoana impozabilă căreia i se anulează înregistrarea în scopuri de TVA nu a efectuat ajustările de taxă în decontul de TVA sau a efectuat ajustări incorecte, ajustarea se reflectă în declarația utilizată pentru aplicarea prevederilor art. 324 alin. (9) din Codul fiscal, al cărei model este aprobat prin ordin al președintelui Agenției Naționale de Administrare Fiscală.
+(14^1) În situația în care bunurile de capital au fost utilizate pentru realizarea de operațiuni cu drept de deducere, altele decât cele constând în livrarea în regim de taxare a bunurilor respective, în perioada în care persoanele impozabile au avut codul de TVA anulat conform art. 316 alin. (11) lit. a)-e) și h) din Codul fiscal, acestea au dreptul, după reînregistrarea în scopuri de TVA, să efectueze o ajustare pozitivă pentru o cincime sau o douăzecime din taxa dedusă inițial pentru fiecare an din perioada în care au avut codul de TVA anulat și în care bunurile de capital au fost utilizate pentru realizarea de operațiuni cu drept de deducere. Ajustarea se reflectă în primul decont de taxă depus după înregistrarea în scopuri de TVA a persoanei impozabile sau, după caz, într-un decont ulterior.
 (15) Exemple de ajustări:
 Exemplul nr. 1, pentru situația prevăzută la art. 305 alin. (4) lit. a) pct. 2 din Codul fiscal:
 O persoană impozabilă a cumpărat o clădire pentru activitatea sa economică la data de 10 august 2010 și a dedus TVA în sumă de 5.000.000 lei la achiziția sa. În luna mai 2016, această persoană decide să livreze în regim de scutire clădirea. Perioada de ajustare este de 20 de ani, cu începere de la 1 ianuarie 2010 și până în anul 2029 inclusiv. Ajustarea trebuie să se efectueze pentru toată taxa aferentă perioadei rămase din perioada de ajustare, respectiv 14 ani, și persoana respectivă trebuie să restituie 14 douăzecimi din TVA dedusă inițial: 5.000.000 lei/20 x 14 = 3.500.000 lei ajustare negativă).
@@ -182,6 +183,8 @@ Anul 2019
 > (la 04-05-2017, Alineatul (8) din Punctul 79. , Sectiunea a 8-a , Capitolul X , Titlul VII a fost modificat de Punctul 8, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 284 din 27 aprilie 2017, publicată în MONITORUL OFICIAL nr. 319 din 04 mai 2017 )
 
 > (la 04-05-2017, Alineatul (14) din Punctul 79. , Sectiunea a 8-a , Capitolul X , Titlul VII a fost modificat de Punctul 8, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 284 din 27 aprilie 2017, publicată în MONITORUL OFICIAL nr. 319 din 04 mai 2017 )
+
+> (la 16-10-2020, Punctul 79. din Sectiunea a 8-a , Capitolul X , Titlul VII a fost completat de Punctul 15, Litera B, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
 
 > (la 04-05-2017, Alineatul (15) din Punctul 79. , Sectiunea a 8-a , Capitolul X , Titlul VII a fost modificat de Punctul 8, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 284 din 27 aprilie 2017, publicată în MONITORUL OFICIAL nr. 319 din 04 mai 2017 )
 

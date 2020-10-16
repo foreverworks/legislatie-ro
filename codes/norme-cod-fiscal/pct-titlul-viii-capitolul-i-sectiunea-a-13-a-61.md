@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "61"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 13-a"]
-since: "2018-11-12"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
+since: "2020-10-16"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/230788"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 13-a, punctul 61
@@ -19,6 +19,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 a) au fost prezentate documentele prevăzute în cerere;
 b) administratorul solicitantului nu are înscrise fapte de natura celor prevăzute la art. 364 alin. (1) lit. d) în cazierul judiciar;
 c) solicitantul deține, sub orice formă legală, utilajele, terenurile și clădirile;
+d) solicitantul nu înregistrează obligații fiscale restante la bugetul general consolidat de natura celor administrate de Agenția Națională de Administrare Fiscală.
 (8) Autoritatea vamală teritorială atribuie și înscrie pe autorizația de utilizator final un cod de utilizator, modelul autorizației fiind prevăzut în anexa nr. 25.
 (9) După emiterea autorizației de utilizator final, autoritatea vamală teritorială transmite, la cerere, o copie a acestei autorizații operatorului economic care furnizează produsele energetice în regim de exceptare de accize.
 (10) Eliberarea autorizației de utilizator final este condiționată de prezentarea de către operatorul economic solicitant a dovezii privind constituirea unei garanții în favoarea autorității fiscale teritoriale, după cum urmează:
@@ -38,5 +39,7 @@ c) cu 100%, în cazul în care operatorul economic și-a desfășurat activitate
 ## Note
 
 > (la 21-03-2016, Alin. (3) al pct. 61 din titlul VIII din Codul fiscal a fost modificat de pct. 13 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
+
+> (la 16-10-2020, Alineatul (7) din Sectiunea a 13-a , Capitolul I , Titlul VIII a fost completat de Punctul 36, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
 
 > (la 21-03-2016, Alin. (17) al pct. 61 din titlul VIII din Codul fiscal a fost introdus de pct. 14 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

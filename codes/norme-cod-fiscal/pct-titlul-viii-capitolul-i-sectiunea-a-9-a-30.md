@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "30"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 9-a"]
-since: "2018-05-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
+since: "2020-10-16"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/230788"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 9-a, punctul 30
@@ -39,13 +39,14 @@ j) antrepozitele fiscale autorizate în exclusivitate pentru a efectua operațiu
 (15) În cazul antrepozitarilor autorizați pentru producția de distilate, contoarele se amplasează la ieșirea din coloanele de distilare sau, după caz, la ieșirea din instalațiile de distilare.
 (16) Sunt interzise folosirea conductelor mobile, a furtunurilor elastice sau a altor conducte de acest fel, utilizarea rezervoarelor necalibrate, precum și amplasarea înaintea contoarelor a unor canele sau robinete, prin care se pot extrage cantități de alcool sau distilate necontorizate.
 (17) Operatorii economici care solicită autorizarea ca antrepozitari pentru producția de alcool și de distilate sunt obligați să dețină certificate eliberate de Biroul Român de Metrologie Legală sau de un laborator de metrologie agreat de acesta, pentru toate rezervoarele și recipientele calibrate în care se depozitează alcoolul, distilatele și materiile prime accizabile din care provin acestea, indiferent de natura lor.
+(17^1) Prin excepție de la prevederile alin. (17), operatorii economici care solicită autorizarea ca antrepozitari pentru producția de alcool și de distilate, care utilizează pentru realizarea producției exclusiv instalații tip alambic, trebuie să depună o declarație pe propria răspundere privind capacitatea vaselor de depozitare deținute, precum și capacitatea de încărcare a instalației/instalațiilor tip alambic aflate în incinta locației propuse pentru autorizare.
 (18) Prin excepție de la prevederile alin. (12)-(17), în cazul antrepozitelor fiscale autorizate ca mici distilerii potrivit art. 353 alin. (3) din Codul fiscal, care utilizează pentru realizarea producției instalații tip alambic, operatorii economici care solicită autorizarea ca antrepozitari trebuie să depună la autoritatea vamală teritorială o declarație pe propria răspundere privind capacitatea vaselor de depozitare deținute, precum și a capacității de încărcare a instalației tip alambic.
 (19) În cazul antrepozitelor fiscale prevăzute la alin. (18), instalațiile de tip alambic se sigilează pe perioada de nefuncționare de către autoritatea vamală teritorială.
 (20) Locurile destinate producției de alcool etilic și distilate, ca materie primă, trebuie să fie dotate cu un sistem de supraveghere prin camere video a punctelor unde sunt amplasate contoarele și rezervoarele de alcool și distilate, precum și a căilor de acces în antrepozitul fiscal. Stocarea imaginilor culese prin intermediul camerelor video se face pe casete video sau în memoria sistemului, durata de stocare a imaginilor înregistrate fiind de minimum 30 de zile calendaristice. Sistemul de supraveghere trebuie să funcționeze permanent, inclusiv în perioadele de nefuncționare a antrepozitului, chiar și în condițiile întreruperii alimentării cu energie electrică de la rețeaua de distribuție.
 (21) Nu intră sub incidența prevederilor alin. (20) micile distilerii prevăzute la alin. (19).
 (22) Într-un antrepozit fiscal de depozitare se pot depozita produse din grupa băuturilor alcoolice, în stare îmbuteliată, în partide separate, respectiv bere, vinuri, băuturi fermentate, altele decât bere și vinuri, produse intermediare, băuturi spirtoase.
 (23) Un loc poate fi autorizat ca antrepozit fiscal de depozitare de alcool etilic și de distilate în stare vărsată numai dacă deține rezervoare calibrate avizate de Biroul Român de Metrologie Legală.
-(24) Un loc poate fi autorizat ca antrepozit fiscal de producție sau de depozitare de produse energetice numai dacă este echipat cu rezervoare standardizate distincte pentru fiecare produs în parte, calibrate de Biroul Român de Metrologie Legală.
+(24) Un loc poate fi autorizat ca antrepozit fiscal de producție sau de depozitare de produse energetice numai dacă este echipat cu rezervoare standardizate distincte pentru fiecare produs în parte, calibrate de Biroul Român de Metrologie Legală sau de un laborator de metrologie agreat de acesta.
 (25) Obligativitatea calibrării rezervoarelor aferente tancurilor plutitoare și a barjelor pentru depozitarea produselor energetice intervine potrivit reglementărilor specifice ale Biroului Român de Metrologie Legală.
 (26) Locurile destinate producției sau depozitării de produse energetice trebuie să fie dotate cu mijloace de măsurare a debitului volumic sau masic.
 (27) Locurile destinate producerii de produse energetice pentru care nivelul accizelor este exprimat în lei/tonă se dotează cu mijloace de măsurare a masei.
@@ -57,3 +58,7 @@ j) antrepozitele fiscale autorizate în exclusivitate pentru a efectua operațiu
 > (la 25-05-2018, Alineatul (7) din Punctul 30. , Subsectiunea a 3-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 101, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
 
 > (la 25-05-2018, Alineatul (10) din Punctul 30. , Subsectiunea a 3-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 101, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
+
+> (la 16-10-2020, Punctul 30. din Subsectiunea a 3-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost completat de Punctul 33, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
+
+> (la 16-10-2020, Alineatul (24) din Punctul 30. , Subsectiunea a 3-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 34, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )

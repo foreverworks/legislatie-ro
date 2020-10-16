@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "93"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 14-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2020-10-16"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/230788"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 14-a, punctul 93
@@ -15,7 +15,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
 (4) Livrarea produselor energetice destinate utilizării drept combustibil pentru navigația în apele Uniunii Europene și pentru navigația pe căile navigabile interioare, inclusiv pentru pescuit, se efectuează la prețuri fără accize către:
 a) operatorii economici care au în obiectul de activitate desfășurarea activității de aprovizionare a navelor cu combustibil pentru navigație;
 b) persoana care deține certificat de autorizare pentru navigație sau care deține dreptul de folosință, sub orice formă, a unei nave pentru care există un certificat de autorizare pentru navigație. Prin certificat de autorizare pentru navigație se înțelege orice document care atestă că nava este luată în evidența autorităților competente din România ori din statul în care aceasta este înregistrată;
-c) instituțiile de stat care implică apărarea, ordinea publică, sănătatea publică, siguranța și securitatea națională.
+c) autoritățile publice.
 (5) Operatorii economici prevăzuți la alin. (4) lit. a), care dispun de spații de depozitare corespunzătoare și efectuează operațiuni de alimentare cu combustibil pentru navigație a navelor, au obligația să autorizeze respectivele spații de depozitare, ca antrepozite fiscale de depozitare.
 (6) Prin beneficiarul scutirii de la plata accizelor prevăzute la art. 399 alin. (1) lit. b) din Codul fiscal se înțelege persoana prevăzută la alin. (4) lit. b) și lit. c).
 (7) Dovada care stă la baza acordării scutirii de la plata accizelor o reprezintă certificatul de livrare semnat de reprezentantul persoanei prevăzute la alin. (4) lit. b) sau c) ori de comandantul aeronavei, după caz.
@@ -34,3 +34,7 @@ d) în cazul aprovizionării indirecte prevăzute la alin. (2), declarația pe p
 a) în cadrul activităților pe care le desfășoară, operatorii economici utilizează navele pe care le dețin pentru uzul gratuit al propriilor angajați, cum ar fi deplasarea membrilor personalului la clienți sau la târguri comerciale;
 b) în cazul navelor închiriate sau deținute în leasing, în situația în care operatorul economic care deține sau care utilizează nava nu asigură el însuși în mod direct și cu titlu oneros serviciile de transport naval.
 În acest sens au fost pronunțate deciziile Curții de Justiție a Uniunii Europene în cauzele C-79/10 și C-250/10.
+
+## Note
+
+> (la 16-10-2020, Litera c) din Alineatul (4) , Subsectiunea a 4-a , Sectiunea a 14-a , Capitolul I , Titlul VIII a fost modificată de Punctul 43, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )

@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "13"
 path: ["Titlul II","Capitolul II","Secțiunea a 5-a"]
-since: "2018-05-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
+since: "2020-10-16"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/230788"
 ---
 
 # Titlul II, Capitolul II, Secțiunea a 5-a, punctul 13
@@ -27,7 +27,10 @@ m) cheltuielile generate de evaluarea ulterioară și executarea instrumentelor 
 a) cheltuielile efectuate pentru securitate și sănătate în muncă, potrivit legii;
 b) cheltuielile cu primele de asigurare pentru asigurarea de riscuri profesionale efectuate potrivit legislației specifice;
 c) cheltuielile înregistrate ca urmare a restituirii subvențiilor primite, potrivit legii, de la Guvern, agenții guvernamentale și alte instituții naționale și internaționale.
+d) cheltuielile efectuate în vederea respectării obligațiilor de compensare prevăzute de Ordonanța de urgență a Guvernului nr. 189/2002 privind operațiunile compensatorii referitoare la contractele de achiziții pentru nevoi de apărare, ordine publică și siguranță națională, aprobată cu modificări și completări prin Legea nr. 354/2003, cu modificările și completările ulterioare.
 
 ## Note
 
 > (la 25-05-2018, Litera i) din Punctul 13. , Sectiunea a 5-a , Capitolul II , Titlul II a fost abrogată de Punctul 2, Litera A, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
+
+> (la 16-10-2020, Alineatul (2) din Punctul 13. , Sectiunea a 5-a , Capitolul II , Titlul II a fost completat de Punctul 1, Litera A, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )

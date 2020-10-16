@@ -3,19 +3,20 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "92"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 14-a"]
-since: "2018-11-12"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
+since: "2020-10-16"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/230788"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 14-a, punctul 92
 
 (1) Scutirea de la plata accizelor prevăzută la art. 399 alin. (1) lit. a) din Codul fiscal se acordă direct cu condiția ca aprovizionarea produselor energetice să se efectueze de la un antrepozit fiscal, fie direct de către aeronava care utilizează combustibilul în scopul scutit, fie indirect potrivit prevederilor alin. (2).
-(2) În aplicarea alin. (1) se consideră că produsele energetice sunt aprovizionate indirect de la un antrepozit fiscal în cazul în care combustibilul pentru aviație expediat de la un antrepozit fiscal este recepționat în scutire de accize de către persoana prevăzută la alin. (4), în alimentatoare autorizate exclusiv pentru circulația în incinta aeroportului, și care alimentează efectiv aeronavele, precum și în cazul în care combustibilul pentru aviație expediat de la un antrepozit fiscal este recepționat în scutire de accize de către persoana prevăzută la alin. (4) lit. c) în alimentatoare destinate alimentării aeronavelor deținute de aceasta sau în rezervoarele deținute sub orice formă de aceasta, pentru alimentarea ulterioară a aeronavelor pe care le deține. În acest caz, responsabilitatea cu privire la livrarea combustibilului pentru aviație potrivit scopului scutit revine persoanei prevăzute la alin. (4), iar dovada livrării efective a acestuia la aeronavele care îl utilizează efectiv, potrivit scopului scutit, este documentul de livrare semnat de comandantul aeronavei aprovizionate, respectiv de conducătorii structurilor competente din cadrul instituțiilor prevăzute la alin. (4) lit. c).
-(3) Scutirea de la plata accizelor prevăzută la art. 399 alin. (1) lit. a) din Codul fiscal se acordă direct și în cazul în care operatorii economici prevăzuți la alin. (4) lit. b) aprovizionează aeronavele deținute cu produse energetice care provin din achiziții intracomunitare proprii. În acest caz operatorii economici trebuie să dețină și calitatea de destinatar înregistrat. Prevederile alin. (2) se aplică în mod corespunzător.
+(2) În aplicarea alin. (1) se consideră că produsele energetice sunt aprovizionate indirect de la un antrepozit fiscal în cazul în care combustibilul pentru aviație expediat de la un antrepozit fiscal este recepționat în scutire de accize de către persoana prevăzută la alin. (4), în alimentatoare autorizate exclusiv pentru circulația în incinta aeroportului și care alimentează efectiv aeronavele, precum și în cazul în care combustibilul pentru aviație expediat de la un antrepozit fiscal este recepționat în scutire de accize de către persoana prevăzută la alin. (4) lit. b) și c) în alimentatoare destinate alimentării aeronavelor deținute de aceasta sau în rezervoarele deținute sub orice formă de aceasta, pentru alimentarea ulterioară a aeronavelor pe care le deține.
+(2^1) Responsabilitatea cu privire la livrarea combustibilului pentru aviație potrivit scopului scutit revine persoanei prevăzute la alin. (4), iar dovada livrării efective a acestuia la aeronavele care îl utilizează efectiv, potrivit scopului scutit, este documentul de livrare semnat de comandantul aeronavei aprovizionate, respectiv de conducătorii structurilor competente din cadrul autorităților prevăzute la alin. (4) lit. c).
+(3) Scutirea de la plata accizelor prevăzută la art. 399 alin. (1) lit. a) din Codul fiscal se acordă direct și în cazul în care persoana prevăzută la alin. (4) lit. b) aprovizionează aeronavele deținute cu produse energetice care provin din achiziții intracomunitare proprii. În acest caz operatorii economici trebuie să dețină și calitatea de destinatar înregistrat. Prevederile alin. (2^1) se aplică în mod corespunzător.
 (4) Livrarea produselor energetice destinate utilizării drept combustibil pentru aviație se efectuează la prețuri fără accize către:
 a) operatorii economici care dețin certificate de autorizare pentru aprovizionarea aeronavelor cu produse energetice, eliberate de autoritatea competentă în domeniul aeronautic;
 b) persoana care deține certificat de autorizare ca operator aerian sau care deține dreptul de folosință, sub orice formă, a unei aeronave pentru care există un certificat de autorizare pentru aviație. Prin certificat de autorizare pentru aviație se înțelege orice document care atestă că aeronava este luată în evidența autorităților competente din România ori din statul în care aceasta este înregistrată;
-c) instituțiile de stat care implică apărarea, ordinea publică, sănătatea publică, siguranța și securitatea națională.
+c) autoritățile publice.
 (5) Pentru aeronavele înregistrate în România, certificatele prevăzute la alin. (4) lit. b) se eliberează de către Autoritatea Aeronautică Civilă Română.
 (6) Intră sub incidența prevederilor alin. (4), fără a fi necesară prezentarea certificatelor eliberate de autoritățile aeronautice civile din statele respective, și livrările de produse energetice destinate a fi utilizate drept combustibil pentru aviație de către aeronavele înregistrate în alte state, care efectuează zboruri, altele decât cele turistice în scop privat.
 (7) Operatorii economici prevăzuți la alin. (4) lit. a) care dispun de spații de depozitare și efectuează operațiuni de alimentare cu combustibil pentru aviație a aeronavelor au obligația să autorizeze respectivele spații de depozitare, ca antrepozite fiscale de depozitare.
@@ -38,7 +39,13 @@ b) în cazul aeronavelor închiriate sau deținute în leasing, în situația î
 
 ## Note
 
-> (la 12-11-2018, Alineatul (2) din Subsectiunea a 4-a , Sectiunea a 14-a , Capitolul I , Titlul VIII a fost modificat de Punctul 1, ARTICOLUL UNIC din HOTĂRÂREA nr. 874 din 9 noiembrie 2018, publicată în MONITORUL OFICIAL nr. 954 din 12 noiembrie 2018 )
+> (la 16-10-2020, Alineatul (2) din Subsectiunea a 4-a , Sectiunea a 14-a , Capitolul I , Titlul VIII a fost modificat de Punctul 38, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
+
+> (la 16-10-2020, Subsectiunea a 4-a din Sectiunea a 14-a , Capitolul I , Titlul VIII a fost completată de Punctul 39, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
+
+> (la 16-10-2020, Alineatul (3) din Subsectiunea a 4-a , Sectiunea a 14-a , Capitolul I , Titlul VIII a fost modificat de Punctul 40, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
+
+> (la 16-10-2020, Litera c) din Alineatul (4) , Subsectiunea a 4-a , Sectiunea a 14-a , Capitolul I , Titlul VIII a fost modificată de Punctul 41, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
 
 > (la 12-11-2018, Alineatul (5) din Subsectiunea a 4-a , Sectiunea a 14-a , Capitolul I , Titlul VIII a fost modificat de Punctul 1, ARTICOLUL UNIC din HOTĂRÂREA nr. 874 din 9 noiembrie 2018, publicată în MONITORUL OFICIAL nr. 954 din 12 noiembrie 2018 )
 

@@ -2,14 +2,14 @@
 code: "norme-cod-fiscal"
 title: "Normele metodologice de aplicare a Codului fiscal"
 act: "HG nr. 1/2016"
-consolidation: "2020-05-06"
-document_id: 225157
-source: "https://legislatie.just.ro/Public/DetaliiDocument/225157"
+consolidation: "2020-10-16"
+document_id: 230788
+source: "https://legislatie.just.ro/Public/DetaliiDocument/230788"
 ---
 
 # Normele metodologice de aplicare a Codului fiscal
 
-HG nr. 1/2016, consolidated form in force from 2020-05-06. Source: https://legislatie.just.ro/Public/DetaliiDocument/225157
+HG nr. 1/2016, consolidated form in force from 2020-10-16. Source: https://legislatie.just.ro/Public/DetaliiDocument/230788
 
 - [Titlul I, Capitolul I, Secțiunea 1, punctul 1](pct-titlul-i-capitolul-i-sectiunea-1-1.md)
 - [Titlul I, Capitolul I, Secțiunea a 2-a, punctul 2](pct-titlul-i-capitolul-i-sectiunea-a-2-a-2.md)
@@ -194,6 +194,7 @@ HG nr. 1/2016, consolidated form in force from 2020-05-06. Source: https://legis
 - [Titlul VII, Capitolul IV, Secțiunea a 2-a, punctul 8](pct-titlul-vii-capitolul-iv-sectiunea-a-2-a-8.md)
 - [Titlul VII, Capitolul IV, Secțiunea a 3-a, punctul 9](pct-titlul-vii-capitolul-iv-sectiunea-a-3-a-9.md)
 - [Titlul VII, Capitolul IV, Secțiunea a 4-a, punctul 10](pct-titlul-vii-capitolul-iv-sectiunea-a-4-a-10.md)
+- [Titlul VII, Capitolul IV, Secțiunea a 5-a, punctul 10^1](pct-titlul-vii-capitolul-iv-sectiunea-a-5-a-10_1.md)
 - [Titlul VII, Capitolul V, Secțiunea 1, punctul 11](pct-titlul-vii-capitolul-v-sectiunea-1-11.md)
 - [Titlul VII, Capitolul V, Secțiunea 1, punctul 12](pct-titlul-vii-capitolul-v-sectiunea-1-12.md)
 - [Titlul VII, Capitolul V, Secțiunea a 2-a, punctul 13](pct-titlul-vii-capitolul-v-sectiunea-a-2-a-13.md)
@@ -459,7 +460,6 @@ HG nr. 1/2016, consolidated form in force from 2020-05-06. Source: https://legis
 - [Titlul VIII, Capitolul I, Secțiunea a 22-a, punctul 161](pct-titlul-viii-capitolul-i-sectiunea-a-22-a-161.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 22-a, punctul 162](pct-titlul-viii-capitolul-i-sectiunea-a-22-a-162.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 22-a, punctul 163](pct-titlul-viii-capitolul-i-sectiunea-a-22-a-163.md)
-- [Titlul VIII, Capitolul I, Secțiunea a 22-a, punctul 164](pct-titlul-viii-capitolul-i-sectiunea-a-22-a-164.md)
 - [Titlul VIII, Capitolul II, Secțiunea 1, punctul 165](pct-titlul-viii-capitolul-ii-sectiunea-1-165.md)
 - [Titlul VIII, Capitolul II, Secțiunea a 2-a, punctul 166](pct-titlul-viii-capitolul-ii-sectiunea-a-2-a-166.md)
 - [Titlul VIII, Capitolul II, Secțiunea a 2-a, punctul 167](pct-titlul-viii-capitolul-ii-sectiunea-a-2-a-167.md)
@@ -677,7 +677,7 @@ HG nr. 1/2016, consolidated form in force from 2020-05-06. Source: https://legis
 - [Anexa nr. 16 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-16.md)
 - [Anexa nr. 17 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-17.md)
 - [Anexa nr. 18 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-18.md)
-- [Anexa nr. 19 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-19.md)
+- [Anexa nr. 19 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal)](anexa-nr-19.md)
 - [Anexa nr. 20 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-20.md)
 - [Anexa nr. 21 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-21.md)
 - [Anexa nr. 22 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-22.md)

@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "1"
 path: ["Titlul VIII","Capitolul I","Secțiunea 1"]
-since: "2018-05-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
+since: "2020-10-16"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/230788"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea 1, punctul 1
@@ -16,7 +16,13 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
 (5) Activitățile economice cuprind toate activitățile producătorilor, profesioniștilor și persoanelor care furnizează servicii, inclusiv activitățile extractive, agricole și activitățile profesiilor libere sau asimilate acestora.
 (6) Autoritățile și instituțiile publice nu sunt considerate ca efectuând activități economice, în cazul activităților sau tranzacțiilor în care se angajează în calitate de autorități publice.
 (7) În înțelesul prezentelor norme, nu se consideră a fi operator economic structurile fără personalitate juridică ale unui operator economic sau ale unei instituții publice.
+(8) Operatorii prevăzuți la art. 336 pct. 2, 8, 9, 13 și 28 din Codul fiscal, alții decât cei înființați în temeiul Legii societăților nr. 31/1990, republicată, cu modificările și completările ulterioare, vor anexa cererilor privind acordarea autorizațiilor prevăzute pentru fiecare categorie în parte, în locul certificatului constatator eliberat de Oficiul Național al Registrului Comerțului din care să rezulte valoarea capitalului social, documentele prevăzute de legislația specifică prin care acestea au fost înființate din care să rezulte valoarea patrimoniului de afectațiune și/sau altele asemenea, astfel cum sunt prevăzute în legislația specifică respectivă.
+(9) În înțelesul prezentelor norme, pentru operatorii prevăzuți la art. 336 pct. 2, alții decât cei înființați în temeiul Legii societăților nr. 31/1990, republicată, cu modificările și completările ulterioare, prin valoarea capitalului social minim subscris și vărsat se înțelege valoarea patrimoniului de afectațiune și/sau altele asemenea prevăzute în legislația specifică prin care acestea au fost înființate.
 
 ## Note
 
 > (la 25-05-2018, Punctul (1) din Punctul 1. , Subsectiunea 1 , Sectiunea 1 , Capitolul I , Titlul VIII a fost abrogat de Punctul 92, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
+
+> (la 16-10-2020, Punctul 1. din Subsectiunea 1 , Sectiunea 1 , Capitolul I , Titlul VIII a fost completat de Punctul 20, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
+
+> (la 16-10-2020, Punctul 1. din Subsectiunea 1 , Sectiunea 1 , Capitolul I , Titlul VIII a fost completat de Punctul 20, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )

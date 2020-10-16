@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "12"
 path: ["Titlul IV","Capitolul III","Secțiunea 1"]
-since: "2020-02-03"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/222259"
+since: "2020-10-16"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/230788"
 ---
 
 # Titlul IV, Capitolul III, Secțiunea 1, punctul 12
@@ -69,7 +69,7 @@ c) costul abonamentelor telefonice și al convorbirilor telefonice efectuate, pr
 d) diferențele de tarif la cazare în locațiile reprezentând amenajări recreative și sportive din dotarea instituțiilor publice de care beneficiază personalul propriu, conform legii;
 e) primele de asigurare aferente contractelor de asigurare civilă profesională pentru administratori/directori, încheiate și suportate de societate pentru care desfășoară activitatea, potrivit prevederilor Legii societăților nr. 31/1990, republicată, cu modificările și completările ulterioare;
 f) cazarea gratuită în centrele de refacere a capacității de muncă/cabanele militare pentru personalul armatei, potrivit legii.
-(8) Angajatorul stabilește partea corespunzătoare din convorbirile telefonice reprezentând folosința în scop personal, care reprezintă avantaj impozabil, în condițiile art. 76 alin. (3) din Codul fiscal, și se va impozita prin cumulare cu veniturile salariale ale lunii în care salariatul primește acest avantaj. În acest scop angajatorul stabilește limita convorbirilor telefonice aferente sarcinilor de serviciu pentru fiecare post telefonic, urmând ca ceea ce depășește această limită să fie considerat avantaj în natură, în situația în care salariatului în cauză nu i sa imputat costul convorbirilor respective.
+(8) Angajatorul stabilește partea corespunzătoare din convorbirile telefonice reprezentând folosința în scop personal, care reprezintă avantaj impozabil, în condițiile art. 76 alin. (3) din Codul fiscal, și se va impozita prin cumulare cu veniturile salariale ale lunii în care salariatul primește acest avantaj. În acest scop angajatorul stabilește limita convorbirilor telefonice aferente sarcinilor de serviciu pentru fiecare post telefonic, urmând ca ceea ce depășește această limită să fie considerat avantaj în natură, în situația în care salariatului în cauză nu i s-a imputat costul convorbirilor respective.
 (9) La evaluarea avantajului folosirii în scop personal a vehiculului din patrimoniul angajatorului cu folosință mixtă, pus la dispoziție unui angajat, nu se iau în considerare distanța dus-întors de la domiciliu sau reședință la locul de muncă/locul desfășurării activității, precum și cheltuielile efectuate pentru realizarea sarcinilor de serviciu.
 (10) În aplicarea prevederilor art. 76 alin. (4) lit. a), ajutoarele de înmormântare sunt venituri neimpozabile atât în cazul angajatului, cât și în cazul altor persoane, potrivit clauzelor din contractele de muncă sau prevederilor din legi speciale.
 (11) În sensul prevederilor art. 76 alin. (4) lit. a) din Codul fiscal limita de 150 lei se aplică separat pentru cadourile, inclusiv tichetele cadou, acordate pentru fiecare ocazie din cele prevăzute, pentru fiecare angajat și pentru fiecare copil minor al angajatului, chiar și în cazul în care părinții lucrează la același angajator. Partea care depășește limita de 150 lei reprezintă venit impozabil din salarii.
