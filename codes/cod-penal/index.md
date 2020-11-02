@@ -2,14 +2,14 @@
 code: "cod-penal"
 title: "Codul penal"
 act: "Legea nr. 286/2009"
-consolidation: "2020-03-20"
-document_id: 223635
-source: "https://legislatie.just.ro/Public/DetaliiDocument/223635"
+consolidation: "2020-11-02"
+document_id: 231445
+source: "https://legislatie.just.ro/Public/DetaliiDocument/231445"
 ---
 
 # Codul penal
 
-Legea nr. 286/2009, consolidated form in force from 2020-03-20. Source: https://legislatie.just.ro/Public/DetaliiDocument/223635
+Legea nr. 286/2009, consolidated form in force from 2020-11-02. Source: https://legislatie.just.ro/Public/DetaliiDocument/231445
 
 - [Articolul 1 - Legalitatea incriminării](art-1.md)
 - [Articolul 2 - Legalitatea sancțiunilor de drept penal](art-2.md)
@@ -235,6 +235,7 @@ Legea nr. 286/2009, consolidated form in force from 2020-03-20. Source: https://
 - [Articolul 220 - Actul sexual cu un minor](art-220.md)
 - [Articolul 221 - Coruperea sexuală a minorilor](art-221.md)
 - [Articolul 222 - Racolarea minorilor în scopuri sexuale](art-222.md)
+- [Articolul 222^1 - Fapte comise în circumstanțe agravante](art-222_1.md)
 - [Articolul 223 - Hărțuirea sexuală](art-223.md)
 - [Articolul 224 - Violarea de domiciliu](art-224.md)
 - [Articolul 225 - Violarea sediului profesional](art-225.md)
