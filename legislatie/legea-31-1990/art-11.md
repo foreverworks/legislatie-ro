@@ -3,15 +3,15 @@ code: "legea-31-1990"
 kind: "article"
 article: "11"
 path: ["Titlul II","Capitolul I"]
-since: "2018-08-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/202991"
+since: "2020-11-05"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/231464"
 ---
 
 # Articolul 11
 
-(1) Capitalul social al unei societăți cu răspundere limitată nu poate fi mai mic de 200 lei și se divide în părți sociale egale, care nu pot fi mai mici de 10 lei.
+(1) Capitalul social al unei societăți cu răspundere limitată se divide în părți sociale egale.
 (2) Părțile sociale nu pot fi reprezentate prin titluri negociabile.
 
 ## Note
 
-> (la 01-12-2006, Alin. (1) al art. 11 a fost modificat de pct. 12 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006. )
+> (la 05-11-2020, Alineatul (1) din Articolul 11 , Capitolul I , Titlul II a fost modificat de Punctul 1, Articolul I din LEGEA nr. 223 din 30 octombrie 2020, publicată în MONITORUL OFICIAL nr. 1018 din 02 noiembrie 2020 )
