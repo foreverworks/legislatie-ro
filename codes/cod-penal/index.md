@@ -2,14 +2,14 @@
 code: "cod-penal"
 title: "Codul penal"
 act: "Legea nr. 286/2009"
-consolidation: "2020-11-08"
-document_id: 232132
-source: "https://legislatie.just.ro/Public/DetaliiDocument/232132"
+consolidation: "2020-11-29"
+document_id: 232362
+source: "https://legislatie.just.ro/Public/DetaliiDocument/232362"
 ---
 
 # Codul penal
 
-Legea nr. 286/2009, consolidated form in force from 2020-11-08. Source: https://legislatie.just.ro/Public/DetaliiDocument/232132
+Legea nr. 286/2009, consolidated form in force from 2020-11-29. Source: https://legislatie.just.ro/Public/DetaliiDocument/232362
 
 - [Articolul 1 - Legalitatea incriminării](art-1.md)
 - [Articolul 2 - Legalitatea sancțiunilor de drept penal](art-2.md)
@@ -244,7 +244,7 @@ Legea nr. 286/2009, consolidated form in force from 2020-11-08. Source: https://
 - [Articolul 228 - Furtul](art-228.md)
 - [Articolul 229 - Furtul calificat](art-229.md)
 - [Articolul 230 - Furtul în scop de folosință](art-230.md)
-- [Articolul 231 - Plângerea prealabilă și împăcarea](art-231.md)
+- [Articolul 231](art-231.md)
 - [Articolul 232 - Sancționarea tentativei](art-232.md)
 - [Articolul 233 - Tâlhăria](art-233.md)
 - [Articolul 234 - Tâlhăria calificată](art-234.md)
