@@ -3,8 +3,8 @@ code: "cod-procedura-civila"
 kind: "article"
 article: "94"
 path: ["Cartea I","Titlul III","Capitolul I","Secțiunea 1"]
-since: "2018-12-21"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/208822"
+since: "2020-12-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/236282"
 ---
 
 # Articolul 94 - Judecătoria
@@ -31,6 +31,9 @@ k) orice alte cereri evaluabile în bani în valoare de până la 200.000 lei in
 ## Note
 
 > (la 21-12-2018, Litera b) din Punctul 1. , Articolul 94 , Sectiunea 1 , Capitolul I , Titlul III , Cartea I a fost modificată de Punctul 8, Articolul I din LEGEA nr. 310 din 17 decembrie 2018, publicată în MONITORUL OFICIAL nr. 1074 din 18 decembrie 2018 )
+
+> Decizie de admitere: RIL nr. 28/2021, publicată în Monitorul Oficial nr. 95 din 31 ianuarie 2022:
+> În interpretarea și aplicarea unitară a dispozițiilor art. 58 alin. (5) din Legea nr. 119/1996 cu privire la actele de stare civilă, republicată, cu modificările și completările ulterioare, art. 94 pct. 1 lit. b) din Legea nr. 134/2010 privind Codul de procedură civilă, republicată, cu modificările și completările ulterioare (atât în redactarea anterioară Legii nr. 310/2018, cât și în redactarea ulterioară acestei legi), art. 100 alin. (2) și (4) din Legea nr. 287/2009 privind Codul civil, art. 2 alin. (1) lit. c), f) și i) și alin. (2) și art. 5 alin. (2) din Legea contenciosului administrativ nr. 554/2004, cu modificările și completările ulterioare, revine judecătoriilor competența materială procesuală de soluționare în primă instanță a cererilor în anulare/contestațiilor formulate împotriva dispozițiilor emise de primari în soluționarea cererilor de rectificare a actelor de stare civilă.
 
 > (la 21-12-2018, Punctul 1. din Articolul 94 , Sectiunea 1 , Capitolul I , Titlul III , Cartea I a fost completat de Punctul 9, Articolul I din LEGEA nr. 310 din 17 decembrie 2018, publicată în MONITORUL OFICIAL nr. 1074 din 18 decembrie 2018 )
 

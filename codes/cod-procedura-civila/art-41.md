@@ -3,8 +3,8 @@ code: "cod-procedura-civila"
 kind: "article"
 article: "41"
 path: ["Cartea I","Titlul II","Capitolul I"]
-since: "2018-12-21"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/208822"
+since: "2020-12-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/236282"
 ---
 
 # Articolul 41 - Cazuri de incompatibilitate absolută
@@ -15,3 +15,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/208822"
 ## Note
 
 > (la 21-12-2018, Alineatul (1) din Articolul 41 , Capitolul I , Titlul II , Cartea I a fost modificat de Punctul 2, Articolul I din LEGEA nr. 310 din 17 decembrie 2018, publicată în MONITORUL OFICIAL nr. 1074 din 18 decembrie 2018 )
+
+> Decizie de admitere: RIL nr. 24/2020, publicatp în Monitorul Oficial nr. 144 din 11 februarie 2021:
+> În cazul în care judecătorul este învestit să judece o cale extraordinară de atac de retractare împotriva unei decizii date tot într-o cale extraordinară de atac de retractare exercitată succesiv împotriva hotărârii sale din apel sau recurs, nu sunt aplicabile prevederile art. 41 alin. (1) teza întâi din Codul de procedură civilă, dacă din circumstanțele particulare ale litigiului reiese în mod evident că acesta nu este pus în situația de a-și evalua, direct sau indirect, propria hotărâre.
+> În temeiul art. 41 alin. (1) din Codul de procedură civilă, judecătorul care a pronunțat decizia din apel este incompatibil absolut să soluționeze cererea de revizuire sau contestația în anulare exercitată împotriva deciziei date în recursul declarat împotriva deciziei sale din apel.
