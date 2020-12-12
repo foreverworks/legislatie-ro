@@ -2,14 +2,14 @@
 code: "cod-procedura-penala"
 title: "Codul de procedură penală"
 act: "Legea nr. 135/2010"
-consolidation: "2020-11-05"
-document_id: 231470
-source: "https://legislatie.just.ro/Public/DetaliiDocument/231470"
+consolidation: "2020-12-12"
+document_id: 232469
+source: "https://legislatie.just.ro/Public/DetaliiDocument/232469"
 ---
 
 # Codul de procedură penală
 
-Legea nr. 135/2010, consolidated form in force from 2020-11-05. Source: https://legislatie.just.ro/Public/DetaliiDocument/231470
+Legea nr. 135/2010, consolidated form in force from 2020-12-12. Source: https://legislatie.just.ro/Public/DetaliiDocument/232469
 
 - [Articolul 1 - Normele de procedură penală și scopul acestora](art-1.md)
 - [Articolul 2 - Legalitatea procesului penal](art-2.md)
@@ -261,6 +261,7 @@ Legea nr. 135/2010, consolidated form in force from 2020-11-05. Source: https://
 - [Articolul 242 - Revocarea măsurilor preventive și înlocuirea unei măsuri preventive cu o altă măsură preventivă](art-242.md)
 - [Articolul 243 - Condiții speciale de aplicare față de minori a măsurilor preventive](art-243.md)
 - [Articolul 244 - Condiții speciale de executare a reținerii și arestării preventive dispuse față de minori](art-244.md)
+- [Articolul 244^1 - Informarea privind condițiile speciale de executare a reținerii și arestării preventive dispuse față de minor](art-244_1.md)
 - [Articolul 245 - Condițiile de aplicare și conținutul măsurii](art-245.md)
 - [Articolul 246 - Procedura de aplicare și de ridicare a măsurii](art-246.md)
 - [Articolul 247 - Condițiile de aplicare și conținutul măsurii](art-247.md)
@@ -539,6 +540,8 @@ Legea nr. 135/2010, consolidated form in force from 2020-11-05. Source: https://
 - [Articolul 503 - Supravegherea executării pedepselor complementare aplicate persoanelor juridice](art-503.md)
 - [Articolul 504 - Dispoziții generale](art-504.md)
 - [Articolul 505 - Persoanele chemate la organul de urmărire penală](art-505.md)
+- [Articolul 505^1 - Informarea suspectului sau inculpatului minor](art-505_1.md)
+- [Articolul 505^2 - Cheltuielile de judecată](art-505_2.md)
 - [Articolul 506 - Referatul de evaluare a minorului](art-506.md)
 - [Articolul 507 - Compunerea instanței](art-507.md)
 - [Articolul 508 - Persoanele chemate la judecarea minorilor](art-508.md)
