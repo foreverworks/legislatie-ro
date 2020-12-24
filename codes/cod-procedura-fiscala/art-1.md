@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "1"
 path: ["Titlul I"]
-since: "2016-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/172697"
+since: "2020-12-24"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/234657"
 ---
 
 # Articolul 1 - Definiții
@@ -48,7 +48,7 @@ c) bunurile și veniturile impozabile, precum și alte elemente ale bazei de imp
 28. obligație fiscală principală - obligația de plată a impozitelor, taxelor și contribuțiilor sociale, precum și obligația organului fiscal de a restitui sumele încasate fără a fi datorate și de a rambursa sumele cuvenite, în situațiile și condițiile prevăzute de lege;
 29. obligație fiscală accesorie - obligația de plată sau de restituire a dobânzilor, penalităților sau a majorărilor, aferente unor obligații fiscale principale;
 30. organ fiscal - organul fiscal central, organul fiscal local, precum și alte instituții publice care administrează creanțe fiscale;
-31. organ fiscal central - Agenția Națională de Administrare Fiscală, denumită în continuare A.N.A.F., prin structurile de specialitate cu atribuții de administrare a creanțelor fiscale, inclusiv unitățile subordonate A.N.A.F.;
+31. organ fiscal central - Ministerul Finanțelor Publice și Agenția Națională de Administrare Fiscală, denumită în continuare A.N.A.F., prin structurile de specialitate cu atribuții de administrare a creanțelor fiscale, inclusiv unitățile subordonate ale Ministerului Finanțelor Publice sau A.N.A.F.;
 32. organ fiscal local - structurile de specialitate din cadrul autorităților administrației publice locale cu atribuții de administrare a creanțelor fiscale;
 33. penalitate de întârziere - obligația fiscală accesorie reprezentând sancțiunea pentru neachitarea la scadență de către debitor a obligațiilor fiscale principale;
 34. penalitate de nedeclarare - obligația fiscală accesorie reprezentând sancțiunea pentru nedeclararea sau declararea incorectă, în declarații de impunere, a impozitelor, taxelor și contribuțiilor sociale;
@@ -58,3 +58,7 @@ c) bunurile și veniturile impozabile, precum și alte elemente ale bazei de imp
 38. titlu de creanță bugetară - actul prin care, potrivit legii, se stabilește și se individualizează creanța bugetară;
 39. vector fiscal - totalitatea tipurilor de obligații fiscale pentru care există obligații de declarare cu caracter permanent;
 40. date de identificare - numele și prenumele în cazul persoanelor fizice sau denumirea în cazul persoanelor juridice și entităților fără personalitate juridică, domiciliul fiscal și codul de identificare fiscală.
+
+## Note
+
+> (la 24-12-2020, Punctul 31. din Articolul 1 , Titlul I a fost modificat de Punctul 1, Articolul I din LEGEA nr. 295 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1266 din 21 decembrie 2020 )

@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "7"
 path: ["Titlul I","Capitolul II"]
-since: "2019-01-20"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/209853"
+since: "2020-12-24"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/234657"
 ---
 
 # Articolul 7 - Rolul activ și alte reguli de conduită pentru organul fiscal
@@ -25,7 +25,7 @@ c) criterii cu privire la nivelul de declarare;
 d) criterii cu privire la realizarea obligațiilor de plată către bugetul general consolidat și către alți creditori.
 (8) Dezvoltarea claselor principale de risc în subclase de risc și dezvoltarea criteriilor generale în subcriterii, precum și procedurile de stabilire a subclaselor și subcriteriilor se aprobă prin ordin al președintelui A.N.A.F.
 (9) Procedura de soluționare a contestațiilor nu se realizează în funcție de clasa/subclasa de risc.
-(10) Analiza de risc se efectuează periodic, caz în care organul fiscal stabilește și clasa/subclasa de risc fiscal a contribuabilului, pe care o publică pe site-ul propriu.
+(10) Analiza de risc se efectuează periodic, caz în care organul fiscal stabilește și clasa/subclasa de risc fiscal a contribuabilului.
 (11) Contribuabilul nu poate face obiecții cu privire la modul de stabilire a riscului și a clasei/subclasei de risc fiscal în care a fost încadrat.
 (12) Procedurile de administrare corespunzătoare fiecărei clase/subclase de risc fiscal se stabilesc prin ordin al președintelui A.N.A.F.
 (13) Ordinele prevăzute la alin. (8) și (12) se elaborează în termen de 90 de zile de la data intrării în vigoare a prezentei legi și se publică în Monitorul Oficial al României, Partea I.
@@ -42,7 +42,7 @@ d) criterii cu privire la realizarea obligațiilor de plată către bugetul gene
 
 > (la 20-01-2019, Articolul 7 din Capitolul II , Titlul I a fost completat de Punctul 1^-1, Punctul 22, Articolul I din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019 )
 
-> (la 20-01-2019, Articolul 7 din Capitolul II , Titlul I a fost completat de Punctul 1^-1, Punctul 22, Articolul I din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019 )
+> (la 24-12-2020, Alineatul (10) din Articolul 7 , Capitolul II , Titlul I a fost modificat de Punctul 2, Articolul I din LEGEA nr. 295 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1266 din 21 decembrie 2020 )
 
 > (la 20-01-2019, Articolul 7 din Capitolul II , Titlul I a fost completat de Punctul 1^-1, Punctul 22, Articolul I din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019 )
 

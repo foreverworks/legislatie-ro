@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2020-09-04"
-document_id: 229404
-source: "https://legislatie.just.ro/Public/DetaliiDocument/229404"
+consolidation: "2020-12-24"
+document_id: 234657
+source: "https://legislatie.just.ro/Public/DetaliiDocument/234657"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2020-09-04. Source: https://legislatie.just.ro/Public/DetaliiDocument/229404
+Legea nr. 207/2015, consolidated form in force from 2020-12-24. Source: https://legislatie.just.ro/Public/DetaliiDocument/234657
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
@@ -64,7 +64,7 @@ Legea nr. 207/2015, consolidated form in force from 2020-09-04. Source: https://
 - [Articolul 51 - Efectele anulării actului administrativ fiscal](art-51.md)
 - [Articolul 52 - Soluția fiscală individuală anticipată și acordul de preț în avans](art-52.md)
 - [Articolul 53 - Îndreptarea erorilor materiale din actul administrativ fiscal](art-53.md)
-- [Articolul 54 - Prevederi aplicabile actelor de executare și altor acte emise de organele fiscale](art-54.md)
+- [Articolul 54](art-54.md)
 - [Articolul 55 - Mijloace de probă](art-55.md)
 - [Articolul 56 - Dreptul organului fiscal de a solicita prezența contribuabilului/plătitorului la sediul său](art-56.md)
 - [Articolul 57 - Comunicarea informațiilor între organele fiscale](art-57.md)
@@ -151,6 +151,7 @@ Legea nr. 207/2015, consolidated form in force from 2020-09-04. Source: https://
 - [Articolul 135 - Reguli privind desfășurarea controlului inopinat](art-135.md)
 - [Articolul 136](art-136.md)
 - [Articolul 137 - Reguli privind controlul operativ și inopinat](art-137.md)
+- [Articolul 137^1 - Rezultatele controlului antifraudă](art-137_1.md)
 - [Articolul 138 - Obiectul și regulile privind verificarea persoanelor fizice](art-138.md)
 - [Articolul 139 - Drepturile și obligațiile organului fiscal central](art-139.md)
 - [Articolul 140 - Perioada, locul și durata desfășurării verificării situației fiscale personale](art-140.md)
@@ -184,6 +185,7 @@ Legea nr. 207/2015, consolidated form in force from 2020-09-04. Source: https://
 - [Articolul 168 - Restituiri de sume](art-168.md)
 - [Articolul 169 - Prevederi speciale privind rambursarea taxei pe valoarea adăugată](art-169.md)
 - [Articolul 170 - Prevederi speciale privind restituirea impozitului pe venit reținut la sursă](art-170.md)
+- [Articolul 170^1 - Prevederi speciale privind restituirea impozitului pe dividende](art-170_1.md)
 - [Articolul 171 - Regularizarea obligațiilor fiscale în cazul reconsiderării unei tranzacții de către organul fiscal central](art-171.md)
 - [Articolul 172 - Obligația băncilor supuse regimului de supraveghere specială sau de administrare specială](art-172.md)
 - [Articolul 173 - Dispoziții generale privind dobânzi și penalități de întârziere](art-173.md)
@@ -303,6 +305,7 @@ Legea nr. 207/2015, consolidated form in force from 2020-09-04. Source: https://
 - [Articolul 279 - Soluții asupra contestației](art-279.md)
 - [Articolul 280 - Respingerea contestației pentru neîndeplinirea condițiilor procedurale](art-280.md)
 - [Articolul 281 - Comunicarea deciziei și calea de atac](art-281.md)
+- [Articolul 281^1 - Reexaminarea deciziei de soluționare](art-281_1.md)
 - [Articolul 282 - Procedura amiabilă](art-282.md)
 - [Articolul 283 - Procedura pentru eliminarea dublei impuneri între persoane române afiliate](art-283.md)
 - [Articolul 283^1 - Obiect și domeniu de aplicare](art-283_1.md)
