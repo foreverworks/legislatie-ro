@@ -3,22 +3,50 @@ code: "cod-fiscal"
 kind: "article"
 article: "78"
 path: ["Titlul IV","Capitolul III"]
-since: "2016-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/171769"
+since: "2021-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
 ---
 
 # Articolul 78 - Determinarea impozitului pe veniturile din salarii și asimilate salariilor
 
-(1) Beneficiarii de venituri din salarii datorează un impozit lunar, final, care se calculează și se reține la sursă de către plătitorii de venituri.
+(1) Beneficiarii de venituri din salarii și asimilate salariilor datorează un impozit lunar, final, care se calculează și se reține la sursă de către plătitorii de venituri.
 (2) Impozitul lunar prevăzut la alin. (1) se determină astfel:
-a) la locul unde se află funcția de bază, prin aplicarea cotei de 16% asupra bazei de calcul determinată ca diferență între venitul net din salarii calculat prin deducerea din venitul brut a contribuțiilor sociale obligatorii aferente unei luni, datorate potrivit legii în România sau în conformitate cu instrumentele juridice internaționale la care România este parte, precum și, după caz, a contribuției individuale la bugetul de stat datorată potrivit legii, și următoarele:
+a) la locul unde se află funcția de bază, prin aplicarea cotei de 10% asupra bazei de calcul determinată ca diferență între venitul net din salarii calculat prin deducerea din venitul brut a contribuțiilor sociale obligatorii aferente unei luni, datorate potrivit legii în România sau în conformitate cu instrumentele juridice internaționale la care România este parte, precum și, după caz, a contribuției individuale la bugetul de stat datorată potrivit legii, și următoarele:
 (i) deducerea personală acordată pentru luna respectivă;
-(ii) cotizația sindicală plătită în luna respectivă;
+(ii) cotizația sindicală plătită în luna respectivă, potrivit legii;
 (iii) contribuțiile la fondurile de pensii facultative potrivit Legii nr. 204/2006, cu modificările și completările ulterioare, și cele la scheme de pensii facultative, calificate astfel în conformitate cu legislația privind pensiile facultative de către Autoritatea de Supraveghere Financiară, administrate de către entități autorizate stabilite în state membre ale Uniunii Europene sau aparținând Spațiului Economic European, suportate de angajați, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro;
-(iv) primele de asigurare voluntară de sănătate conform Legii nr. 95/2006, republicată, suportate de angajați, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro;
-b) pentru veniturile obținute în celelalte cazuri, prin aplicarea cotei de 16% asupra bazei de calcul determinate ca diferență între venitul brut și contribuțiile sociale obligatorii aferente unei luni, datorate potrivit legii în România sau în conformitate cu instrumentele juridice internaționale la care România este parte, precum și, după caz, a contribuției individuale la bugetul de stat datorate potrivit legii, pe fiecare loc de realizare a acestora.
-----------
-Lit. b) a alin. (2) al art. 78 a fost modificată de pct. 11 al art. I din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015.
+(iv) primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament, suportate de angajați, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro. Contractul de asigurare, respectiv abonamentul vizează servicii medicale furnizate angajatului și/sau oricărei persoane aflate în întreținerea sa, așa cum este definită la art. 77 alin. (3);
+b) pentru veniturile obținute în celelalte cazuri, prin aplicarea cotei de 10% asupra bazei de calcul determinate ca diferență între venitul brut și contribuțiile sociale obligatorii aferente unei luni, datorate potrivit legii în România sau în conformitate cu instrumentele juridice internaționale la care România este parte, precum și, după caz, a contribuției individuale la bugetul de stat datorate potrivit legii, pe fiecare loc de realizare a acestora.
+(2^1) În cazul avantajelor în bani și/sau în natură primite de la terți ca urmare a prevederilor contractului individual de muncă, a unui raport de serviciu, act de detașare sau a unui statut special prevăzut de lege ori a unei relații contractuale între părți, după caz, obligația de calcul, reținere, plată și declarare a impozitului revine, după cum urmează:
+a) angajatorului rezident fiscal român, când avantajele în bani și/sau în natură sunt acordate de alte entități decât acesta și plata se efectuează prin intermediul angajatorului;
+b) plătitorilor de venituri rezidenți fiscali români, când avantajele în bani și/sau în natură sunt acordate de alte entități decât angajatorul, cu excepția situației persoanelor fizice care realizează în România venituri din salarii și asimilate salariilor ca urmare a contractelor de muncă încheiate cu angajatori care nu au sediu social, sediu permanent sau reprezentanță în România, pentru care sunt aplicabile prevederile art. 82.
 (3) În cazul veniturilor din salarii și/sau al diferențelor de venituri din salarii stabilite pentru perioade anterioare, conform legii, impozitul se calculează și se reține la data efectuării plății, în conformitate cu reglementările legale în vigoare privind veniturile realizate în afara funcției de bază la data plății, și se plătește până la data de 25 a lunii următoare celei în care s-au plătit.
-(4) În cazul veniturilor reprezentând salarii/solde, diferențe de salarii/solde, dobânzi acordate în legătură cu acestea, precum și actualizarea lor cu indicele de inflație, stabilite în baza unor hotărâri judecătorești rămase definitive și irevocabile/hotărâri judecătorești definitive și executorii, impozitul se calculează și se reține la data efectuării plății, în conformitate cu reglementările legale în vigoare la data plății pentru veniturile realizate în afara funcției de bază, și se plătește până la data de 25 a lunii următoare celei în care au fost plătite.
-(5) Plătitorul este obligat să determine valoarea totală a impozitului anual pe veniturile din salarii, pentru fiecare contribuabil.
+(4) În cazul veniturilor reprezentând salarii/solde, diferențe de salarii/solde, dobânzi acordate în legătură cu acestea, precum și actualizarea lor cu indicele de inflație, stabilite în baza unor hotărâri judecătorești rămase definitive și irevocabile/hotărâri judecătorești definitive și executorii, inclusiv cele acordate potrivit hotărârilor primei instanțe, executorii de drept, impozitul se calculează și se reține la data efectuării plății, în conformitate cu reglementările legale în vigoare la data plății pentru veniturile realizate în afara funcției de bază, și se plătește până la data de 25 a lunii următoare celei în care au fost plătite.
+(5) Plătitorul este obligat să determine valoarea totală a impozitului anual pe veniturile din salarii și asimilate salariilor, pentru fiecare contribuabil.
+(6) Contribuabilii pot dispune asupra destinației unei sume reprezentând până la 3,5% din impozitul stabilit la alin. (5), pentru susținerea entităților nonprofit care se înființează și funcționează în condițiile legii și a unităților de cult, precum și pentru acordarea de burse private, potrivit legii, în conformitate cu reglementările art. 123^1.
+
+## Note
+
+> (la 24-12-2020, Alineatul (1) din Articolul 78 , Capitolul III , Titlul IV a fost modificat de Punctul 41, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> (la 01-01-2018, Partea introductivă a literei a) din Alineatul (2) , Articolul 78 , Capitolul III , Titlul IV a fost modificată de Punctul 23, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
+
+> (la 24-12-2020, Litera (ii) din Alineatul (2) , Articolul 78 , Capitolul III , Titlul IV a fost modificată de Punctul 42, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> (la 26-03-2018, Punctul (iv) din Litera a), Alineatul (2), Articolul 78, Capitolul III , Titlul IV a fost modificat de Punctul 4, Articolul I din LEGEA nr. 72 din 22 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
+
+> (la 01-01-2018, Litera b) din Alineatul (2) , Articolul 78 , Capitolul III , Titlul IV a fost modificată de Punctul 23, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
+
+> (la 24-12-2020, Articolul 78 din Capitolul III , Titlul IV a fost completat de Punctul 43, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> Conform literei c) a alineatului (1) al articolului VII din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, prin derogare de la prevederile art. 4 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, precum și cu modificările și completările aduse prin prezenta lege, prevederile art. I punctele 34-36, 38-40, 43, 44, 46, 97, 98, 100, 102-107, 109-111, 118 referitor la art. 154 alin. (1) lit. d) și r), precum și punctele 121, 123, 124, 126-129, 138-141 se aplică începând cu veniturile aferente lunii următoare publicării în Monitorul Oficial al României, Partea I, a prezentei legi.
+
+> (la 24-12-2020, Alineatul (4) din Articolul 78 , Capitolul III , Titlul IV a fost modificat de Punctul 44, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> Conform literei c) a alineatului (1) al articolului VII din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, prin derogare de la prevederile art. 4 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, precum și cu modificările și completările aduse prin prezenta lege, prevederile art. I punctele 34-36, 38-40, 43, 44, 46, 97, 98, 100, 102-107, 109-111, 118 referitor la art. 154 alin. (1) lit. d) și r), precum și punctele 121, 123, 124, 126-129, 138-141 se aplică începând cu veniturile aferente lunii următoare publicării în Monitorul Oficial al României, Partea I, a prezentei legi.
+
+> (la 24-12-2020, Alineatul (5) din Articolul 78 , Capitolul III , Titlul IV a fost modificat de Punctul 45, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> (la 01-04-2019, Articolul 78, Capitolul III, Titlul IV a fost completat de Punctul 9, Articolul I din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019 )
+
+> Potrivit literei f) a art. VI din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019, articolul I punctul 9 din lege raportat la articolul I punctul 8^2 [din ORDONANȚA DE URGENȚĂ nr. 25 din 29 martie 2018, publicată în MONITORUL OFICIAL nr. 291 din 30 martie 2018], referitor la dreptul contribuabililor de a dispune asupra destinației unei sume reprezentând până la 3,5% din impozitul stabilit potrivit art. 78 alin. (6) [care se introduce] pentru susținerea entităților nonprofit care se înființează și funcționează în condițiile legii și a unităților de cult, precum și pentru acordarea de burse private, conform legi se aplică începând cu veniturile aferente lunii aprilie 2019.

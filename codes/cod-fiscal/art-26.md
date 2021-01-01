@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "26"
 path: ["Titlul II","Capitolul II"]
-since: "2016-01-03"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/174527"
+since: "2021-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
 ---
 
 # Articolul 26 - Provizioane/ajustări pentru depreciere și rezerve
@@ -45,5 +45,10 @@ n) ajustările pentru deprecierea mijloacelor fixe amortizabile constituite pent
 (9) Rezervele reprezentând facilități fiscale nu pot fi utilizate pentru majorarea capitalului social, pentru distribuire sau pentru acoperirea pierderilor. În cazul în care nu sunt respectate prevederile prezentului alineat, aceste sume se impozitează ca elemente similare veniturilor în perioada fiscală în care sunt utilizate. În situația în care sunt menținute până la lichidare, acestea nu sunt luate în calcul la rezultatul fiscal al lichidării. Nu se supun impozitării rezervele de influențe de curs valutar aferente aprecierii disponibilităților în valută, constituite potrivit legii, înregistrate de instituțiile de credit - persoane juridice române și sucursalele băncilor străine, care își desfășoară activitatea în România.
 (10) În înțelesul prezentului articol, prin constituirea unui provizion sau a unei rezerve se înțelege și majorarea unui provizion sau a unei rezerve.
 (11) Prevederile alin. (1) lit. c) și j) se aplică pentru creanțele, altele decât cele asupra clienților reprezentând sumele datorate de clienții interni și externi pentru produse, semifabricate, materiale, mărfuri vândute, lucrări executate și servicii prestate, înregistrate începând cu data de 1 ianuarie 2016.
-----------
-Alin. (11) al art. 26 a fost introdus de pct. 2 al art. unic din LEGEA nr. 358 din 31 decembrie 2015, publicată în MONITORUL OFICIAL nr. 988 din 31 decembrie 2015, care completează art. I din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, cu pct. 1^1.
+
+## Note
+
+> Începând cu data de 01-01-2022, partea dispozitivă a literei c) din Alineatul (1), Articolul 26, Capitolul II, Titlul II se modifică potrivit punctului 2 al articolului XVIII din ORDONANȚA DE URGENȚĂ nr. 226 din 30 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1332 din 31 decembrie 2020, care completează alineatul (1) al articolului VII din LEGE nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, cu litera f), astfel:
+> c) ajustările pentru deprecierea creanțelor, înregistrate potrivit reglementărilor contabile aplicabile, altele decât cele prevăzute la lit. d)-f), h) și i), dacă creanțele îndeplinesc cumulativ următoarele condiții:
+
+> (la 03-01-2016, Alin. (11) al art. 26 a fost introdus de pct. 2 al art. unic din LEGEA nr. 358 din 31 decembrie 2015, publicată în MONITORUL OFICIAL nr. 988 din 31 decembrie 2015, care completează art. I din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, cu pct. 1^1. )

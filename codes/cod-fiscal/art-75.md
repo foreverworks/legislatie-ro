@@ -2,12 +2,15 @@
 code: "cod-fiscal"
 kind: "article"
 article: "75"
-path: ["Titlul IV","Capitolul II"]
-since: "2016-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/171769"
+path: ["Titlul IV","Capitolul II^1"]
+since: "2021-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
 ---
 
-# Articolul 75 - Recalcularea și impozitarea venitului net din activități independente
+# Articolul 75
 
-(1) Organul fiscal competent are obligația recalculării venitului net anual/pierderii nete anuale, determinat/determinată în sistem real, pe baza datelor din contabilitate, stabilit/stabilită potrivit Declarației privind venitul realizat, prin deducerea din venitul net anual a contribuțiilor sociale obligatorii datorate, potrivit prevederilor titlului V - Contribuții sociale obligatorii.
-(2) Venitul net anual/Venitul net anual recalculat din activități independente se impozitează potrivit prevederilor cap. XI - Venitul net anual impozabil.
+Abrogat.
+
+## Note
+
+> (la 23-03-2018, Articolul 75 din Capitolul II^1 , Titlul IV a fost abrogat de Punctul 19, Articolul I din ORDONANȚA DE URGENȚĂ nr. 18 din 15 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )

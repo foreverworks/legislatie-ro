@@ -3,11 +3,14 @@ code: "cod-fiscal"
 kind: "article"
 article: "66"
 path: ["Titlul IV","Capitolul I"]
-since: "2016-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/171769"
+since: "2021-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
 ---
 
-# Articolul 66 - Stabilirea deducerilor personale și a sumelor fixe
+# Articolul 66 - Stabilirea sumelor fixe
 
-(1) Deducerea personală, precum și celelalte sume fixe, exprimate în lei, se stabilesc prin ordin al ministrului finanțelor publice.
-(2) Sumele sunt calculate prin rotunjire la 10 lei, în sensul că fracțiunile sub 10 lei se majorează la 10 lei.
+Sumele sunt calculate prin rotunjire la un leu, prin neglijarea fracțiunilor de până la 50 de bani inclusiv și majorarea la leu a fracțiunilor ce depășesc 50 de bani.
+
+## Note
+
+> (la 24-12-2020, Articolul 66 din Capitolul I , Titlul IV a fost modificat de Punctul 29, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )

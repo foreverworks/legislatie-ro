@@ -3,21 +3,21 @@ code: "cod-fiscal"
 kind: "article"
 article: "94"
 path: ["Titlul IV","Capitolul V"]
-since: "2016-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/171769"
+since: "2021-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
 ---
 
-# Articolul 94 - Determinarea câștigului/pierderii din transferul titlurilor de valoare, altele decât instrumentele financiare derivate, precum și din transferul aurului financiar
+# Articolul 94 - Determinarea câștigului/pierderii din transferul titlurilor de valoare, altele decât instrumentele financiare derivate, precum și din transferul aurului de investiții
 
 (1) Câștigul/pierderea din transferul titlurilor de valoare, altele decât instrumentele financiare derivate și cele reglementate la alin. (2)-(6), reprezintă diferența pozitivă/negativă realizată între valoarea de înstrăinare/prețul de vânzare și valoarea lor fiscală, după caz, pe tipuri de titluri de valori, care include costurile aferente tranzacției și costuri legate de transferul de proprietate aferente împrumutului de valori mobiliare, dovedite cu documente justificative.
 (2) În cazul tranzacțiilor cu acțiuni primite de persoanele fizice cu titlu gratuit, în cadrul Programului de privatizare în masă, câștigul/pierderea se determină ca diferență pozitivă/negativă realizată între prețul de vânzare și valoarea fiscală, reprezentată de valoarea nominală a acestora.
-(3) În cazul tranzacțiilor cu acțiuni dobândite la preț preferențial sau gratuit, în cadrul sistemului stock options plan, câștigul se determină ca diferență între prețul de vânzare și valoarea fiscală a acestora reprezentată de prețul de achiziție preferențial care include costurile aferente tranzacției. Pentru cele dobândite cu titlu gratuit valoarea fiscală este considerată egală cu zero.
+(3) În cazul tranzacțiilor cu titluri de participare dobândite la preț preferențial sau gratuit, în cadrul sistemului stock options plan, câștigul se determină ca diferență între prețul de vânzare și valoarea fiscală a acestora reprezentată de prețul de achiziție preferențial care include costurile aferente tranzacției. Pentru cele dobândite cu titlu gratuit valoarea fiscală este considerată egală cu zero.
 (4) În cazul transferului dreptului de proprietate asupra valorilor mobiliare, câștigul/pierderea se determină ca diferență pozitivă/negativă între prețul de vânzare și valoarea fiscală, reprezentată de prețul de cumpărare, definit în norme aprobate prin instrucțiuni comune emise de președintele Autorității de Supraveghere Financiară și ministrul finanțelor publice.
 Pentru vânzarea în lipsă a valorilor mobiliare, câștigul/pierderea obținut/obținută de către contribuabilul care efectuează tranzacția de vânzare în lipsă se determină ca diferență pozitivă/negativă între prețul de vânzare în lipsă al valorilor mobiliare împrumutate și valoarea fiscală a valorilor mobiliare cu care se închide tranzacția de vânzare în lipsă, din care sunt scăzute costurile aferente operațiunii de împrumut al valorilor mobiliare și cele aferente tranzacțiilor.
 În cazul executării garanțiilor aferente valorilor mobiliare împrumutate și nerestituite la scadență câștigul/pierderea obținut/obținută de către contribuabilul creditor se determină ca diferență pozitivă/negativă între valoarea garanției și valoarea fiscală a valorilor mobiliare care trebuiau restituite.
 În cazul împrumutului de valori mobiliare, câștigul obținut de persoana fizică în calitate de creditor este reprezentat de comisionul aferent împrumutului, așa cum este prevăzut în contractul de împrumut, se consideră câștig obținut din transferul titlurilor de valoare și se impozitează în conformitate cu prevederile prezentului cod, în acest sens.
 (5) În cazul transferului dreptului de proprietate asupra titlurilor de participare la organismele de plasament colectiv câștigul/pierderea se determină ca diferență pozitivă/ negativă între prețul de vânzare/răscumpărare și valoarea fiscală, reprezentată de prețul de cumpărare/subscriere/emisiune care include și cheltuielile de tranzacționare/subscriere, definite în norme aprobate prin instrucțiuni comune emise de președintele Autorității de Supraveghere Financiară și ministrul finanțelor publice.
-(6) Câștigul/pierderea din operațiuni cu aur financiar, definit potrivit legii, reprezintă diferența pozitivă/negativă dintre prețul de vânzare și valoarea fiscală, care include și costurile aferente tranzacției.
+(6) Câștigul/pierderea din operațiuni cu aur de investiții, definit potrivit legii, reprezintă diferența pozitivă/negativă dintre prețul de vânzare și valoarea fiscală, care include și costurile aferente tranzacției.
 (7) Câștigul/pierderea din transferul titlurilor de valoare dobândite prin schimb, inclusiv cu ocazia reorganizărilor, se determină la înstrăinarea ulterioară a acestora, ca fiind diferența pozitivă/negativă dintre prețul de vânzare și valoarea fiscală definită/stabilită potrivit prevederilor art. 32 și 33, după caz.
 (8) În cazul operațiunilor reglementate potrivit legii pentru excluderea/retragerea persoanelor fizice asociați/acționari, câștigul/pierderea se determină ca diferența între valoarea reprezentând drepturile cuvenite asociatului/acționarului cu luarea în calcul a datoriilor societății și valoare fiscală a titlurilor de valoare transferate.
 (9) Pentru titlurile de valoare dobândite în urma unei succesiuni, prețul de cumpărare/valoarea fiscală la momentul transferului ulterior o reprezintă prețul de achiziție plătit de deținătorul defunct dovedit cu documente justificative, al cărui moștenitor este persoana care dobândește titlurile de valoare în cauză, la care se adaugă cheltuielile aferente întocmirii actelor de succesiune. În cazul în care nu există documente pentru justificarea prețului de cumpărare/valoarea fiscală de către deținătorul defunct, valoarea fiscală este considerată zero.
@@ -34,3 +34,11 @@ e) la data stabilirii valorii de răscumpărat a titlurilor de participare, în 
 f) la momentul încheierii tranzacției, pe baza documentelor justificative, în cazul transferului dreptului de proprietate asupra titlurilor de participare la organismele de plasament colectiv ca urmare a tranzacționării acestora pe piețe reglementate sau sisteme alternative de tranzacționare, de către intermediari, dacă aceștia sunt rezidenți fiscali români.
 În cazul în care intermediarul este nerezident, obligația determinării câștigului/pierderii revine beneficiarului de venit.
 (11) Venitul impozabil realizat din lichidarea unei persoane juridice reprezintă excedentul distribuțiilor în bani sau în natură peste aportul la capitalul social al persoanei fizice beneficiare. Se consideră venituri din lichidarea unei persoane juridice, din punct de vedere fiscal, și veniturile obținute în cazul reducerii capitalului social, potrivit legii, altele decât cele primite ca urmare a restituirii cotei-părți din aporturi. Venitul impozabil reprezintă diferența între distribuțiile în bani sau în natură efectuate peste valoarea fiscală a titlurilor de valoare.
+
+## Note
+
+> (la 24-12-2020, sintagma: aurului financiar a fost înlocuită de Alineatul (3), Articolul VI din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> (la 24-12-2020, Alineatul (3) din Articolul 94 , Capitolul V , Titlul IV a fost modificat de Punctul 60, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> (la 24-12-2020, sintagma: aur financiar a fost înlocuită de Alineatul (3), Articolul VI din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )

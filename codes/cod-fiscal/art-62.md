@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "62"
 path: ["Titlul IV","Capitolul I"]
-since: "2016-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/171769"
+since: "2021-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
 ---
 
 # Articolul 62 - Venituri neimpozabile
@@ -27,7 +27,8 @@ n) drepturile în bani și în natură primite de:
 - militarii în termen, soldații și gradații profesioniști care urmează modulul instruirii individuale, elevii, studenții și cursanții instituțiilor de învățământ din sectorul de apărare națională, ordine publică și siguranță națională;
 - personalul militar, militarii în termen, polițiștii și funcționarii publici cu statut special din sistemul administrației penitenciare, rezerviștii, pe timpul concentrării sau mobilizării;
 o) bursele primite de persoanele care urmează orice formă de școlarizare sau perfecționare în cadru instituționalizat;
-p) sumele sau bunurile, inclusiv titluri de valoare și aur financiar, primite cu titlu de moștenire ori donație. Pentru proprietățile imobiliare, în cazul moștenirilor și donațiilor se aplică reglementările prevăzute la art. 111 alin. (2) și (3);
+o^1) bursele, premiile și alte drepturi sub formă de cazare, masă, transport, echipamente de lucru/protecție și altele asemenea primite de elevi pe parcursul învățământului profesional și tehnic și elevi/studenți pe parcursul învățământului dual preuniversitar/universitar, potrivit reglementărilor legale din domeniul educației naționale;
+p) sumele sau bunurile, inclusiv titluri de valoare și aur de investiții, primite cu titlu de moștenire ori donație. Pentru proprietățile imobiliare, în cazul moștenirilor și donațiilor se aplică reglementările prevăzute la art. 111 alin. (2) și (3);
 q) veniturile primite de membrii misiunilor diplomatice și ai posturilor consulare pentru activitățile desfășurate în România în calitatea lor oficială, în condiții de reciprocitate, în virtutea regulilor generale ale dreptului internațional sau a prevederilor unor acorduri speciale la care România este parte;
 r) veniturile nete în valută primite de membrii misiunilor diplomatice, oficiilor consulare și institutelor culturale ale României amplasate în străinătate, precum și veniturile în valută primite de personalul încadrat în instituțiile publice de apărare, ordine publică și siguranță națională, trimis în misiune permanentă în străinătate, în conformitate cu legislația în vigoare;
 s) veniturile primite de oficialii organismelor și organizațiilor internaționale din activitățile desfășurate în România în calitatea lor oficială, cu condiția ca poziția acestora de oficial să fie confirmată de Ministerul Afacerilor Externe;
@@ -40,3 +41,9 @@ w) premiile obținute de sportivii medaliați la campionatele mondiale, europene
 x) premiile și alte drepturi sub formă de cazare, masă, transport și altele asemenea, obținute de elevi și studenți în cadrul competițiilor interne și internaționale, inclusiv elevi și studenți nerezidenți în cadrul competițiilor desfășurate în România;
 y) prima de stat acordată pentru economisirea și creditarea în sistem colectiv pentru domeniul locativ, în conformitate cu prevederile Ordonanței de urgență a Guvernului nr. 99/2006 privind instituțiile de credit și adecvarea capitalului, aprobată cu modificări și completări prin Legea nr. 227/2007, cu modificările și completările ulterioare;
 z) alte venituri care nu sunt impozabile, astfel cum sunt precizate la fiecare categorie de venit.
+
+## Note
+
+> (la 09-11-2020, Litera o^1) din Articolul 62 , Capitolul I , Titlul IV a fost modificată de Punctul 6, ARTICOLUL UNIC din LEGEA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1041 din 06 noiembrie 2020 )
+
+> (la 24-12-2020, sintagma: aur financiar a fost înlocuită de Alineatul (3), Articolul VI din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )

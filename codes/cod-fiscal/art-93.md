@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "93"
 path: ["Titlul IV","Capitolul V"]
-since: "2016-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/171769"
+since: "2021-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
 ---
 
 # Articolul 93 - Venituri neimpozabile
@@ -16,7 +16,8 @@ c) veniturile realizate la prima tranzacționare a acțiunilor emise de Fondul P
 Același regim fiscal se aplică și veniturilor realizate la prima tranzacționare a acțiunilor emise de Fondul Proprietatea, de către moștenitorii titlurilor de conversie sau acțiunilor dobândite înainte de prima tranzacționare;
 d) veniturile aferente titlurilor de plată obținute de persoanele îndreptățite potrivit legii, titularii inițiali aflați în evidența Comisiei Centrale pentru Stabilirea Despăgubirilor sau moștenitorii acestora.
 (2) Nu generează venituri impozabile următoarele:
-a) transferul de titluri de valoare și/sau aur financiar la momentul dobândirii acestora cu titlu de moștenire ori donație;
+a) transferul de titluri de valoare și/sau aur de investiții la momentul dobândirii acestora cu titlu de moștenire ori donație;
+a^1) transferul de titluri de valoare și/sau aur de investiții la momentul dobândirii acestora în cazul partajului judiciar sau voluntar, precum și al regimului separației de bunuri;
 b) transferurile directe de proprietate asupra valorilor mobiliare/părților sociale, în următoarele situații:
 (i) ieșirea din indiviziune, la momentul transferului respectiv, inclusiv în cazul celor operate de către depozitarul central, potrivit legislației pieței de capital;
 (ii) transferurile între soți;
@@ -31,3 +32,9 @@ j) transferurile de proprietate asupra valorilor mobiliare la momentul transferu
 k) transferurile de proprietate asupra valorilor mobiliare la momentul constituirii de garanții în legătură cu împrumutul de valori mobiliare, conform legislației aplicabile;
 l) operațiunile efectuate în condițiile prevăzute la art. 32 și 33;
 m) aportul în natură reprezentând acțiuni emise de societăți/părți sociale, în conformitate cu prevederile Legii nr. 31/1990, republicată, cu modificările și completările ulterioare.
+
+## Note
+
+> (la 24-12-2020, sintagma: aur financiar a fost înlocuită de Alineatul (3), Articolul VI din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> (la 01-01-2021, Alineatul (2) din Articolul 93 , Capitolul V , Titlul IV a fost completat de Punctul 59, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )

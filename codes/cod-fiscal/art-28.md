@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "28"
 path: ["Titlul II","Capitolul II"]
-since: "2016-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/171769"
+since: "2021-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
 ---
 
 # Articolul 28 - Amortizarea fiscală
@@ -22,6 +22,8 @@ d) investițiile efectuate la mijloacele fixe existente, sub forma cheltuielilor
 e) investițiile efectuate din surse proprii, concretizate în bunuri noi, de natura celor aparținând domeniului public, precum și în dezvoltări și modernizări ale bunurilor aflate în proprietate publică;
 f) amenajările de terenuri;
 g) activele biologice, înregistrate de către contribuabili potrivit reglementărilor contabile aplicabile.
+h) mijloacele fixe deținute și utilizate pentru organizarea și desfășurarea învățământului profesional și tehnic, învățământului dual preuniversitar și universitar, potrivit reglementărilor legale din domeniul educației naționale;
+i) investițiile efectuate pentru organizarea și desfășurarea învățământului profesional și tehnic, învățământului dual preuniversitar și universitar, potrivit reglementărilor legale din domeniul educației naționale.
 (4) Nu reprezintă active amortizabile:
 a) terenurile, inclusiv cele împădurite;
 b) tablourile și operele de artă;
@@ -84,3 +86,9 @@ Intră sub incidența acestor prevederi și sondele de explorare abandonate, pot
 (24) Pentru titularii de acorduri petroliere și subcontractanții acestora, care desfășoară operațiuni petroliere în perimetre marine ce includ zone cu adâncime de apă de peste 100 m, se calculează amortizarea imobilizărilor corporale și necorporale aferente operațiunilor petroliere, a căror durată de folosire este limitată de durata rezervelor, pe unitatea de produs, cu un grad de utilizare de 100%, în funcție de rezerva exploatabilă de substanță minerală utilă, pe durata acordului petrolier. Cheltuielile aferente investițiilor în curs, imobilizărilor corporale și necorporale efectuate pentru operațiunile petroliere vor fi reflectate în contabilitate atât în lei, cât și în euro; aceste cheltuieli, înregistrate în contabilitate în lei, vor fi reevaluate la sfârșitul fiecărui exercițiu financiar pe baza valorilor înregistrate în contabilitate în euro, la cursul de schimb euro/leu comunicat de Banca Națională a României pentru ultima zi a fiecărui exercițiu financiar.
 (25) Prevederile Legii nr. 15/1994 privind amortizarea capitalului imobilizat în active corporale și necorporale, republicată, cu modificările și completările ulterioare, nu se aplică la calculul rezultatului fiscal, cu excepția prevederilor art. 3 alin. 2 lit. a) și ale art. 8 din aceeași lege.
 (26) În cazul contribuabililor care aplică reglementările contabile conforme cu Standardele internaționale de raportare financiară, pentru activele imobilizate deținute pentru activitatea proprie, transferate în categoria activelor imobilizate deținute în vederea vânzării și reclasificate în categoria activelor imobilizate deținute pentru activitatea proprie, valoarea fiscală rămasă neamortizată este valoarea fiscală dinaintea reclasificării ca active imobilizate deținute în vederea vânzării. Durata de amortizare este durata normală de utilizare rămasă, determinată în baza duratei normale de utilizare inițiale, din care se scade durata în care a fost clasificat în categoria activelor imobilizate deținute în vederea vânzării. Amortizarea fiscală se calculează începând cu luna următoare celei în care a fost reclasificat în categoria activelor imobilizate deținute pentru activitatea proprie, prin recalcularea cotei de amortizare fiscală.
+
+## Note
+
+> (la 09-11-2020, Litera h) din Alineatul (3) , Articolul 28 , Capitolul II , Titlul II a fost modificată de Punctul 5, ARTICOLUL UNIC din LEGEA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1041 din 06 noiembrie 2020 )
+
+> (la 09-11-2020, Litera i) din Alineatul (3) , Articolul 28 , Capitolul II , Titlul II a fost modificată de Punctul 5, ARTICOLUL UNIC din LEGEA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1041 din 06 noiembrie 2020 )

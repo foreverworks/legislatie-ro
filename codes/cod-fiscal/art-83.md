@@ -3,14 +3,25 @@ code: "cod-fiscal"
 kind: "article"
 article: "83"
 path: ["Titlul IV","Capitolul IV"]
-since: "2016-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/171769"
+since: "2021-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
 ---
 
 # Articolul 83 - Definirea veniturilor impozabile din cedarea folosinței bunurilor
 
 (1) Veniturile din cedarea folosinței bunurilor sunt veniturile, în bani și/sau în natură, provenind din cedarea folosinței bunurilor mobile și imobile, obținute de către proprietar, uzufructuar sau alt deținător legal, altele decât veniturile din activități independente.
 (2) Persoanele fizice care realizează venituri din cedarea folosinței bunurilor din derularea unui număr mai mare de 5 contracte de închiriere la sfârșitul anului fiscal, începând cu anul fiscal următor, califică aceste venituri în categoria venituri din activități independente și le supun regulilor de stabilire a venitului net pentru această categorie. În aplicarea acestei reglementări se emite ordin al președintelui A.N.A.F.
-(3) Sunt considerate venituri din cedarea folosinței bunurilor și veniturile obținute de către proprietar din închirierea camerelor situate în locuințe proprietate personală, având o capacitate de cazare în scop turistic cuprinsă între una și 5 camere inclusiv.
-(4) În categoria venituri din cedarea folosinței bunurilor se cuprind și cele realizate de contribuabilii prevăzuți la alin. (3) care, în cursul anului fiscal, obțin venituri din închirierea în scop turistic a unui număr mai mare de 5 camere de închiriat, situate în locuințe proprietate personală. De la data producerii evenimentului, respectiv de la data depășirii numărului de 5 camere de închiriat, și până la sfârșitul anului fiscal, determinarea venitului net se realizează în sistem real, potrivit regulilor de stabilire prevăzute în categoria venituri din activități independente.
-(5) Veniturile obținute din închirierea în scop turistic a camerelor situate în locuințe proprietate personală, având o capacitate de cazare mai mare de 5 camere de închiriat, sunt calificate ca venituri din activități independente pentru care venitul net anual se determină pe bază de normă de venit sau în sistem real și se supun impunerii potrivit prevederilor cap. II - Venituri din activități independente.
+(2^1) Sunt considerate venituri din cedarea folosinței bunurilor și veniturile obținute de către proprietar din închirierea în scop turistic a camerelor situate în locuințe proprietate personală, indiferent de numărul de locuințe în care sunt situate acestea.
+(3) Închirierea în scop turistic de către proprietari a camerelor situate în locuințele proprietate personală, altele decât cele care constituie structuri de primire turistică, potrivit legislației specifice, reprezintă oferirea posibilității de ședere pentru o perioadă de minimum 24 de ore și maximum 30 de zile într-un an calendaristic oricărei persoane care călătorește în scop turistic în afara mediului său obișnuit de viață.
+(4) Veniturile realizate din închirierea în scop turistic a unui număr de camere cuprins între unu și 5 camere inclusiv, în cursul unui an fiscal, se determină pe baza normei anuale de venit. În cazul depășirii numărului de 5 camere de închiriat în cursul aceluiași an fiscal, determinarea venitului se efectuează pe baza normei anuale de venit pentru întregul an fiscal.
+(5) În cazul depășirii numărului de 5 camere de închiriat în cursul anului fiscal, începând cu anul fiscal următor determinarea venitului net se realizează în sistem real și se supune impunerii potrivit prevederilor cap. II - Venituri din activități independente.
+
+## Note
+
+> (la 01-01-2021, Articolul 83 din Capitolul IV , Titlul IV a fost completat de Punctul 47, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> (la 01-01-2021, Alineatul (3) din Articolul 83 , Capitolul IV , Titlul IV a fost modificat de Punctul 48, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> (la 01-01-2021, Alineatul (4) din Articolul 83 , Capitolul IV , Titlul IV a fost modificat de Punctul 48, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> (la 01-01-2021, Alineatul (5) din Articolul 83 , Capitolul IV , Titlul IV a fost modificat de Punctul 48, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )

@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "15"
 path: ["Titlul II","Capitolul I"]
-since: "2016-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/171769"
+since: "2021-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
 ---
 
 # Articolul 15 - Reguli speciale de impozitare
@@ -12,8 +12,6 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/171769"
 (1) În cazul următoarelor persoane juridice române, la calculul rezultatului fiscal sunt considerate venituri neimpozabile următoarele tipuri de venituri:
 a) pentru cultele religioase, veniturile obținute din producerea și valorificarea obiectelor și produselor necesare activității de cult, potrivit legii, veniturile obținute din chirii, veniturile obținute din cedarea/înstrăinarea activelor corporale, alte venituri obținute din activități economice sau de natura celor prevăzute la alin. (2), veniturile din despăgubiri, în formă bănească, obținute ca urmare a măsurilor reparatorii prevăzute de legile privind reconstituirea dreptului de proprietate, cu condiția ca sumele respective să fie utilizate, în anul curent și/sau în anii următori, pentru întreținerea și funcționarea unităților de cult, pentru lucrări de construcție, de reparație și de consolidare a lăcașurilor de cult și a clădirilor ecleziastice, pentru învățământ, pentru furnizarea, în nume propriu și/sau în parteneriat, de servicii sociale, acreditate în condițiile legii, pentru acțiuni specifice și alte activități nonprofit ale cultelor religioase, potrivit Legii nr. 489/2006 privind libertatea religioasă și regimul general al cultelor, republicată;
 b) pentru unitățile de învățământ preuniversitar și instituțiile de învățământ superior, particulare, acreditate, precum și cele autorizate, veniturile obținute și utilizate, în anul curent sau în anii următori, potrivit reglementărilor legale din domeniul educației naționale;
-----------
-Lit. b) a alin. (1) al art. 15 a fost modificată de pct. 1 al art. I din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015.
 c) pentru asociațiile de proprietari constituite ca persoane juridice și asociațiile de locatari recunoscute ca asociații de proprietari, veniturile obținute și utilizate, în anul curent sau în anii următori, pentru îmbunătățirea utilităților și a eficienței clădirii, pentru întreținerea și repararea proprietății comune, potrivit legii;
 d) pentru Societatea Națională de Cruce Roșie din România, veniturile obținute și utilizate, în anul curent sau în anii următori, potrivit Legii Societății Naționale de Cruce Roșie din România nr. 139/1995, cu modificările și completările ulterioare.
 (2) În cazul organizațiilor nonprofit, organizațiilor sindicale, organizațiilor patronale, la calculul rezultatului fiscal, următoarele tipuri de venituri sunt venituri neimpozabile:
@@ -36,3 +34,7 @@ p) sumele colectate de organizațiile colective autorizate, potrivit legii, pent
 (3) În cazul organizațiilor nonprofit, organizațiilor sindicale, organizațiilor patronale, pentru calculul rezultatului fiscal sunt neimpozabile și alte venituri realizate, până la nivelul echivalentului în lei a 15.000 euro, într-un an fiscal, dar nu mai mult de 10% din veniturile totale neimpozabile prevăzute la alin. (2). Aceste organizații datorează impozit pe profit pentru partea din profitul impozabil care corespunde veniturilor, altele decât cele considerate venituri neimpozabile, potrivit alin. (2) sau potrivit prezentului alineat, asupra căreia se aplică cota prevăzută la art. 17 sau 18, după caz.
 (4) Formele asociative de proprietate asupra terenurilor cu vegetație forestieră, pășunilor și fânețelor, cu personalitate juridică, aplică pentru calculul rezultatului fiscal prevederile alin. (2) și (3).
 (5) Prevederile prezentului articol se aplică cu respectarea legislației în materia ajutorului de stat.
+
+## Note
+
+> (la 01-01-2016, Lit. b) a alin. (1) al art. 15 a fost modificată de pct. 1 al art. I din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015. )

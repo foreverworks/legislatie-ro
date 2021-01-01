@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "16"
 path: ["Titlul II","Capitolul I"]
-since: "2016-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/171769"
+since: "2021-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
 ---
 
 # Articolul 16 - Anul fiscal
@@ -23,5 +23,18 @@ a) în cazul fuziunilor sau divizărilor care au ca efect juridic încetarea exi
 b) în cazul dizolvării urmate de lichidarea contribuabilului, la data încheierii operațiunilor de lichidare, dar nu mai târziu de data depunerii situațiilor financiare la organul fiscal competent;
 c) în cazul încetării existenței unui sediu permanent, potrivit art. 8, la data radierii înregistrării fiscale.
 (5) Prin excepție de la prevederile alin. (1) și (2), contribuabilii care au optat, în conformitate cu legislația contabilă în vigoare, pentru un exercițiu financiar diferit de anul calendaristic pot opta ca anul fiscal să corespundă exercițiului financiar. Primul an fiscal modificat include și perioada anterioară din anul calendaristic cuprinsă între 1 ianuarie și ziua anterioară primei zi a anului fiscal modificat, acesta reprezentând un singur an fiscal. Contribuabilii comunică organelor fiscale competente opțiunea pentru anul fiscal modificat, în termen de 15 zile de la data începerii anului fiscal modificat sau de la data înregistrării acestora, după caz.
+(5^1) Contribuabilii prevăzuți la alin. (5) care își modifică exercițiul financiar, potrivit reglementărilor contabile, pot opta ca anul fiscal modificat să corespundă cu exercițiul financiar. Pentru stabilirea anului fiscal modificat se aplică următoarele reguli:
+a) dacă anul fiscal modificat redevine anul fiscal calendaristic, ultimul an fiscal modificat include și perioada cuprinsă între ziua ulterioară ultimei zile a anului fiscal modificat și 31 decembrie a anului respectiv; declarația anuală de impozit pe profit aferentă ultimului an fiscal modificat se depune până la data de 25 martie inclusiv a anului următor;
+b) dacă se modifică perioada anului fiscal modificat, primul an nou fiscal modificat include și perioada cuprinsă între ziua ulterioară ultimei zile a anului fiscal modificat și ziua anterioară primei zile a noului an fiscal modificat.
+Contribuabilii comunică organelor fiscale competente modificarea perioadei anului fiscal astfel:
+a) contribuabilii care modifică anul fiscal potrivit lit. a), până la data de 25 a celei de-a treia luni inclusiv, de la data la care s-ar fi închis anul fiscal modificat;
+b) contribuabilii care modifică anul fiscal potrivit lit. b), în termen de 15 zile de la data începerii noului an fiscal modificat.
+(5^2) Contribuabilii prevăzuți la alin. (5) care îndeplinesc condițiile prevăzute la art. 47 depun declarația privind impozitul pe profit aferentă anului anterior aplicării sistemului de impunere pe veniturile microîntreprinderilor, pentru perioada cuprinsă între data începerii anului modificat și 31 decembrie, până la data de 25 martie a anului fiscal următor.
 (6) Prin excepție de la prevederile alin. (1) și (5), în cazul contribuabililor care se dizolvă cu lichidare, perioada cuprinsă între prima zi a anului fiscal următor celui în care a fost deschisă procedura lichidării și data închiderii procedurii de lichidare se consideră un singur an fiscal.
 (7) În cazul contribuabililor prevăzuți la alin. (5), dreptul organului fiscal de a stabili impozitul pe profit se prescrie în termen de 5 ani începând cu data de întâi a lunii următoare celei în care se împlinesc 6 luni de la încheierea anului fiscal pentru care se datorează obligația fiscală.
+
+## Note
+
+> (la 01-01-2017, Articolul 16 din Capitolul I , Titlul II a fost completat de Punctul 3, Articolul I din ORDONANȚA DE URGENȚĂ nr. 84 din 16 noiembrie 2016, publicată în MONITORUL OFICIAL nr. 977 din 06 decembrie 2016 )
+
+> (la 01-01-2017, Articolul 16 din Capitolul I , Titlul II a fost completat de Punctul 3, Articolul I din ORDONANȚA DE URGENȚĂ nr. 84 din 16 noiembrie 2016, publicată în MONITORUL OFICIAL nr. 977 din 06 decembrie 2016 )
