@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 3"
 path: []
-since: "2020-04-21"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/224199"
+since: "2021-01-19"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/236242"
 ---
 
 # Anexa nr. 3
@@ -90,7 +90,8 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 | 76. | Despăgubiri acordate pentru toate pagubele cauzate prin exercitarea dreptului de trecere | Legea nr. 256/2018 privind unele măsuri necesare pentru implementarea operațiunilor petroliere de către titularii de acorduri petroliere referitoare la perimetre petroliere offshore“ |
 | 77. | Taxa lunară calculată la totalul taxelor de participare încasate lunar, datorată de organizatorii de jocuri de noroc online prevăzuți în Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare | Art. 53 din Ordonanța de urgență a Guvernului nr. 114/2018 privind instituirea unor măsuri în domeniul investițiilor publice și a unor măsuri fiscal-bugetare, modificarea și completarea unor acte normative și prorogarea unor termene |
 | 78. | Abrogată | Abrogată |
+| 79. | Plăți anticipate ale impozitului pentru unele venituri din activități independente, precum și pentru venituri din alte surse prevăzute la art. 114 alin. (2) lit. k^1) din Legea nr. 227/2015, cu modificările și completările ulterioare | art. 68^2, art. 115 alin. (1^2) și art. 132 din Legea nr. 227/2015, cu modificările și completările ulterioare |
 
 ## Note
 
-> (la 21-04-2020, Anexa nr. 3 a fost modificată de Punctul 3, Articolul I din ORDINUL nr. 935 din 14 aprilie 2020, publicat în MONITORUL OFICIAL nr. 325 din 21 aprilie 2020 )
+> (la 19-01-2021, Anexa nr. 3 a fost completată de Punctul 3, Articolul I din ORDINUL nr. 51 din 18 ianuarie 2021, publicat în MONITORUL OFICIAL nr. 59 din 19 ianuarie 2021 )

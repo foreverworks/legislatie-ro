@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 4"
 path: []
-since: "2020-07-23"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/228053"
+since: "2021-01-19"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/236242"
 ---
 
 # Anexa nr. 4
@@ -34,6 +34,7 @@ j) impozit asupra veniturilor suplimentare obținute ca urmare a dereglementări
 k) contribuție individuală la bugetul de stat.
 l) impozit asupra veniturilor suplimentare offshore, prevăzut de Legea nr. 256/2018 privind unele măsuri necesare pentru implementarea operațiunilor petroliere de către titularii de acorduri petroliere referitoare la perimetre petroliere offshore“;
 m) taxa lunară calculată la totalul taxelor de participare încasate lunar, datorată de organizatorii de jocuri de noroc online prevăzuți în Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare, și reglementată de Ordonanța de urgență a Guvernului nr. 114/2018 privind instituirea unor măsuri în domeniul investițiilor publice și a unor măsuri fiscal-bugetare, modificarea și completarea unor acte normative și prorogarea unor termene.
+n) plăți anticipate ale impozitului pentru unele venituri din activități independente, precum și pentru venituri din alte surse prevăzute la art. 114 alin. (2) lit. k ^1) din Legea nr. 227/2015, cu modificările și completările ulterioare.
 1.2. Trimestrial, pentru obligațiile de plată reprezentând:
 a) plăți anticipate, în contul impozitului pe profit anual, pentru trimestrele I-III, datorate de instituțiile de credit - persoane juridice române și sucursalele din România ale instituțiilor de credit - persoane juridice străine;
 b) plăți anticipate, în contul impozitului pe profit anual, pentru trimestrele I-III, datorate de către contribuabilii care au optat, potrivit legii, pentru declararea și plata impozitului pe profit anual, cu plăți anticipate, efectuate trimestrial;
@@ -80,12 +81,13 @@ Pentru fiecare impozit și taxă prevăzute în Nomenclatorul obligațiilor de p
 Necompletarea tabelului corespunzător tipului de impozit ori taxă din secțiunea B, respectiv a tabelului de la pct. I sau II, după caz, pentru impozitul ori taxa pentru care există obligație declarativă potrivit legii, echivalează cu nedeclararea obligației respective.
 Corectarea obligațiilor declarate eronat în formular se face prin depunerea formularului 710 "Declarație rectificativă", cod 14.13.01.00/r, conform procedurii legale în vigoare.
 Coloana "Denumire creanță fiscală": se înscrie denumirea obligației de plată, conform Nomenclatorului obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, datorată în perioada de raportare.
-3.1. Tabelul de la pct. I «Impozite și taxe care se plătesc în contul unic» din anexa nr. 1 la ordin se completează pentru declararea obligațiilor de plată prevăzute la pozițiile 1-10, 12-24, 28, 72 și 73 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin.
-Rândul 1 ”Suma datorată” - se înscrie suma reprezentând impozitul datorat/taxa datorată în perioada de raportare, conform legii.
-Contribuabilii plătitori de impozit pe veniturile microîntreprinderilor înscriu la acest rând impozitul pe veniturile microîntreprinderilor datorat înainte de scăderea sumelor reprezentând sponsorizări înscrise la rândul 1.1.
-Rândul 1.1. ”Suma deductibilă” - se înscrie, dacă este cazul, suma reprezentând sponsorizări, potrivit prevederilor Legii nr. 32/1994 privind sponsorizarea, cu modificările și completările ulterioare, pentru susținerea entităților nonprofit și a unităților de cult, care sunt furnizori de servicii sociale acreditați cu cel puțin un serviciu social licențiat, potrivit legii, până la nivelul valorii reprezentând 20% din impozitul pe veniturile microîntreprinderilor datorat. Acest rând se completează numai de către contribuabilii plătitori de impozit pe veniturile microîntreprinderilor care efectuează sponsorizări.
-Rândul 2 ”Suma de plată” - se înscrie suma de la rândul 1 sau diferența dintre suma înscrisă la rândul 1 și suma înscrisă la rândul 1.1, după caz.
-Rândul ”Total obligații de plată” - se înscrie suma reprezentând obligațiile de plată la bugetul de stat pentru perioada de raportare, care se plătește în contul unic corespunzător, respectiv totalul sumelor declarate, înscrise la rândul 2 ”Suma de plată”, pentru fiecare impozit/taxă declarat(ă) în perioada de raportare.
+3.1. Tabelul de la pct. I «Impozite și taxe care se plătesc în contul unic» din anexa nr. 1 la ordin se completează pentru declararea obligațiilor de plată prevăzute la pozițiile 1-10, 12-20, 22-24, 28, 72, 73 și 79 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin.
+Rândul 1 «Suma datorată» - se înscrie suma reprezentând impozitul datorat/taxa datorată în perioada de raportare, conform legii.
+Rândul 1.1 «Sponsorizări și burse acordate» - se înscrie, dacă este cazul, suma reprezentând sponsorizări, potrivit prevederilor Legii nr. 32/1994 privind sponsorizarea, cu modificările și completările ulterioare, pentru susținerea entităților nonprofit și a unităților de cult, care la data încheierii contractului sunt înscrise în Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale. De asemenea, la acest rând se cuprind, dacă este cazul, și bursele acordate elevilor școlarizați în învățământul profesional-dual în conformitate cu prevederile art. 25 alin. (4) lit. c) din Legea educației naționale nr. 1/2011, cu modificările și completările ulterioare. Valoarea cumulată a sponsorizărilor și a burselor nu trebuie să depășească nivelul valorii reprezentând 20% din impozitul pe veniturile microîntreprinderilor datorat. Acest rând se completează numai de către contribuabilii plătitori de impozit pe veniturile microîntreprinderilor.
+Rândul 1.2 «Cost de achiziție al aparatelor de marcat electronice fiscale» - se înscrie suma reprezentând costul de achiziție al aparatelor de marcat electronice fiscale, potrivit prevederilor Legii nr. 153/2020 pentru modificarea și completarea Legii nr. 227/2015 privind Codul fiscal, precum și pentru completarea Legii nr. 170/2016 privind impozitul specific unor activități. Acest rând se completează numai de către contribuabilii plătitori de impozit pe veniturile microîntreprinderilor.
+Rândul 1.3 «Bonificație» - se înscrie, dacă este cazul, suma reprezentând bonificația acordată contribuabililor, potrivit legii.
+Rândul 2 «Suma de plată» - se înscrie suma de la rândul 1 sau diferența dintre suma înscrisă la rândul 1 și sumele înscrise la rândul 1.1, rândul 1.2 și rândul 1.3, după caz.
+Rândul «Total obligații de plată» - se înscrie suma reprezentând obligațiile de plată la bugetul de stat pentru perioada de raportare, care se plătește în contul unic corespunzător, respectiv totalul sumelor declarate, înscrise la rândul 2 «Suma de plată», pentru fiecare impozit/taxă declarat(ă) în perioada de raportare.
 3.1.1. Pentru plățile anticipate în contul impozitului pe profit anual, prevăzute la poziția 1 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, datorate de contribuabilii prevăzuți la art. 41 alin. (4) din Legea nr. 227/2015, cu modificările și completările ulterioare, instituții de credit - persoane juridice române și sucursalele din România ale instituțiilor de credit - persoane juridice străine, formularul se completează pentru trimestrele I-IV, după cum urmează:
 Rândul 1 "Suma datorată" - se înscrie suma reprezentând o pătrime din impozitul pe profit datorat pentru anul precedent, actualizat cu indicele prețurilor de consum, estimat cu ocazia elaborării bugetului inițial al anului pentru care se efectuează plățile anticipate, calculată în conformitate cu prevederile art. 41 alin. (8) din Legea nr. 227/2015, cu modificările și completările ulterioare.
 În cazul contribuabililor care aplică reglementările contabile conforme cu Standardele internaționale de raportare financiară, plățile anticipate trimestriale se efectuează în sumă de o pătrime din impozitul pe profit aferent anului precedent determinat în conformitate cu prevederile art. 41 alin. (8) din Legea nr. 227/2015, cu modificările și completările ulterioare, fără a lua în calcul influența ce provine din aplicarea prevederilor art. 21 din Legea nr. 227/2015, cu modificările și completările ulterioare.
@@ -116,7 +118,7 @@ Rândul 2 "Suma de plată" - se înscrie suma de la rândul 1.
 3.1.8. Obligația de la poziția 73 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, datorată la bugetul de stat, se declară de plătitorii de venituri din pensii în conformitate cu prevederile art. 132 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare.
 3.1.9. Abrogat.
 3.1.10. Prin excepție de la subpct. 3.1.1 și 3.1.2, pentru pozițiile 1-3 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, contribuabilii pot completa rândul 1 «Suma datorată» în conformitate cu prevederile art. VIII din Ordonanța de urgență a Guvernului nr. 29/2020 privind unele măsuri economice și fiscal-bugetare.
-3.1.11. Prin excepție de la subpunctele 3.1, 3.1.1, 3.1.2 și 3.1.3, contribuabilii care îndeplinesc condiția prevăzută la art. 1 din Ordonanța de urgență a Guvernului nr. 33/2020 privind unele măsuri fiscale și modificarea unor acte normative, aprobată cu completări prin Legea nr. 54/2020, cu modificările ulterioare, completează suma reprezentând bonificația reglementată la art. 1 din aceeași ordonanță, la rândul 1.2. «Bonificație
+3.1.11. Abrogat.
 3.2. Tabelul de la pct. II «Impozite, taxe și alte obligații care nu se plătesc în contul unic» din anexa nr. 1 la ordin se completează pentru declararea obligațiilor de plată prevăzute la pozițiile 11, 25-27, 29-51, 57-63, 65-71 și 74-77 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin.
 Rândul 1 "Suma datorată" - se înscrie suma reprezentând impozitul/taxa/contribuția datorat/datorată în perioada de raportare, conform legii.
 Rândul 2 "Suma deductibilă/datorată anterior" - se înscrie suma reprezentând suma deductibilă sau suma datorată anterior potrivit legii.
@@ -170,6 +172,8 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 
 > (la 21-02-2019, Subpunctul 1.1. din Punctul I. , Capitolul I , Anexa nr. 4 a fost completat de Litera a), Punctul 2, Articolul I din ORDINUL nr. 426 din 20 februarie 2019, publicat în MONITORUL OFICIAL nr. 140 din 21 februarie 2019 )
 
+> (la 19-01-2021, Subpunctul 1.1. din Punctul 1. , Capitolul I. , Anexa nr. 4 a fost completat de Litera a), Punctul 4, Articolul I din ORDINUL nr. 51 din 18 ianuarie 2021, publicat în MONITORUL OFICIAL nr. 59 din 19 ianuarie 2021 )
+
 > (la 18-05-2018, Litera g) din subpunctul 1.2. , Cap. I. , Anexa nr. 4 a fost eliminată de Litera b), Punctul 6, Articolul I din ORDINUL nr. 1.203 din 10 mai 2018, publicat în MONITORUL OFICIAL nr. 424 din 18 mai 2018 )
 
 > (la 21-04-2020, Litera h) din subpunctul 1.2. , Punctul 1. , Capitolul I. , Anexa nr. 4 a fost abrogată de Litera a), Punctul 4, Articolul I din ORDINUL nr. 935 din 14 aprilie 2020, publicat în MONITORUL OFICIAL nr. 325 din 21 aprilie 2020 )
@@ -194,9 +198,7 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 
 > (la 10-03-2017, Primul paragraf al pct. 1 de la Capitolul II din Anexa 4 a fost modificat de Punctul 8, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )
 
-> (la 21-04-2020, Primul paragraf din Subpunctul 3.1. , Punctul 3 , Secțiunea B , Capitolul II , Anexa nr. 4 a fost modificat de Litera a), Punctul 5, Articolul I din ORDINUL nr. 935 din 14 aprilie 2020, publicat în MONITORUL OFICIAL nr. 325 din 21 aprilie 2020 )
-
-> (la 18-05-2018, Subpunctul 3.1. din Punctul 3. , Cap. II. , Anexa nr. 4 a fost modificat de Litera c), Punctul 6, Articolul I din ORDINUL nr. 1.203 din 10 mai 2018, publicat în MONITORUL OFICIAL nr. 424 din 18 mai 2018 )
+> (la 19-01-2021, Subpunctul 3.1. din Punctul 3. , Capitolul II. , Anexa nr. 4 a fost modificat de Litera b), Punctul 4, Articolul I din ORDINUL nr. 51 din 18 ianuarie 2021, publicat în MONITORUL OFICIAL nr. 59 din 19 ianuarie 2021 )
 
 > (la 18-05-2018, Alineatul (1) din subpunctul 3.1.3. , Punctul 3. , Cap. II. , Anexa nr. 4 a fost eliminat de Litera d), Punctul 6, Articolul I din ORDINUL nr. 1.203 din 10 mai 2018, publicat în MONITORUL OFICIAL nr. 424 din 18 mai 2018 )
 
@@ -212,7 +214,7 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 
 > (la 21-04-2020, Punctul 3. din Capitolul II. , Anexa nr. 4 a fost completat de Litera c), Punctul 5, Articolul I din ORDINUL nr. 935 din 14 aprilie 2020, publicat în MONITORUL OFICIAL nr. 325 din 21 aprilie 2020 )
 
-> (la 23-07-2020, Punctul 3.1.11. din Punctul 3. , Capitolul II. , Anexa nr. 4 a fost modificat de Articolul I din ORDINUL nr. 3.011 din 21 iulie 2020, publicat în MONITORUL OFICIAL nr. 651 din 23 iulie 2020 )
+> (la 19-01-2021, Subpunctul 3.1.11. din Punctul 3. , Capitolul II. , Anexa nr. 4 a fost abrogat de Litera b), Punctul 4, Articolul I din ORDINUL nr. 51 din 18 ianuarie 2021, publicat în MONITORUL OFICIAL nr. 59 din 19 ianuarie 2021 )
 
 > (la 21-02-2019, Primul paragraf din Subpunctul 3.2. , Secțiunea B , Punctul 3. , Capitolul II. , Anexa nr. 4 a fost modificat de Litera c), Punctul 3, Articolul I din ORDINUL nr. 426 din 20 februarie 2019, publicat în MONITORUL OFICIAL nr. 140 din 21 februarie 2019 )
 
