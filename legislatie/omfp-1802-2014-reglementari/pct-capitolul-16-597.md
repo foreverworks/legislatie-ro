@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "597"
 path: ["Capitolul 16"]
-since: "2019-07-19"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/215879"
+since: "2021-01-21"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/236280"
 ---
 
 # Capitolul 16, punctul 597
@@ -66,11 +66,11 @@ Contul 105 "Rezerve din reevaluare" este un cont de pasiv.
 - descreșterile față de valoarea contabilă netă, rezultate din reevaluarea imobilizărilor corporale (211, 212, 213, 214, 215, 216, 217);
 - ajustarea amortizării cumulate înregistrate până la data reevaluării imobilizării corporale, în cazul în care reevaluarea se efectuează prin aplicarea unui indice (281).
 Soldul creditor al contului reprezintă rezerva din reevaluarea imobilizărilor corporale existente în evidența entității.
-Contul 106 "Rezerve"
+Contul 106 «Rezerve»
 Cu ajutorul acestui cont se ține evidența rezervelor constituite. Contabilitatea rezervelor se ține pe categorii de rezerve: rezerve legale, rezerve statutare sau contractuale și alte rezerve.
-Contul 106 "Rezerve" este un cont de pasiv.
-În creditul contului 106 "Rezerve" se înregistrează:
-- profitul net contabil realizat la închiderea exercițiului curent, repartizat la rezerve în baza unor prevederi legale (129);
+Contul 106 «Rezerve» este un cont de pasiv.
+În creditul contului 106 «Rezerve» se înregistrează:
+- profitul realizat în exercițiul financiar curent, repartizat la rezerve în baza unor prevederi legale (129);
 - profitul net realizat în exercițiile anterioare, repartizat la rezerve, conform hotărârii adunării generale a acționarilor/asociaților (117);
 - primele de capital transferate la rezerve (104);
 - majorarea valorii participațiilor deținute în capitalul altor entități, ca urmare a încorporării rezervelor în capitalul acestora (261, 262, 263, 265);
@@ -2555,6 +2555,8 @@ Cu ajutorul acestui cont se asigură închiderea tuturor conturilor.
 În debitul contului 892 "Bilanț de închidere" se înregistrează soldurile conturilor de activ (prin creditarea acestora), iar în credit, soldurile conturilor de pasiv (prin debitarea acestora). După efectuarea acestor înregistrări, contul se soldează.
 
 ## Note
+
+> (la 21-01-2021, Preambulul funcțiunii contului 106 din Capitolul 16 a fost modificat de Punctul 2, Articolul 13 din ORDINUL nr. 58 din 14 ianuarie 2021, publicat în MONITORUL OFICIAL nr. 66 din 21 ianuarie 2021 )
 
 > (la 09-07-2015, Funcțiunea contului 345 din Cap. 16 a fost modificată de art. 9 din ORDINUL nr. 773 din 1 iulie 2015, publicat în MONITORUL OFICIAL nr. 509 din 9 iulie 2015. )
 
