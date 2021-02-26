@@ -3,13 +3,13 @@ code: "cod-fiscal"
 kind: "article"
 article: "78"
 path: ["Titlul IV","Capitolul III"]
-since: "2021-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
+since: "2021-02-26"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/237799"
 ---
 
 # Articolul 78 - Determinarea impozitului pe veniturile din salarii și asimilate salariilor
 
-(1) Beneficiarii de venituri din salarii și asimilate salariilor datorează un impozit lunar, final, care se calculează și se reține la sursă de către plătitorii de venituri.
+(1) Beneficiarii de venituri din salarii și asimilate salariilor datorează un impozit lunar, final, care se calculează și se reține la sursă de către plătitorii de venituri, cu excepția persoanelor fizice care realizează în România venituri din salarii și asimilate salariilor ca urmare a contractelor de muncă încheiate cu angajatori care nu sunt rezidenți fiscali români, pentru care sunt aplicabile prevederile art. 82.
 (2) Impozitul lunar prevăzut la alin. (1) se determină astfel:
 a) la locul unde se află funcția de bază, prin aplicarea cotei de 10% asupra bazei de calcul determinată ca diferență între venitul net din salarii calculat prin deducerea din venitul brut a contribuțiilor sociale obligatorii aferente unei luni, datorate potrivit legii în România sau în conformitate cu instrumentele juridice internaționale la care România este parte, precum și, după caz, a contribuției individuale la bugetul de stat datorată potrivit legii, și următoarele:
 (i) deducerea personală acordată pentru luna respectivă;
@@ -19,7 +19,7 @@ a) la locul unde se află funcția de bază, prin aplicarea cotei de 10% asupra 
 b) pentru veniturile obținute în celelalte cazuri, prin aplicarea cotei de 10% asupra bazei de calcul determinate ca diferență între venitul brut și contribuțiile sociale obligatorii aferente unei luni, datorate potrivit legii în România sau în conformitate cu instrumentele juridice internaționale la care România este parte, precum și, după caz, a contribuției individuale la bugetul de stat datorate potrivit legii, pe fiecare loc de realizare a acestora.
 (2^1) În cazul avantajelor în bani și/sau în natură primite de la terți ca urmare a prevederilor contractului individual de muncă, a unui raport de serviciu, act de detașare sau a unui statut special prevăzut de lege ori a unei relații contractuale între părți, după caz, obligația de calcul, reținere, plată și declarare a impozitului revine, după cum urmează:
 a) angajatorului rezident fiscal român, când avantajele în bani și/sau în natură sunt acordate de alte entități decât acesta și plata se efectuează prin intermediul angajatorului;
-b) plătitorilor de venituri rezidenți fiscali români, când avantajele în bani și/sau în natură sunt acordate de alte entități decât angajatorul, cu excepția situației persoanelor fizice care realizează în România venituri din salarii și asimilate salariilor ca urmare a contractelor de muncă încheiate cu angajatori care nu au sediu social, sediu permanent sau reprezentanță în România, pentru care sunt aplicabile prevederile art. 82.
+b) plătitorilor de venituri rezidenți fiscali români, când avantajele în bani și/sau în natură sunt acordate de alte entități decât angajatorul, cu excepția situației persoanelor fizice care realizează în România venituri din salarii și asimilate salariilor ca urmare a contractelor de muncă încheiate cu angajatori care nu sunt rezidenți fiscali români, pentru care sunt aplicabile prevederile art. 82.
 (3) În cazul veniturilor din salarii și/sau al diferențelor de venituri din salarii stabilite pentru perioade anterioare, conform legii, impozitul se calculează și se reține la data efectuării plății, în conformitate cu reglementările legale în vigoare privind veniturile realizate în afara funcției de bază la data plății, și se plătește până la data de 25 a lunii următoare celei în care s-au plătit.
 (4) În cazul veniturilor reprezentând salarii/solde, diferențe de salarii/solde, dobânzi acordate în legătură cu acestea, precum și actualizarea lor cu indicele de inflație, stabilite în baza unor hotărâri judecătorești rămase definitive și irevocabile/hotărâri judecătorești definitive și executorii, inclusiv cele acordate potrivit hotărârilor primei instanțe, executorii de drept, impozitul se calculează și se reține la data efectuării plății, în conformitate cu reglementările legale în vigoare la data plății pentru veniturile realizate în afara funcției de bază, și se plătește până la data de 25 a lunii următoare celei în care au fost plătite.
 (5) Plătitorul este obligat să determine valoarea totală a impozitului anual pe veniturile din salarii și asimilate salariilor, pentru fiecare contribuabil.
@@ -27,7 +27,7 @@ b) plătitorilor de venituri rezidenți fiscali români, când avantajele în ba
 
 ## Note
 
-> (la 24-12-2020, Alineatul (1) din Articolul 78 , Capitolul III , Titlul IV a fost modificat de Punctul 41, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+> (la 26-02-2021, Alineatul (1) din Articolul 78 , Capitolul III , Titlul IV a fost modificat de Punctul 3, Articolul I din ORDONANȚA DE URGENȚĂ nr. 13 din 24 februarie 2021, publicată în MONITORUL OFICIAL nr. 197 din 26 februarie 2021 )
 
 > (la 01-01-2018, Partea introductivă a literei a) din Alineatul (2) , Articolul 78 , Capitolul III , Titlul IV a fost modificată de Punctul 23, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
 
@@ -36,6 +36,8 @@ b) plătitorilor de venituri rezidenți fiscali români, când avantajele în ba
 > (la 26-03-2018, Punctul (iv) din Litera a), Alineatul (2), Articolul 78, Capitolul III , Titlul IV a fost modificat de Punctul 4, Articolul I din LEGEA nr. 72 din 22 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
 
 > (la 01-01-2018, Litera b) din Alineatul (2) , Articolul 78 , Capitolul III , Titlul IV a fost modificată de Punctul 23, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
+
+> (la 26-02-2021, Litera b) din Alineatul (2^1) , Articolul 78 , Capitolul III , Titlul IV a fost modificată de Punctul 4, Articolul I din ORDONANȚA DE URGENȚĂ nr. 13 din 24 februarie 2021, publicată în MONITORUL OFICIAL nr. 197 din 26 februarie 2021 )
 
 > (la 24-12-2020, Articolul 78 din Capitolul III , Titlul IV a fost completat de Punctul 43, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 

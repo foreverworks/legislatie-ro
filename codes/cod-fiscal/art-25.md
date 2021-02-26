@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "25"
 path: ["Titlul II","Capitolul II"]
-since: "2021-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
+since: "2021-02-26"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/237799"
 ---
 
 # Articolul 25 - Cheltuieli
@@ -53,7 +53,7 @@ c) cheltuielile privind bunurile de natura stocurilor sau a mijloacelor fixe amo
 d) cheltuielile făcute în favoarea acționarilor sau asociaților, altele decât cele generate de plăți pentru bunurile livrate sau serviciile prestate contribuabilului, la prețul de piață pentru aceste bunuri sau servicii;
 e) cheltuielile aferente veniturilor neimpozabile. În situația în care evidența contabilă nu asigură informația necesară identificării acestor cheltuieli, la determinarea rezultatului fiscal se iau în calcul cheltuielile de conducere și administrare, precum și alte cheltuieli comune ale contribuabilului, prin utilizarea unei metode raționale de alocare a acestora sau proporțional cu ponderea veniturilor neimpozabile respective în totalul veniturilor înregistrate de contribuabil. În sensul prezentei litere, funcțiile de conducere și administrare sunt cele definite prin lege sau prin reglementări interne ale angajatorului; pentru veniturile prevăzute la art. 23 lit. d), e), f), g), l), m) și o) nu se alocă cheltuieli de conducere și administrare/cheltuieli comune aferente.
 f) cheltuielile cu serviciile de management, consultanță, asistență sau alte servicii, prestate de o persoană situată într-un stat cu care România nu are încheiat un instrument juridic în baza căruia să se realizeze schimbul de informații. Aceste prevederi se aplică numai în situația în care cheltuielile sunt efectuate ca urmare a unor tranzacții calificate ca fiind artificiale conform art. 11 alin. (3);
-f^1) cheltuielile efectuate ca urmare a unor tranzacții cu o persoană situată într-un stat care, la data înregistrării cheltuielilor, este inclus în anexa I și/sau anexa II din Lista UE a jurisdicțiilor necooperante în scopuri fiscale, publicată în Jurnalul Oficial al Uniunii Europene;
+f^1) cheltuielile privind tranzacțiile efectuate cu o persoană situată într-un stat care, la data înregistrării cheltuielilor, este inclus în anexa I din Lista UE a jurisdicțiilor necooperante în scopuri fiscale, publicată în Jurnalul Oficial al Uniunii Europene, pentru tranzacțiile efectuate începând cu data de 1 ianuarie 2021, numai în situația în care cheltuielile sunt efectuate ca urmare a unor tranzacții care nu au un scop economic;
 g) cheltuielile cu primele de asigurare care nu privesc activele și riscurile asociate activității contribuabilului, cu excepția celor care privesc bunurile reprezentând garanție bancară pentru creditele utilizate în desfășurarea activității pentru care este autorizat contribuabilul sau utilizate în cadrul unor contracte de închiriere sau de leasing, potrivit clauzelor contractuale;
 h) pierderile înregistrate la scoaterea din evidență a creanțelor, pentru partea neacoperită de provizion, potrivit art. 26, precum și cele înregistrate în alte cazuri decât următoarele:
 1. punerea în aplicare a unui plan de reorganizare confirmat printr-o sentință judecătorească, în conformitate cu prevederile Legii nr. 85/2014;
@@ -121,7 +121,7 @@ c) cheltuielile aferente producerii și eliberării cărții electronice de rezi
 
 > (la 01-01-2017, Litera e) din Alineatul (4) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Punctul 6, Articolul I din ORDONANȚA DE URGENȚĂ nr. 84 din 16 noiembrie 2016, publicată în MONITORUL OFICIAL nr. 977 din 06 decembrie 2016 )
 
-> (la 01-01-2021, Alineatul (4) din Articolul 25 , Capitolul II , Titlul II a fost completat de Punctul 10, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+> (la 26-02-2021, Litera f^1) din Alineatul (4) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Punctul 1, Articolul I din ORDONANȚA DE URGENȚĂ nr. 13 din 24 februarie 2021, publicată în MONITORUL OFICIAL nr. 197 din 26 februarie 2021 )
 
 > (la 23-11-2020, Partea introductivă a literei i) din Alineatul (4) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Punctul 2, ARTICOLUL UNIC din LEGEA nr. 262 din 20 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1112 din 20 noiembrie 2020 )
 
