@@ -2,14 +2,14 @@
 code: "cod-procedura-penala"
 title: "Codul de procedură penală"
 act: "Legea nr. 135/2010"
-consolidation: "2020-12-12"
-document_id: 232469
-source: "https://legislatie.just.ro/Public/DetaliiDocument/232469"
+consolidation: "2021-02-28"
+document_id: 236499
+source: "https://legislatie.just.ro/Public/DetaliiDocument/236499"
 ---
 
 # Codul de procedură penală
 
-Legea nr. 135/2010, consolidated form in force from 2020-12-12. Source: https://legislatie.just.ro/Public/DetaliiDocument/232469
+Legea nr. 135/2010, consolidated form in force from 2021-02-28. Source: https://legislatie.just.ro/Public/DetaliiDocument/236499
 
 - [Articolul 1 - Normele de procedură penală și scopul acestora](art-1.md)
 - [Articolul 2 - Legalitatea procesului penal](art-2.md)
@@ -269,6 +269,7 @@ Legea nr. 135/2010, consolidated form in force from 2020-12-12. Source: https://
 - [Articolul 249 - Condițiile generale de luare a măsurilor asigurătorii](art-249.md)
 - [Articolul 250 - Contestarea măsurilor asigurătorii](art-250.md)
 - [Articolul 250^1 - Contestarea măsurilor asigurătorii dispuse în cursul judecății](art-250_1.md)
+- [Articolul 250^2 - Verificarea măsurii asigurătorii](art-250_2.md)
 - [Articolul 251 - Organele care aduc la îndeplinire măsurile asigurătorii](art-251.md)
 - [Articolul 252 - Procedura sechestrului](art-252.md)
 - [Articolul 252^1 - Cazuri speciale de valorificare a bunurilor mobile sechestrate](art-252_1.md)
