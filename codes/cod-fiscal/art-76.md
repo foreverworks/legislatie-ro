@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "76"
 path: ["Titlul IV","Capitolul III"]
-since: "2021-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
+since: "2021-03-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/237806"
 ---
 
 # Articolul 76 - Definirea veniturilor din salarii și asimilate salariilor
@@ -46,12 +46,13 @@ g) primele de asigurare, precum și cu serviciile medicale furnizate sub formă 
 h) bilete de valoare sub forma tichetelor cadou acordate potrivit legii, cu excepția destinațiilor și limitelor prevăzute la alin. (4) lit. a), tichetelor de masă, voucherelor de vacanță, tichetelor de creșă și tichetelor culturale, acordate potrivit legii.
 i) indemnizația de hrană și indemnizația de vacanță acordate potrivit prevederilor Legii-cadru nr. 153/2017 privind salarizarea personalului plătit din fonduri publice, cu modificările și completările ulterioare.
 (4) Următoarele venituri nu sunt impozabile, în înțelesul impozitului pe venit:
-a) ajutoarele de înmormântare, ajutoarele pentru bolile grave și incurabile, ajutoarele pentru dispozitive medicale, ajutoarele pentru naștere/adopție, ajutoarele pentru pierderi produse în gospodăriile proprii ca urmare a calamităților naturale, veniturile reprezentând cadouri în bani și/sau în natură, inclusiv tichete cadou, oferite salariaților, cât și cele oferite pentru copiii minori ai acestora, contravaloarea transportului la și de la locul de muncă al salariatului, contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului de odihnă, pentru salariații proprii și membrii de familie ai acestora, acordate de angajator pentru salariații proprii sau alte persoane, astfel cum este prevăzut în contractul de muncă.
+a) ajutoarele de înmormântare, ajutoarele pentru bolile grave și incurabile, ajutoarele pentru dispozitive medicale, ajutoarele pentru naștere/adopție, ajutoarele pentru pierderi produse în gospodăriile proprii ca urmare a calamităților naturale, veniturile reprezentând cadouri în bani și/sau în natură, inclusiv tichete cadou, oferite salariaților, precum și cele oferite pentru copiii minori ai acestora, contravaloarea transportului la și de la locul de muncă al salariatului, contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului, pentru salariații proprii și membrii de familie ai acestora, acordate de angajator pentru salariații proprii sau alte persoane, astfel cum este prevăzut în contractul de muncă sau în regulamentul intern.
+Nu sunt impozabile nici veniturile de natura celor prevăzute mai sus, realizate de persoane fizice, dacă aceste venituri sunt primite în baza unor legi speciale și/sau finanțate din buget, cu excepția indemnizațiilor de vacanță acordate potrivit legii.
 În cazul cadourilor în bani și/sau în natură, inclusiv tichetele cadou, oferite de angajatori, veniturile sunt neimpozabile, în măsura în care valoarea acestora pentru fiecare persoană în parte, cu fiecare ocazie din cele de mai jos, nu depășește 150 lei:
-(i) cadouri oferite salariaților, precum și cele oferite pentru copiii minori ai acestora, cu ocazia Paștelui, Crăciunului și a sărbătorilor similare ale altor culte religioase;
-(ii) cadouri oferite salariatelor cu ocazia zilei de 8 martie;
-(iii) cadouri oferite salariaților în beneficiul copiilor minori ai acestora cu ocazia zilei de 1 iunie. Contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului, pentru salariații proprii și membrii de familie ai acestora, acordate de angajator, astfel cum este prevăzut în contractul de muncă, sunt neimpozabile, în măsura în care valoarea totală a acestora nu depășește într-un an fiscal nivelul unui câștig salarial mediu brut utilizat la fundamentarea bugetului asigurărilor sociale de stat pe anul în care au fost acordate.
-Nu sunt incluse în veniturile salariale și nu sunt impozabile nici veniturile de natura celor prevăzute mai sus, realizate de persoane fizice, dacă aceste venituri sunt primite în baza unor legi speciale și finanțate din buget, cu excepția contravalorii serviciilor turistice și a indemnizațiilor de vacanță acordate potrivit legii.
+(i) cadouri oferite angajaților, precum și cele oferite pentru copiii minori ai acestora, cu ocazia Paștelui, Crăciunului și a sărbătorilor similare ale altor culte religioase;
+(ii) cadouri oferite angajatelor cu ocazia zilei de 8 martie;
+(iii) cadouri oferite angajaților în beneficiul copiilor minori ai acestora cu ocazia zilei de 1 iunie.
+Contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului, pentru angajații proprii și membrii de familie ai acestora, acordate de angajator, astfel cum este prevăzut în contractul de muncă, regulamentul intern, sau primite în baza unor legi speciale și/sau finanțate din buget, este neimpozabilă, în măsura în care valoarea totală a acestora nu depășește într-un an fiscal, pentru fiecare angajat, nivelul unui câștig salarial mediu brut utilizat la fundamentarea bugetului asigurărilor sociale de stat pe anul în care au fost acordate;
 b) drepturile de hrană acordate de angajatori angajaților, în conformitate cu legislația în vigoare;
 c) hrană acordată de angajatori angajaților, în cazul în care potrivit legislației în materie este interzisă introducerea alimentelor în incinta unității;
 d) contravaloarea folosinței locuinței de serviciu sau a locuinței din incinta unității ori căminului militar de garnizoană și de unitate, potrivit repartiției de serviciu, numirii conform legii sau specificității activității prin cadrul normativ specific domeniului de activitate, compensația lunară pentru chirie pentru personalul din sectorul de apărare națională, ordine publică și siguranță națională, precum și compensarea diferenței de chirie, suportată de persoana fizică, conform legilor speciale;
@@ -104,9 +105,9 @@ x) sumele plătite de angajator pentru educația timpurie a copiilor angajațilo
 
 > (la 29-12-2018, Alineatul (3) din Articolul 76 , Capitolul III , Titlul IV a fost completat de Punctul 3, Articolul 66, Capitolul III din ORDONANȚA DE URGENȚĂ nr. 114 din 28 decembrie 2018, publicată în MONITORUL OFICIAL nr. 1116 din 29 decembrie 2018 )
 
-> (la 24-12-2020, Litera a) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 36, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+> (la 01-03-2021, Litera a) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 2, Articolul I din ORDONANȚA DE URGENȚĂ nr. 13 din 24 februarie 2021, publicată în MONITORUL OFICIAL nr. 197 din 26 februarie 2021 )
 
-> Conform literei c) a alineatului (1) al articolului VII din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, prin derogare de la prevederile art. 4 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, precum și cu modificările și completările aduse prin prezenta lege, prevederile art. I punctele 34-36, 38-40, 43, 44, 46, 97, 98, 100, 102-107, 109-111, 118 referitor la art. 154 alin. (1) lit. d) și r), precum și punctele 121, 123, 124, 126-129, 138-141 se aplică începând cu veniturile aferente lunii următoare publicării în Monitorul Oficial al României, Partea I, a prezentei legi.
+> Conform literei a) a alineatului (1) al articolului V din ORDONANȚA DE URGENȚĂ nr. 13 din 24 februarie 2021, publicată în MONITORUL OFICIAL nr. 197 din 26 februarie 2021, prin derogare de la prevederile art. 4 alin. (1) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, prevederile art. I pct. 2 și 7-10 se aplică începând cu veniturile aferente lunii următoare publicării în Monitorul Oficial al României, Partea I, a prezentei ordonanțe de urgență.
 
 > (la 01-01-2018, Litera o) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 3, Articolul I din ORDONANȚA nr. 25 din 30 august 2017, publicată în MONITORUL OFICIAL nr. 706 din 31 august 2017 )
 
