@@ -2,14 +2,14 @@
 code: "omfp-1802-2014-reglementari"
 title: "Reglementările contabile privind situațiile financiare"
 act: "OMFP nr. 1802/2014, reglementări"
-consolidation: "2021-01-21"
-document_id: 236280
-source: "https://legislatie.just.ro/Public/DetaliiDocument/236280"
+consolidation: "2021-03-22"
+document_id: 239427
+source: "https://legislatie.just.ro/Public/DetaliiDocument/239427"
 ---
 
 # Reglementările contabile privind situațiile financiare
 
-OMFP nr. 1802/2014, reglementări, consolidated form in force from 2021-01-21. Source: https://legislatie.just.ro/Public/DetaliiDocument/236280
+OMFP nr. 1802/2014, reglementări, consolidated form in force from 2021-03-22. Source: https://legislatie.just.ro/Public/DetaliiDocument/239427
 
 - [Capitolul 1, punctul 1](pct-capitolul-1-1.md)
 - [Capitolul 1, punctul 2](pct-capitolul-1-2.md)
@@ -150,6 +150,7 @@ OMFP nr. 1802/2014, reglementări, consolidated form in force from 2021-01-21. S
 - [Capitolul 4, Secțiunea 4.12, punctul 405](pct-capitolul-4-sectiunea-4-12-405.md)
 - [Capitolul 4, Secțiunea 4.12, punctul 406](pct-capitolul-4-sectiunea-4-12-406.md)
 - [Capitolul 4, Secțiunea 4.12, punctul 407](pct-capitolul-4-sectiunea-4-12-407.md)
+- [Capitolul 4, Secțiunea 4.12, punctul 407^1](pct-capitolul-4-sectiunea-4-12-407_1.md)
 - [Capitolul 4, Secțiunea 4.13, punctul 408](pct-capitolul-4-sectiunea-4-13-408.md)
 - [Capitolul 4, Secțiunea 4.13, punctul 409](pct-capitolul-4-sectiunea-4-13-409.md)
 - [Capitolul 4, Secțiunea 4.13, punctul 4.13.1](pct-capitolul-4-sectiunea-4-13-4-13-1.md)
