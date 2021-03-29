@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "76"
 path: ["Titlul IV","Capitolul III"]
-since: "2021-03-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/237806"
+since: "2021-03-29"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/239509"
 ---
 
 # Articolul 76 - Definirea veniturilor din salarii și asimilate salariilor
@@ -132,3 +132,9 @@ x) sumele plătite de angajator pentru educația timpurie a copiilor angajațilo
 > Conform literei c) a alineatului (1) al articolului VII din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, prin derogare de la prevederile art. 4 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, precum și cu modificările și completările aduse prin prezenta lege, prevederile art. I punctele 34-36, 38-40, 43, 44, 46, 97, 98, 100, 102-107, 109-111, 118 referitor la art. 154 alin. (1) lit. d) și r), precum și punctele 121, 123, 124, 126-129, 138-141 se aplică începând cu veniturile aferente lunii următoare publicării în Monitorul Oficial al României, Partea I, a prezentei legi.
 
 > (la 18-11-2020, Litera v) a alin. (4) din Articolul 76 , Capitolul III , Titlul IV a fost înlocuită cu litera x) din același alineat de RECTIFICAREA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1101 din 18 noiembrie 2020 )
+
+> Art. II din ORDONANȚA DE URGENȚĂ nr. 19 din 25 martie 2021, publicată în MONITORUL OFICIAL nr. 315 din 29 martie 2021 prevede:
+> Art. II
+> (1) Aplicarea prevederilor art. 25 alin. (4) lit. i^1) și i^2), art. 76 alin. (4) lit. x) și art. 142 lit. z) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, se suspendă, începând cu data de 1 aprilie 2021 și până la data de 31 decembrie 2021 inclusiv.
+> (2) Pe perioada suspendării prevăzută la alin. (1), cheltuielile pentru funcționarea corespunzătoare a creșelor și grădinițelor aflate în administrarea contribuabililor sunt considerate cheltuieli cu deductibilitate limitată de natura celor prevăzute la art. 25 alin. (3) lit. b) din Legea nr. 227/2015, cu modificările și completările ulterioare, și intră sub incidența limitei stabilite pentru acestea, de 5% aplicată asupra valorii cheltuielilor cu salariile personalului, potrivit Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare.
+> (3) Prevederile alin. (1) referitoare la art. 76 alin. (4) lit. x) și art. 142 lit. z) din Legea nr. 227/2015, cu modificările și completările ulterioare, se aplică începând cu veniturile aferente lunii aprilie 2021.

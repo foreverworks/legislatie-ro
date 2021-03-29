@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "25"
 path: ["Titlul II","Capitolul II"]
-since: "2021-02-26"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/237799"
+since: "2021-03-29"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/239509"
 ---
 
 # Articolul 25 - Cheltuieli
@@ -131,7 +131,17 @@ c) cheltuielile aferente producerii și eliberării cărții electronice de rezi
 
 > (la 09-11-2020, Alineatul (4) din Articolul 25 , Capitolul II , Titlul II a fost completat de Punctul 3, ARTICOLUL UNIC din LEGEA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1041 din 06 noiembrie 2020 )
 
+> Alin. (1) și (2) ale art. II din ORDONANȚA DE URGENȚĂ nr. 19 din 25 martie 2021, publicată în MONITORUL OFICIAL nr. 315 din 29 martie 2021 prevăd:
+> Art. II
+> (1) Aplicarea prevederilor art. 25 alin. (4) lit. i^1) și i^2), art. 76 alin. (4) lit. x) și art. 142 lit. z) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, se suspendă, începând cu data de 1 aprilie 2021 și până la data de 31 decembrie 2021 inclusiv.
+> (2) Pe perioada suspendării prevăzută la alin. (1), cheltuielile pentru funcționarea corespunzătoare a creșelor și grădinițelor aflate în administrarea contribuabililor sunt considerate cheltuieli cu deductibilitate limitată de natura celor prevăzute la art. 25 alin. (3) lit. b) din Legea nr. 227/2015, cu modificările și completările ulterioare, și intră sub incidența limitei stabilite pentru acestea, de 5% aplicată asupra valorii cheltuielilor cu salariile personalului, potrivit Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare.
+
 > (la 09-11-2020, Alineatul (4) din Articolul 25 , Capitolul II , Titlul II a fost completat de Punctul 3, ARTICOLUL UNIC din LEGEA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1041 din 06 noiembrie 2020 )
+
+> Alin. (1) și (2) ale art. II din ORDONANȚA DE URGENȚĂ nr. 19 din 25 martie 2021, publicată în MONITORUL OFICIAL nr. 315 din 29 martie 2021 prevăd:
+> Art. II
+> (1) Aplicarea prevederilor art. 25 alin. (4) lit. i^1) și i^2), art. 76 alin. (4) lit. x) și art. 142 lit. z) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, se suspendă, începând cu data de 1 aprilie 2021 și până la data de 31 decembrie 2021 inclusiv.
+> (2) Pe perioada suspendării prevăzută la alin. (1), cheltuielile pentru funcționarea corespunzătoare a creșelor și grădinițelor aflate în administrarea contribuabililor sunt considerate cheltuieli cu deductibilitate limitată de natura celor prevăzute la art. 25 alin. (3) lit. b) din Legea nr. 227/2015, cu modificările și completările ulterioare, și intră sub incidența limitei stabilite pentru acestea, de 5% aplicată asupra valorii cheltuielilor cu salariile personalului, potrivit Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare.
 
 > (la 01-01-2018, Litera p) din Alineatul (4) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Punctul 3, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
 
