@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "34"
 path: ["Titlul II","Capitolul I"]
-since: "2012-07-27"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/139946"
+since: "2021-05-16"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/241505"
 ---
 
 # Articolul 34
@@ -15,4 +15,9 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/139946"
 (4) Registrul general de evidență a salariaților este păstrat la domiciliul, respectiv sediul angajatorului, urmând să fie pus la dispoziție inspectorului de muncă sau oricărei alte autorități care îl solicită, în condițiile legii.
 (5) La solicitarea salariatului sau a unui fost salariat, angajatorul este obligat să elibereze un document care să ateste activitatea desfășurată de acesta, durata activității, salariul, vechimea în muncă, în meserie și în specialitate.
 (6) În cazul încetării activității angajatorului, registrul general de evidență a salariaților se depune la autoritatea publică competentă, potrivit legii, în a cărei rază teritorială se află sediul sau domiciliul angajatorului, după caz.
+(6^1) În cazul în care angajatorul se află în procedură de insolvență, faliment sau lichidare conform prevederilor legale în vigoare, administratorul judiciar sau, după caz, lichidatorul judiciar este obligat să elibereze salariaților un document care să ateste activitatea desfășurată de aceștia, conform prevederilor alin. (5), să înceteze și să transmită în registrul general de evidență a salariaților încetarea contractelor individuale de muncă.
 (7) Metodologia de întocmire a registrului general de evidență a salariaților, înregistrările care se efectuează, precum și orice alte elemente în legătură cu întocmirea acestora se stabilesc prin hotărâre a Guvernului.
+
+## Note
+
+> (la 16-05-2021, Articolul 34 , Capitolul I , Titlul II a fost completat de ARTICOLUL UNIC din LEGEA nr. 138 din 13 mai 2021, publicată în MONITORUL OFICIAL nr. 501 din 13 mai 2021 )
