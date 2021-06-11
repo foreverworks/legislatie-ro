@@ -2,14 +2,14 @@
 code: "cod-administrativ"
 title: "Codul administrativ"
 act: "OUG nr. 57/2019"
-consolidation: "2021-06-07"
-document_id: 242564
-source: "https://legislatie.just.ro/Public/DetaliiDocument/242564"
+consolidation: "2021-06-11"
+document_id: 242583
+source: "https://legislatie.just.ro/Public/DetaliiDocument/242583"
 ---
 
 # Codul administrativ
 
-OUG nr. 57/2019, consolidated form in force from 2021-06-07. Source: https://legislatie.just.ro/Public/DetaliiDocument/242564
+OUG nr. 57/2019, consolidated form in force from 2021-06-11. Source: https://legislatie.just.ro/Public/DetaliiDocument/242583
 
 - [Articolul 1 - Obiectul de reglementare](art-1.md)
 - [Articolul 2 - Autoritățile administrației publice centrale](art-2.md)
@@ -303,6 +303,7 @@ OUG nr. 57/2019, consolidated form in force from 2021-06-07. Source: https://leg
 - [Articolul 290 - Evidența financiar-contabilă](art-290.md)
 - [Articolul 291 - Acceptarea donațiilor și a legatelor](art-291.md)
 - [Articolul 292 - Trecerea unui bun din domeniul public al statului în domeniul public al unei unități administrativ-teritoriale](art-292.md)
+- [Articolul 292^1 - Procedura de trecere a unui bun din domeniul public al statului, neînscris în cartea funciară, în domeniul public al unei unități administrativ-teritoriale](art-292_1.md)
 - [Articolul 293 - Trecerea unui bun din domeniul public al unei unități administrativ-teritoriale în domeniul public al statului](art-293.md)
 - [Articolul 294 - Trecerea unui bun din domeniul public al unei unități administrativ-teritoriale în domeniul public al altei unități administrativ-teritoriale](art-294.md)
 - [Articolul 295 - Trecerea unui bun din domeniul public al unui județ în domeniul public al altui județ limitrof](art-295.md)
@@ -656,3 +657,4 @@ OUG nr. 57/2019, consolidated form in force from 2021-06-07. Source: https://leg
 - [Anexa nr. 4](anexa-nr-4.md)
 - [Anexa nr. 5](anexa-nr-5.md)
 - [Anexa nr. 6](anexa-nr-6.md)
+- [Anexa nr. 7](anexa-nr-7.md)
