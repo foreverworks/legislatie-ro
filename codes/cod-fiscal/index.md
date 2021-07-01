@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2021-03-29"
-document_id: 239509
-source: "https://legislatie.just.ro/Public/DetaliiDocument/239509"
+consolidation: "2021-07-01"
+document_id: 243459
+source: "https://legislatie.just.ro/Public/DetaliiDocument/243459"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2021-03-29. Source: https://legislatie.just.ro/Public/DetaliiDocument/239509
+Legea nr. 227/2015, consolidated form in force from 2021-07-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/243459
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -339,6 +339,7 @@ Legea nr. 227/2015, consolidated form in force from 2021-03-29. Source: https://
 - [Articolul 276 - Locul achiziției intracomunitare de bunuri](art-276.md)
 - [Articolul 277 - Locul importului de bunuri](art-277.md)
 - [Articolul 278 - Locul prestării de servicii](art-278.md)
+- [Articolul 278^1 - Pragul pentru persoanele impozabile care efectuează operațiunile prevăzute la art. 275 alin. (2) și art. 278 alin. (5) lit. h)](art-278_1.md)
 - [Articolul 279 - Locul operațiunilor legate de podul de frontieră peste fluviul Dunărea între Calafat și Vidin](art-279.md)
 - [Articolul 280 - Faptul generator și exigibilitatea - definiții](art-280.md)
 - [Articolul 281 - Faptul generator pentru livrări de bunuri și prestări de servicii](art-281.md)
@@ -353,6 +354,7 @@ Legea nr. 227/2015, consolidated form in force from 2021-03-29. Source: https://
 - [Articolul 290 - Cursul de schimb valutar](art-290.md)
 - [Articolul 291 - Cotele](art-291.md)
 - [Articolul 292 - Scutiri pentru anumite activități de interes general și scutiri pentru alte activități](art-292.md)
+- [Articolul 292^1 - Scutiri în domeniul comerțului electronic](art-292_1.md)
 - [Articolul 293 - Scutiri pentru importuri de bunuri și pentru achiziții intracomunitare](art-293.md)
 - [Articolul 294 - Scutiri pentru exporturi sau alte operațiuni similare, pentru livrări intracomunitare și pentru transportul internațional și intracomunitar](art-294.md)
 - [Articolul 294^1 - Plata TVA aferentă mijloacelor de transport înstrăinate de către misiunile diplomatice și oficiile consulare, personalul acestora, precum și de cetățenii străini cu statut diplomatic sau consular](art-294_1.md)
@@ -375,15 +377,19 @@ Legea nr. 227/2015, consolidated form in force from 2021-03-29. Source: https://
 - [Articolul 311 - Regimul special pentru agențiile de turism](art-311.md)
 - [Articolul 312 - Regimuri speciale pentru bunurile second-hand, opere de artă, obiecte de colecție și antichități](art-312.md)
 - [Articolul 313 - Regimul special pentru aurul de investiții](art-313.md)
-- [Articolul 314 - Regimul special pentru serviciile electronice, de telecomunicații, de radiodifuziune sau de televiziune prestate de către persoane impozabile nestabilite în Uniunea Europeană](art-314.md)
-- [Articolul 315 - Regimul special pentru serviciile electronice, de telecomunicații, de radiodifuziune sau de televiziune prestate de către persoane impozabile stabilite în Uniunea Europeană, dar într-un alt stat membru decât statul membru de consum](art-315.md)
+- [Articolul 314 - Regimul special pentru servicii prestate de persoane impozabile nestabilite în Uniunea Europeană](art-314.md)
+- [Articolul 315 - Regimul special pentru vânzările intracomunitare de bunuri la distanță, pentru livrările de bunuri interne efectuate de interfețele electronice care facilitează aceste livrări și pentru serviciile prestate de persoane impozabile stabilite în Uniunea Europeană, dar nu în statul membru de consum](art-315.md)
 - [Articolul 315^1 - Regimul special pentru agricultori](art-315_1.md)
+- [Articolul 315^2 - Regimul special pentru vânzarea la distanță de bunuri importate din teritorii terțe sau țări terțe](art-315_2.md)
+- [Articolul 315^3 - Mecanism special pentru declararea și plata TVA la import](art-315_3.md)
+- [Articolul 315^4 - Cursuri de schimb valutar pentru regimul special prevăzut la art. 315^2 și pentru mecanismul special prevăzut la art. 315^3](art-315_4.md)
 - [Articolul 316 - Înregistrarea persoanelor impozabile în scopuri de TVA](art-316.md)
 - [Articolul 317 - Înregistrarea în scopuri de TVA a altor persoane care efectuează achiziții intracomunitare sau pentru servicii](art-317.md)
 - [Articolul 318 - Prevederi generale referitoare la înregistrare](art-318.md)
 - [Articolul 319 - Facturarea](art-319.md)
 - [Articolul 320 - Alte documente](art-320.md)
 - [Articolul 321 - Evidența operațiunilor](art-321.md)
+- [Articolul 321^1 - Evidențe speciale](art-321_1.md)
 - [Articolul 322 - Perioada fiscală](art-322.md)
 - [Articolul 323 - Decontul de taxă](art-323.md)
 - [Articolul 324 - Decontul special de taxă și alte declarații](art-324.md)
