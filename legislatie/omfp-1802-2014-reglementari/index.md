@@ -2,19 +2,21 @@
 code: "omfp-1802-2014-reglementari"
 title: "Reglementările contabile privind situațiile financiare"
 act: "OMFP nr. 1802/2014, reglementări"
-consolidation: "2021-03-22"
-document_id: 239427
-source: "https://legislatie.just.ro/Public/DetaliiDocument/239427"
+consolidation: "2021-07-14"
+document_id: 243647
+source: "https://legislatie.just.ro/Public/DetaliiDocument/243647"
 ---
 
 # Reglementările contabile privind situațiile financiare
 
-OMFP nr. 1802/2014, reglementări, consolidated form in force from 2021-03-22. Source: https://legislatie.just.ro/Public/DetaliiDocument/239427
+OMFP nr. 1802/2014, reglementări, consolidated form in force from 2021-07-14. Source: https://legislatie.just.ro/Public/DetaliiDocument/243647
 
 - [Capitolul 1, punctul 1](pct-capitolul-1-1.md)
 - [Capitolul 1, punctul 2](pct-capitolul-1-2.md)
 - [Capitolul 1, Secțiunea 1.1, punctul 3](pct-capitolul-1-sectiunea-1-1-3.md)
+- [Capitolul 1, Secțiunea 1.1, punctul 4](pct-capitolul-1-sectiunea-1-1-4.md)
 - [Capitolul 1, Secțiunea 1.1, punctul 5](pct-capitolul-1-sectiunea-1-1-5.md)
+- [Capitolul 1, Secțiunea 1.1, punctul 5^1](pct-capitolul-1-sectiunea-1-1-5_1.md)
 - [Capitolul 1, Secțiunea 1.1, punctul 6](pct-capitolul-1-sectiunea-1-1-6.md)
 - [Capitolul 1, Secțiunea 1.1, punctul 7](pct-capitolul-1-sectiunea-1-1-7.md)
 - [Capitolul 1, Secțiunea 1.2, punctul 8](pct-capitolul-1-sectiunea-1-2-8.md)
@@ -164,6 +166,12 @@ OMFP nr. 1802/2014, reglementări, consolidated form in force from 2021-03-22. S
 - [Capitolul 4, Secțiunea 4.14^1, punctul 425^1](pct-capitolul-4-sectiunea-4-14_1-425_1.md)
 - [Capitolul 4, Secțiunea 4.15, punctul 426](pct-capitolul-4-sectiunea-4-15-426.md)
 - [Capitolul 4, Secțiunea 4.15, punctul 427](pct-capitolul-4-sectiunea-4-15-427.md)
+- [Capitolul 4, Secțiunea 4.15^1, punctul 427^1](pct-capitolul-4-sectiunea-4-15_1-427_1.md)
+- [Capitolul 4, Secțiunea 4.15^1, punctul 427^2](pct-capitolul-4-sectiunea-4-15_1-427_2.md)
+- [Capitolul 4, Secțiunea 4.15^1, punctul 427^3](pct-capitolul-4-sectiunea-4-15_1-427_3.md)
+- [Capitolul 4, Secțiunea 4.15^1, punctul 427^4](pct-capitolul-4-sectiunea-4-15_1-427_4.md)
+- [Capitolul 4, Secțiunea 4.15^1, punctul 427^5](pct-capitolul-4-sectiunea-4-15_1-427_5.md)
+- [Capitolul 4, Secțiunea 4.15^1, punctul 427^6](pct-capitolul-4-sectiunea-4-15_1-427_6.md)
 - [Capitolul 4, Secțiunea 4.16, punctul 428](pct-capitolul-4-sectiunea-4-16-428.md)
 - [Capitolul 4, Secțiunea 4.17, punctul 429](pct-capitolul-4-sectiunea-4-17-429.md)
 - [Capitolul 4, Secțiunea 4.17, punctul 430](pct-capitolul-4-sectiunea-4-17-430.md)
