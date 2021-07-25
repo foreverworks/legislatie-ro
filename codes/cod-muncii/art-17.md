@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "17"
 path: ["Titlul II","Capitolul I"]
-since: "2021-05-06"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/241424"
+since: "2021-07-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/244538"
 ---
 
 # Articolul 17
@@ -26,7 +26,7 @@ k) salariul de bază, alte elemente constitutive ale veniturilor salariale, prec
 l) durata normală a muncii, exprimată în ore/zi și ore/săptămână;
 m) indicarea contractului colectiv de muncă ce reglementează condițiile de muncă ale salariatului;
 n) durata perioadei de probă;
-o) procedurile privind utilizarea semnăturii electronice avansate sau semnăturii electronice calificate însoțite de marca temporală electronică sau marca temporală electronică calificată și sigiliul electronic calificat al angajatorului.
+o) procedurile privind utilizarea semnăturii electronice, semnăturii electronice avansate și semnăturii electronice calificate.
 (4) Elementele din informarea prevăzută la alin. (3) trebuie să se regăsească și în conținutul contractului individual de muncă, cu excepția fișei postului pentru salariații microîntreprinderilor definite la art. 4 alin. (1) lit. a) din Legea nr. 346/2004 privind stimularea înființării și dezvoltării întreprinderilor mici și mijlocii, cu modificările și completările ulterioare, pentru care specificarea atribuțiilor postului se poate face verbal.
 (4^1) Prin excepție de la prevederile alin. (4), la solicitarea scrisă a salariatului, angajatorul este obligat să îi comunice în scris fișa postului cu specificarea atribuțiilor postului.
 (5) Orice modificare a unuia dintre elementele prevăzute la alin. (3) în timpul executării contractului individual de muncă impune încheierea unui act adițional la contract, anterior producerii modificării, cu excepția situațiilor în care o asemenea modificare este prevăzută în mod expres de lege sau în contractul colectiv de muncă aplicabil.
@@ -35,7 +35,7 @@ o) procedurile privind utilizarea semnăturii electronice avansate sau semnătur
 
 ## Note
 
-> (la 06-05-2021, Alineatul (3) din Articolul 17 , Capitolul I , Titlul II a fost completat de Punctul 2, Articolul I din ORDONANȚA DE URGENȚĂ nr. 36 din 5 mai 2021, publicată în MONITORUL OFICIAL nr. 474 din 06 mai 2021 )
+> (la 25-07-2021, Litera o) din Alineatul (3) , Articolul 17 , Capitolul I , Titlul II a fost modificată de Punctul 6, ARTICOLUL UNIC din LEGEA nr. 208 din 21 iulie 2021, publicată în MONITORUL OFICIAL nr. 720 din 22 iulie 2021 )
 
 > (la 06-05-2021, Alineatul (4) din Articolul 17 , Capitolul I , Titlul II a fost modificat de Punctul 1, ARTICOLUL UNIC din ORDONANȚA DE URGENȚĂ nr. 37 din 5 mai 2021, publicată în MONITORUL OFICIAL nr. 474 din 06 mai 2021 )
 
