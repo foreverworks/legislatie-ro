@@ -2,14 +2,14 @@
 code: "cod-penal"
 title: "Codul penal"
 act: "Legea nr. 286/2009"
-consolidation: "2021-07-05"
-document_id: 243546
-source: "https://legislatie.just.ro/Public/DetaliiDocument/243546"
+consolidation: "2021-07-25"
+document_id: 244534
+source: "https://legislatie.just.ro/Public/DetaliiDocument/244534"
 ---
 
 # Codul penal
 
-Legea nr. 286/2009, consolidated form in force from 2021-07-05. Source: https://legislatie.just.ro/Public/DetaliiDocument/243546
+Legea nr. 286/2009, consolidated form in force from 2021-07-25. Source: https://legislatie.just.ro/Public/DetaliiDocument/244534
 
 - [Articolul 1 - Legalitatea incriminării](art-1.md)
 - [Articolul 2 - Legalitatea sancțiunilor de drept penal](art-2.md)
@@ -191,7 +191,7 @@ Legea nr. 286/2009, consolidated form in force from 2021-07-05. Source: https://
 - [Articolul 177 - Membru de familie](art-177.md)
 - [Articolul 178 - Informații secrete de stat și înscrisuri oficiale](art-178.md)
 - [Articolul 179 - Arme](art-179.md)
-- [Articolul 180 - Instrument de plată electronică](art-180.md)
+- [Articolul 180 - Mijloace de plată fără numerar](art-180.md)
 - [Articolul 181 - Sistem informatic și date informatice](art-181.md)
 - [Articolul 182 - Exploatarea unei persoane](art-182.md)
 - [Articolul 183 - Consecințe deosebit de grave](art-183.md)
@@ -264,6 +264,7 @@ Legea nr. 286/2009, consolidated form in force from 2021-07-05. Source: https://
 - [Articolul 248 - Sancționarea tentativei](art-248.md)
 - [Articolul 249 - Frauda informatică](art-249.md)
 - [Articolul 250 - Efectuarea de operațiuni financiare în mod fraudulos](art-250.md)
+- [Articolul 250^1 - Operațiuni ilegale cu instrumente de plată fără numerar](art-250_1.md)
 - [Articolul 251 - Acceptarea operațiunilor financiare efectuate în mod fraudulos](art-251.md)
 - [Articolul 252 - Sancționarea tentativei](art-252.md)
 - [Articolul 253 - Distrugerea](art-253.md)
@@ -327,7 +328,7 @@ Legea nr. 286/2009, consolidated form in force from 2021-07-05. Source: https://
 - [Articolul 310 - Falsificarea de monede](art-310.md)
 - [Articolul 311 - Falsificarea de titluri de credit sau instrumente de plată](art-311.md)
 - [Articolul 312 - Falsificarea de timbre sau efecte poștale](art-312.md)
-- [Articolul 313 - Punerea în circulație de valori falsificate](art-313.md)
+- [Articolul 313 - Punerea în circulație de valori falsificate sau dobândirea de instrumente de plată fără numerar falsificate](art-313.md)
 - [Articolul 314 - Deținerea de instrumente în vederea falsificării de valori](art-314.md)
 - [Articolul 315 - Emiterea frauduloasă de monedă](art-315.md)
 - [Articolul 316 - Falsificarea de valori străine](art-316.md)
