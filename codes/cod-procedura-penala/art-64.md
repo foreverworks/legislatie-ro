@@ -3,8 +3,8 @@ code: "cod-procedura-penala"
 kind: "article"
 article: "64"
 path: ["Partea GENERALĂ","Titlul III","Capitolul II","Secțiunea a 6-a"]
-since: "2018-11-13"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/206583"
+since: "2021-08-27"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245539"
 ---
 
 # Articolul 64 - Incompatibilitatea judecătorului
@@ -24,8 +24,14 @@ f) există o suspiciune rezonabilă că imparțialitatea judecătorului este afe
 
 ## Note
 
+> Decizie de admitere - RIL nr. 32/2019, publicată în Monitorul Oficial nr. 148 din 25 februarie 2020:
+> În interpretarea și aplicarea dispozițiilor art. 64 alin. (3) din Codul de procedură penală stabilește că:
+> Judecătorul care a participat la judecarea unei cauze nu poate participa la judecarea aceleiași cauze într-o cale extraordinară de atac, în etapa admisibilității în principiu (contestație în anulare, revizuire și recurs în casație).
+
 > (la 01-02-2014, Alin. (4) al art. 64 a fost modificat de pct. 33 al art. 102, Titlul III din LEGEA nr. 255 din 19 iulie 2013, publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013. )
 
 > (la 01-02-2014, Alin. (5) al art. 64 a fost introdus de pct. 34 al art. 102, Titlul III din LEGEA nr. 255 din 19 iulie 2013, publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013. )
 
 > (la 01-02-2014, Alin. (6) al art. 64 a fost introdus de pct. 34 al art. 102, Titlul III din LEGEA nr. 255 din 19 iulie 2013, publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013. )
+
+> Decizie de respingere - HP nr. 36/2021, publicată în Monitorul Oficial nr. 686 din 12 iulie 2021

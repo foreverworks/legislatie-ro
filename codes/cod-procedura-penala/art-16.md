@@ -3,8 +3,8 @@ code: "cod-procedura-penala"
 kind: "article"
 article: "16"
 path: ["Partea GENERALĂ","Titlul II","Capitolul I"]
-since: "2017-03-24"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/187311"
+since: "2021-08-27"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245539"
 ---
 
 # Articolul 16 - Cazurile care împiedică punerea în mișcare și exercitarea acțiunii penale
@@ -21,3 +21,7 @@ h) există o cauză de nepedepsire prevăzută de lege;
 i) există autoritate de lucru judecat;
 j) a intervenit un transfer de proceduri cu un alt stat, potrivit legii.
 (2) În cazurile prevăzute la alin. (1) lit. e) și j), acțiunea penală poate fi pusă în mișcare ulterior, în condițiile prevăzute de lege.
+
+## Note
+
+> Decizie de respingere - HP nr. 19/2019, publicată în Monitorul Oficial nr. 108 din 12 februarie 2020

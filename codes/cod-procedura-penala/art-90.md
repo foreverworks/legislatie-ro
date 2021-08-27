@@ -3,8 +3,8 @@ code: "cod-procedura-penala"
 kind: "article"
 article: "90"
 path: ["Partea GENERALĂ","Titlul III","Capitolul VII"]
-since: "2018-11-13"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/206583"
+since: "2021-08-27"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245539"
 ---
 
 # Articolul 90 - Asistența juridică obligatorie a suspectului sau a inculpatului
@@ -17,3 +17,5 @@ c) în cursul procedurii în cameră preliminară și în cursul judecății în
 ## Note
 
 > (la 23-05-2016, Lit. c) a art. 90 a fost modificată de pct. 14 al art. II din ORDONANȚA DE URGENȚĂ nr. 18 din 18 mai 2016, publicată în MONITORUL OFICIAL nr. 389 din 23 mai 2016. )
+
+> Decizie de respingere - HP nr. 21/2017, publicată în Monitorul Oficial nr. 807 din 12 octombrie 2017
