@@ -3,8 +3,8 @@ code: "cod-penal"
 kind: "article"
 article: "83"
 path: ["Partea GENERALĂ","Titlul III","Capitolul V","Secțiunea a 4-a"]
-since: "2018-12-20"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/208895"
+since: "2021-08-27"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245537"
 ---
 
 # Articolul 83 - Condițiile amânării aplicării pedepsei
@@ -19,5 +19,9 @@ d) în raport de persoana infractorului, de conduita avută anterior săvârșir
 (4) Sunt obligatorii prezentarea motivelor care au determinat amânarea aplicării pedepsei și atenționarea infractorului asupra conduitei sale viitoare și a consecințelor la care se expune dacă va mai comite infracțiuni sau nu va respecta măsurile de supraveghere ori nu va executa obligațiile ce îi revin pe durata termenului de supraveghere.
 
 ## Note
+
+> Decizie de admitere - HP nr. 24/2017, publicată în Monitorul Oficial nr. 860 din 1 noiembrie 2017:
+> În interpretarea și aplicarea dispozițiilor art. 83 alin. (1) lit. b) din Codul penal și art. 88 alin. (3) din Codul penal stabilește că:
+> În ipoteza săvârșirii unei noi infracțiuni intenționate în termenul de supraveghere al amânării aplicării unei pedepse, atât pronunțarea soluției de condamnare pentru noua infracțiune, cât și revocarea amânării aplicării pedepsei anterioare sunt obligatorii.
 
 > (la 01-02-2014, Alin. (4) al art. 83 a fost modificat de pct. 8 al art. 245 din LEGEA nr. 187 din 24 octombrie 2012, publicată în MONITORUL OFICIAL nr. 757 din 12 noiembrie 2012. )

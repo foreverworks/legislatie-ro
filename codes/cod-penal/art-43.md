@@ -3,8 +3,8 @@ code: "cod-penal"
 kind: "article"
 article: "43"
 path: ["Partea GENERALĂ","Titlul II","Capitolul V"]
-since: "2020-12-12"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/232457"
+since: "2021-08-27"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245537"
 ---
 
 # Articolul 43 - Pedeapsa în caz de recidivă
@@ -21,6 +21,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/232457"
 
 > Decizie de admitere: HP nr. 22/2020, publicată în Monitorul Oficial nr. 907 din 6 octombrie 2020:
 > Stabilește că, în cazul în care o infracțiune (A) este concurentă atât cu infracțiunea ce reprezintă primul termen (B), cât și cu infracțiunea ce reprezintă al doilea termen (C) al unei recidive postcondamnatorii, operațiunea de stabilire a pedepsei rezultante implică aplicarea regulilor concursului de infracțiuni între pedepsele stabilite pentru infracțiunile (A) și (B), rezultantei fiindu-i aplicate ulterior regulile recidivei postcondamnatorii prin raportare la pedeapsa stabilită pentru infracțiunea (C).
+> Decizie de respingere: HP nr. 16/2020, publicată în Monitorul Oficial nr. 672 din 29 iulie 2020
 
 > Decizie de admitere: HP nr. 14/2019, publicată în Monitorul Oficial nr. 585 din 17 iulie 2019:
 > Stabilește că dispozițiile art. 43 alin. (2) din Codul penal presupun ca toate infracțiunile concurente să fie săvârșite după condamnarea definitivă neexecutată sau executată parțial, acestea nefiind aplicabile în ipoteza în care una dintre infracțiuni este în concurs și cu cea care constituie primul termen al recidivei.
