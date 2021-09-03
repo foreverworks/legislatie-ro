@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "92"
 path: ["Titlul IV"]
-since: "2017-09-03"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/192623"
+since: "2021-09-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245569"
 ---
 
 # Articolul 92 - Registrul contribuabililor/plătitorilor inactivi/reactivați
@@ -29,6 +29,7 @@ b) nu înregistrează obligații fiscale restante.
 (7) Condiția prevăzută la alin. (5) lit. a) se consideră îndeplinită și în cazul în care obligațiile fiscale au fost stabilite, prin decizie, de către organul fiscal central.
 (8) Prin excepție de la prevederile alin. (5), (5^1) și (6), contribuabilul/plătitorul pentru care s-a deschis procedura insolvenței în formă simplificată, contribuabilul/plătitorul care a intrat în faliment sau contribuabilul/plătitorul pentru care s-a pronunțat ori a fost adoptată o hotărâre de dizolvare se reactivează de organul fiscal central, la cererea acestora, după îndeplinirea obligațiilor declarative.
 (9) Ori de câte ori se constată că un contribuabil/plătitor a fost declarat inactiv din eroare, organul fiscal central emitent anulează decizia de declarare a contribuabilului/plătitorului ca inactiv, cu efect pentru viitor și pentru trecut.
+(9^1) În cazul suspendării executării deciziei de declarare în inactivitate, dispusă de instanțele de judecată în baza prevederilor Legii nr. 554/2004, cu modificările și completările ulterioare, toate efectele deciziei de inactivare sunt suspendate până la încetarea acesteia și contribuabilul/plătitorul se reactivează pe perioada suspendării.
 (10) A.N.A.F. organizează evidența contribuabililor/plătitorilor declarați inactivi/reactivați în cadrul Registrului contribuabililor/plătitorilor inactivi/reactivați, care conține:
 a) datele de identificare a contribuabilului/plătitorului;
 b) data declarării ca inactiv a contribuabilului/plătitorului;
@@ -51,3 +52,5 @@ e) alte mențiuni.
 > (la 06-12-2016, Alineatul (6) din Articolul 92 , Titlul IV a fost modificat de Punctul 2, Articolul II din ORDONANȚA DE URGENȚĂ nr. 84 din 16 noiembrie 2016, publicată în MONITORUL OFICIAL nr. 977 din 06 decembrie 2016 )
 
 > (la 06-12-2016, Alineatul (8) din Articolul 92 , Titlul IV a fost modificat de Punctul 2, Articolul II din ORDONANȚA DE URGENȚĂ nr. 84 din 16 noiembrie 2016, publicată în MONITORUL OFICIAL nr. 977 din 06 decembrie 2016 )
+
+> (la 03-09-2021, Articolul 92 din Titlul IV a fost completat de Punctul 12, Articolul I din ORDONANȚA nr. 11 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021 )

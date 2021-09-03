@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "11"
 path: ["Titlul I","Capitolul II"]
-since: "2020-12-24"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234657"
+since: "2021-09-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245569"
 ---
 
 # Articolul 11 - Secretul fiscal
@@ -22,7 +22,7 @@ e) în alte cazuri prevăzute expres de lege.
 a) contribuabilului/plătitorului însuși;
 b) succesorilor acestuia, precum și persoanelor cu vocație succesorală, calitate dovedită potrivit legii.
 (6) În scopul aplicării prevederilor alin. (3) lit. a) și c), autoritățile publice pot încheia protocol privind schimbul de informații cu organul fiscal deținător al informației ce se transmite.
-(6^1) În scopul aplicării prevederilor alin. (3) lit. d), solicitantul care prin natura activității solicită frecvent informații de natura secretului fiscal despre clienții/partenerii săi poate încheia un protocol privind schimbul de informații cu organul fiscal deținător al informației ce se transmite, utilizând sistemul informatic PatrimVen în conformitate cu art. 70^1.
+(6^1) În scopul aplicării prevederilor alin. (3) lit. d), solicitantul care prin natura activității solicită frecvent informații de natura secretului fiscal despre clienții/partenerii săi poate încheia un protocol privind schimbul de informații cu organul fiscal deținător al informației ce se transmite, utilizând sistemul informatic în conformitate cu art. 70^1.
 (7) Este permisă transmiterea de informații cu caracter fiscal în alte situații decât cele prevăzute la alin. (3), în condițiile în care se asigură că din acestea nu reiese identitatea vreunei persoane fizice, juridice ori unei entități fără personalitate juridică.
 (8) Organul fiscal poate aduce la cunoștință publică informațiile pe care le deține:
 a) ori de câte ori informațiile sunt calificate de lege ca fiind publice;
@@ -34,7 +34,7 @@ b) ori de câte ori, prin acte administrative sau prin hotărâri judecătoreșt
 
 > (la 24-12-2020, Litera d) din Alineatul (3) , Articolul 11 , Capitolul II , Titlul I a fost modificată de Punctul 3, Articolul I din LEGEA nr. 295 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1266 din 21 decembrie 2020 )
 
-> (la 24-12-2020, Articolul 11 din Capitolul II , Titlul I a fost completat de Punctul 4, Articolul I din LEGEA nr. 295 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1266 din 21 decembrie 2020 )
+> (la 03-09-2021, Alineatul (6^1) din Articolul 11 , Capitolul II , Titlul I a fost modificat de Punctul 3, Articolul I din ORDONANȚA nr. 11 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021 )
 
 > (la 01-01-2016, Alin. (9) al art. 11 a fost modificat de pct. 2 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin modificarea unei sintagme. )
 

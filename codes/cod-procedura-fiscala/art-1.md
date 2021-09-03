@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "1"
 path: ["Titlul I"]
-since: "2020-12-24"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234657"
+since: "2021-09-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245569"
 ---
 
 # Articolul 1 - Definiții
@@ -60,5 +60,8 @@ c) bunurile și veniturile impozabile, precum și alte elemente ale bazei de imp
 40. date de identificare - numele și prenumele în cazul persoanelor fizice sau denumirea în cazul persoanelor juridice și entităților fără personalitate juridică, domiciliul fiscal și codul de identificare fiscală.
 
 ## Note
+
+> Începând cu data de 01-01-2022, potrivit alineatului (1) al articolului VI din ORDONANȚA nr. 11 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021, punctul 19 al articolului 1 se modifică, în conformitate cu punctul 1 al articolului I din același act normativ, și va avea următorul cuprins:
+> 19. declarație informativă - actul întocmit de contribuabil/plătitor referitor la orice informații în legătură cu impozitele, taxele și contribuțiile sociale, bunurile și veniturile impozabile, precum și în legătură cu evidențele contabile și fiscale, inclusiv fișierul standard de control fiscal, dacă legea prevede declararea acestora, altele decât cele prevăzute la pct. 18;
 
 > (la 24-12-2020, Punctul 31. din Articolul 1 , Titlul I a fost modificat de Punctul 1, Articolul I din LEGEA nr. 295 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1266 din 21 decembrie 2020 )

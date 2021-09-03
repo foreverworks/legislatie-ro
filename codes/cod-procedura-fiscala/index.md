@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2021-06-17"
-document_id: 242665
-source: "https://legislatie.just.ro/Public/DetaliiDocument/242665"
+consolidation: "2021-09-03"
+document_id: 245569
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245569"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2021-06-17. Source: https://legislatie.just.ro/Public/DetaliiDocument/242665
+Legea nr. 207/2015, consolidated form in force from 2021-09-03. Source: https://legislatie.just.ro/Public/DetaliiDocument/245569
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
@@ -200,6 +200,7 @@ Legea nr. 207/2015, consolidated form in force from 2021-06-17. Source: https://
 - [Articolul 182 - Dobânzi în cazul sumelor de restituit sau de rambursat de la buget](art-182.md)
 - [Articolul 183 - Majorări de întârziere în cazul obligațiilor fiscale datorate bugetelor locale](art-183.md)
 - [Articolul 184 - Instituirea posibilității acordării eșalonărilor la plată de către organul fiscal central](art-184.md)
+- [Articolul 184^1 - Reguli speciale privind eșalonarea la plată a impozitului calculat potrivit art. 40^3 din Codul fiscal](art-184_1.md)
 - [Articolul 185 - Instituirea posibilității acordării înlesnirilor la plată de către organul fiscal local](art-185.md)
 - [Articolul 186 - Condiții de acordare a eșalonării la plată](art-186.md)
 - [Articolul 187 - Cererea de acordare a eșalonării la plată](art-187.md)
