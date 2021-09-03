@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "84"
 path: ["Titlul IV","Capitolul IV"]
-since: "2021-07-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/243459"
+since: "2021-09-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245564"
 ---
 
 # Articolul 84 - Stabilirea venitului net anual din cedarea folosinței bunurilor
@@ -19,13 +19,15 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/243459"
 (7) Venitul net din arendă se stabilește la fiecare plată prin deducerea din venitul brut a cheltuielilor determinate prin aplicarea cotei de 40% asupra venitului brut.
 (8) Impozitul pe veniturile din arendă se calculează prin reținere la sursă de către plătitorii de venit la momentul plății venitului, prin aplicarea cotei de 10% asupra venitului net, impozitul fiind final.
 (9) Impozitul astfel calculat și reținut pentru veniturile din arendă se plătește la bugetul de stat până la data de 25 inclusiv a lunii următoare celei în care a fost reținut.
-(10) Prin excepție de la prevederile alin. (1) și (2), contribuabilii pot opta pentru determinarea venitului net din cedarea folosinței bunurilor în sistem real, pe baza datelor din contabilitate, potrivit prevederilor art. 68. Contribuabilii care obțin venituri din cedarea folosinței bunurilor și nu determină venitul net din cedarea folosinței bunurilor în sistem real, pe baza datelor din contabilitate, potrivit prevederilor art. 68, nu au obligații de completare a Registrului de evidență fiscală și de conducere a evidenței contabile.
-(11) Dispozițiile privind opțiunea prevăzută la art. 69^1 alin. (2) și (3) se aplică și în cazul determinării venitului net potrivit prevederilor alin. (3).
+(10) Prin excepție de la prevederile alin. (3), contribuabilii care obțin venituri din cedarea folosinței bunurilor din patrimoniul personal, altele decât veniturile din arendarea bunurilor agricole și veniturile din închirierea în scop turistic a camerelor situate în locuințe proprietate personală au dreptul să opteze pentru determinarea venitului net în sistem real, pe baza datelor din contabilitate, potrivit prevederilor art. 68. Contribuabilii care obțin venituri din cedarea folosinței bunurilor și nu determină venitul net din cedarea folosinței bunurilor în sistem real, pe baza datelor din contabilitate, potrivit prevederilor art. 68, nu au obligații de completare a Registrului de evidență fiscală și de conducere a evidenței contabile.
+(11) Opțiunea de a determina venitul net în sistem real, pe baza datelor din contabilitate, potrivit prevederilor art. 68, este obligatorie pentru contribuabil pe o perioadă de 2 ani fiscali consecutivi și se consideră reînnoită pentru o nouă perioadă dacă contribuabilul nu solicită revenirea la sistemul anterior, prin completarea corespunzătoare a declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice și depunerea formularului la organul fiscal competent până la data de 25 mai inclusiv a anului următor expirării perioadei de 2 ani. În cazul contribuabililor care încep activitatea în cursul anului fiscal, opțiunea pentru determinarea venitului net în sistem real se exercită în termen de 30 de zile de la începerea activității.
 
 ## Note
 
-> (la 01-01-2021, Articolul 83 din Capitolul IV , Titlul IV a fost completat de Punctul 49, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+> (la 01-01-2021, Articolul 84 din Capitolul IV , Titlul IV a fost completat de Punctul 49, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
 > (la 01-01-2018, Alineatul (8) din Articolul 84 , Capitolul IV , Titlul IV a fost modificat de Punctul 24, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
 
-> (la 24-12-2020, Alineatul (11) din Articolul 84 , Capitolul IV , Titlul IV a fost modificat de Punctul 50, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+> (la 03-09-2021, Alineatul (10) din Articolul 84 , Capitolul IV , Titlul IV a fost modificat de Punctul 14, Articolul I din ORDONANȚA nr. 8 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021 )
+
+> (la 03-09-2021, Alineatul (11) din Articolul 84 , Capitolul IV , Titlul IV a fost modificat de Punctul 14, Articolul I din ORDONANȚA nr. 8 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021 )

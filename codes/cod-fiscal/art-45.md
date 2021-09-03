@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "45"
 path: ["Titlul II","Capitolul VI"]
-since: "2021-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
+since: "2021-09-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245564"
 ---
 
 # Articolul 45 - Reguli specifice
@@ -18,6 +18,8 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
 a) pentru contribuabilii care intră sub incidența art. 16 alin. (1), începând cu anul fiscal 2022, potrivit cererii;
 b) pentru contribuabilii care intră sub incidența art. 16 alin. (5), cu prima zi a anului fiscal modificat care începe ulterior datei de 1 ianuarie 2022, potrivit cererii.
 (7) Contribuabilii care la determinarea impozitului pe profit aferent anului 2020 scad costul de achiziție al aparatelor de marcat electronice fiscale achiziționate și puse în funcțiune în anii 2018 și 2019, potrivit Legii nr. 153/2020, pentru care au aplicat în anii respectivi prevederile art. 22, adaugă la impozitul datorat și valoarea impozitului pe profit scutit aferent acestor aparate.
+(8) Prin excepție de la prevederile art. 41 alin. (8), contribuabilii care declară și plătesc impozitul pe profit anual, cu plăți anticipate, și care intră sub incidența prevederilor art. I din Ordonanța de urgență a Guvernului nr. 153/2020 pentru instituirea unor măsuri fiscale de stimulare a menținerii/creșterii capitalurilor proprii, precum și pentru completarea unor acte normative, efectuează plata anticipată pentru trimestrul I al fiecărui an fiscal/an fiscal modificat la nivelul sumei rezultate din aplicarea cotei de impozit asupra profitului contabil al perioadei pentru care se efectuează plata anticipată, până la data de 25 inclusiv a lunii următoare trimestrului I. Această regulă este aplicabilă și pentru contribuabilii care sunt în al doilea an al perioadei obligatorii prevăzute la art. 41 alin. (3). Aplicarea regulii de calcul a plății anticipate pentru trimestrul I începe cu anul fiscal 2022, respectiv cu anul fiscal modificat care începe în anul 2022, și se încheie cu anul fiscal 2026, respectiv cu anul fiscal modificat care începe în anul 2026, după caz.
+(9) Sumele care se scad din impozitul pe profit anual, prevăzute la art. I alin. (12) lit. a) din Ordonanța de urgență a Guvernului nr. 153/2020, se completează cu «Alte sume care se scad din impozitul pe profit, potrivit legislației în vigoare».
 
 ## Note
 
@@ -26,3 +28,7 @@ b) pentru contribuabilii care intră sub incidența art. 16 alin. (5), cu prima 
 > (la 24-12-2020, Articolul 45 din Capitolul VI , Titlul II a fost completat de Punctul 21, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
 > (la 24-12-2020, Articolul 45 din Capitolul VI , Titlul II a fost completat de Punctul 21, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> (la 03-09-2021, Articolul 45 din Capitolul VI , Titlul II a fost completat de Punctul 12, Articolul I din ORDONANȚA nr. 8 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021 )
+
+> (la 03-09-2021, Articolul 45 din Capitolul VI , Titlul II a fost completat de Punctul 12, Articolul I din ORDONANȚA nr. 8 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021 )

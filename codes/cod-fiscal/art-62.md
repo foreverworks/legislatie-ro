@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "62"
 path: ["Titlul IV","Capitolul I"]
-since: "2021-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
+since: "2021-09-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245564"
 ---
 
 # Articolul 62 - Venituri neimpozabile
@@ -22,7 +22,7 @@ i) sumele primite ca urmare a exproprierii pentru cauză de utilitate publică, 
 j) sumele primite drept despăgubiri pentru pagube suportate ca urmare a calamităților naturale, precum și pentru cazurile de invaliditate sau deces, conform legii;
 k) pensiile pentru invalizii de război, orfanii, văduvele/văduvii de război, pensiile acordate în cazurile de invaliditate sau de deces pentru personalul participant, potrivit legii, la misiuni și operații în afara teritoriului statului român, pensiile acordate în cazurile de invaliditate sau de deces, survenite în timpul sau din cauza serviciului, personalului încadrat în instituțiile publice de apărare, ordine publică și siguranță națională, sumele fixe pentru îngrijirea pensionarilor care au fost încadrați în gradul I de invaliditate, precum și pensiile, altele decât pensiile plătite din fonduri constituite prin contribuții obligatorii la un sistem de asigurări sociale, inclusiv cele din fonduri de pensii facultative și cele finanțate de la bugetul de stat;
 l) sumele sau bunurile primite sub formă de sponsorizare sau mecenat, conform legii;
-m) veniturile primite ca urmare a transferului dreptului de proprietate asupra bunurilor imobile și mobile din patrimoniul personal, altele decât câștigurile din transferul titlurilor de valoare și/sau aurului financiar prevăzute la cap. V - Venituri din investiții, precum și altele decât cele definite la cap. IX - Venituri din transferul proprietăților imobiliare din patrimoniul personal;
+m) veniturile primite ca urmare a transferului dreptului de proprietate asupra bunurilor imobile și mobile din patrimoniul personal, altele decât câștigurile din transferul titlurilor de valoare și/sau aurului de investiții prevăzute la cap. V - Venituri din investiții, precum și altele decât cele definite la cap. IX - Venituri din transferul proprietăților imobiliare din patrimoniul personal;
 n) drepturile în bani și în natură primite de:
 - militarii în termen, soldații și gradații profesioniști care urmează modulul instruirii individuale, elevii, studenții și cursanții instituțiilor de învățământ din sectorul de apărare națională, ordine publică și siguranță națională;
 - personalul militar, militarii în termen, polițiștii și funcționarii publici cu statut special din sistemul administrației penitenciare, rezerviștii, pe timpul concentrării sau mobilizării;
@@ -43,6 +43,8 @@ y) prima de stat acordată pentru economisirea și creditarea în sistem colecti
 z) alte venituri care nu sunt impozabile, astfel cum sunt precizate la fiecare categorie de venit.
 
 ## Note
+
+> (la 03-09-2021, Litera m) din Articolul 62 , Capitolul I , Titlul IV a fost modificată de Punctul 13, Articolul I din ORDONANȚA nr. 8 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021 )
 
 > (la 09-11-2020, Litera o^1) din Articolul 62 , Capitolul I , Titlul IV a fost modificată de Punctul 6, ARTICOLUL UNIC din LEGEA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1041 din 06 noiembrie 2020 )
 

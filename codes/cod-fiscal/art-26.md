@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "26"
 path: ["Titlul II","Capitolul II"]
-since: "2021-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
+since: "2021-09-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245564"
 ---
 
 # Articolul 26 - Provizioane/ajustări pentru depreciere și rezerve
@@ -47,6 +47,9 @@ n) ajustările pentru deprecierea mijloacelor fixe amortizabile constituite pent
 (11) Prevederile alin. (1) lit. c) și j) se aplică pentru creanțele, altele decât cele asupra clienților reprezentând sumele datorate de clienții interni și externi pentru produse, semifabricate, materiale, mărfuri vândute, lucrări executate și servicii prestate, înregistrate începând cu data de 1 ianuarie 2016.
 
 ## Note
+
+> Începând cu data de 01-01-2022, partea introductivă a literei c) din Alineatul (1), Articolul 26, Capitolul II, Titlul II se modifică potrivit pct. 5 al art. I coroborat cu lit. a) a alin. (1) al III din ORDONANȚA nr. 8 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021, astfel:
+> c) ajustările pentru deprecierea creanțelor, înregistrate potrivit reglementărilor contabile aplicabile, în limita unui procent de 50% din valoarea acestora, altele decât cele prevăzute la lit. d)-f), h) și i), dacă creanțele îndeplinesc cumulativ următoarele condiții:
 
 > Începând cu data de 01-01-2022, partea dispozitivă a literei c) din Alineatul (1), Articolul 26, Capitolul II, Titlul II se modifică potrivit punctului 2 al articolului XVIII din ORDONANȚA DE URGENȚĂ nr. 226 din 30 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1332 din 31 decembrie 2020, care completează alineatul (1) al articolului VII din LEGE nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, cu litera f), astfel:
 > c) ajustările pentru deprecierea creanțelor, înregistrate potrivit reglementărilor contabile aplicabile, altele decât cele prevăzute la lit. d)-f), h) și i), dacă creanțele îndeplinesc cumulativ următoarele condiții:

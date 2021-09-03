@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "16"
 path: ["Titlul II","Capitolul I"]
-since: "2021-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
+since: "2021-09-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245564"
 ---
 
 # Articolul 16 - Anul fiscal
@@ -15,6 +15,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
 a) de la data înregistrării acestuia în registrul comerțului, dacă are această obligație potrivit legii;
 b) de la data înregistrării în registrul ținut de instanțele judecătorești sau alte autorități competente, dacă are această obligație, potrivit legii;
 c) pentru sediul permanent, de la data la care persoana juridică străină începe să își desfășoare, integral sau parțial, activitatea în România, potrivit art. 8, cu excepția sediului care, potrivit legii, se înregistrează în registrul comerțului, pentru care perioada impozabilă începe la data înregistrării în registrul comerțului.
+d) de la data înregistrării la organul fiscal central, pentru persoanele juridice străine care au locul de exercitare a conducerii efective în România.
 (4) Când un contribuabil încetează în cursul unui an fiscal, perioada impozabilă se încheie:
 a) în cazul fuziunilor sau divizărilor care au ca efect juridic încetarea existenței persoanelor juridice absorbite/divizate prin dizolvare fără lichidare, la una dintre următoarele date:
 1. la data înregistrării în registrul comerțului/registrul ținut de instanțele judecătorești competente sau de alte autorități competente a noii persoane juridice ori a ultimei dintre ele, în cazul constituirii uneia sau mai multor persoane juridice noi;
@@ -34,6 +35,8 @@ b) contribuabilii care modifică anul fiscal potrivit lit. b), în termen de 15 
 (7) În cazul contribuabililor prevăzuți la alin. (5), dreptul organului fiscal de a stabili impozitul pe profit se prescrie în termen de 5 ani începând cu data de întâi a lunii următoare celei în care se împlinesc 6 luni de la încheierea anului fiscal pentru care se datorează obligația fiscală.
 
 ## Note
+
+> (la 03-09-2021, Alineatul (3) din Articolul 16 , Capitolul I , Titlul II a fost completat de Punctul 1, Articolul I din ORDONANȚA nr. 8 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021 )
 
 > (la 01-01-2017, Articolul 16 din Capitolul I , Titlul II a fost completat de Punctul 3, Articolul I din ORDONANȚA DE URGENȚĂ nr. 84 din 16 noiembrie 2016, publicată în MONITORUL OFICIAL nr. 977 din 06 decembrie 2016 )
 
