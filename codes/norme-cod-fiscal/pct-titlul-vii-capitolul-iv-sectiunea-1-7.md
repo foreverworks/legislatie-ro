@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "7"
 path: ["Titlul VII","Capitolul IV","Secțiunea 1"]
-since: "2020-10-16"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/230788"
+since: "2021-09-14"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245650"
 ---
 
 # Titlul VII, Capitolul IV, Secțiunea 1, punctul 7
@@ -34,15 +34,23 @@ a) transferul alimentelor destinate consumului uman are înțelesul prevăzut la
 b) alimentele pot face obiectul transferului prevăzut la lit. a) oricând în ultimele 10 zile de valabilitate până la data durabilității minimale, conform art. 6 alin. (1) din Normele metodologice de aplicare a Legii nr. 217/2016 privind diminuarea risipei alimentare, aprobate prin Hotărârea Guvernului nr. 51/2019;
 c) data durabilității minimale are înțelesul prevăzut la pct. 4 din anexa la Legea nr. 217/2016, republicată, cu modificările ulterioare.
 (13) Transferul prevăzut la art. 270 alin. (10) din Codul fiscal este o operațiune asimilată unei livrări intracomunitare cu plată de bunuri, fiind obligatoriu să fie respectate toate condițiile și regulile aferente livrărilor intracomunitare, inclusiv cele referitoare la scutirea de taxă. Caracteristic acestei operațiuni este faptul că în momentul expedierii bunurilor dintr-un stat membru în alt stat membru acestea nu fac obiectul unei livrări în sensul art. 270 alin. (1) din Codul fiscal și, pe cale de consecință, aceeași persoană impozabilă care declară transferul în statul membru unde începe transportul bunurilor trebuie să declare și achiziția intracomunitară de bunuri asimilată în statul membru în care aceasta are loc. Exemple de transferuri: transportul în alt stat membru de bunuri importate în România, efectuat de persoana care a realizat importul, în lipsa unei tranzacții în momentul expedierii, transportul/expedierea de bunuri mobile corporale din România în alt stat membru în vederea constituirii unui stoc care urmează a fi vândut în respectivul stat membru, transportul de bunuri în alt stat membru în vederea încorporării într-un bun mobil sau imobil în respectivul stat membru în situația în care persoana respectivă prestează servicii în respectivul stat membru, transportul/expedierea unui bun mobil corporal din România în alt stat membru în vederea reparării și care, ulterior, nu se mai întoarce în România, situație în care nontransferul inițial devine transfer, transportul/expedierea din România de materii prime în vederea prelucrării în alt stat membru și care, ulterior, nu se mai întorc în România, situație în care nontransferul inițial al materiilor prime devine transfer.
-(14) Nontransferul cuprinde și expedierea sau transportul de produse accizabile din România în alt stat membru de către persoana impozabilă sau de altă persoană în contul său, în vederea efectuării unei vânzări la distanță către persoane neimpozabile din acel stat membru, altele decât persoanele juridice neimpozabile.
+(14) Nontransferul cuprinde și expedierea sau transportul de produse accizabile din România în alt stat membru al Uniunii Europene de către persoana impozabilă sau de altă persoană în contul său, în vederea efectuării unei vânzări intracomunitare de bunuri la distanță către persoane neimpozabile din acel stat membru, altele decât persoanele juridice neimpozabile.
 (15) Furnizarea de programe informatice software standard pe dischetă sau pe un alt purtător de date, însoțită de licență obișnuită care interzice copierea și distribuirea acestora și care permite doar instalarea lor, constituie livrare de bunuri conform art. 270 din Codul fiscal. Programele informatice software standard reprezintă orice software produs ca un bun de folosință generală care conține date preînregistrate, este comercializat ca atare și, după instalare și eventual o perioadă scurtă de training, poate fi utilizat în mod independent de către clienți în formatul standard pentru aceleași aplicații și funcții.
 (16) Procesarea fotografiilor digitale constituie:
 a) livrare de bunuri, în sensul art. 270 din Codul fiscal, în măsura în care se limitează la reproducerea fotografiilor pe suporturi, dreptul de a dispune de acestea fiind transferat de la procesator la clientul care a comandat copiile după original;
 b) prestare de servicii, în sensul art. 271 din Codul fiscal, atunci când procesarea este însoțită de prestări de servicii complementare care pot avea, ținând seama de importanța pe care o au pentru client, de timpul necesar pentru executarea lor, de tratamentul necesar pentru documentele originale și de partea din costul total pe care o reprezintă aceste prestări de servicii, un caracter predominant în raport cu operațiunea de livrare de bunuri, astfel încât acestea să constituie un scop în sine pentru client.
 (17) În cazul contractelor de construire, al antecontractelor de vânzare-cumpărare și al contractelor de promisiune de vânzare a unui imobil neconstruit, finalizate prin transferul titlului de proprietate asupra construcțiilor rezultate prin contract de vânzare-cumpărare, se consideră că are loc o livrare de bunuri imobile în sensul art. 270 alin. (1) din Codul fiscal. În cazul în care nu are loc transferul titlului de proprietate asupra construcțiilor rezultate, are loc o prestare de servicii în sensul art. 271 alin. (1) din Codul fiscal.
+(18) În aplicarea art. 270 alin. (15) și (16) din Codul fiscal, termenul «facilitează» are înțelesul prevăzut la art. 5b din Regulamentul de punere în aplicare (UE) nr. 282/2011, cu modificările și completările ulterioare.
+(19) În aplicarea prevederilor art. 270 alin. (15), art. 293 alin. (1) lit. d), art. 315^2 și 315^3 din Codul fiscal, termenul «loturi» reprezintă bunuri ambalate împreună și expediate simultan de același furnizor către același destinatar și acoperite de același contract de transport.
 
 ## Note
 
 > (la 16-10-2020, Alineatul (11) din Punctul 7. , Sectiunea 1 , Capitolul IV , Titlul VII a fost modificat de Punctul 3, Litera B, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
 
 > (la 16-10-2020, Punctul 7. din Sectiunea 1 , Capitolul IV , Titlul VII a fost completat de Punctul 4, Litera B, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
+
+> (la 14-09-2021, Alineatul (14) din Punctul 7. , Sectiunea 1 , Capitolul IV , Titlul VII a fost modificat de Punctul 3, Articolul I din HOTĂRÂREA nr. 928 din 1 septembrie 2021, publicată în MONITORUL OFICIAL nr. 878 din 14 septembrie 2021 )
+
+> (la 14-09-2021, Punctul 7. din Sectiunea 1 , Capitolul IV , Titlul VII a fost completat de Punctul 4, Articolul I din HOTĂRÂREA nr. 928 din 1 septembrie 2021, publicată în MONITORUL OFICIAL nr. 878 din 14 septembrie 2021 )
+
+> (la 14-09-2021, Punctul 7. din Sectiunea 1 , Capitolul IV , Titlul VII a fost completat de Punctul 4, Articolul I din HOTĂRÂREA nr. 928 din 1 septembrie 2021, publicată în MONITORUL OFICIAL nr. 878 din 14 septembrie 2021 )

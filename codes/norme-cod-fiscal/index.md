@@ -2,14 +2,14 @@
 code: "norme-cod-fiscal"
 title: "Normele metodologice de aplicare a Codului fiscal"
 act: "HG nr. 1/2016"
-consolidation: "2020-10-16"
-document_id: 230788
-source: "https://legislatie.just.ro/Public/DetaliiDocument/230788"
+consolidation: "2021-09-14"
+document_id: 245650
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245650"
 ---
 
 # Normele metodologice de aplicare a Codului fiscal
 
-HG nr. 1/2016, consolidated form in force from 2020-10-16. Source: https://legislatie.just.ro/Public/DetaliiDocument/230788
+HG nr. 1/2016, consolidated form in force from 2021-09-14. Source: https://legislatie.just.ro/Public/DetaliiDocument/245650
 
 - [Titlul I, Capitolul I, Secțiunea 1, punctul 1](pct-titlul-i-capitolul-i-sectiunea-1-1.md)
 - [Titlul I, Capitolul I, Secțiunea a 2-a, punctul 2](pct-titlul-i-capitolul-i-sectiunea-a-2-a-2.md)
@@ -288,6 +288,7 @@ HG nr. 1/2016, consolidated form in force from 2020-10-16. Source: https://legis
 - [Titlul VII, Capitolul XIII, Secțiunea a 4-a, punctul 100](pct-titlul-vii-capitolul-xiii-sectiunea-a-4-a-100.md)
 - [Titlul VII, Capitolul XIII, Secțiunea a 5-a, punctul 101](pct-titlul-vii-capitolul-xiii-sectiunea-a-5-a-101.md)
 - [Titlul VII, Capitolul XIII, Secțiunea a 5-a, punctul 102](pct-titlul-vii-capitolul-xiii-sectiunea-a-5-a-102.md)
+- [Titlul VII, Capitolul XIII, Secțiunea a 5^1-a, punctul 102^1](pct-titlul-vii-capitolul-xiii-sectiunea-a-5_1-a-102_1.md)
 - [Titlul VII, Capitolul XIII, Secțiunea a 6-a, punctul 103](pct-titlul-vii-capitolul-xiii-sectiunea-a-6-a-103.md)
 - [Titlul VII, Capitolul XIII, Secțiunea a 7-a, punctul 104](pct-titlul-vii-capitolul-xiii-sectiunea-a-7-a-104.md)
 - [Titlul VII, Capitolul XIII, Secțiunea a 8-a, punctul 105](pct-titlul-vii-capitolul-xiii-sectiunea-a-8-a-105.md)

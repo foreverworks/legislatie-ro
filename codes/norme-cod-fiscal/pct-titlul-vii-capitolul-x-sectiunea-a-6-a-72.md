@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "72"
 path: ["Titlul VII","Capitolul X","Secțiunea a 6-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2021-09-14"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245650"
 ---
 
 # Titlul VII, Capitolul X, Secțiunea a 6-a, punctul 72
@@ -15,6 +15,8 @@ b) pe parcursul perioadei de rambursare nu este înregistrată și nici nu este 
 c) pe parcursul perioadei de rambursare nu a livrat bunuri și nu a prestat servicii considerate ca fiind livrate/prestate pe teritoriul României, cu excepția următoarelor operațiuni:
 1. prestarea de servicii de transport și de servicii auxiliare acestora, scutite în temeiul art. 294 alin. (1) lit. c)-n), art. 295 alin. (1) lit. c) și art. 296 din Codul fiscal;
 2. livrarea de bunuri și prestarea de servicii către o persoană care are obligația de a plăti TVA în conformitate cu art. 307 alin. (2)-(6) din Codul fiscal.
+3. prestarea de servicii către persoane neimpozabile stabilite în România, vânzarea intracomunitară de bunuri la distanță impozabilă în România conform art. 275 alin. (2) din Codul fiscal, livrarea de bunuri efectuată de către o persoană impozabilă care facilitează această livrare în conformitate cu art. 270 alin. (16) din Codul fiscal, atunci când expedierea sau transportul bunurilor livrate începe și se încheie în România, efectuate de către persoana impozabilă prevăzută la art. 315 alin. (14) din Codul fiscal;
+4. vânzarea la distanță de bunuri importate din teritorii terțe sau țări terțe, impozabilă în România conform art. 275 alin. (3) sau (4) din Codul fiscal, efectuată de către persoana impozabilă prevăzută la art. 315^2 alin. (24) din Codul fiscal.
 (2) Nu se rambursează:
 a) taxa pe valoarea adăugată care, conform Codului fiscal, a fost facturată incorect;
 b) taxa pe valoarea adăugată facturată pentru livrări de bunuri care sunt sau pot fi scutite în temeiul art. 294, 295 și 296 din Codul fiscal;
@@ -32,7 +34,7 @@ a) numele și adresa completă ale solicitantului;
 b) o adresă de contact pe cale electronică;
 c) descrierea activității economice a solicitantului pentru care sunt achiziționate bunurile și serviciile;
 d) perioada de rambursare acoperită de cerere;
-e) o declarație din partea solicitantului că nu a livrat bunuri și nu a prestat servicii considerate ca fiind livrate/prestate pe teritoriul României pe parcursul perioadei de rambursare, cu excepția operațiunilor prevăzute la alin. (1) lit. c) pct. 1 și 2;
+e) o declarație din partea solicitantului că nu a livrat bunuri și nu a prestat servicii considerate ca fiind livrate/prestate pe teritoriul României pe parcursul perioadei de rambursare, cu excepția operațiunilor prevăzute la alin. (1) lit. c) pct. 1-4.
 f) codul de înregistrare în scopuri de TVA sau codul de înregistrare fiscală al solicitantului;
 g) datele contului bancar, inclusiv codurile IBAN și BIC.
 (8) În afară de informațiile menționate la alin. (7), cererea de rambursare mai conține, pentru fiecare factură sau document de import, următoarele informații:
@@ -82,3 +84,11 @@ b) importuri de bunuri efectuate în perioada de rambursare.
 (32) În cazul în care solicitantul nu transmite organului fiscal competent din România, în termenul prevăzut, informațiile suplimentare sau alte informații solicitate, prevederile alin. (31) nu se aplică. De asemenea, prevederile alin. (31) nu se aplică până în momentul primirii de către statul membru de rambursare a documentelor care trebuie trimise pe cale electronică în temeiul alin. (11).
 (33) Prevederile alin. (1)-(32) se aplică cererilor de rambursare depuse după 31 decembrie 2009. Cererile de rambursare depuse înainte de 1 ianuarie 2010 se soluționează potrivit prevederilor legale în vigoare la data depunerii lor.
 (34) Prevederile alin. (1)-(33) transpun prevederile Directivei 2008/9/CE a Consiliului din 12 februarie 2008 de stabilire a normelor detaliate privind rambursarea taxei pe valoarea adăugată, prevăzută în Directiva 2006/112/CE, către persoane impozabile stabilite în alt stat membru decât statul membru de rambursare, publicată în Jurnalul Oficial al Uniunii Europene, seria L, nr. 44 din 20 februarie 2008, și ale Directivei 2010/66/UE a Consiliului din 14 octombrie 2010 de modificare a Directivei Consiliului 2008/9/CE de stabilire a normelor detaliate privind rambursarea taxei pe valoare adăugată, prevăzută în Directiva 2006/112/CE, către persoane impozabile stabilite în alt stat membru decât statul membru de rambursare, publicată în Jurnalul Oficial al Uniunii Europene, seria L, nr. 275 din 20 octombrie 2010.
+
+## Note
+
+> (la 14-09-2021, Litera c), Pct. 72, Subsectiunea 1 , Sectiunea a 6-a , Capitolul X , Titlul VII a fost completată de Punctul 7, Articolul I din HOTĂRÂREA nr. 928 din 1 septembrie 2021, publicată în MONITORUL OFICIAL nr. 878 din 14 septembrie 2021 )
+
+> (la 14-09-2021, Litera c), Pct. 72, Subsectiunea 1 , Sectiunea a 6-a , Capitolul X , Titlul VII a fost completată de Punctul 7, Articolul I din HOTĂRÂREA nr. 928 din 1 septembrie 2021, publicată în MONITORUL OFICIAL nr. 878 din 14 septembrie 2021 )
+
+> (la 14-09-2021, Litera e) din Alineatul (7) , Subsectiunea 1 , Sectiunea a 6-a , Capitolul X , Titlul VII a fost modificată de Punctul 8, Articolul I din HOTĂRÂREA nr. 928 din 1 septembrie 2021, publicată în MONITORUL OFICIAL nr. 878 din 14 septembrie 2021 )

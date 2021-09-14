@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "74"
 path: ["Titlul VII","Capitolul X","Secțiunea a 6-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2021-09-14"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245650"
 ---
 
 # Titlul VII, Capitolul X, Secțiunea a 6-a, punctul 74
@@ -14,7 +14,8 @@ a) pe parcursul perioadei de rambursare nu a avut în România sediul activită�
 b) pe parcursul perioadei de rambursare nu a livrat bunuri și nu a prestat servicii considerate ca fiind livrate/prestate pe teritoriul României, cu excepția următoarelor operațiuni:
 1. prestarea de servicii de transport și de servicii auxiliare acestora, scutite în temeiul art. 294 alin. (1) lit. c)-n), art. 295 alin. (1) lit. c) și art. 296 din Codul fiscal;
 2. livrarea de bunuri și prestarea de servicii către o persoană care are obligația de a plăti TVA în conformitate cu art. 307 alin. (2)-(6) din Codul fiscal;
-3. prestarea de servicii electronice, de telecomunicații, de radiodifuziune sau de televiziune către persoane neimpozabile stabilite în România, supuse regimului special prevăzut la art. 314 din Codul fiscal.
+3. prestarea de servicii către persoane neimpozabile stabilite în România, supuse regimului special prevăzut la art. 314 din Codul fiscal.
+4. vânzarea la distanță de bunuri importate din teritorii terțe sau țări terțe, impozabilă în România conform art. 275 alin. (3) sau (4) din Codul fiscal, supuse regimului special prevăzut la art. 315^2 din Codul fiscal.
 (2) Nu se va acorda rambursarea pentru:
 a) taxa pe valoarea adăugată care, conform Codului fiscal, a fost facturată incorect;
 b) taxa pe valoarea adăugată facturată pentru livrări de bunuri care sunt sau pot fi scutite în temeiul art. 294, 295 și 296 din Codul fiscal;
@@ -24,7 +25,7 @@ d) taxa pe valoarea adăugată care, conform Codului fiscal, a fost facturată u
 a) operațiuni rezultate din activități economice pentru care locul livrării/prestării se consideră ca fiind în afara României, dacă taxa ar fi deductibilă, în cazul în care aceste operațiuni ar fi fost realizate în România;
 b) operațiuni efectuate către o persoană care are obligația de a plăti TVA în conformitate cu art. 307 alin. (2)-(6) din Codul fiscal.
 (4) Perioada pentru care se rambursează taxa pe valoarea adăugată este de maximum un an calendaristic și de minimum 3 luni calendaristice. Cererile de rambursare pot însă viza o perioadă mai mică de 3 luni, în cazul în care aceasta reprezintă perioada rămasă până la sfârșitul anului calendaristic.
-(5) Pentru a îndeplini condițiile pentru rambursare, orice persoană impozabilă prevăzută la alin. (1) trebuie să desemneze un reprezentant în România în scopul rambursării. Prin excepție persoanele prevăzute la art. 314 alin. (11) din Codul fiscal nu au obligația de a desemna un reprezentant în România în scopul rambursării, toate obligațiile reprezentantului, prevăzute de prezentul punct, revenind acestor persoane.
+(5) Pentru a îndeplini condițiile pentru rambursare, orice persoană impozabilă prevăzută la alin. (1) trebuie să desemneze un reprezentant în România în scopul rambursării. Prin excepție, persoanele prevăzute la art. 314 alin. (12) din Codul fiscal, respectiv la art. 315^2 alin. (24) din Codul fiscal nu au obligația de a desemna un reprezentant în România în scopul rambursării, toate obligațiile reprezentantului, prevăzute de prezentul punct, revenind acestor persoane.
 (6) Reprezentantul prevăzut la alin. (5) acționează în numele și în contul persoanei impozabile pe care o reprezintă și este ținut răspunzător individual și în solidar alături de persoana impozabilă prevăzută la alin. (3) pentru obligațiile și drepturile persoanei impozabile cu privire la cererea de rambursare.
 (7) Reprezentantul trebuie să îndeplinească următoarele obligații, în numele și în contul solicitantului:
 a) să depună la organele fiscale competente o cerere pe modelul stabilit de Ministerul Finanțelor Publice, anexând toate facturile și/sau documentele de import în original, care să evidențieze taxa a cărei rambursare se solicită;
@@ -47,6 +48,10 @@ b) de un an calendaristic sau perioada rămasă dintr-un an calendaristic, suma 
 
 ## Note
 
+> (la 14-09-2021, Punctul 3. din Litera b) , Alineatul (1) , Punctul 74. , Subsectiunea 1 , Sectiunea a 6-a , Capitolul X , Titlul VII a fost modificat de Punctul 9, Articolul I din HOTĂRÂREA nr. 928 din 1 septembrie 2021, publicată în MONITORUL OFICIAL nr. 878 din 14 septembrie 2021 )
+
+> (la 14-09-2021, Litera b) , Alineatul (1) , Punctul 74. , Subsectiunea 1 , Sectiunea a 6-a , Capitolul X , Titlul VII a fost completată de Punctul 10, Articolul I din HOTĂRÂREA nr. 928 din 1 septembrie 2021, publicată în MONITORUL OFICIAL nr. 878 din 14 septembrie 2021 )
+
 > (la 04-05-2017, Alineatul (1) din Punctul 74. , Subsectiunea 1 , Sectiunea a 6-a , Capitolul X , Titlul VII a fost modificat de Punctul 6, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 284 din 27 aprilie 2017, publicată în MONITORUL OFICIAL nr. 319 din 04 mai 2017 )
 
-> (la 04-05-2017, Alineatul (5) din Punctul 74. , Subsectiunea 1 , Sectiunea a 6-a , Capitolul X , Titlul VII a fost modificat de Punctul 6, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 284 din 27 aprilie 2017, publicată în MONITORUL OFICIAL nr. 319 din 04 mai 2017 )
+> (la 14-09-2021, Alineatul (5) din Punctul 74. , Subsectiunea 1 , Sectiunea a 6-a , Capitolul X , Titlul VII a fost modificat de Punctul 11, Articolul I din HOTĂRÂREA nr. 928 din 1 septembrie 2021, publicată în MONITORUL OFICIAL nr. 878 din 14 septembrie 2021 )

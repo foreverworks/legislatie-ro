@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "3"
 path: ["Titlul VII","Capitolul II"]
-since: "2018-05-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
+since: "2021-09-14"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245650"
 ---
 
 # Titlul VII, Capitolul II, punctul 3
@@ -24,7 +24,7 @@ c) valoarea oricărui import efectuat de persoana juridică neimpozabilă în al
 a) valoarea achizițiilor intracomunitare de produse accizabile;
 b) valoarea achizițiilor intracomunitare de mijloace noi de transport;
 c) valoarea achizițiilor de bunuri a căror livrare a fost o livrare de bunuri cu instalare sau montaj, pentru care locul livrării se consideră a fi în România, în conformitate cu prevederile art. 275 alin. (1) lit. b) din Codul fiscal;
-d) valoarea achizițiilor de bunuri a căror livrare a fost o vânzare la distanță, pentru care locul livrării se consideră a fi în România, în conformitate cu prevederile art. 275 alin. (2) și (3) din Codul fiscal;
+d) valoarea achizițiilor de bunuri a căror livrare a fost o vânzare intracomunitară de bunuri la distanță, pentru care locul livrării se consideră a fi în România, în conformitate cu prevederile art. 275 alin. (2) din Codul fiscal;
 e) valoarea achizițiilor de bunuri second-hand, de opere de artă, de obiecte de colecție și antichități, așa cum sunt definite la art. 312 din Codul fiscal, în cazul în care aceste bunuri au fost taxate conform unui regim special similar celui prevăzut la art. 312 din Codul fiscal în statul membru din care au fost livrate;
 f) valoarea achizițiilor de gaze naturale, energie electrică, energie termică sau agent frigorific a căror livrare a fost efectuată în conformitate cu prevederile art. 275 alin. (1) lit. e) și f) din Codul fiscal.
 (8) În cazul în care plafonul pentru achiziții intracomunitare de bunuri este depășit, persoana prevăzută la art. 268 alin. (4) lit. a) din Codul fiscal, care nu este înregistrată în scopuri de TVA conform art. 316 din Codul fiscal, trebuie să solicite înregistrarea în scopuri de TVA conform art. 317 alin. (1) lit. a) din Codul fiscal. Înregistrarea va rămâne valabilă pentru perioada până la sfârșitul anului calendaristic în care a fost depășit plafonul de achiziții și cel puțin pentru anul calendaristic următor sau, după caz, până la data la care persoana respectivă se înregistrează în scopuri de TVA conform art. 316 din Codul fiscal, dacă această dată este anterioară acestui termen.
@@ -45,5 +45,7 @@ c) să înscrie livrarea efectuată către beneficiarul livrării din al treilea
 (15) În sensul art. 268 alin. (10) din Codul fiscal, operațiunile efectuate în cadrul proiectelor de cercetare-dezvoltare și inovare nu se cuprind în sfera TVA dacă rezultatele cercetării nu sunt transferate altei persoane, în acest caz nefiind îndeplinită prima condiție prevăzută la art. 268 alin. (1) lit. a) din Codul fiscal pentru ca acestea să fie operațiuni impozabile din punct de vedere al TVA, respectiv să constituie sau să fie asimilate, conform prevederilor art. 270-272 din Codul fiscal, unor livrări de bunuri sau prestări de servicii, în sfera taxei. Persoanele impozabile care realizează activități de cercetare-dezvoltare în vederea desfășurării activității lor economice își pot exercita dreptul de deducere a taxei aferente achizițiilor destinate realizării acestor activități, în limitele și în condițiile prevăzute la art. 297-300 din Codul fiscal, chiar dacă rezultatele cercetării nu sunt transferate altei persoane. În situația în care rezultatele cercetării se transferă altei persoane, operațiunile respective reprezintă livrări de bunuri/prestări de servicii care sunt impozabile din punctul de vedere al TVA în măsura în care sunt îndeplinite condiția referitoare la plată prevăzută la art. 268 alin. (1) lit. a) din Codul fiscal și celelalte condiții de la art. 268 alin. (1) lit. c) și d) din Codul fiscal.
 
 ## Note
+
+> (la 14-09-2021, Litera d) din Alineatul (7) , Punctul 3. , Capitolul II , Titlul VII a fost modificată de Punctul 2, Articolul I din HOTĂRÂREA nr. 928 din 1 septembrie 2021, publicată în MONITORUL OFICIAL nr. 878 din 14 septembrie 2021 )
 
 > (la 25-05-2018, Punctul 3. din Capitolul II , Titlul VII a fost completat de Punctul 89, Litera F, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

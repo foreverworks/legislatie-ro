@@ -3,36 +3,14 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "12"
 path: ["Titlul VII","Capitolul V","Secțiunea 1"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2021-09-14"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245650"
 ---
 
 # Titlul VII, Capitolul V, Secțiunea 1, punctul 12
 
-(1) În sensul art. 275 alin. (2) lit. a) din Codul fiscal, echivalentul în lei al plafonului de 35.000 de euro pentru vânzările la distanță se stabilește pe baza cursului valutar de schimb comunicat de Banca Națională a României la data aderării și se rotunjește la cifra miilor. Rotunjirea se face prin majorare, când cifra sutelor este egală cu sau mai mare decât 5, și prin reducere, când cifra sutelor este mai mică decât 5, prin urmare plafonul este de 118.000 lei.
-(2) În cazul în care vânzările la distanță efectuate de un furnizor dintr-un anumit stat membru în România depășesc plafonul prevăzut la alin. (1), se consideră că toate vânzările la distanță efectuate de furnizor din acel stat membru în România au loc în România pe perioada rămasă din anul calendaristic în care s-a depășit plafonul și pentru anul calendaristic următor. Persoana obligată la plata taxei este furnizorul din alt stat membru, potrivit art. 307 alin. (1) din Codul fiscal, care trebuie să se înregistreze în România în scopuri de TVA, conform art. 316 din Codul fiscal, la depășirea plafonului calculat conform alin. (4) și (5). Înregistrarea rămâne valabilă până la data de 31 decembrie a anului calendaristic următor celui în care furnizorul a depășit plafonul pentru vânzări la distanță în România, cu excepția situației prevăzute la alin. (3).
-(3) În cazul în care plafonul prevăzut la alin. (1) este depășit și în anul calendaristic următor, se aplică prevederile alin. (2) referitoare la locul acestor vânzări.
-(4) La calculul plafonului prevăzut la alin. (1) se iau în considerare:
-a) valoarea tuturor vânzărilor la distanță efectuate de un furnizor dintr-un anumit stat membru în România, inclusiv valoarea vânzărilor de bunuri care au fost livrate dintr-un teritoriu terț și care sunt considerate că au fost livrate în România din statul membru de import, în conformitate cu prevederile art. 275 alin. (8) din Codul fiscal;
-b) valoarea vânzării la distanță ce conduce la depășirea plafonului.
-(5) La calculul plafonului prevăzut la alin. (1) nu se iau în considerare:
-a) valoarea vânzărilor la distanță de bunuri accizabile;
-b) valoarea oricărei livrări intracomunitare de mijloace de transport noi;
-c) valoarea oricărei livrări de bunuri cu instalare sau montare, efectuată în România de către furnizor sau de altă persoană în numele acestuia, conform art. 275 alin. (1) lit. b) din Codul fiscal;
-d) valoarea oricărei livrări efectuate de furnizor în statul membru de plecare în cadrul tranzacției supuse regimului special al marjei profitului pentru bunuri second-hand, opere de artă, obiecte de colecție și antichități, prevăzute la art. 312 din Codul fiscal;
-e) valoarea oricărei livrări de gaz printr-un sistem de gaze naturale situat pe teritoriul Uniunii Europene sau prin orice rețea conectată la un astfel de sistem, de energie electrică, de energie termică sau agent frigorific prin intermediul rețelelor de încălzire ori de răcire, conform art. 275 alin. (1) lit. e) și f) din Codul fiscal.
-(6) Furnizorul unei vânzări la distanță în România poate opta în statul membru în care este stabilit să schimbe locul livrării în România pentru toate vânzările sale la distanță din acel stat membru în România. Opțiunea se comunică și organelor fiscale competente din România printr-o scrisoare recomandată în care furnizorul specifică data de la care intenționează să aplice opțiunea. Persoana obligată la plata taxei este furnizorul din alt stat membru, potrivit art. 307 alin. (1) din Codul fiscal, care trebuie să se înregistreze în România în scopuri de TVA, conform art. 316 din Codul fiscal, înainte de prima livrare care va fi realizată ulterior exprimării opțiunii. Înregistrarea ca urmare a opțiunii rămâne valabilă până la data de 31 decembrie a celui de-al doilea an calendaristic următor celui în care furnizorul și-a exercitat opțiunea, cu excepția situației prevăzute la alin. (7).
-(7) Dacă plafonul prevăzut la alin. (1) este depășit în cel de-al doilea an calendaristic consecutiv prevăzut la alin. (6), se aplică prevederile alin. (2)-(5) în privința locului pentru vânzările la distanță în România.
-(8) Vânzarea la distanță are loc într-un stat membru, altul decât România, conform art. 275 alin. (5) din Codul fiscal, dacă valoarea totală a vânzărilor la distanță efectuate de furnizorul din România depășește plafonul vânzărilor la distanță stabilit de statul membru de destinație, care poate să difere de cel stabilit la alin. (1), valabil pentru România, sau în cazul în care furnizorul și-a exercitat opțiunea prevăzută la alin. (12). Plafonul pentru vânzări la distanță se calculează pe fiecare an calendaristic. În sensul art. 275 alin. (5) din Codul fiscal, persoanele din alt stat membru care nu comunică furnizorului din România un cod valabil de înregistrare în scopuri de TVA se consideră că sunt persoanele care beneficiază în statul lor membru de derogarea prevăzută la art. 3 alin. (2) din Directiva 112, al cărei echivalent în Codul fiscal este art. 268 alin. (4).
-(9) În cazul în care furnizorul depășește plafonul pentru vânzări la distanță stabilit de statul membru de destinație, se consideră că toate vânzările la distanță efectuate de furnizorul din România în statul membru de destinație au loc în acel stat membru pentru perioada rămasă din anul calendaristic în care s-a depășit plafonul și pentru anul calendaristic următor. Dacă se depășește plafonul și în anul următor, se aplică aceleași reguli referitoare la locul acestor vânzări. Furnizorii trebuie să comunice printr-o scrisoare recomandată transmisă către organul fiscal competent din România, în termen de 30 de zile de la data înregistrării în alt stat membru, pentru vânzări la distanță ca urmare a depășirii plafonului pentru vânzări la distanță din alt stat membru, locul acestor livrări nemaifiind în România, ci în statul membru în care s-a depășit plafonul.
-(10) La calculul plafonului pentru vânzări la distanță realizate de furnizori din România în alt stat membru se iau în considerare:
-a) valoarea tuturor vânzărilor la distanță efectuate de un furnizor din România către un anumit stat membru, inclusiv valoarea vânzărilor de bunuri expediate dintr-un teritoriu terț și importate în România, care se consideră că au fost expediate din România, în condițiile art. 275 alin. (8) din Codul fiscal;
-b) valoarea vânzării care conduce la depășirea plafonului în celălalt stat membru.
-(11) La calculul plafonului pentru vânzări la distanță realizate de furnizori din România în alt stat membru nu se iau în considerare:
-a) valoarea vânzărilor la distanță de bunuri accizabile;
-b) valoarea oricărei livrări intracomunitare de mijloace de transport noi;
-c) valoarea livrărilor de bunuri cu instalare, efectuate în alt stat membru de către furnizor sau de altă persoană în numele acestuia;
-d) valoarea oricărei livrări efectuate de un furnizor din România în cadrul unei tranzacții supuse regimului special al marjei profitului pentru bunuri second-hand, opere de artă, obiecte de colecție și antichități, conform art. 312 din Codul fiscal;
-e) valoarea oricărei livrări de gaz printr-un sistem de gaze naturale situat pe teritoriul Uniunii Europene sau prin orice rețea conectată la un astfel de sistem, de energie electrică, de energie termică sau agent frigorific, prin intermediul rețelelor de încălzire ori de răcire.
-(12) Furnizorul poate opta să schimbe locul livrării într-un alt stat membru pentru toate vânzările sale la distanță efectuate din România către acel stat membru. Opțiunea se comunică printr-o scrisoare recomandată transmisă către organul fiscal competent din România și se exercită de la data trimiterii scrisorii recomandate, rămânând valabilă până la data de 31 decembrie a celui de-al doilea an calendaristic următor celui în care furnizorul și-a exercitat opțiunea, cu excepția situației prevăzute la alin. (13).
-(13) Dacă plafonul pentru vânzări la distanță realizate de furnizori din România în alt stat membru este depășit și în cel de-al doilea an calendaristic consecutiv prevăzut la alin. (12), se aplică prevederile alin. (9)-(11) pentru locul vânzărilor la distanță în celălalt stat membru.
+Abrogat.
+
+## Note
+
+> (la 14-09-2021, Punctul 12. din Sectiunea 1 , Capitolul V , Titlul VII a fost abrogat de Punctul 6, Articolul I din HOTĂRÂREA nr. 928 din 1 septembrie 2021, publicată în MONITORUL OFICIAL nr. 878 din 14 septembrie 2021 )

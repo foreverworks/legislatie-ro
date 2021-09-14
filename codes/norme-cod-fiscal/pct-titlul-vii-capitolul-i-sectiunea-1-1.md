@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "1"
 path: ["Titlul VII","Capitolul I","Secțiunea 1"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2021-09-14"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245650"
 ---
 
 # Titlul VII, Capitolul I, Secțiunea 1, punctul 1
@@ -20,3 +20,8 @@ b) dacă sediul fix din România al unei persoane impozabile care are sediul act
 c) atunci când resursele tehnice și/sau umane ale sediului fix din România al unei persoane impozabile care are sediul activității economice în afara României sunt utilizate numai pentru scopuri administrative suport, cum sunt serviciile de contabilitate, de emitere a facturilor și colectarea titlurilor de creanță, utilizarea acestor resurse nu se consideră ca participare la realizarea de livrări de bunuri sau prestări de servicii, fiind tratate doar ca servicii-suport necesare îndeplinirii obligațiilor legate de aceste operațiuni. În această situație, se consideră că persoana impozabilă nu este stabilită în România pentru aceste operațiuni;
 d) atunci când factura este emisă indicând codul de înregistrare în scopuri de TVA al sediului fix din România, acesta se consideră că a participat la livrarea de bunuri sau la prestarea de servicii, cu excepția situației în care persoana impozabilă poate face dovada contrariului.
 (7) Atunci când gazul sau energia electrică sunt livrate de o persoană impozabilă sau către o persoană impozabilă care deține în România o licență care îi permite să desfășoare activitatea economică în sectorul gazului sau al energiei electrice, incluzând și cumpărări și revânzări ale gazului natural sau ale energiei electrice, existența licenței în sine nu este suficientă pentru a considera că respectiva persoană impozabilă are un sediu fix în România. Pentru ca sediul fix să existe în România este necesar ca persoana impozabilă să îndeplinească condițiile art. 266 alin. (2) lit. b) din Codul fiscal.
+(8) În aplicarea art. 266 alin. (1) pct. 35 și art. 266 alin. (1) pct. 36 din Codul fiscal, se consideră că bunurile au fost expediate sau transportate de către furnizor sau în contul acestuia, inclusiv în cazul în care furnizorul intervine în mod indirect în expedierea sau transportul bunurilor, în situații precum cele prevăzute la art. 5a din Regulamentul de punere în aplicare (UE) nr. 282/2011 al Consiliului din 15 martie 2011 de stabilire a măsurilor de punere în aplicare a Directivei 2006/112/CE privind sistemul comun al taxei pe valoarea adăugată (reformare), cu modificările și completările ulterioare.
+
+## Note
+
+> (la 14-09-2021, Punctul 1. din Sectiunea 1 , Capitolul I , Titlul VII a fost completat de Punctul 1, Articolul I din HOTĂRÂREA nr. 928 din 1 septembrie 2021, publicată în MONITORUL OFICIAL nr. 878 din 14 septembrie 2021 )
