@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "94"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 14-a"]
-since: "2018-11-12"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
+since: "2021-09-15"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245661"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 14-a, punctul 94
@@ -12,7 +12,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
 (1) Scutirea de la plata accizelor prevăzută la art. 399 alin. (1) lit. c), d) și h) din Codul fiscal se acordă direct dacă:
 a) energia electrică provine de la operatori economici autorizați de Autoritatea Națională de Reglementare în Domeniul Energiei (ANRE);
 b) produsele energetice prevăzute la art. 355 alin. (2) din Codul fiscal sunt aprovizionate direct de la un antrepozit fiscal, de la un destinatar înregistrat, de la un importator, sau provin din achiziții intracomunitare proprii ori din operațiuni proprii de import;
-c) cărbunele și cocsul de la art. 355 alin. (3) lit. h) din Codul fiscal provin de la operatorii economici prevăzuți la pct. 16 alin. (1);
+c) anulată;
 d) gazul natural prevăzut la art. 355 alin. (3) lit. f) din Codul fiscal provine de la un distribuitor autorizat sau redistribuitor autorizat, în sensul prevăzut la pct. 15 alin. (1).
 (2) În vederea aplicării scutirii directe conform pct. 95, beneficiarii scutirilor de la plata accizelor prevăzute la art. 399 alin. (1) lit. c), d) și h) din Codul fiscal solicită autorității vamale teritoriale în raza căreia își au sediul eliberarea de autorizații de utilizator final.
 (3) Nu intră sub incidența prevederilor alin. (2):
@@ -26,6 +26,8 @@ c) produsele energetice prevăzute la art. 355 alin. (1) altele decât cele de l
 (7) În situațiile prevăzute la art. 399 alin. (1) lit. c) și d) din Codul fiscal, centralele de producție de energie electrică sau centralele de producție combinată de energie electrică și termică preiau produse energetice cu titlu de împrumut de la rezerva de stat în baza unor acte normative speciale, preluarea făcându-se în baza autorizației de utilizator final. Atât achiziționarea de produse energetice de la un antrepozit fiscal autorizat, în vederea stingerii obligației, cât și restituirea efectivă a cantităților astfel preluate se efectuează în regim de scutire de la plata accizelor, în baza autorizației de utilizator final.
 
 ## Note
+
+> (la 15-09-2021, Prevederea cu privire la lit. c) alin. (1), pct. 94, titlul VIII a fost anulată de DECIZIA nr. 2.073 din 31 martie 2021, publicată în MONITORUL OFICIAL nr. 884 din 15 septembrie 2021 )
 
 > (la 21-03-2016, Alin. (1) al pct. 94 din titlul VIII din Codul fiscal a fost modificat de pct. 21 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
 

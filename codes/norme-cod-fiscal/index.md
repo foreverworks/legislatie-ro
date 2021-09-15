@@ -2,14 +2,14 @@
 code: "norme-cod-fiscal"
 title: "Normele metodologice de aplicare a Codului fiscal"
 act: "HG nr. 1/2016"
-consolidation: "2021-09-14"
-document_id: 245650
-source: "https://legislatie.just.ro/Public/DetaliiDocument/245650"
+consolidation: "2021-09-15"
+document_id: 245661
+source: "https://legislatie.just.ro/Public/DetaliiDocument/245661"
 ---
 
 # Normele metodologice de aplicare a Codului fiscal
 
-HG nr. 1/2016, consolidated form in force from 2021-09-14. Source: https://legislatie.just.ro/Public/DetaliiDocument/245650
+HG nr. 1/2016, consolidated form in force from 2021-09-15. Source: https://legislatie.just.ro/Public/DetaliiDocument/245661
 
 - [Titlul I, Capitolul I, Secțiunea 1, punctul 1](pct-titlul-i-capitolul-i-sectiunea-1-1.md)
 - [Titlul I, Capitolul I, Secțiunea a 2-a, punctul 2](pct-titlul-i-capitolul-i-sectiunea-a-2-a-2.md)
