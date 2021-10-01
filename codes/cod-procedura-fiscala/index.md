@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2021-09-03"
-document_id: 245569
-source: "https://legislatie.just.ro/Public/DetaliiDocument/245569"
+consolidation: "2021-10-01"
+document_id: 247074
+source: "https://legislatie.just.ro/Public/DetaliiDocument/247074"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2021-09-03. Source: https://legislatie.just.ro/Public/DetaliiDocument/245569
+Legea nr. 207/2015, consolidated form in force from 2021-10-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/247074
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
@@ -226,6 +226,20 @@ Legea nr. 207/2015, consolidated form in force from 2021-09-03. Source: https://
 - [Articolul 207 - Dispoziții finale](art-207.md)
 - [Articolul 208 - Amânarea la plată a penalităților de întârziere](art-208.md)
 - [Articolul 209 - Acte normative de aplicare](art-209.md)
+- [Articolul 209^1 - Instituirea posibilității acordării eșalonărilor la plată, în formă simplificată, de către organul fiscal central](art-209_1.md)
+- [Articolul 209^2 - Eliberarea certificatului de atestare fiscală](art-209_2.md)
+- [Articolul 209^3 - Modul de soluționare a cererii](art-209_3.md)
+- [Articolul 209^4 - Condiții de menținere a valabilității eșalonării la plată](art-209_4.md)
+- [Articolul 209^5 - Modificarea deciziei de eșalonare la plată în perioada de valabilitate a eșalonării](art-209_5.md)
+- [Articolul 209^6 - Renunțarea la eșalonarea la plată](art-209_6.md)
+- [Articolul 209^7 - Dobânzi și penalități de întârziere](art-209_7.md)
+- [Articolul 209^8 - Penalitate](art-209_8.md)
+- [Articolul 209^9 - Pierderea valabilității eșalonării la plată și consecințele pierderii acesteia](art-209_9.md)
+- [Articolul 209^10 - Menținerea eșalonării la plată](art-209_10.md)
+- [Articolul 209^11 - Suspendarea executării silite](art-209_11.md)
+- [Articolul 209^12 - Prevederi speciale aplicabile debitorilor care au în derulare înlesniri la plată](art-209_12.md)
+- [Articolul 209^13 - Prevederi speciale pentru debitorii a căror activitate este restrânsă/închisă de către organele abilitate ale statului](art-209_13.md)
+- [Articolul 209^14 - Procedura de acordare a eșalonării la plată, în formă simplificată](art-209_14.md)
 - [Articolul 210 - Constituirea de garanții](art-210.md)
 - [Articolul 211 - Tipuri de garanții](art-211.md)
 - [Articolul 212 - Valorificarea garanțiilor](art-212.md)
