@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "492"
 path: ["Capitolul 7"]
-since: "2019-07-19"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/215879"
+since: "2021-10-22"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/247088"
 ---
 
 # Capitolul 7, punctul 492
@@ -32,6 +32,7 @@ b) să fie pus la dispoziția publicului într-un termen rezonabil care să nu d
 (2) Prevederile pct. 492^2 se aplică similar și entităților care elaborează un raport separat, astfel cum se prevede la alin. (1).
 492^5. - Auditorul statutar sau firma de audit statutar verifică dacă s-a furnizat declarația nefinanciară menționată la pct. 492^1 sau raportul separat menționat la pct. 492^4.
 492^6. - La prezentarea informațiilor nefinanciare este avută în vedere Comunicarea Comisiei Europene «Ghid privind raportarea informațiilor nefinanciare (metodologia de raportare a informațiilor nefinanciare) (2017/C 215/01)», publicată în Jurnalul Oficial al Uniunii Europene, seria C, nr. 215 din data de 5 iulie 2017.
+492^7. - Entitățile prevăzute la pct. 492^1 includ, de asemenea, în declarația nefinanciară informațiile prevăzute la art. 8 din Regulamentul (UE) 2020/852 al Parlamentului European și al Consiliului din 18 iunie 2020 privind instituirea unui cadru care să faciliteze investițiile durabile și de modificare a Regulamentului (UE) 2019/2.088, publicat în Jurnalul Oficial al Uniunii Europene, seria L, nr. 198 din data de 22.06.2020.
 
 ## Note
 
@@ -48,3 +49,9 @@ b) să fie pus la dispoziția publicului într-un termen rezonabil care să nu d
 > (la 01-01-2017, Pct. 492^5 a fost introdus de pct. 2 al art. I din ORDINUL nr. 1.938 din 17 august 2016, publicat în MONITORUL OFICIAL nr. 680 din 2 septembrie 2016. )
 
 > (la 23-01-2018, Capitolul 7 a fost completat de Punctul 3, Articolul 13 din ORDINUL nr. 470 din 11 ianuarie 2018, publicat în MONITORUL OFICIAL nr. 66 din 23 ianuarie 2018 )
+
+> (la 22-10-2021, Capitolul 7 a fost completat de Punctul 3, Articolul I din ORDINUL nr. 1.239 din 4 octombrie 2021, publicat în MONITORUL OFICIAL nr. 1012 din 22 octombrie 2021 )
+
+> Potrivit art. III din ORDINUL nr. 1.239 din 4 octombrie 2021, publicat în Monitorul Oficial nr. 1012 din 22 octombrie 2021, prevederile se aplică astfel:
+> a) de la 1 ianuarie 2022, în ceea ce privește obiectivele de mediu menționate la art. 9 lit. a) și b) din Regulamentul (UE) 2020/852 al Parlamentului European și al Consiliului din 18 iunie 2020 privind instituirea unui cadru care să faciliteze investițiile durabile și de modificare a Regulamentului (UE) 2019/2.088, publicat în Jurnalul Oficial al Uniunii Europene, seria L, nr. 198 din data de 22.06.2020; și
+> b) de la 1 ianuarie 2023, în ceea ce privește obiectivele de mediu menționate la art. 9 lit. c)-f) din Regulamentul (UE) 2020/852 al Parlamentului European și al Consiliului din 18 iunie 2020.

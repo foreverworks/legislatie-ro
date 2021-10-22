@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "314"
 path: ["Capitolul 4","Secțiunea 4.6"]
-since: "2021-03-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/239427"
+since: "2021-10-22"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/247088"
 ---
 
 # Capitolul 4, Secțiunea 4.6, punctul 314
@@ -80,6 +80,7 @@ b) poate fi făcută o estimare certă a obligației.
 (3) Pentru instrumentele de capitaluri proprii acordate care intră în drepturi imediat, la data acordării beneficiilor, angajaților nu li se cere să finalizeze o perioadă specificată de servicii înainte de a avea dreptul necondiționat asupra respectivelor instrumente de capitaluri proprii și, în absența unei dovezi privind contrariul, entitatea va considera că serviciile prestate în schimbul instrumentelor de capitaluri proprii au fost deja primite. În acest caz, cheltuielile aferente se înregistrează integral, la momentul respectiv, în contrapartidă cu conturile de capitaluri proprii.
 (4) Pentru instrumentele de capitaluri proprii acordate, care intră în drepturi numai după îndeplinirea de către angajați a unei perioade specificate de servicii, cheltuielile aferente sunt înregistrate pe măsura prestării serviciilor, pe parcursul perioadei pentru satisfacerea condițiilor de intrare în drepturi, în contrapartidă cu conturile de capitaluri proprii. Suma înregistrată drept cheltuieli va avea în vedere estimarea numărului de instrumente de capitaluri proprii care vor intra în drepturi, iar această estimare trebuie revizuită dacă informațiile ulterioare indică faptul că numărul de instrumente de capitaluri proprii preconizate a intra în drepturi este diferit față de estimările precedente, astfel încât, la data intrării în drepturi, estimarea respectivă să fie egală cu numărul de instrumente de capitaluri proprii care intră în drepturi.
 (5) Prevederile prezentului punct se aplică inclusiv în cazul în care angajații primesc beneficii direct de la societatea-mamă a entității raportoare sau de la o altă societate din grup.
+(6) În situația prevăzută la alin. (5), dacă tranzacția din cadrul grupului presupune angajamente de rambursare prin care entitatea plătește pentru instrumentele de capitaluri proprii acordate angajaților, aceasta contabilizează acordarea instrumentelor de capitaluri proprii în mod distinct de angajamentul de rambursare din cadrul grupului.
 340. - (1) Contabilitatea decontărilor privind contribuțiile sociale cuprinde obligațiile pentru contribuția la asigurări sociale, contribuția la asigurări sociale de sănătate și la constituirea fondului pentru ajutorul de șomaj.
 (2) Eventualele sume datorate sau care urmează să fie încasate în perioadele următoare, aferente exercițiului în curs, se înregistrează ca alte datorii și creanțe sociale. Aici se cuprinde și contribuția unității la schemele de pensii facultative și la primele de asigurare voluntară de sănătate.
 341. - În cadrul decontărilor cu bugetul statului și fondurile speciale se cuprind: impozitul pe profit/venit, taxa pe valoarea adăugată, impozitul pe venituri de natura salariilor, subvențiile de primit, alte impozite, taxe și vărsăminte asimilate.
@@ -120,5 +121,9 @@ Dacă la sfârșitul lunii sau perioadei de raportare, conturile de datorii faț
 > (la 12-01-2016, Alin. (2^1) al pct. 338 a fost introdus de pct. 20 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
 
 > (la 22-03-2021, Punctul 339. din Sectiunea 4.6 , Capitolul 4 a fost completat de Punctul 2, Articolul I din ORDINUL nr. 410 din 17 martie 2021, publicat în MONITORUL OFICIAL nr. 285 din 22 martie 2021 )
+
+> (la 22-10-2021, Punctul 339. din Sectiunea 4.6 , Capitolul 4 a fost completat de Punctul 1, Articolul I din ORDINUL nr. 1.239 din 4 octombrie 2021, publicat în MONITORUL OFICIAL nr. 1012 din 22 octombrie 2021 )
+
+> Potrivit art. III din ORDINUL nr. 1.239 din 4 octombrie 2021, publicat în Monitorul Oficial nr. 1012 din 22 octombrie 2021, prevederile se aplică începând cu situațiile financiare aferente exercițiului financiar al anului 2021.
 
 > (la 01-02-2017, Sectiunea 4.6 din Capitolul 4 a fost completata de Punctul 8, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
