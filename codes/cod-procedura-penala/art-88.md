@@ -3,8 +3,8 @@ code: "cod-procedura-penala"
 kind: "article"
 article: "88"
 path: ["Partea GENERALĂ","Titlul III","Capitolul VII"]
-since: "2018-11-13"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/206583"
+since: "2021-12-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/248137"
 ---
 
 # Articolul 88 - Avocatul
@@ -19,6 +19,10 @@ d) o altă parte sau un alt subiect procesual.
 (4) Părțile sau subiecții procesuali principali cu interese contrare nu pot fi asistați sau reprezentați de același avocat.
 
 ## Note
+
+> Prin DECIZIA CURȚII CONSTITUȚIONALE nr. 637 din 19 octombrie 2021, publicată în MONITORUL OFICIAL nr. 1155 din 6 decembrie 2021, s-a admis excepția de neconstituționalitate, constatându-se că dispozițiile art. 88 alin. (2) lit. b) din Codul de procedură penală sunt constituționale în măsura în care nu se referă la persoanele care s-au prevalat de dreptul de a refuza să dea declarații în calitate de martor, în temeiul art. 117 alin. (1) lit. a) și b) din Codul de procedură penală.
+> Conform art. 147 alin. (1) din CONSTITUȚIA ROMÂNIEI, republicată în MONITORUL OFICIAL nr. 767 din 31 octombrie 2003, dispozițiile din legile și ordonanțele în vigoare, precum și cele din regulamente, constatate ca fiind neconstituționale, își încetează efectele juridice la 45 de zile de la publicarea deciziei Curții Constituționale dacă, în acest interval, Parlamentul sau Guvernul, după caz, nu pun de acord prevederile neconstițutionale cu dispozițiile Constituției. Pe durata acestui termen, dispozițiile constatate ca fiind neconstițutionale sunt suspendate de drept.
+> Prin urmare, începând cu data de 6 decembrie 2021, dispozițiile art. 88 alin. (2) lit. b) din Codul de procedură penală, în măsura în care se referă la persoanele care s-au prevalat de dreptul de a refuza să dea declarații în calitate de martor, în temeiul art. 117 alin. (1) lit. a) și b) din Codul de procedură penală, se suspendă de drept, urmând să-și înceteze efectele juridice începând cu data 20 ianuarie 2022, dacă legiuitorul nu intervine pentru modificarea prevederilor atacate.
 
 > (la 01-02-2014, Alin. (3) al art. 88 a fost modificat de pct. 51 al art. 102, Titlul III din LEGEA nr. 255 din 19 iulie 2013, publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013. )
 
