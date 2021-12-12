@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "76"
 path: ["Titlul IV","Capitolul III"]
-since: "2021-03-29"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/239509"
+since: "2021-12-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/248162"
 ---
 
 # Articolul 76 - Definirea veniturilor din salarii și asimilate salariilor
@@ -87,6 +87,8 @@ x) sumele plătite de angajator pentru educația timpurie a copiilor angajațilo
 
 ## Note
 
+> Decizie de respingere: HP nr. 74/2021, publicată în Monitorul Oficial nr. 1174 din 13 decembrie 2021.
+
 > (la 24-12-2020, Litera p) din Alineatul (2) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 34, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
 > Conform literei c) a alineatului (1) al articolului VII din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, prin derogare de la prevederile art. 4 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, precum și cu modificările și completările aduse prin prezenta lege, prevederile art. I punctele 34-36, 38-40, 43, 44, 46, 97, 98, 100, 102-107, 109-111, 118 referitor la art. 154 alin. (1) lit. d) și r), precum și punctele 121, 123, 124, 126-129, 138-141 se aplică începând cu veniturile aferente lunii următoare publicării în Monitorul Oficial al României, Partea I, a prezentei legi.
@@ -108,6 +110,8 @@ x) sumele plătite de angajator pentru educația timpurie a copiilor angajațilo
 > (la 01-03-2021, Litera a) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 2, Articolul I din ORDONANȚA DE URGENȚĂ nr. 13 din 24 februarie 2021, publicată în MONITORUL OFICIAL nr. 197 din 26 februarie 2021 )
 
 > Conform literei a) a alineatului (1) al articolului V din ORDONANȚA DE URGENȚĂ nr. 13 din 24 februarie 2021, publicată în MONITORUL OFICIAL nr. 197 din 26 februarie 2021, prin derogare de la prevederile art. 4 alin. (1) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, prevederile art. I pct. 2 și 7-10 se aplică începând cu veniturile aferente lunii următoare publicării în Monitorul Oficial al României, Partea I, a prezentei ordonanțe de urgență.
+
+> Decizie de respingere: HP nr. 74/2021, publicată în Monitorul Oficial nr. 1174 din 13 decembrie 2021.
 
 > (la 01-01-2018, Litera o) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 3, Articolul I din ORDONANȚA nr. 25 din 30 august 2017, publicată în MONITORUL OFICIAL nr. 706 din 31 august 2017 )
 
