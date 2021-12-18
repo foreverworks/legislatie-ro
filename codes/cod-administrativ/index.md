@@ -2,14 +2,14 @@
 code: "cod-administrativ"
 title: "Codul administrativ"
 act: "OUG nr. 57/2019"
-consolidation: "2021-11-25"
-document_id: 248098
-source: "https://legislatie.just.ro/Public/DetaliiDocument/248098"
+consolidation: "2021-12-18"
+document_id: 249393
+source: "https://legislatie.just.ro/Public/DetaliiDocument/249393"
 ---
 
 # Codul administrativ
 
-OUG nr. 57/2019, consolidated form in force from 2021-11-25. Source: https://legislatie.just.ro/Public/DetaliiDocument/248098
+OUG nr. 57/2019, consolidated form in force from 2021-12-18. Source: https://legislatie.just.ro/Public/DetaliiDocument/249393
 
 - [Articolul 1 - Obiectul de reglementare](art-1.md)
 - [Articolul 2 - Autoritățile administrației publice centrale](art-2.md)
@@ -175,7 +175,7 @@ OUG nr. 57/2019, consolidated form in force from 2021-11-25. Source: https://leg
 - [Articolul 162 - Încetarea mandatului în urma referendumului](art-162.md)
 - [Articolul 163 - Exercitarea temporară a atribuțiilor primarului](art-163.md)
 - [Articolul 164 - Autoritățile administrației publice locale din municipiul București](art-164.md)
-- [Articolul 165 - Organizarea și funcționarea consiliilor locale ale sectoarelor și Consiliului General al Municipiului București](art-165.md)
+- [Articolul 165](art-165.md)
 - [Articolul 166 - Atribuțiile Consiliului General al Municipiului București și atribuțiile consiliilor locale ale sectoarelor municipiului București](art-166.md)
 - [Articolul 167 - Primarii și viceprimarii municipiului București și ai sectoarelor acestuia](art-167.md)
 - [Articolul 168 - Secretarul general al municipiului București și secretarii generali ai sectoarelor](art-168.md)
