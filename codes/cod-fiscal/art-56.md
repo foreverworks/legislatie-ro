@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "56"
 path: ["Titlul III"]
-since: "2021-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
+since: "2021-12-20"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/248227"
 ---
 
 # Articolul 56 - Plata impozitului și depunerea declarațiilor fiscale
@@ -29,6 +29,11 @@ c) până la termenele prevăzute la alin. (3) și (4), după caz.
 
 > (la 23-11-2020, Alineatul (1^1) din Articolul 56 , Titlul III a fost modificat de Punctul 3, ARTICOLUL UNIC din LEGEA nr. 262 din 20 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1112 din 20 noiembrie 2020 )
 
+> Articolul II din LEGEA nr. 322 din 29 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1245 din 30 decembrie 2021 prevede:
+> Articolul II
+> (1) Începând cu data de 1 ianuarie 2022, respectiv cu data începerii anului fiscal 2022-2023 în cazul persoanelor juridice care au optat pentru un exercițiu financiar diferit de anul calendaristic, potrivit dispozițiilor art. 16 alin. (5) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, contribuabilii pot dispune asupra valorii stabilite potrivit dispozițiilor art. 25 alin. (4) lit. i) sau art. 56 alin. (1^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, după caz, numai dacă aceasta, în urma diminuării cu sumele reportate, este pozitivă.
+> (2) Sumele care nu sunt scăzute din impozitul pe profit, respectiv din impozitul pe veniturile microîntreprinderilor se reportează numai pentru sponsorizări/acte de mecenat/acordarea de burse private efectuate/înregistrate înainte de termenele prevăzute la alin. (1), potrivit reglementărilor în vigoare la data efectuării sponsorizării, fără a depăși anul 2028.
+
 > (la 01-04-2018, Articolul 56 din Titlul III a fost completat de Punctul 5, Articolul I din ORDONANȚA DE URGENȚĂ nr. 25 din 29 martie 2018, publicată în MONITORUL OFICIAL nr. 291 din 30 martie 2018 )
 
 > (la 01-04-2018, Articolul 56 din Titlul III a fost completat de Punctul 5, Articolul I din ORDONANȚA DE URGENȚĂ nr. 25 din 29 martie 2018, publicată în MONITORUL OFICIAL nr. 291 din 30 martie 2018 )
@@ -46,6 +51,9 @@ c) până la termenele prevăzute la alin. (3) și (4), după caz.
 > (la 27-07-2020, Articolul 56 din Titlul III a fost completat de Punctul 3, Articolul I din LEGEA nr. 153 din 24 iulie 2020, publicată în MONITORUL OFICIAL nr. 659 din 24 iulie 2020 )
 
 > Conform art. IV din LEGEA nr. 153 din 24 iulie 2020, publicată în Monitorul Oficial nr. 659 din 24 iulie 2020, prevederile art. I se aplică începând cu luna august.
+
+> Începând cu data de 02-01-2022, Articolul 56 din Titlul III se completează cu alineatul (2^1) potrivit punctului 2 al articolului I din LEGEA nr. 322 din 29 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1245 din 30 decembrie 2021, astfel:
+> (2^1) În cazul în care valoarea stabilită potrivit alin. (1^1), diminuată cu sumele reportate, după caz, nu a fost utilizată integral, contribuabilii pot dispune redirecționarea impozitului pe veniturile microîntreprinderilor, în limita diferenței astfel calculate pentru întregul an fiscal, pentru activități de sponsorizare, respectiv pentru acordarea de burse, în termen de 6 luni de la data depunerii declarației de impozit aferente trimestrului IV, prin depunerea unui/unor formular/formulare de redirecționare. Obligația plății sumei redirecționate din impozitul pe veniturile microîntreprinderilor revine organului fiscal competent. Redirecționarea impozitului pe veniturile microîntreprinderilor pentru sponsorizarea entităților persoane juridice fără scop lucrativ, inclusiv a unităților de cult, poate fi efectuată doar dacă beneficiarul sponsorizării este înscris, la data plății sumei respective de către organul fiscal, în Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale, potrivit art. 25 alin. (4^1). Procedura, modelul și conținutul formularului de redirecționare se stabilesc prin ordin al președintelui A.N.A.F.
 
 > Art. II din LEGEA nr. 153 din 24 iulie 2020, publicată în Monitorul Oficial nr. 659 din 24 iulie 2020, prevede:
 > Articolul II

@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2021-12-12"
-document_id: 248162
-source: "https://legislatie.just.ro/Public/DetaliiDocument/248162"
+consolidation: "2021-12-20"
+document_id: 248227
+source: "https://legislatie.just.ro/Public/DetaliiDocument/248227"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2021-12-12. Source: https://legislatie.just.ro/Public/DetaliiDocument/248162
+Legea nr. 227/2015, consolidated form in force from 2021-12-20. Source: https://legislatie.just.ro/Public/DetaliiDocument/248227
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -208,6 +208,7 @@ Legea nr. 227/2015, consolidated form in force from 2021-12-12. Source: https://
 - [Articolul 157 - Baza de calcul al contribuției de asigurări sociale de sănătate în cazul persoanelor fizice care realizează venituri din salarii sau asimilate salariilor:](art-157.md)
 - [Articolul 157^1 - Baza lunară de calcul al contribuției de asigurări sociale de sănătate datorate pentru persoanele fizice prevăzute la art. 153 alin. (1) lit. f^1) pe perioada suspendării din funcție a acestora, în condițiile legii](art-157_1.md)
 - [Articolul 157^2 - Baza anuală de calcul al contribuției de asigurări sociale de sănătate datorată pentru venituri asimilate salariilor pentru activitatea desfășurată în străinătate](art-157_2.md)
+- [Articolul 157^3 - Baza lunară de calcul al contribuției de asigurări sociale de sănătate datorate pentru persoanele fizice care realizează veniturile prevăzute la art. 155 alin. (1) lit. a^1)](art-157_3.md)
 - [Articolul 158](art-158.md)
 - [Articolul 159](art-159.md)
 - [Articolul 160](art-160.md)
@@ -221,6 +222,7 @@ Legea nr. 227/2015, consolidated form in force from 2021-12-12. Source: https://
 - [Articolul 168 - Stabilirea și plata contribuției de asigurări sociale de sănătate](art-168.md)
 - [Articolul 169 - Depunerea declarațiilor](art-169.md)
 - [Articolul 169^1 - Obligații declarative pentru persoanele fizice prevăzute la art. 157^2](art-169_1.md)
+- [Articolul 169^2 - Obligații declarative pentru persoanele fizice care obțin din străinătate venituri din pensii prevăzute la art. 155 litera a^1)](art-169_2.md)
 - [Articolul 170 - Baza de calcul al contribuției de asigurări sociale de sănătate datorate de persoanele fizice care realizează veniturile prevăzute la art. 155 alin. (1) lit. b)-h)](art-170.md)
 - [Articolul 171](art-171.md)
 - [Articolul 172](art-172.md)

@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "76"
 path: ["Titlul IV","Capitolul III"]
-since: "2021-12-12"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/248162"
+since: "2021-12-20"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/248227"
 ---
 
 # Articolul 76 - Definirea veniturilor din salarii și asimilate salariilor
@@ -48,7 +48,7 @@ i) indemnizația de hrană și indemnizația de vacanță acordate potrivit prev
 (4) Următoarele venituri nu sunt impozabile, în înțelesul impozitului pe venit:
 a) ajutoarele de înmormântare, ajutoarele pentru bolile grave și incurabile, ajutoarele pentru dispozitive medicale, ajutoarele pentru naștere/adopție, ajutoarele pentru pierderi produse în gospodăriile proprii ca urmare a calamităților naturale, veniturile reprezentând cadouri în bani și/sau în natură, inclusiv tichete cadou, oferite salariaților, precum și cele oferite pentru copiii minori ai acestora, contravaloarea transportului la și de la locul de muncă al salariatului, contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului, pentru salariații proprii și membrii de familie ai acestora, acordate de angajator pentru salariații proprii sau alte persoane, astfel cum este prevăzut în contractul de muncă sau în regulamentul intern.
 Nu sunt impozabile nici veniturile de natura celor prevăzute mai sus, realizate de persoane fizice, dacă aceste venituri sunt primite în baza unor legi speciale și/sau finanțate din buget, cu excepția indemnizațiilor de vacanță acordate potrivit legii.
-În cazul cadourilor în bani și/sau în natură, inclusiv tichetele cadou, oferite de angajatori, veniturile sunt neimpozabile, în măsura în care valoarea acestora pentru fiecare persoană în parte, cu fiecare ocazie din cele de mai jos, nu depășește 150 lei:
+În cazul cadourilor în bani și/sau în natură, inclusiv tichetele cadou, oferite de angajatori, veniturile sunt neimpozabile, în măsura în care valoarea acestora pentru fiecare persoană în parte, cu fiecare ocazie din cele de mai jos, nu depășește 300 lei:
 (i) cadouri oferite angajaților, precum și cele oferite pentru copiii minori ai acestora, cu ocazia Paștelui, Crăciunului și a sărbătorilor similare ale altor culte religioase;
 (ii) cadouri oferite angajatelor cu ocazia zilei de 8 martie;
 (iii) cadouri oferite angajaților în beneficiul copiilor minori ai acestora cu ocazia zilei de 1 iunie.
@@ -107,9 +107,9 @@ x) sumele plătite de angajator pentru educația timpurie a copiilor angajațilo
 
 > (la 29-12-2018, Alineatul (3) din Articolul 76 , Capitolul III , Titlul IV a fost completat de Punctul 3, Articolul 66, Capitolul III din ORDONANȚA DE URGENȚĂ nr. 114 din 28 decembrie 2018, publicată în MONITORUL OFICIAL nr. 1116 din 29 decembrie 2018 )
 
-> (la 01-03-2021, Litera a) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 2, Articolul I din ORDONANȚA DE URGENȚĂ nr. 13 din 24 februarie 2021, publicată în MONITORUL OFICIAL nr. 197 din 26 februarie 2021 )
+> (la 18-12-2021, Litera a) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 1, Articolul XXIV din ORDONANȚA DE URGENȚĂ nr. 130 din 17 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1202 din 18 decembrie 2021. )
 
-> Conform literei a) a alineatului (1) al articolului V din ORDONANȚA DE URGENȚĂ nr. 13 din 24 februarie 2021, publicată în MONITORUL OFICIAL nr. 197 din 26 februarie 2021, prin derogare de la prevederile art. 4 alin. (1) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, prevederile art. I pct. 2 și 7-10 se aplică începând cu veniturile aferente lunii următoare publicării în Monitorul Oficial al României, Partea I, a prezentei ordonanțe de urgență.
+> Conform literei b) a alineatului (1) al articolului XXV din ORDONANȚA DE URGENȚĂ nr. 130 din 17 decembrie 2021, publicată în Monitorul Oficial nr. 1202 din 18 decembrie 2021, prevederile pct. 1 al articolului XXIV se aplică începând cu veniturile aferente lunii următoare publicării în Monitorul Oficial al României, Partea I, a prezentei ordonanțe de urgență.
 
 > Decizie de respingere: HP nr. 74/2021, publicată în Monitorul Oficial nr. 1174 din 13 decembrie 2021.
 
@@ -142,3 +142,7 @@ x) sumele plătite de angajator pentru educația timpurie a copiilor angajațilo
 > (1) Aplicarea prevederilor art. 25 alin. (4) lit. i^1) și i^2), art. 76 alin. (4) lit. x) și art. 142 lit. z) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, se suspendă, începând cu data de 1 aprilie 2021 și până la data de 31 decembrie 2021 inclusiv.
 > (2) Pe perioada suspendării prevăzută la alin. (1), cheltuielile pentru funcționarea corespunzătoare a creșelor și grădinițelor aflate în administrarea contribuabililor sunt considerate cheltuieli cu deductibilitate limitată de natura celor prevăzute la art. 25 alin. (3) lit. b) din Legea nr. 227/2015, cu modificările și completările ulterioare, și intră sub incidența limitei stabilite pentru acestea, de 5% aplicată asupra valorii cheltuielilor cu salariile personalului, potrivit Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare.
 > (3) Prevederile alin. (1) referitoare la art. 76 alin. (4) lit. x) și art. 142 lit. z) din Legea nr. 227/2015, cu modificările și completările ulterioare, se aplică începând cu veniturile aferente lunii aprilie 2021.
+> Articolul XXVI din ORDONANȚA DE URGENȚĂ nr. 130 din 17 decembrie 2021, publicată în Monitorul Oficial nr. 1202 din 18 decembrie 2021, prevede:
+> Articolul XXVI
+> (1) Aplicarea prevederilor art. 25 alin. (4) lit. i^1) și i^2), art. 76 alin. (4) lit. x) și art. 142 lit. z) din Legea nr. 227/2015, cu modificările și completările ulterioare, se suspendă începând cu data de 1 ianuarie 2022 și până la data de 31 decembrie 2022 inclusiv.
+> (2) Pe perioada suspendării prevăzută la alin. (1), cheltuielile pentru funcționarea corespunzătoare a creșelor și grădinițelor aflate în administrarea contribuabililor sunt considerate cheltuieli cu deductibilitate limitată de natura celor prevăzute la art. 25 alin. (3) lit. b) din Legea nr. 227/2015, cu modificările și completările ulterioare, și intră sub incidența limitei de 5% stabilite pentru acestea, aplicată asupra valorii cheltuielilor cu salariile personalului, potrivit Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare.

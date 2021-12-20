@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "25"
 path: ["Titlul II","Capitolul II"]
-since: "2021-03-29"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/239509"
+since: "2021-12-20"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/248227"
 ---
 
 # Articolul 25 - Cheltuieli
@@ -135,6 +135,10 @@ c) cheltuielile aferente producerii și eliberării cărții electronice de rezi
 > Art. II
 > (1) Aplicarea prevederilor art. 25 alin. (4) lit. i^1) și i^2), art. 76 alin. (4) lit. x) și art. 142 lit. z) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, se suspendă, începând cu data de 1 aprilie 2021 și până la data de 31 decembrie 2021 inclusiv.
 > (2) Pe perioada suspendării prevăzută la alin. (1), cheltuielile pentru funcționarea corespunzătoare a creșelor și grădinițelor aflate în administrarea contribuabililor sunt considerate cheltuieli cu deductibilitate limitată de natura celor prevăzute la art. 25 alin. (3) lit. b) din Legea nr. 227/2015, cu modificările și completările ulterioare, și intră sub incidența limitei stabilite pentru acestea, de 5% aplicată asupra valorii cheltuielilor cu salariile personalului, potrivit Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare.
+> Articolul XXVI din ORDONANȚA DE URGENȚĂ nr. 130 din 17 decembrie 2021, publicată în Monitorul Oficial nr. 1202 din 18 decembrie 2021, prevede:
+> Articolul XXVI
+> (1) Aplicarea prevederilor art. 25 alin. (4) lit. i^1) și i^2), art. 76 alin. (4) lit. x) și art. 142 lit. z) din Legea nr. 227/2015, cu modificările și completările ulterioare, se suspendă începând cu data de 1 ianuarie 2022 și până la data de 31 decembrie 2022 inclusiv.
+> (2) Pe perioada suspendării prevăzută la alin. (1), cheltuielile pentru funcționarea corespunzătoare a creșelor și grădinițelor aflate în administrarea contribuabililor sunt considerate cheltuieli cu deductibilitate limitată de natura celor prevăzute la art. 25 alin. (3) lit. b) din Legea nr. 227/2015, cu modificările și completările ulterioare, și intră sub incidența limitei de 5% stabilite pentru acestea, aplicată asupra valorii cheltuielilor cu salariile personalului, potrivit Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare.
 
 > (la 09-11-2020, Alineatul (4) din Articolul 25 , Capitolul II , Titlul II a fost completat de Punctul 3, ARTICOLUL UNIC din LEGEA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1041 din 06 noiembrie 2020 )
 
@@ -142,6 +146,10 @@ c) cheltuielile aferente producerii și eliberării cărții electronice de rezi
 > Art. II
 > (1) Aplicarea prevederilor art. 25 alin. (4) lit. i^1) și i^2), art. 76 alin. (4) lit. x) și art. 142 lit. z) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, se suspendă, începând cu data de 1 aprilie 2021 și până la data de 31 decembrie 2021 inclusiv.
 > (2) Pe perioada suspendării prevăzută la alin. (1), cheltuielile pentru funcționarea corespunzătoare a creșelor și grădinițelor aflate în administrarea contribuabililor sunt considerate cheltuieli cu deductibilitate limitată de natura celor prevăzute la art. 25 alin. (3) lit. b) din Legea nr. 227/2015, cu modificările și completările ulterioare, și intră sub incidența limitei stabilite pentru acestea, de 5% aplicată asupra valorii cheltuielilor cu salariile personalului, potrivit Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare.
+> Articolul XXVI din ORDONANȚA DE URGENȚĂ nr. 130 din 17 decembrie 2021, publicată în Monitorul Oficial nr. 1202 din 18 decembrie 2021, prevede:
+> Articolul XXVI
+> (1) Aplicarea prevederilor art. 25 alin. (4) lit. i^1) și i^2), art. 76 alin. (4) lit. x) și art. 142 lit. z) din Legea nr. 227/2015, cu modificările și completările ulterioare, se suspendă începând cu data de 1 ianuarie 2022 și până la data de 31 decembrie 2022 inclusiv.
+> (2) Pe perioada suspendării prevăzută la alin. (1), cheltuielile pentru funcționarea corespunzătoare a creșelor și grădinițelor aflate în administrarea contribuabililor sunt considerate cheltuieli cu deductibilitate limitată de natura celor prevăzute la art. 25 alin. (3) lit. b) din Legea nr. 227/2015, cu modificările și completările ulterioare, și intră sub incidența limitei de 5% stabilite pentru acestea, aplicată asupra valorii cheltuielilor cu salariile personalului, potrivit Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare.
 
 > (la 01-01-2018, Litera p) din Alineatul (4) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Punctul 3, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
 
@@ -150,6 +158,10 @@ c) cheltuielile aferente producerii și eliberării cărții electronice de rezi
 > (la 27-07-2020, Alineatul (4) din Articolul 25 , Capitolul II , Titlul II a fost completat de Punctul 1, Articolul I din LEGEA nr. 153 din 24 iulie 2020, publicată în MONITORUL OFICIAL nr. 659 din 24 iulie 2020 )
 
 > Conform art. IV din LEGEA nr. 153 din 24 iulie 2020, publicată în Monitorul Oficial nr. 659 din 24 iulie 2020, prevederile art. I se aplică începând cu luna august.
+> Articolul II din LEGEA nr. 322 din 29 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1245 din 30 decembrie 2021 prevede:
+> Articolul II
+> (1) Începând cu data de 1 ianuarie 2022, respectiv cu data începerii anului fiscal 2022-2023 în cazul persoanelor juridice care au optat pentru un exercițiu financiar diferit de anul calendaristic, potrivit dispozițiilor art. 16 alin. (5) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, contribuabilii pot dispune asupra valorii stabilite potrivit dispozițiilor art. 25 alin. (4) lit. i) sau art. 56 alin. (1^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, după caz, numai dacă aceasta, în urma diminuării cu sumele reportate, este pozitivă.
+> (2) Sumele care nu sunt scăzute din impozitul pe profit, respectiv din impozitul pe veniturile microîntreprinderilor se reportează numai pentru sponsorizări/acte de mecenat/acordarea de burse private efectuate/înregistrate înainte de termenele prevăzute la alin. (1), potrivit reglementărilor în vigoare la data efectuării sponsorizării, fără a depăși anul 2028.
 
 > (la 04-04-2020, Alineatul (4^1) din Articolul 25 , Capitolul II , Titlul II a fost modificat de Punctul 3, Articolul II din LEGEA nr. 32 din 31 martie 2020, publicată în MONITORUL OFICIAL nr. 271 din 01 aprilie 2020 )
 

@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "42"
 path: ["Titlul II","Capitolul IV"]
-since: "2021-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
+since: "2021-12-20"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/248227"
 ---
 
 # Articolul 42 - Depunerea declarației de impozit pe profit
@@ -16,3 +16,6 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
 ## Note
 
 > (la 30-03-2018, Articolul 42 din Capitolul IV , Titlul II a fost completat de Punctul 2, Articolul I din ORDONANȚA DE URGENȚĂ nr. 25 din 29 martie 2018, publicată în MONITORUL OFICIAL nr. 291 din 30 martie 2018 )
+
+> Începând cu data de 02-01-2022, Articolul 42, Capitolul IV, Titlul II se completează cu alineatul (4) potrivit punctului 1 al articolului I din LEGEA nr. 322 din 29 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1245 din 30 decembrie 2021, astfel:
+> (4) În cazul în care valoarea stabilită potrivit art. 25 alin. (4) lit. i), diminuată cu sumele reportate, după caz, nu a fost utilizată integral, contribuabilii pot dispune redirecționarea impozitului pe profit, în limita valorii astfel calculate, pentru efectuarea de sponsorizări și/sau acte de mecenat sau acordarea de burse private, în termen de maximum 6 luni de la data depunerii declarației anuale de impozit pe profit, prin depunerea unui/unor formular/formulare de redirecționare. În cazul contribuabililor membri ai unui grup fiscal, redirecționarea poate fi dispusă numai de persoana juridică responsabilă. Obligația plății sumei redirecționate din impozitul pe profit revine organului fiscal competent. Redirecționarea impozitului pe profit pentru sponsorizarea entităților persoane juridice fără scop lucrativ, inclusiv a unităților de cult, poate fi efectuată doar dacă beneficiarul sponsorizării este înscris, la data plății sumei respective de către organul fiscal, în Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale, potrivit art. 25 alin. (4^1). Procedura, modelul și conținutul formularului de redirecționare se stabilesc prin ordin al președintelui A.N.A.F.

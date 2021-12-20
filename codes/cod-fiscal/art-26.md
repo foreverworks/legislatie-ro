@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "26"
 path: ["Titlul II","Capitolul II"]
-since: "2021-09-03"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/245564"
+since: "2021-12-20"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/248227"
 ---
 
 # Articolul 26 - Provizioane/ajustări pentru depreciere și rezerve
@@ -50,8 +50,7 @@ n) ajustările pentru deprecierea mijloacelor fixe amortizabile constituite pent
 
 > Începând cu data de 01-01-2022, partea introductivă a literei c) din Alineatul (1), Articolul 26, Capitolul II, Titlul II se modifică potrivit pct. 5 al art. I coroborat cu lit. a) a alin. (1) al III din ORDONANȚA nr. 8 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021, astfel:
 > c) ajustările pentru deprecierea creanțelor, înregistrate potrivit reglementărilor contabile aplicabile, în limita unui procent de 50% din valoarea acestora, altele decât cele prevăzute la lit. d)-f), h) și i), dacă creanțele îndeplinesc cumulativ următoarele condiții:
-
-> Începând cu data de 01-01-2022, partea dispozitivă a literei c) din Alineatul (1), Articolul 26, Capitolul II, Titlul II se modifică potrivit punctului 2 al articolului XVIII din ORDONANȚA DE URGENȚĂ nr. 226 din 30 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1332 din 31 decembrie 2020, care completează alineatul (1) al articolului VII din LEGE nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, cu litera f), astfel:
-> c) ajustările pentru deprecierea creanțelor, înregistrate potrivit reglementărilor contabile aplicabile, altele decât cele prevăzute la lit. d)-f), h) și i), dacă creanțele îndeplinesc cumulativ următoarele condiții:
+> Punctul 13 al articolului I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, care urma să modifice partea dispozitivă a literei c) din Alineatul (1), Articolul 26, Capitolul II, Titlul II, se abrogă, începând cu data de 01-01-2022 de către articolul II din ORDONANȚA nr. 8 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021.
+> De asemenea, tot cu data de 01-01-2022, se abrogă și punctului 2 al articolului XVIII din ORDONANȚA DE URGENȚĂ nr. 226 din 30 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1332 din 31 decembrie 2020, precum și litera f) a alineatului (1) al articolului VII din LEGE nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, conform literelor a) și b) ale alineatului (1), articolul XLVIII din ORDONANȚA DE URGENȚĂ nr. 130 din 17 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1202 din 18 decembrie 2021.
 
 > (la 03-01-2016, Alin. (11) al art. 26 a fost introdus de pct. 2 al art. unic din LEGEA nr. 358 din 31 decembrie 2015, publicată în MONITORUL OFICIAL nr. 988 din 31 decembrie 2015, care completează art. I din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, cu pct. 1^1. )
