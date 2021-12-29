@@ -2,14 +2,14 @@
 code: "cod-administrativ"
 title: "Codul administrativ"
 act: "OUG nr. 57/2019"
-consolidation: "2021-12-18"
-document_id: 249393
-source: "https://legislatie.just.ro/Public/DetaliiDocument/249393"
+consolidation: "2021-12-29"
+document_id: 249510
+source: "https://legislatie.just.ro/Public/DetaliiDocument/249510"
 ---
 
 # Codul administrativ
 
-OUG nr. 57/2019, consolidated form in force from 2021-12-18. Source: https://legislatie.just.ro/Public/DetaliiDocument/249393
+OUG nr. 57/2019, consolidated form in force from 2021-12-29. Source: https://legislatie.just.ro/Public/DetaliiDocument/249510
 
 - [Articolul 1 - Obiectul de reglementare](art-1.md)
 - [Articolul 2 - Autoritățile administrației publice centrale](art-2.md)
@@ -522,7 +522,7 @@ OUG nr. 57/2019, consolidated form in force from 2021-12-18. Source: https://leg
 - [Articolul 507 - Mutarea](art-507.md)
 - [Articolul 508 - Drepturi ale funcționarului public în situația mutării](art-508.md)
 - [Articolul 509 - Exercitarea cu caracter temporar a unei funcții publice de conducere sau din categoria înalților funcționari publici](art-509.md)
-- [Articolul 510 - Dispunerea exercitării cu caracter temporar a unei funcții publice de conducere](art-510.md)
+- [Articolul 510](art-510.md)
 - [Articolul 511 - Exercitarea cu caracter temporar a unei funcții publice de conducere sau din categoria înalților funcționari publici temporar vacante](art-511.md)
 - [Articolul 512 - Suspendarea raporturilor de serviciu. Tipuri de suspendare](art-512.md)
 - [Articolul 513 - Suspendarea de drept a raporturilor de serviciu](art-513.md)
@@ -583,7 +583,7 @@ OUG nr. 57/2019, consolidated form in force from 2021-12-18. Source: https://leg
 - [Articolul 568 - Definiția](art-568.md)
 - [Articolul 569 - Abaterea disciplinară](art-569.md)
 - [Articolul 570 - Subiecții răspunderii administrativ-disciplinare](art-570.md)
-- [Articolul 571 - Individualizarea sancțiunii administrativ-disciplinare](art-571.md)
+- [Articolul 571](art-571.md)
 - [Articolul 572 - Definiție](art-572.md)
 - [Articolul 573 - Definiție](art-573.md)
 - [Articolul 574 - Condițiile răspunderii exclusive a autorităților și instituțiilor publice pentru prejudiciile de natură materială sau morală produse ca urmare a carențelor organizatorice sau funcționale ale unor servicii publice](art-574.md)
@@ -656,5 +656,6 @@ OUG nr. 57/2019, consolidated form in force from 2021-12-18. Source: https://leg
 - [Anexa nr. 3](anexa-nr-3.md)
 - [Anexa nr. 4](anexa-nr-4.md)
 - [Anexa nr. 5](anexa-nr-5.md)
+- [Anexa nr. 5^1](anexa-nr-5_1.md)
 - [Anexa nr. 6](anexa-nr-6.md)
 - [Anexa nr. 7](anexa-nr-7.md)

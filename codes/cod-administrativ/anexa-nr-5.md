@@ -3,8 +3,8 @@ code: "cod-administrativ"
 kind: "annex"
 article: "Anexa nr. 5"
 path: []
-since: "2021-02-03"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/236378"
+since: "2021-12-29"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/249510"
 ---
 
 # Anexa nr. 5
@@ -48,11 +48,11 @@ A. Funcții publice de conducere
 12. inspector general de stat adjunct;
 13. inspector-șef;
 14. inspector-șef adjunct;
-15. inspector general antifraudă;
-16. inspector general adjunct antifraudă;
-17. inspector-șef antifraudă (șef serviciu);
-18. inspector-șef antifraudă (director);
-19. inspector-șef antifraudă (șef birou);
+15. abrogat.
+16. abrogat.
+17. abrogat.
+18. abrogat.
+19. abrogat.
 20. inspector-șef regional;
 21. inspector-șef județean;
 22. manager economic;
@@ -85,16 +85,16 @@ B. Funcții publice de execuție
 17. inspector ecolog;
 18. inspector social;
 19. inspector vamal;
-20. inspector antifraudă;
+20. abrogat.
 21. inspector în construcții;
 22. inspector protecție civilă;
 23. inspector de urmărire și administrare bunuri;
 24. manager public;
-25. specialist antifraudă;
+25. abrogat.
 26. ofițer de legătură la SELEC;
 27. inspector de monitorizare.
 NOTĂ:
-Funcțiile publice specifice, altele decât cele prevăzute la pct. II, se pot stabili de autoritățile și instituțiile publice, în condițiile art. 384 alin. (1) din prezentul cod.
+Funcțiile publice specifice, altele decât cele prevăzute la pct. II, se pot stabili de autoritățile și instituțiile publice, în condițiile prevăzute la art. 384 alin. (1) și (2) din prezentul cod.
 
 ## Note
 
@@ -103,3 +103,19 @@ Funcțiile publice specifice, altele decât cele prevăzute la pct. II, se pot s
 > (la 03-02-2021, Punctul 4. din Litera A. , Punctul I. , Anexa nr. 5 a fost abrogat de Punctul 11, Articolul I din ORDONANȚA DE URGENȚĂ nr. 4 din 27 ianuarie 2021, publicată în MONITORUL OFICIAL nr. 117 din 03 februarie 2021 )
 
 > (la 03-02-2021, Litera A. din Punctul I. , Anexa nr. 5 a fost completată de Punctul 12, Articolul I din ORDONANȚA DE URGENȚĂ nr. 4 din 27 ianuarie 2021, publicată în MONITORUL OFICIAL nr. 117 din 03 februarie 2021 )
+
+> (la 29-12-2021, Punctul 15. din Litera A. , Punctul II. , Anexa nr. 5 a fost abrogat de Punctul 5, Articolul I din ORDONANȚA DE URGENȚĂ nr. 138 din 28 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1243 din 29 decembrie 2021 )
+
+> (la 29-12-2021, Punctul 16. din Litera A. , Punctul II. , Anexa nr. 5 a fost abrogat de Punctul 5, Articolul I din ORDONANȚA DE URGENȚĂ nr. 138 din 28 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1243 din 29 decembrie 2021 )
+
+> (la 29-12-2021, Punctul 17. din Litera A. , Punctul II. , Anexa nr. 5 a fost abrogat de Punctul 5, Articolul I din ORDONANȚA DE URGENȚĂ nr. 138 din 28 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1243 din 29 decembrie 2021 )
+
+> (la 29-12-2021, Punctul 18. din Litera A. , Punctul II. , Anexa nr. 5 a fost abrogat de Punctul 5, Articolul I din ORDONANȚA DE URGENȚĂ nr. 138 din 28 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1243 din 29 decembrie 2021 )
+
+> (la 29-12-2021, Punctul 19. din Litera A. , Punctul II. , Anexa nr. 5 a fost abrogat de Punctul 5, Articolul I din ORDONANȚA DE URGENȚĂ nr. 138 din 28 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1243 din 29 decembrie 2021 )
+
+> (la 29-12-2021, Punctul 20. din Litera B. , Punctul II. , Anexa nr. 5 a fost abrogat de Punctul 5, Articolul I din ORDONANȚA DE URGENȚĂ nr. 138 din 28 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1243 din 29 decembrie 2021 )
+
+> (la 29-12-2021, Punctul 25. din Litera B. , Punctul II. , Anexa nr. 5 a fost abrogat de Punctul 5, Articolul I din ORDONANȚA DE URGENȚĂ nr. 138 din 28 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1243 din 29 decembrie 2021 )
+
+> (la 29-12-2021, Textul Notei din Anexa nr. 5 a fost modificat de Punctul 6, Articolul I din ORDONANȚA DE URGENȚĂ nr. 138 din 28 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1243 din 29 decembrie 2021 )
