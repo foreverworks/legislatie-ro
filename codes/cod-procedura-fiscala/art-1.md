@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "1"
 path: ["Titlul I"]
-since: "2021-09-03"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/245569"
+since: "2022-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/250741"
 ---
 
 # Articolul 1 - Definiții
@@ -36,7 +36,7 @@ e) aplicarea sancțiunilor în condițiile legii;
 a) impozitele, taxele și contribuțiile sociale datorate, în cazul în care, potrivit legii, obligația calculării acestora revine contribuabilului/plătitorului;
 b) impozitele, taxele și contribuțiile sociale colectate, în cazul în care plătitorul are obligația de a calcula, de a reține și de a plăti sau, după caz, de a colecta și de a plăti impozitele, taxele și contribuțiile sociale;
 c) bunurile și veniturile impozabile, precum și alte elemente ale bazei de impozitare, dacă legea prevede declararea acestora;
-19. declarație informativă - actul întocmit de contribuabil/plătitor referitor la orice informații în legătură cu impozitele, taxele și contribuțiile sociale, bunurile și veniturile impozabile, dacă legea prevede declararea acestora, altele decât cele prevăzute la pct. 18;
+19. declarație informativă - actul întocmit de contribuabil/plătitor referitor la orice informații în legătură cu impozitele, taxele și contribuțiile sociale, bunurile și veniturile impozabile, precum și în legătură cu evidențele contabile și fiscale, inclusiv fișierul standard de control fiscal, dacă legea prevede declararea acestora, altele decât cele prevăzute la pct. 18;
 20. dobândă - obligația fiscală accesorie reprezentând echivalentul prejudiciului creat titularului creanței fiscale principale ca urmare a neachitării la scadență de către debitor a obligațiilor fiscale principale;
 21. drepturi vamale - drepturi de import și drepturi de export, astfel cum sunt definite de Legea nr. 86/2006 privind Codul vamal al României, cu modificările și completările ulterioare;
 22. executor fiscal - persoana din cadrul organului de executare cu atribuții de efectuare a executării silite;
@@ -61,7 +61,6 @@ c) bunurile și veniturile impozabile, precum și alte elemente ale bazei de imp
 
 ## Note
 
-> Începând cu data de 01-01-2022, potrivit alineatului (1) al articolului VI din ORDONANȚA nr. 11 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021, punctul 19 al articolului 1 se modifică, în conformitate cu punctul 1 al articolului I din același act normativ, și va avea următorul cuprins:
-> 19. declarație informativă - actul întocmit de contribuabil/plătitor referitor la orice informații în legătură cu impozitele, taxele și contribuțiile sociale, bunurile și veniturile impozabile, precum și în legătură cu evidențele contabile și fiscale, inclusiv fișierul standard de control fiscal, dacă legea prevede declararea acestora, altele decât cele prevăzute la pct. 18;
+> (la 01-01-2022, Punctul 19. din Articolul 1 , Titlul I a fost modificat de Punctul 1, Articolul I din ORDONANȚA nr. 11 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021 )
 
 > (la 24-12-2020, Punctul 31. din Articolul 1 , Titlul I a fost modificat de Punctul 1, Articolul I din LEGEA nr. 295 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1266 din 21 decembrie 2020 )

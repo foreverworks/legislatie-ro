@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2021-10-01"
-document_id: 247074
-source: "https://legislatie.just.ro/Public/DetaliiDocument/247074"
+consolidation: "2022-01-01"
+document_id: 250741
+source: "https://legislatie.just.ro/Public/DetaliiDocument/250741"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2021-10-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/247074
+Legea nr. 207/2015, consolidated form in force from 2022-01-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/250741
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
@@ -44,6 +44,7 @@ Legea nr. 207/2015, consolidated form in force from 2021-10-01. Source: https://
 - [Articolul 31 - Domiciliul fiscal în cazul creanțelor fiscale administrate de organul fiscal central](art-31.md)
 - [Articolul 32 - Înregistrarea/modificarea domiciliului fiscal](art-32.md)
 - [Articolul 33 - Competența în cazul sediilor secundare](art-33.md)
+- [Articolul 33^1 - Competența în cazul persoanelor fizice care desfășoară activități economice în mod independent sau exercită profesii libere](art-33_1.md)
 - [Articolul 34 - Competența privind impozitul și contribuțiile aferente veniturilor din activități agricole](art-34.md)
 - [Articolul 35 - Competența în cazul contribuabilului nerezident](art-35.md)
 - [Articolul 36 - Schimbarea competenței](art-36.md)
@@ -70,6 +71,7 @@ Legea nr. 207/2015, consolidated form in force from 2021-10-01. Source: https://
 - [Articolul 57 - Comunicarea informațiilor între organele fiscale](art-57.md)
 - [Articolul 58 - Obligația de a furniza informații](art-58.md)
 - [Articolul 59 - Furnizarea periodică de informații](art-59.md)
+- [Articolul 59^1 - Obligația de depunere a fișierului standard de control fiscal](art-59_1.md)
 - [Articolul 60 - Obligații declarative cu privire la rezidenții altor state membre ale Uniunii Europene](art-60.md)
 - [Articolul 61 - Obligația instituțiilor de credit, instituțiilor de plată și instituțiilor emitente de monedă electronică de a furniza informații](art-61.md)
 - [Articolul 61^1 - Registrul central electronic pentru conturi de plăți și conturi bancare](art-61_1.md)
@@ -404,6 +406,7 @@ Legea nr. 207/2015, consolidated form in force from 2021-10-01. Source: https://
 - [Articolul 335^3 - Autoritatea competentă](art-335_3.md)
 - [Articolul 336 - Contravenții](art-336.md)
 - [Articolul 337 - Contravenții în cazul declarațiilor recapitulative](art-337.md)
+- [Articolul 337^1 - Contravenții aplicabile pentru încălcarea dispozițiilor referitoare la fișierul standard de control fiscal](art-337_1.md)
 - [Articolul 338 - Constatarea contravențiilor și aplicarea sancțiunilor](art-338.md)
 - [Articolul 339 - Dispoziții aplicabile](art-339.md)
 - [Articolul 340 - Dispoziții privind regimul vamal](art-340.md)
