@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "26"
 path: ["Titlul II","Capitolul II"]
-since: "2021-12-20"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/248227"
+since: "2022-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/249573"
 ---
 
 # Articolul 26 - Provizioane/ajustări pentru depreciere și rezerve
@@ -12,7 +12,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/248227"
 (1) Contribuabilul are dreptul la deducerea rezervelor și provizioanelor/ajustărilor pentru depreciere, numai în conformitate cu prezentul articol, astfel:
 a) rezerva legală este deductibilă în limita unei cote de 5% aplicate asupra profitului contabil, la care se adaugă cheltuielile cu impozitul pe profit, până ce aceasta va atinge a cincea parte din capitalul social subscris și vărsat sau din patrimoniu, după caz;
 b) provizioanele pentru garanții de bună execuție acordate clienților. Provizioanele pentru garanții de bună execuție acordate clienților se deduc trimestrial/anual numai pentru bunurile livrate, lucrările executate și serviciile prestate în cursul trimestrului/anului respectiv pentru care se acordă garanție în perioadele următoare, la nivelul cotelor prevăzute în convențiile încheiate sau la nivelul procentelor de garantare prevăzut în tariful lucrărilor executate ori serviciilor prestate;
-c) ajustările pentru deprecierea creanțelor, înregistrate potrivit reglementărilor contabile aplicabile, în limita unui procent de 30% din valoarea acestora, altele decât cele prevăzute la lit. d), e), f), h) și i), dacă creanțele îndeplinesc cumulativ următoarele condiții:
+c) ajustările pentru deprecierea creanțelor, înregistrate potrivit reglementărilor contabile aplicabile, în limita unui procent de 50% din valoarea acestora, altele decât cele prevăzute la lit. d)-f), h) și i), dacă creanțele îndeplinesc cumulativ următoarele condiții:
 1. sunt neîncasate într-o perioadă ce depășește 270 de zile de la data scadenței;
 2. nu sunt garantate de altă persoană;
 3. sunt datorate de o persoană care nu este persoană afiliată contribuabilului;
@@ -48,9 +48,6 @@ n) ajustările pentru deprecierea mijloacelor fixe amortizabile constituite pent
 
 ## Note
 
-> Începând cu data de 01-01-2022, partea introductivă a literei c) din Alineatul (1), Articolul 26, Capitolul II, Titlul II se modifică potrivit pct. 5 al art. I coroborat cu lit. a) a alin. (1) al III din ORDONANȚA nr. 8 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021, astfel:
-> c) ajustările pentru deprecierea creanțelor, înregistrate potrivit reglementărilor contabile aplicabile, în limita unui procent de 50% din valoarea acestora, altele decât cele prevăzute la lit. d)-f), h) și i), dacă creanțele îndeplinesc cumulativ următoarele condiții:
-> Punctul 13 al articolului I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, care urma să modifice partea dispozitivă a literei c) din Alineatul (1), Articolul 26, Capitolul II, Titlul II, se abrogă, începând cu data de 01-01-2022 de către articolul II din ORDONANȚA nr. 8 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021.
-> De asemenea, tot cu data de 01-01-2022, se abrogă și punctului 2 al articolului XVIII din ORDONANȚA DE URGENȚĂ nr. 226 din 30 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1332 din 31 decembrie 2020, precum și litera f) a alineatului (1) al articolului VII din LEGE nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, conform literelor a) și b) ale alineatului (1), articolul XLVIII din ORDONANȚA DE URGENȚĂ nr. 130 din 17 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1202 din 18 decembrie 2021.
+> (la 01-01-2022, Partea introductivă a literei c) din Alineatul (1) , Articolul 26 , Capitolul II , Titlul II a fost modificată de Punctul 5, Articolul I din ORDONANȚA nr. 8 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021 )
 
 > (la 03-01-2016, Alin. (11) al art. 26 a fost introdus de pct. 2 al art. unic din LEGEA nr. 358 din 31 decembrie 2015, publicată în MONITORUL OFICIAL nr. 988 din 31 decembrie 2015, care completează art. I din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, cu pct. 1^1. )
