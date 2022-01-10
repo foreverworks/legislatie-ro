@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "4.13.1"
 path: ["Capitolul 4","Secțiunea 4.13"]
-since: "2017-11-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/194310"
+since: "2022-01-10"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/249623"
 ---
 
 # Capitolul 4, Secțiunea 4.13, punctul 4.13.1
@@ -17,6 +17,7 @@ Capital
 (3) Principalele operațiuni care se înregistrează în contabilitate cu privire la majorarea capitalului sunt: subscrierea și emisiunea de noi acțiuni, încorporarea rezervelor și alte operațiuni, potrivit legii.
 (4) Operațiunile care se înregistrează în contabilitate cu privire la micșorarea capitalului sunt, în principal, următoarele: reducerea numărului de acțiuni sau părți sociale sau diminuarea valorii nominale a acestora ca urmare a retragerii unor acționari sau asociați, răscumpărarea acțiunilor, acoperirea pierderilor contabile din anii precedenți sau alte operațiuni, potrivit legii.
 (5) Scoaterea din evidență a unui bun care a constituit aport la capitalul social nu modifică capitalul social, cu excepția situațiilor prevăzute de legislația în vigoare. În toate cazurile de modificare a capitalului social, aceasta se efectuează în baza hotărârii adunării generale a acționarilor, cu respectarea legislației în vigoare.
+(6) Capitalul social prezentat în situațiile financiare anuale trebuie să corespundă cu cel înregistrat la oficiul registrului comerțului.
 413. - Acțiunile proprii răscumpărate, potrivit legii, sunt prezentate în bilanț ca o corecție a capitalului propriu.
 414. - (1) Câștigurile sau pierderile legate de emiterea, răscumpărarea, vânzarea, cedarea cu titlu gratuit sau anularea instrumentelor de capitaluri proprii ale entității (acțiuni, părți sociale) nu vor fi recunoscute în contul de profit și pierdere. Contravaloarea primită sau plătită în urma unor astfel de operațiuni este recunoscută direct în capitalurile proprii și se prezintă distinct în bilanț, respectiv Situația modificărilor capitalului propriu, astfel:
 - câștigurile sunt reflectate în contul 141 "Câștiguri legate de vânzarea sau anularea instrumentelor de capitaluri proprii";
@@ -28,3 +29,7 @@ Capital
 (6) Soldul debitor al contului 149 "Pierderi legate de emiterea, răscumpărarea, vânzarea, cedarea cu titlu gratuit sau anularea instrumentelor de capitaluri proprii" poate fi acoperit din rezultatul reportat și alte elemente ale capitalurilor proprii, potrivit hotărârii adunării generale a acționarilor sau asociaților.
 415. - În notele explicative trebuie cuprinse informații referitoare la operațiunile care au afectat instrumentele de capitaluri proprii ale entității.
 416. - În cazul fuziunii prin absorbție, valoarea acțiunilor deținute de societatea absorbită în capitalul societății absorbante se evidențiază de societatea absorbantă, cu ocazia preluării elementelor de bilanț ale societății absorbite, în contul 1095 "Acțiuni proprii reprezentând titluri deținute de societatea absorbită la societatea absorbantă".
+
+## Note
+
+> (la 10-01-2022, Punctul 412. din Punctul 4.13.1. , Sectiunea 4.13 , Capitolul 4 a fost completat de Punctul 4, Articolul I din ORDINUL nr. 1.592 din 29 decembrie 2021, publicat în MONITORUL OFICIAL nr. 28 din 10 ianuarie 2022 )

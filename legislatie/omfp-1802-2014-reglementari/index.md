@@ -2,14 +2,14 @@
 code: "omfp-1802-2014-reglementari"
 title: "Reglementările contabile privind situațiile financiare"
 act: "OMFP nr. 1802/2014, reglementări"
-consolidation: "2021-10-22"
-document_id: 247088
-source: "https://legislatie.just.ro/Public/DetaliiDocument/247088"
+consolidation: "2022-01-10"
+document_id: 249623
+source: "https://legislatie.just.ro/Public/DetaliiDocument/249623"
 ---
 
 # Reglementările contabile privind situațiile financiare
 
-OMFP nr. 1802/2014, reglementări, consolidated form in force from 2021-10-22. Source: https://legislatie.just.ro/Public/DetaliiDocument/247088
+OMFP nr. 1802/2014, reglementări, consolidated form in force from 2022-01-10. Source: https://legislatie.just.ro/Public/DetaliiDocument/249623
 
 - [Capitolul 1, punctul 1](pct-capitolul-1-1.md)
 - [Capitolul 1, punctul 2](pct-capitolul-1-2.md)
@@ -20,6 +20,7 @@ OMFP nr. 1802/2014, reglementări, consolidated form in force from 2021-10-22. S
 - [Capitolul 1, Secțiunea 1.1, punctul 6](pct-capitolul-1-sectiunea-1-1-6.md)
 - [Capitolul 1, Secțiunea 1.1, punctul 7](pct-capitolul-1-sectiunea-1-1-7.md)
 - [Capitolul 1, Secțiunea 1.2, punctul 8](pct-capitolul-1-sectiunea-1-2-8.md)
+- [Capitolul 1, Secțiunea 1.2, punctul 8^1](pct-capitolul-1-sectiunea-1-2-8_1.md)
 - [Capitolul 1, Secțiunea 1.3, punctul 9](pct-capitolul-1-sectiunea-1-3-9.md)
 - [Capitolul 1, Secțiunea 1.3, punctul 10](pct-capitolul-1-sectiunea-1-3-10.md)
 - [Capitolul 1, Secțiunea 1.3, punctul 11](pct-capitolul-1-sectiunea-1-3-11.md)
@@ -65,6 +66,7 @@ OMFP nr. 1802/2014, reglementări, consolidated form in force from 2021-10-22. S
 - [Capitolul 3, Secțiunea 3.1, punctul 78](pct-capitolul-3-sectiunea-3-1-78.md)
 - [Capitolul 3, Secțiunea 3.1, punctul 79](pct-capitolul-3-sectiunea-3-1-79.md)
 - [Capitolul 3, Secțiunea 3.1, punctul 80](pct-capitolul-3-sectiunea-3-1-80.md)
+- [Capitolul 3, Secțiunea 3.1, punctul 80^1](pct-capitolul-3-sectiunea-3-1-80_1.md)
 - [Capitolul 3, Secțiunea 3.2, punctul 82](pct-capitolul-3-sectiunea-3-2-82.md)
 - [Capitolul 3, Secțiunea 3.2, punctul 83](pct-capitolul-3-sectiunea-3-2-83.md)
 - [Capitolul 3, Secțiunea 3.2, punctul 84](pct-capitolul-3-sectiunea-3-2-84.md)

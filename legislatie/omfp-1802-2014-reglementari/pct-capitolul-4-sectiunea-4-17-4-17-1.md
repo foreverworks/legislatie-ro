@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "4.17.1"
 path: ["Capitolul 4","Secțiunea 4.17"]
-since: "2019-07-19"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/215879"
+since: "2022-01-10"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/249623"
 ---
 
 # Capitolul 4, Secțiunea 4.17, punctul 4.17.1
@@ -15,6 +15,10 @@ Venituri
 (3) Veniturile din activități curente se pot regăsi sub diferite denumiri, cum ar fi: vânzări, prestări de servicii, comisioane, redevențe, chirii, subvenții, dobânzi, dividende.
 (4) Câștigurile reprezintă creșteri ale beneficiilor economice care pot apărea sau nu ca rezultat din activitatea curentă, dar nu diferă ca natură de veniturile din această activitate. În contul de profit și pierdere, câștigurile sunt prezentate, de regulă, la valoarea netă, exclusiv cheltuielile aferente, la elementul "Alte venituri din exploatare".
 432. - Sumele colectate de o entitate în numele unor terțe părți, inclusiv în cazul contractelor de agent, comision sau mandat comercial încheiate potrivit legii, nu reprezintă venit din activitatea curentă, chiar dacă din punct de vedere al taxei pe valoarea adăugată persoanele care acționează în nume propriu sunt considerate cumpărători revânzători. În această situație, veniturile din activitatea curentă sunt reprezentate de comisioanele cuvenite.
+432^1. - Răspunderea în ceea ce privește încadrarea operațiunilor care presupun colectarea de sume în numele unor terțe părți revine entității.
+432^2.
+(1) O entitate care acționează în nume propriu își poate îndeplini obligația de executare pentru a furniza chiar ea un bun sau un serviciu specificat sau poate angaja o altă parte (de exemplu, un subcontractant) pentru a îndeplini o obligație de executare parțial sau în întregime în numele său.
+(2) O entitate care acționează în nume propriu recunoaște venituri la valoarea corespunzătoare bunurilor sau serviciilor transferate.
 433. - Suma veniturilor rezultate dintr-o tranzacție este determinată, de obicei, printr-un acord între vânzătorul și cumpărătorul/utilizatorul activului, ținând cont de suma oricăror reduceri comerciale.
 434. - Contabilitatea veniturilor se ține pe feluri de venituri, după natura lor, astfel:
 a) venituri din exploatare; și
@@ -77,5 +81,9 @@ c) dividendele se recunosc atunci când este stabilit dreptul acționarului de a
 (2) În cazul chiriilor se aplică, de asemenea, prevederile pct. 221-224.
 
 ## Note
+
+> (la 10-01-2022, Punctul 4.17.1. din Sectiunea 4.17 , Capitolul 4 a fost completat de Punctul 5, Articolul I din ORDINUL nr. 1.592 din 29 decembrie 2021, publicat în MONITORUL OFICIAL nr. 28 din 10 ianuarie 2022 )
+
+> (la 10-01-2022, Punctul 4.17.1. din Sectiunea 4.17 , Capitolul 4 a fost completat de Punctul 5, Articolul I din ORDINUL nr. 1.592 din 29 decembrie 2021, publicat în MONITORUL OFICIAL nr. 28 din 10 ianuarie 2022 )
 
 > (la 12-01-2016, Alin. (4) al pct. 438 a fost modificat de pct. 24 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
