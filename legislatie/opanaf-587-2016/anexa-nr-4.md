@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 4"
 path: []
-since: "2021-01-19"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/236242"
+since: "2022-01-19"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/249693"
 ---
 
 # Anexa nr. 4
@@ -35,6 +35,7 @@ k) contribuție individuală la bugetul de stat.
 l) impozit asupra veniturilor suplimentare offshore, prevăzut de Legea nr. 256/2018 privind unele măsuri necesare pentru implementarea operațiunilor petroliere de către titularii de acorduri petroliere referitoare la perimetre petroliere offshore“;
 m) taxa lunară calculată la totalul taxelor de participare încasate lunar, datorată de organizatorii de jocuri de noroc online prevăzuți în Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare, și reglementată de Ordonanța de urgență a Guvernului nr. 114/2018 privind instituirea unor măsuri în domeniul investițiilor publice și a unor măsuri fiscal-bugetare, modificarea și completarea unor acte normative și prorogarea unor termene.
 n) plăți anticipate ale impozitului pentru unele venituri din activități independente, precum și pentru venituri din alte surse prevăzute la art. 114 alin. (2) lit. k ^1) din Legea nr. 227/2015, cu modificările și completările ulterioare.
+o) Impozit pe venitul suplimentar realizat de producătorii de energie electrică, datorat potrivit Legii nr. 259/2021 pentru aprobarea Ordonanței de urgență a Guvernului nr. 118/2021 privind stabilirea unei scheme de compensare pentru consumul de energie electrică și gaze naturale pentru sezonul rece 2021-2022, precum și pentru completarea Ordonanței Guvernului nr. 27/1996 privind acordarea de facilități persoanelor care domiciliază sau lucrează în unele localități din Munții Apuseni și în Rezervația Biosferei «Delta Dunării», cu completările ulterioare.
 1.2. Trimestrial, pentru obligațiile de plată reprezentând:
 a) plăți anticipate, în contul impozitului pe profit anual, pentru trimestrele I-III, datorate de instituțiile de credit - persoane juridice române și sucursalele din România ale instituțiilor de credit - persoane juridice străine;
 b) plăți anticipate, în contul impozitului pe profit anual, pentru trimestrele I-III, datorate de către contribuabilii care au optat, potrivit legii, pentru declararea și plata impozitului pe profit anual, cu plăți anticipate, efectuate trimestrial;
@@ -119,7 +120,7 @@ Rândul 2 "Suma de plată" - se înscrie suma de la rândul 1.
 3.1.9. Abrogat.
 3.1.10. Prin excepție de la subpct. 3.1.1 și 3.1.2, pentru pozițiile 1-3 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, contribuabilii pot completa rândul 1 «Suma datorată» în conformitate cu prevederile art. VIII din Ordonanța de urgență a Guvernului nr. 29/2020 privind unele măsuri economice și fiscal-bugetare.
 3.1.11. Abrogat.
-3.2. Tabelul de la pct. II «Impozite, taxe și alte obligații care nu se plătesc în contul unic» din anexa nr. 1 la ordin se completează pentru declararea obligațiilor de plată prevăzute la pozițiile 11, 25-27, 29-51, 57-63, 65-71 și 74-77 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin.
+3.2. Tabelul de la pct. II «Impozite, taxe și alte obligații care nu se plătesc în contul unic» din anexa nr. 1 la ordin se completează pentru declararea obligațiilor de plată prevăzute la pozițiile 11, 25-27, 29-51, 57-63, 65-71, 74-77 și 80 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin.
 Rândul 1 "Suma datorată" - se înscrie suma reprezentând impozitul/taxa/contribuția datorat/datorată în perioada de raportare, conform legii.
 Rândul 2 "Suma deductibilă/datorată anterior" - se înscrie suma reprezentând suma deductibilă sau suma datorată anterior potrivit legii.
 Rândul 3 "Suma de plată" - se înscrie suma de la rândul 1 sau diferența dintre suma înscrisă la rândul 1 și suma înscrisă la rândul 2, după caz.
@@ -174,6 +175,8 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 
 > (la 19-01-2021, Subpunctul 1.1. din Punctul 1. , Capitolul I. , Anexa nr. 4 a fost completat de Litera a), Punctul 4, Articolul I din ORDINUL nr. 51 din 18 ianuarie 2021, publicat în MONITORUL OFICIAL nr. 59 din 19 ianuarie 2021 )
 
+> (la 19-01-2022, Subpunctul 1.1. din Punctul 1. , Capitolul I. , Anexa nr. 4 a fost completat de Litera a), Punctul 2, Articolul III din ORDINUL nr. 64 din 18 ianuarie 2022, publicat în MONITORUL OFICIAL nr. 55 din 19 ianuarie 2022 )
+
 > (la 18-05-2018, Litera g) din subpunctul 1.2. , Cap. I. , Anexa nr. 4 a fost eliminată de Litera b), Punctul 6, Articolul I din ORDINUL nr. 1.203 din 10 mai 2018, publicat în MONITORUL OFICIAL nr. 424 din 18 mai 2018 )
 
 > (la 21-04-2020, Litera h) din subpunctul 1.2. , Punctul 1. , Capitolul I. , Anexa nr. 4 a fost abrogată de Litera a), Punctul 4, Articolul I din ORDINUL nr. 935 din 14 aprilie 2020, publicat în MONITORUL OFICIAL nr. 325 din 21 aprilie 2020 )
@@ -216,7 +219,7 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 
 > (la 19-01-2021, Subpunctul 3.1.11. din Punctul 3. , Capitolul II. , Anexa nr. 4 a fost abrogat de Litera b), Punctul 4, Articolul I din ORDINUL nr. 51 din 18 ianuarie 2021, publicat în MONITORUL OFICIAL nr. 59 din 19 ianuarie 2021 )
 
-> (la 21-02-2019, Primul paragraf din Subpunctul 3.2. , Secțiunea B , Punctul 3. , Capitolul II. , Anexa nr. 4 a fost modificat de Litera c), Punctul 3, Articolul I din ORDINUL nr. 426 din 20 februarie 2019, publicat în MONITORUL OFICIAL nr. 140 din 21 februarie 2019 )
+> (la 19-01-2022, Primul paragraf din Subpunctul 3.2. , Secțiunea B , Punctul 3. , Capitolul II. , Anexa nr. 4 a fost modificat de Litera b), Punctul 2, Articolul III din ORDINUL nr. 64 din 18 ianuarie 2022, publicat în MONITORUL OFICIAL nr. 55 din 19 ianuarie 2022 )
 
 > (la 21-02-2019, Litera a) din Subpunctul 3.2.2. , Secțiunea B , Punctul 3. , Capitolul II. , Anexa nr. 4 a fost eliminată de Litera d), Punctul 3, Articolul I din ORDINUL nr. 426 din 20 februarie 2019, publicat în MONITORUL OFICIAL nr. 140 din 21 februarie 2019 )
 
