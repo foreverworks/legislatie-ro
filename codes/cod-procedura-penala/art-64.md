@@ -3,8 +3,8 @@ code: "cod-procedura-penala"
 kind: "article"
 article: "64"
 path: ["Partea GENERALĂ","Titlul III","Capitolul II","Secțiunea a 6-a"]
-since: "2021-08-27"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/245539"
+since: "2022-01-20"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/250824"
 ---
 
 # Articolul 64 - Incompatibilitatea judecătorului
@@ -23,6 +23,8 @@ f) există o suspiciune rezonabilă că imparțialitatea judecătorului este afe
 (6) Judecătorul care s-a pronunțat cu privire la o măsură supusă contestației nu poate participa la soluționarea contestației.
 
 ## Note
+
+> Decizie de respingere: HP nr. 83/2021, publicată în Monitorul Oficial nr. 170 din 21 februarie 2022.
 
 > Decizie de admitere - RIL nr. 32/2019, publicată în Monitorul Oficial nr. 148 din 25 februarie 2020:
 > În interpretarea și aplicarea dispozițiilor art. 64 alin. (3) din Codul de procedură penală stabilește că:
