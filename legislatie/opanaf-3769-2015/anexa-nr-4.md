@@ -3,12 +3,13 @@ code: "opanaf-3769-2015"
 kind: "annex"
 article: "Anexa nr. 4"
 path: []
-since: "2016-08-08"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/180781"
+since: "2022-01-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/250746"
 ---
 
-# Anexa nr. 4 - Caracteristici de tipărire, modul de difuzare,
+# Anexa nr. 4
 
+Caracteristici de tipărire, modul de difuzare,
 de utilizare și păstrare a formularului
 Denumirea formularului: "Declarație informativă privind livrările/prestările și achizițiile efectuate pe teritoriul național de persoanele înregistrate în scopuri de TVA"
 Cod MFP: 14.13.01.02/f
