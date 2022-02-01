@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "56"
 path: ["Titlul III"]
-since: "2021-12-20"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/248227"
+since: "2022-02-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/250735"
 ---
 
 # Articolul 56 - Plata impozitului și depunerea declarațiilor fiscale
@@ -21,6 +21,7 @@ c) până la termenele prevăzute la alin. (3) și (4), după caz.
 (1^6) Microîntreprinderile care achiziționează aparate de marcat electronice fiscale, astfel cum sunt definite la art. 3 alin. (2) din Ordonanța de urgență a Guvernului nr. 28/1999, republicată, cu modificările și completările ulterioare, scad costul de achiziție aferent lor din impozitul pe veniturile microîntreprinderilor în trimestrul în care au fost puse în funcțiune, în limita impozitului pe veniturile microîntreprinderilor datorat pentru trimestrul respectiv.
 (1^7) Sumele care nu sunt scăzute potrivit prevederilor alin. (1^6) din impozitul datorat pe veniturile microîntreprinderilor se reportează în trimestrele următoare, pe o perioadă de 28 de trimestre consecutive. Scăderea acestor sume din impozitul pe veniturile microîntreprinderilor datorat se efectuează în ordinea înregistrării acestora, în aceleași condiții, la fiecare termen de plată a impozitului pe veniturile microîntreprinderilor.
 (2) Microîntreprinderile au obligația de a depune, până la termenul de plată a impozitului, declarația de impozit pe veniturile microîntreprinderilor.
+(2^1) În cazul în care valoarea stabilită potrivit alin. (1^1), diminuată cu sumele reportate, după caz, nu a fost utilizată integral, contribuabilii pot dispune redirecționarea impozitului pe veniturile microîntreprinderilor, în limita diferenței astfel calculate pentru întregul an fiscal, pentru activități de sponsorizare, respectiv pentru acordarea de burse, în termen de 6 luni de la data depunerii declarației de impozit aferente trimestrului IV, prin depunerea unui/unor formular/formulare de redirecționare. Obligația plății sumei redirecționate din impozitul pe veniturile microîntreprinderilor revine organului fiscal competent. Redirecționarea impozitului pe veniturile microîntreprinderilor pentru sponsorizarea entităților persoane juridice fără scop lucrativ, inclusiv a unităților de cult, poate fi efectuată doar dacă beneficiarul sponsorizării este înscris, la data plății sumei respective de către organul fiscal, în Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale, potrivit art. 25 alin. (4^1). Procedura, modelul și conținutul formularului de redirecționare se stabilesc prin ordin al președintelui A.N.A.F.
 (3) Persoanele juridice care se dizolvă cu lichidare, potrivit legii, în cursul aceluiași an în care a început lichidarea au obligația să depună declarația de impozit pe veniturile microîntreprinderilor și să plătească impozitul aferent până la data depunerii situațiilor financiare la organul fiscal competent.
 (4) Persoanele juridice care, în cursul anului fiscal, se dizolvă fără lichidare au obligația să depună declarația de impozit pe veniturile microîntreprinderilor și să plătească impozitul până la închiderea perioadei impozabile.
 (5) Impozitul reglementat de prezentul titlu reprezintă venit al bugetului de stat.
@@ -52,8 +53,7 @@ c) până la termenele prevăzute la alin. (3) și (4), după caz.
 
 > Conform art. IV din LEGEA nr. 153 din 24 iulie 2020, publicată în Monitorul Oficial nr. 659 din 24 iulie 2020, prevederile art. I se aplică începând cu luna august.
 
-> Începând cu data de 02-01-2022, Articolul 56 din Titlul III se completează cu alineatul (2^1) potrivit punctului 2 al articolului I din LEGEA nr. 322 din 29 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1245 din 30 decembrie 2021, astfel:
-> (2^1) În cazul în care valoarea stabilită potrivit alin. (1^1), diminuată cu sumele reportate, după caz, nu a fost utilizată integral, contribuabilii pot dispune redirecționarea impozitului pe veniturile microîntreprinderilor, în limita diferenței astfel calculate pentru întregul an fiscal, pentru activități de sponsorizare, respectiv pentru acordarea de burse, în termen de 6 luni de la data depunerii declarației de impozit aferente trimestrului IV, prin depunerea unui/unor formular/formulare de redirecționare. Obligația plății sumei redirecționate din impozitul pe veniturile microîntreprinderilor revine organului fiscal competent. Redirecționarea impozitului pe veniturile microîntreprinderilor pentru sponsorizarea entităților persoane juridice fără scop lucrativ, inclusiv a unităților de cult, poate fi efectuată doar dacă beneficiarul sponsorizării este înscris, la data plății sumei respective de către organul fiscal, în Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale, potrivit art. 25 alin. (4^1). Procedura, modelul și conținutul formularului de redirecționare se stabilesc prin ordin al președintelui A.N.A.F.
+> (la 02-01-2022, Articolul 56 din Titlul III a fost completat de Punctul 2 al articolului I din LEGEA nr. 322 din 29 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1245 din 30 decembrie 2021 )
 
 > Art. II din LEGEA nr. 153 din 24 iulie 2020, publicată în Monitorul Oficial nr. 659 din 24 iulie 2020, prevede:
 > Articolul II
