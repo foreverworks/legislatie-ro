@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "41"
 path: ["Titlul II","Capitolul IV"]
-since: "2021-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
+since: "2022-02-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/250764"
 ---
 
 # Articolul 41 - Declararea și plata impozitului pe profit
@@ -46,6 +46,7 @@ b) contribuabilii care declară și plătesc impozitul pe profit anual, cu plă�
 Nu intră sub incidența acestor prevederi contribuabilii care se dizolvă cu lichidare, pentru perioada cuprinsă între prima zi a anului fiscal următor celui în care a fost deschisă procedura lichidării și data închiderii procedurii de lichidare.
 (16) Persoanele juridice care se dizolvă cu lichidare, potrivit legii, au obligația să depună declarația anuală de impozit pe profit pentru perioada prevăzută la art. 16 alin. (6) și să plătească impozitul pe profit aferent până la data depunerii situațiilor financiare la organul fiscal competent.
 (17) Persoanele juridice care, în cursul anului fiscal, se dizolvă fără lichidare au obligația să depună declarația anuală de impozit pe profit și să plătească impozitul până la închiderea perioadei impozabile.
+(17^1) Contribuabilii care aplică și prevederile art. 40^3 au obligația de a calcula, declara și plăti, trimestrial, impozitul pe profit stabilit potrivit art. 40^3, până la data de 25 a lunii următoare trimestrului pentru care se calculează impozitul. Plata acestui impozit se efectuează într-un cont de venituri distinct.
 (18) Impozitul reglementat de prezentul titlu reprezintă venit al bugetului de stat.
 (19) Prin excepție de la prevederile alin. (18), impozitul pe profit, dobânzile/majorările de întârziere și amenzile datorate de regiile autonome din subordinea consiliilor locale și a consiliilor județene, precum și cele datorate de societățile în care consiliile locale și/sau județene sunt acționari majoritari, care realizează proiecte cu asistență financiară din partea Uniunii Europene sau a altor organisme internaționale, în baza unor acorduri/contracte de împrumut ratificate, respectiv aprobate prin acte normative, sunt venituri ale bugetelor locale respective până la sfârșitul anului fiscal în care se încheie proiectul care face obiectul acordului/contractului de împrumut.
 (20) Pentru aplicarea sistemului de declarare și plată a impozitului pe profit anual, cu plăți anticipate efectuate trimestrial, indicele prețurilor de consum necesar pentru actualizarea plăților anticipate se comunică, prin ordin al ministrului finanțelor publice, până la data de 15 aprilie a anului fiscal pentru care se efectuează plățile anticipate.
@@ -53,3 +54,5 @@ Nu intră sub incidența acestor prevederi contribuabilii care se dizolvă cu li
 ## Note
 
 > (la 20-01-2019, Alineatul (7) din Articolul 41 , Capitolul IV , Titlul II a fost modificat de Punctul 1^6, Punctul 1, Articolul I din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019 )
+
+> (la 03-02-2022, Articolul 41 din Capitolul IV , Titlul II a fost completat de Punctul 2, Articolul II din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022 )

@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "25"
 path: ["Titlul II","Capitolul II"]
-since: "2021-12-20"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/248227"
+since: "2022-02-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/250764"
 ---
 
 # Articolul 25 - Cheltuieli
@@ -62,7 +62,10 @@ h) pierderile înregistrate la scoaterea din evidență a creanțelor, pentru pa
 4. debitorul este dizolvat, în cazul societății cu răspundere limitată cu asociat unic, sau lichidat, fără succesor;
 5. debitorul înregistrează dificultăți financiare majore care îi afectează întreg patrimoniul;
 6. au fost încheiate contracte de asigurare;
-i) cheltuielile de sponsorizare și/sau mecenat, cheltuielile privind bursele private, acordate potrivit legii; contribuabilii care efectuează sponsorizări și/sau acte de mecenat, potrivit prevederilor Legii nr. 32/1994 privind sponsorizarea, cu modificările și completările ulterioare, ale Legii bibliotecilor nr. 334/2002, republicată, cu modificările și completările ulterioare, și a prevederilor art. 25 alin. (4) lit. c) din Legea educației naționale nr. 1/2011, cu modificările și completările ulterioare, precum și cei care acordă burse private, potrivit legii, scad sumele aferente din impozitul pe profit datorat la nivelul valorii minime dintre următoarele:
+i) cheltuielile de sponsorizare și/sau mecenat, cheltuielile privind bursele private, acordate potrivit legii; contribuabilii care efectuează sponsorizări și/sau acte de mecenat, potrivit prevederilor Legii nr. 32/1994 privind sponsorizarea, cu modificările și completările ulterioare, ale Legii bibliotecilor nr. 334/2002, republicată, cu modificările și completările ulterioare, și prevederilor art. 25 alin. (4) lit. c) din Legea educației naționale nr. 1/2011, cu modificările și completările ulterioare, precum și cei care acordă burse private, potrivit legii, scad sumele aferente din impozitul pe profit datorat la nivelul valorii minime dintre următoarele:
+1. valoarea calculată prin aplicarea a 0,75% la cifra de afaceri; pentru situațiile în care reglementările contabile aplicabile nu definesc indicatorul cifra de afaceri, această limită se determină potrivit normelor;
+2. valoarea reprezentând 20% din impozitul pe profit datorat.
+În cazul sponsorizărilor efectuate către entități persoane juridice fără scop lucrativ, inclusiv unități de cult, sumele aferente acestora se scad din impozitul pe profit datorat, în limitele prevăzute de prezenta literă, doar dacă beneficiarul sponsorizării este înscris, la data încheierii contractului, în Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale, potrivit alin. (4^1).
 1. valoarea calculată prin aplicarea a 0,75% la cifra de afaceri; pentru situațiile în care reglementările contabile aplicabile nu definesc indicatorul cifra de afaceri, această limită se determină potrivit normelor;
 2. valoarea reprezentând 20% din impozitul pe profit datorat.
 În cazul sponsorizărilor efectuate către entități persoane juridice fără scop lucrativ, inclusiv unități de cult, sumele aferente acestora se scad din impozitul pe profit datorat, în limitele prevăzute de prezenta literă, doar dacă beneficiarul sponsorizării este înscris, la data încheierii contractului, în Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale, potrivit alin. (4^1).
@@ -123,7 +126,7 @@ c) cheltuielile aferente producerii și eliberării cărții electronice de rezi
 
 > (la 26-02-2021, Litera f^1) din Alineatul (4) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Punctul 1, Articolul I din ORDONANȚA DE URGENȚĂ nr. 13 din 24 februarie 2021, publicată în MONITORUL OFICIAL nr. 197 din 26 februarie 2021 )
 
-> (la 23-11-2020, Partea introductivă a literei i) din Alineatul (4) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Punctul 2, ARTICOLUL UNIC din LEGEA nr. 262 din 20 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1112 din 20 noiembrie 2020 )
+> (la 03-02-2022, Litera i) din Alineatul (4) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Punctul 1, Articolul II din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022 )
 
 > (la 29-07-2019, Punctul 1. din Litera i) , Alineatul (4) , Articolul 25 , Capitolul II , Titlul II a fost modificat de ARTICOLUL UNIC din LEGEA nr. 156 din 25 iulie 2019, publicată în MONITORUL OFICIAL nr. 625 din 26 iulie 2019 )
 

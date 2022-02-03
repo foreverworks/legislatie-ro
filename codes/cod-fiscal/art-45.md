@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "45"
 path: ["Titlul II","Capitolul VI"]
-since: "2021-12-20"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/248227"
+since: "2022-02-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/250764"
 ---
 
 # Articolul 45 - Reguli specifice
@@ -21,6 +21,8 @@ b) pentru contribuabilii care intră sub incidența art. 16 alin. (5), cu prima 
 (8) Prin excepție de la prevederile art. 41 alin. (8), contribuabilii care declară și plătesc impozitul pe profit anual, cu plăți anticipate, și care intră sub incidența prevederilor art. I din Ordonanța de urgență a Guvernului nr. 153/2020 pentru instituirea unor măsuri fiscale de stimulare a menținerii/creșterii capitalurilor proprii, precum și pentru completarea unor acte normative, efectuează plata anticipată pentru trimestrul I al fiecărui an fiscal/an fiscal modificat la nivelul sumei rezultate din aplicarea cotei de impozit asupra profitului contabil al perioadei pentru care se efectuează plata anticipată, până la data de 25 inclusiv a lunii următoare trimestrului I. Această regulă este aplicabilă și pentru contribuabilii care sunt în al doilea an al perioadei obligatorii prevăzute la art. 41 alin. (3). Aplicarea regulii de calcul a plății anticipate pentru trimestrul I începe cu anul fiscal 2022, respectiv cu anul fiscal modificat care începe în anul 2022, și se încheie cu anul fiscal 2026, respectiv cu anul fiscal modificat care începe în anul 2026, după caz.
 (9) Sumele care se scad din impozitul pe profit anual, prevăzute la art. I alin. (12) lit. a) din Ordonanța de urgență a Guvernului nr. 153/2020, se completează cu «Alte sume care se scad din impozitul pe profit, potrivit legislației în vigoare».
 (10) Pentru determinarea impozitului pe profit datorat de grupul fiscal, potrivit cap. IV^1 „Reguli privind consolidarea fiscală în domeniul impozitului pe profit“ din titlul II, pe perioada aplicării prevederilor Ordonanței de urgență a Guvernului nr. 153/2020, fiecare membru al grupului fiscal determină și comunică persoanei juridice responsabile suma reprezentând impozitul pe profit redus, potrivit Ordonanței de urgență a Guvernului nr. 153/2020, în funcție de situația individuală.
+(11) Prin excepție de la termenul prevăzut la art. 42^9 alin. (4), în cazul în care cel puțin unul din membrii grupului fiscal intră sub incidența prevederilor art. I din Ordonanța de urgență a Guvernului nr. 153/2020 pentru instituirea unor măsuri fiscale de stimulare a menținerii/creșterii capitalurilor proprii, precum și pentru completarea unor acte normative, pe perioada aplicării prevederilor respective, persoana juridică responsabilă este obligată să depună declarația anuală consolidată până la data de 25 iunie inclusiv a anului următor, respectiv până la data de 25 a celei de-a șasea luni inclusiv de la închiderea anului fiscal modificat, după caz. În această situație, pentru grupul fiscal care aplică sistemul de declarare și plată a impozitului pe profit trimestrial, comunicarea către persoana juridică responsabilă a rezultatului fiscal pentru trimestrul IV de către membrii grupului fiscal se efectuează până la data de 25 iunie inclusiv a anului următor, respectiv până la data de 25 a celei de-a șasea luni inclusiv de la închiderea anului fiscal modificat, după caz.
+(12) Persoanele juridice prevăzute la art. 41 alin. (16) și (17) care intră sub incidența prevederilor art. I din Ordonanța de urgență a Guvernului nr. 153/2020 nu aplică prevederile art. I alin. (13) lit. a) ale acestei ordonanțe și au obligația să depună declarația anuală de impozit pe profit și să plătească impozitul pe profit până la termenele prevăzute în cadrul acestor alineate.
 
 ## Note
 
@@ -35,3 +37,7 @@ b) pentru contribuabilii care intră sub incidența art. 16 alin. (5), cu prima 
 > (la 03-09-2021, Articolul 45 din Capitolul VI , Titlul II a fost completat de Punctul 12, Articolul I din ORDONANȚA nr. 8 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021 )
 
 > (la 20-12-2021, Articolul 45 din Capitolul VI , Titlul II a fost completat de Punctul 12^1, Punctul 2, ARTICOLUL UNIC din LEGEA nr. 301 din 16 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1195 din 17 decembrie 2021 )
+
+> (la 03-02-2022, Articolul 45 din Capitolul VI , Titlul II a fost completat de Punctul 4, Articolul II din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022 )
+
+> (la 03-02-2022, Articolul 45 din Capitolul VI , Titlul II a fost completat de Punctul 4, Articolul II din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022 )

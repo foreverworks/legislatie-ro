@@ -3,16 +3,16 @@ code: "cod-fiscal"
 kind: "article"
 article: "56"
 path: ["Titlul III"]
-since: "2022-02-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/250735"
+since: "2022-02-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/250764"
 ---
 
 # Articolul 56 - Plata impozitului și depunerea declarațiilor fiscale
 
 (1) Calculul și plata impozitului pe veniturile microîntreprinderilor se efectuează trimestrial, până la data de 25 inclusiv a lunii următoare trimestrului pentru care se calculează impozitul.
 (1^1) Microîntreprinderile care efectuează sponsorizări, potrivit prevederilor Legii nr. 32/1994, cu modificările și completările ulterioare, pentru susținerea entităților nonprofit și a unităților de cult, care la data încheierii contractului sunt înscrise în Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale potrivit art. 25 alin. (4^1), precum și microîntreprinderile care acordă burse elevilor școlarizați în învățământul profesional-dual în conformitate cu prevederile art. 25 alin. (4) lit. c) din Legea nr. 1/2011, cu modificările și completările ulterioare, scad sumele aferente din impozitul pe veniturile microîntreprinderilor până la nivelul valorii reprezentând 20% din impozitul pe veniturile microîntreprinderilor datorat pentru trimestrul în care au înregistrat cheltuielile respective.
-(1^2) Sumele care nu sunt scăzute potrivit prevederilor alin. (1^1) din impozitul pe veniturile microîntreprinderilor datorat se reportează în trimestrele următoare, pe o perioadă de 28 de trimestre consecutive. Scăderea acestor sume din impozitul pe veniturile microîntreprinderilor datorat, în următoarele 28 de trimestre consecutive, se efectuează în ordinea înregistrării acestora, în aceleași condiții, la fiecare termen de plată a impozitului pe veniturile microîntreprinderilor.
-(1^3) Microîntreprinderile care efectuează sponsorizări au obligația de a depune declarația informativă privind beneficiarii sponsorizărilor, aferentă anului în care au înregistrat cheltuielile respective, potrivit alin. (1^1), precum și, după caz, aferentă anului în care se aplică prevederile alin. (1^2). Modelul și conținutul declarației informative se aprobă prin ordin al președintelui A.N.A.F.
+(1^2) Abrogat.
+(1^3) Microîntreprinderile care efectuează sponsorizări au obligația de a depune declarația informativă privind beneficiarii sponsorizărilor, aferentă anului în care au înregistrat cheltuielile respective, potrivit alin. (1^1), incluzând, după caz, și beneficiarii sumelor reportate din trimestrele anterioare. Modelul și conținutul declarației informative se aprobă prin ordin al președintelui A.N.A.F.
 (1^4) Declarația informativă prevăzută la alin. (1^3) se depune până la următoarele termene:
 a) până la data de 25 ianuarie inclusiv a anului următor;
 b) până la data de 25 inclusiv a lunii următoare primului trimestru pentru care datorează impozit pe profit, în situațiile prevăzute la art. 48 alin. (3^1) și art. 52; microîntreprinderile care exercită opțiunea prevăzută la art. 48 alin. (3^1) sau depășesc limita veniturilor, conform art. 52, în primul trimestru al anului fiscal, nu au obligația depunerii declarației informative privind beneficiarii sponsorizărilor;
@@ -35,9 +35,9 @@ c) până la termenele prevăzute la alin. (3) și (4), după caz.
 > (1) Începând cu data de 1 ianuarie 2022, respectiv cu data începerii anului fiscal 2022-2023 în cazul persoanelor juridice care au optat pentru un exercițiu financiar diferit de anul calendaristic, potrivit dispozițiilor art. 16 alin. (5) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, contribuabilii pot dispune asupra valorii stabilite potrivit dispozițiilor art. 25 alin. (4) lit. i) sau art. 56 alin. (1^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, după caz, numai dacă aceasta, în urma diminuării cu sumele reportate, este pozitivă.
 > (2) Sumele care nu sunt scăzute din impozitul pe profit, respectiv din impozitul pe veniturile microîntreprinderilor se reportează numai pentru sponsorizări/acte de mecenat/acordarea de burse private efectuate/înregistrate înainte de termenele prevăzute la alin. (1), potrivit reglementărilor în vigoare la data efectuării sponsorizării, fără a depăși anul 2028.
 
-> (la 01-04-2018, Articolul 56 din Titlul III a fost completat de Punctul 5, Articolul I din ORDONANȚA DE URGENȚĂ nr. 25 din 29 martie 2018, publicată în MONITORUL OFICIAL nr. 291 din 30 martie 2018 )
+> (la 03-02-2022, Alineatul (1^2) din Articolul 56 , Titlul III a fost abrogat de Punctul 5, Articolul II din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022 )
 
-> (la 01-04-2018, Articolul 56 din Titlul III a fost completat de Punctul 5, Articolul I din ORDONANȚA DE URGENȚĂ nr. 25 din 29 martie 2018, publicată în MONITORUL OFICIAL nr. 291 din 30 martie 2018 )
+> (la 03-02-2022, Alineatul (1^3) din Articolul 56 , Titlul III a fost modificat de Punctul 6, Articolul II din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022 )
 
 > (la 20-01-2019, Litera b) din Alineatul (1^4) , Articolul 56 , Titlul III a fost modificată de Punctul 4, Articolul I din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019 )
 
