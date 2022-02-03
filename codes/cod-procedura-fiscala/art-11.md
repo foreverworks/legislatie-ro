@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "11"
 path: ["Titlul I","Capitolul II"]
-since: "2021-09-03"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/245569"
+since: "2022-02-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/250749"
 ---
 
 # Articolul 11 - Secretul fiscal
@@ -12,7 +12,8 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/245569"
 (1) Personalul din cadrul organului fiscal este obligat să păstreze secretul asupra informațiilor de care a luat cunoștință ca urmare a exercitării atribuțiilor de serviciu.
 (2) În categoria informațiilor de natura celor considerate a fi secret fiscal intră datele referitoare la contribuabil/plătitor, cum ar fi: datele de identificare, natura și cuantumul obligațiilor fiscale, natura, sursa și cuantumul veniturilor, natura, sursa și valoarea bunurilor, plăți, conturi, rulaje, transferuri de numerar, solduri, încasări, deduceri, credite, datorii, valoarea patrimoniului net sau orice fel de informații obținute din declarații ori documente prezentate de către contribuabil/plătitor sau terți.
 (3) Organul fiscal poate transmite informațiile pe care le deține:
-a) autorităților publice, în scopul îndeplinirii obligațiilor prevăzute de lege;
+a) autorităților și instituțiilor publice în scopul îndeplinirii obligațiilor prevăzute de lege;
+a^1) instituțiilor de interes public definite potrivit actelor normative de organizare și funcționare, care sunt învestite să îndeplinească un serviciu de interes public, în scopul îndeplinirii obligațiilor prevăzute de lege;
 b) autorităților fiscale ale altor țări, în condiții de reciprocitate, în baza unor instrumente juridice internaționale semnate de România și care cuprind prevederi privind cooperarea administrativă în domeniul fiscal și/sau recuperarea creanțelor fiscale;
 c) autorităților judiciare competente, potrivit legii;
 d) oricărui solicitant, cu consimțământul expres și neechivoc al contribuabilului/plătitorului despre care au fost solicitate informații. Responsabilitatea privind modalitatea de utilizare a informațiilor astfel obținute revine solicitantului;
@@ -21,7 +22,7 @@ e) în alte cazuri prevăzute expres de lege.
 (5) Este permisă transmiterea informațiilor de natura celor prevăzute la alin. (1), inclusiv pentru perioada în care a avut calitatea de contribuabil/plătitor:
 a) contribuabilului/plătitorului însuși;
 b) succesorilor acestuia, precum și persoanelor cu vocație succesorală, calitate dovedită potrivit legii.
-(6) În scopul aplicării prevederilor alin. (3) lit. a) și c), autoritățile publice pot încheia protocol privind schimbul de informații cu organul fiscal deținător al informației ce se transmite.
+(6) În scopul aplicării prevederilor alin. (3) lit. a), a^1) și c), autoritățile publice, instituțiile publice, instituțiile de interes public și autoritățile judiciare pot încheia protocol privind schimbul de informații cu organul fiscal deținător al informației, ce se transmite prin sistemul informatic propriu al Ministerului Finanțelor/A.N.A.F., denumit PatrimVen.
 (6^1) În scopul aplicării prevederilor alin. (3) lit. d), solicitantul care prin natura activității solicită frecvent informații de natura secretului fiscal despre clienții/partenerii săi poate încheia un protocol privind schimbul de informații cu organul fiscal deținător al informației ce se transmite, utilizând sistemul informatic în conformitate cu art. 70^1.
 (7) Este permisă transmiterea de informații cu caracter fiscal în alte situații decât cele prevăzute la alin. (3), în condițiile în care se asigură că din acestea nu reiese identitatea vreunei persoane fizice, juridice ori unei entități fără personalitate juridică.
 (8) Organul fiscal poate aduce la cunoștință publică informațiile pe care le deține:
@@ -32,7 +33,13 @@ b) ori de câte ori, prin acte administrative sau prin hotărâri judecătoreșt
 
 ## Note
 
+> (la 03-02-2022, Litera a) din Alineatul (3) , Articolul 11 , Capitolul II , Titlul I a fost modificată de Punctul 1, Articolul I din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022 )
+
+> (la 03-02-2022, Alineatul (3) din Articolul 11 , Capitolul II , Titlul I a fost completat de Punctul 2, Articolul I din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022 )
+
 > (la 24-12-2020, Litera d) din Alineatul (3) , Articolul 11 , Capitolul II , Titlul I a fost modificată de Punctul 3, Articolul I din LEGEA nr. 295 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1266 din 21 decembrie 2020 )
+
+> (la 03-02-2022, Alineatul (6) din Articolul 11 , Capitolul II , Titlul I a fost modificat de Punctul 3, Articolul I din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022 )
 
 > (la 03-09-2021, Alineatul (6^1) din Articolul 11 , Capitolul II , Titlul I a fost modificat de Punctul 3, Articolul I din ORDONANȚA nr. 11 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021 )
 

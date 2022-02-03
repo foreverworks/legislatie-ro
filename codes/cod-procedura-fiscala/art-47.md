@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "47"
 path: ["Titlul III","Capitolul IV"]
-since: "2019-01-20"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/209853"
+since: "2022-02-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/250749"
 ---
 
 # Articolul 47 - Comunicarea actului administrativ fiscal
@@ -36,8 +36,8 @@ g) semnătura celui care a afișat înștiințarea.
 (13) Actul administrativ fiscal emis pe suport hârtie poate fi comunicat și prin remiterea, sub semnătură, la sediul organului fiscal emitent ori de câte ori contribuabilul/plătitorul sau împuternicitul ori curatorul acestora se prezintă la sediul organului fiscal și solicită acest lucru.
 (14) Ori de câte ori comunicarea se realizează prin publicitate, potrivit alin. (5) sau prin afișare potrivit alin. (9), organul fiscal întocmește un proces-verbal. Procesul-verbal se întocmește și în situația în care contribuabilul/plătitorul ori împuternicitul sau curatorul acestora primește actul administrativ fiscal, dar refuză să semneze dovada de înmânare ori, din motive întemeiate, nu o poate semna.
 (15) Actul administrativ fiscal emis în formă electronică se comunică prin mijloace electronice de transmitere la distanță ori de câte ori contribuabilul/plătitorul a optat pentru această modalitate de emitere și de comunicare, iar acesta se consideră comunicat în termen de 15 zile de la data transmiterii actului către contribuabil/plătitor ori împuternicitul sau curatorul acestora.
-(16) În cazul actelor administrative fiscale emise de către organul fiscal central, mijloacele electronice de transmitere la distanță, procedura de comunicare a actelor administrative fiscale prin mijloace electronice de transmitere la distanță, precum și condițiile în care aceasta se realizează se aprobă prin ordin al ministrului finanțelor publice, cu avizul Ministerului Comunicațiilor și Societății Informaționale. Actele administrative fiscale emise de organul fiscal central care se transmit obligatoriu prin asemenea mijloace se stabilesc prin ordin al ministrului finanțelor publice.
-(16^1) În scopul comunicării actelor administrative prevăzute la alin. (16), organul fiscal central poate să înregistreze din oficiu contribuabilii/plătitorii în sistemul de comunicare electronică prin mijloace electronice de transmitere la distanță. Procedura de înregistrare din oficiu se aprobă prin ordin al ministrului finanțelor publice.
+(16) În cazul actelor administrative fiscale emise de către organul fiscal central, mijloacele electronice de transmitere la distanță, procedura de comunicare a actelor administrative fiscale prin mijloace electronice de transmitere la distanță, precum și condițiile în care aceasta se realizează se aprobă prin ordin al președintelui A.N.A.F., cu avizul Autorității pentru Digitalizarea României. Actele administrative fiscale emise de organul fiscal central care se transmit obligatoriu prin asemenea mijloace se stabilesc prin ordin al președintelui A.N.A.F.
+(16^1) În scopul comunicării actelor administrative prevăzute la alin. (16), organul fiscal central poate să înregistreze din oficiu contribuabilii/plătitorii în sistemul de comunicare electronică prin mijloace electronice de transmitere la distanță. Procedura de înregistrare din oficiu se aprobă prin ordin al președintelui A.N.A.F.
 (16^2) Comunicarea actelor administrative fiscale prevăzute la art. 46 alin. (6), pentru contribuabilii/plătitorii care au fost înregistrați din oficiu potrivit alin. (16^1) și nu au accesat sistemul de comunicare electronică în termen de 15 zile de la comunicarea datelor referitoare la înregistrare, se realizează doar prin publicitate potrivit alin. (5)-(7).
 (17) În cazul actelor administrative fiscale emise de organul fiscal local, mijloacele electronice de transmitere la distanță, procedura de comunicare a actelor administrative fiscale prin mijloace electronice de transmitere la distanță, precum și condițiile în care aceasta se realizează se aprobă prin ordin al ministrului dezvoltării regionale, administrației publice și fondurilor europene, cu avizul Ministerului Finanțelor Publice și al Ministerului Comunicațiilor și Societății Informaționale. Pentru organul fiscal local, consiliul local stabilește, prin hotărâre, în funcție de capacitatea tehnică disponibilă, mijloacele electronice de transmitere la distanță ce urmează a fi utilizate de către respectivul organ fiscal local.
 (18) Prin excepție de la prevederile alin. (1), în cazul societăților aflate în procedura insolvenței sau în dizolvare, potrivit legii, comunicarea actului administrativ fiscal se face administratorului judiciar/lichidatorului judiciar la locul indicat de acesta ori de câte ori se solicită, în scris, acest lucru.
@@ -45,9 +45,13 @@ g) semnătura celui care a afișat înștiințarea.
 
 ## Note
 
-> (la 20-01-2019, Alineatul (16) din Articolul 47 , Capitolul IV , Titlul III a fost modificat de Punctul 1^-2, Punctul 22, Articolul I din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019 )
+> (la 03-02-2022, Alineatul (16) din Articolul 47 , Capitolul IV , Titlul III a fost modificat de Punctul 4, Articolul I din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022 )
 
-> (la 20-01-2019, Articolul 47 din Capitolul IV , Titlul III a fost completat de Punctul 1^-3, Punctul 22, Articolul I din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019 )
+> Conform articolului VIII din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022, dispozițiile art. I pct. 4, pct. 7 cu privire la ordinul prevăzut la art. 70^1 alin. (4) lit. a) din Legea nr. 207/2015 privind Codul de procedură fiscală, cu modificările și completările ulterioare intră în vigoare la 1 martie 2022.
+
+> (la 03-02-2022, Alineatul (16^1) din Articolul 47 , Capitolul IV , Titlul III a fost modificat de Punctul 4, Articolul I din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022 )
+
+> Conform articolului VIII din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022, dispozițiile art. I pct. 4, pct. 7 cu privire la ordinul prevăzut la art. 70^1 alin. (4) lit. a) din Legea nr. 207/2015 privind Codul de procedură fiscală, cu modificările și completările ulterioare intră în vigoare la 1 martie 2022.
 
 > (la 20-01-2019, Articolul 47 din Capitolul IV , Titlul III a fost completat de Punctul 1^-3, Punctul 22, Articolul I din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019 )
 
