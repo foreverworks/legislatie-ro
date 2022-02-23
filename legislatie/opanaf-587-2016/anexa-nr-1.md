@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 1"
 path: []
-since: "2021-01-19"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/236242"
+since: "2022-02-23"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/250979"
 ---
 
 # Anexa nr. 1
@@ -13,6 +13,4 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/236242"
 
 ## Note
 
-> (la 19-01-2021, Anexa nr. 1 a fost modificată de Punctul 1, Articolul I din ORDINUL nr. 51 din 18 ianuarie 2021, publicat în MONITORUL OFICIAL nr. 59 din 19 ianuarie 2021 )
-
-> Potrivit art. IV din ORDINUL nr. 51 din 18 ianuarie 2021, publicat în Monitorul Oficial nr. 59 din 19 ianuarie 2021, formularul se utilizează începând cu obligațiile fiscale care au termenul legal de declarare 25 ianuarie 2021 inclusiv.
+> (la 23-02-2022, Anexa nr. 1 a fost modificată de Punctul 1, Articolul I din ORDINUL nr. 237 din 18 februarie 2022, publicat în MONITORUL OFICIAL nr. 178 din 23 februarie 2022 )
