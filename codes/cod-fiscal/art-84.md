@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "84"
 path: ["Titlul IV","Capitolul IV"]
-since: "2022-02-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/250735"
+since: "2022-03-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/252152"
 ---
 
 # Articolul 84 - Stabilirea venitului net anual din cedarea folosinței bunurilor
@@ -24,7 +24,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/250735"
 
 ## Note
 
-> (la 01-01-2021, Articolul 83 din Capitolul IV , Titlul IV a fost completat de Punctul 49, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+> (la 01-01-2021, Articolul 84 din Capitolul IV , Titlul IV a fost completat de Punctul 49, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
 > (la 01-01-2018, Alineatul (8) din Articolul 84 , Capitolul IV , Titlul IV a fost modificat de Punctul 24, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
 
