@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 3"
 path: []
-since: "2022-02-23"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/250979"
+since: "2022-03-28"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/252874"
 ---
 
 # Anexa nr. 3
@@ -94,7 +94,8 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 | 80. | Impozit pe venitul suplimentar realizat de producătorii de energie electrică | Legea nr. 259/2021 pentru aprobarea Ordonanței de urgență a Guvernului nr. 118/2021 privind stabilirea unei scheme de compensare pentru consumul de energie electrică și gaze naturale pentru sezonul rece 2021-2022, precum și pentru completarea Ordonanței Guvernului nr. 27/1996 privind acordarea de facilități persoanelor care domiciliază sau lucrează în unele localități din Munții Apuseni și în Rezervația Biosferei «Delta Dunării» |
 | 81. | Redevență obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase | Legea minelor nr. 85/2003, cu modificările și completările ulterioare Hotărârea Guvernului nr. 70/2022 pentru aprobarea Procedurii privind încasarea redevenței obținute prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase |
 | 82. | Redevență obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului, reprezentând terenuri cu destinație agricolă | Ordonanța de urgență a Guvernului nr. 57/2019 privind Codul administrativ, cu modificările și completările ulterioare Hotărârea Guvernului nr. 70/2022 pentru aprobarea Procedurii privind încasarea redevenței obținute prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase |
+| 83 | Impozit pe profit datorat în conformitate cu prevederile art. 40^3 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare | Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
 
 ## Note
 
-> (la 23-02-2022, Anexa nr. 3 a fost modificată de Punctul 3, Articolul I din ORDINUL nr. 237 din 18 februarie 2022, publicat în MONITORUL OFICIAL nr. 178 din 23 februarie 2022 )
+> (la 28-03-2022, Anexa nr. 3 a fost modificată de Punctul 1, Articolul I din ORDINUL nr. 449 din 23 martie 2022, publicat în MONITORUL OFICIAL nr. 298 din 28 martie 2022 )
