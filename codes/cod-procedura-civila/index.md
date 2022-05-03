@@ -2,14 +2,14 @@
 code: "cod-procedura-civila"
 title: "Codul de procedură civilă"
 act: "Legea nr. 134/2010"
-consolidation: "2020-12-06"
-document_id: 236282
-source: "https://legislatie.just.ro/Public/DetaliiDocument/236282"
+consolidation: "2022-05-03"
+document_id: 254108
+source: "https://legislatie.just.ro/Public/DetaliiDocument/254108"
 ---
 
 # Codul de procedură civilă
 
-Legea nr. 134/2010, consolidated form in force from 2020-12-06. Source: https://legislatie.just.ro/Public/DetaliiDocument/236282
+Legea nr. 134/2010, consolidated form in force from 2022-05-03. Source: https://legislatie.just.ro/Public/DetaliiDocument/254108
 
 - [Articolul 1 - Obiectul și scopul Codului de procedură civilă](art-1.md)
 - [Articolul 2 - Aplicabilitatea generală a Codului de procedură civilă](art-2.md)
