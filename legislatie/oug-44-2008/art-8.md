@@ -3,8 +3,8 @@ code: "oug-44-2008"
 kind: "article"
 article: "8"
 path: ["Capitolul II"]
-since: "2017-01-17"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/182763"
+since: "2022-05-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/254138"
 ---
 
 # Articolul 8
@@ -28,3 +28,6 @@ d) declară pe propria răspundere că îndeplinesc condițiile de funcționare 
 > (la 17-01-2017, Alineatul (2) din Articolul 8 , Capitolul II a fost modificat de Punctul 7, Articolul I din LEGEA nr. 182 din 17 octombrie 2016, publicată în MONITORUL OFICIAL nr. 828 din 19 octombrie 2016 )
 
 > (la 17-01-2017, Alineatul (3) din Articolul 8 , Capitolul II a fost modificat de Punctul 7, Articolul I din LEGEA nr. 182 din 17 octombrie 2016, publicată în MONITORUL OFICIAL nr. 828 din 19 octombrie 2016 )
+
+> Începând cu data de 26-11-2022, în conformitate cu prevederile punctului 1 al articolului 130 coroborate cu dispozițiile alineatului (1) al articolului 141, Secțiunea a 10-a, Capitolul IV din LEGEA nr. 265 din 22 iulie 2022, publicată în MONITORUL OFICIAL nr. 750 din 26 iulie 2022, articolul 8 se completează cu alineatul (4) care, va avea următorul cuprins:
+> (4) Prin semnarea cererii de înregistrare în registrul comerțului/acordului de constituire, persoanele fizice care solicită înregistrarea ca persoană fizică autorizată, întreprindere individuală, întreprindere familială își asumă răspunderea că nu sunt incapabile și că nu li s-a interzis prin hotărâre judecătorească definitivă dreptul de a exercita calitatea de persoană fizică autorizată, titular al întreprinderii individuale, membru al întreprinderii familiale, ca pedeapsa complementară a condamnării pentru infracțiuni contra patrimoniului prin nesocotirea încrederii, infracțiuni de corupție, delapidare, infracțiuni de fals în înscrisuri, evaziune fiscală, infracțiuni prevăzute de Legea nr. 129/2019 pentru prevenirea și combaterea spălării banilor și finanțării terorismului, precum și pentru modificarea și completarea unor acte normative, cu modificările și completările ulterioare, în cererea de înregistrare/acordul de constituire fiind prevăzută o clauză în acest sens.

@@ -3,8 +3,8 @@ code: "oug-44-2008"
 kind: "article"
 article: "14"
 path: ["Capitolul II"]
-since: "2017-01-17"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/182763"
+since: "2022-05-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/254138"
 ---
 
 # Articolul 14
@@ -22,3 +22,6 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/182763"
 > (la 17-01-2017, Alineatul (2) din Articolul 14 , Capitolul II a fost modificat de Punctul 13, Articolul I din LEGEA nr. 182 din 17 octombrie 2016, publicată în MONITORUL OFICIAL nr. 828 din 19 octombrie 2016 )
 
 > (la 17-01-2017, Alineatul (4) din Articolul 14 , Capitolul II a fost modificat de Punctul 13, Articolul I din LEGEA nr. 182 din 17 octombrie 2016, publicată în MONITORUL OFICIAL nr. 828 din 19 octombrie 2016 )
+
+> Începând cu data de 26-11-2022, în conformitate cu prevederile punctului 2 al articolului 130 coroborate cu dispozițiile alineatului (1) al articolului 141, Secțiunea a 10-a, Capitolul IV din LEGEA nr. 265 din 22 iulie 2022, publicată în MONITORUL OFICIAL nr. 750 din 26 iulie 2022, articolul 14 se completează cu alineatul (8) care, va avea următorul cuprins:
+> (8) Întreruperea temporară a activității unei persoane fizice autorizate, întreprinderi individuale sau întreprinderi familiale nu poate depăși 3 ani de la data înscrierii mențiunii în registrul comerțului și înștiințării organelor fiscale. Reluarea activității se înregistrează în registrul comerțului.

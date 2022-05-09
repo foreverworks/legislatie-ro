@@ -3,8 +3,8 @@ code: "oug-44-2008"
 kind: "annex"
 article: "Anexă"
 path: []
-since: "2017-01-17"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/182763"
+since: "2022-05-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/254138"
 ---
 
 # Anexă
@@ -37,6 +37,8 @@ Pregătirea sau experiența profesională se atestă, după caz, cu documente cu
 > (la 17-01-2017, Punctul 1 a fost modificat de Punctul 31, Articolul I din LEGEA nr. 182 din 17 octombrie 2016, publicată în MONITORUL OFICIAL nr. 828 din 19 octombrie 2016 )
 
 > (la 17-01-2017, Actul a fost completat de Punctul 32, Articolul I din LEGEA nr. 182 din 17 octombrie 2016, publicată în MONITORUL OFICIAL nr. 828 din 19 octombrie 2016 )
+
+> Începând cu data de 26-11-2022, în conformitate cu prevederile punctului 3 al articolului 130 coroborate cu dispozițiile alineatului (1) al articolului 141, Secțiunea a 10-a, Capitolul IV din LEGEA nr. 265 din 22 iulie 2022, publicată în MONITORUL OFICIAL nr. 750 din 26 iulie 2022, subpunctul 1.2^1, punctul 1 din anexă se abrogă.
 
 > (la 17-01-2017, Punctul 1 a fost modificat de Punctul 33, Articolul I din LEGEA nr. 182 din 17 octombrie 2016, publicată în MONITORUL OFICIAL nr. 828 din 19 octombrie 2016 )
 

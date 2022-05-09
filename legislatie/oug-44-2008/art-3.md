@@ -3,14 +3,15 @@ code: "oug-44-2008"
 kind: "article"
 article: "3"
 path: ["Capitolul I"]
-since: "2017-01-17"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/182763"
+since: "2022-05-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/254138"
 ---
 
 # Articolul 3
 
 (1) În temeiul dreptului la liberă inițiativă, al dreptului la liberă asociere și al dreptului de stabilire, orice persoană fizică, cetățean român sau cetățean al unui alt stat membru al Uniunii Europene ori al Spațiului Economic European, poate desfășura activități economice pe teritoriul României, în condițiile prevăzute de lege.
 (2) Activitățile economice pot fi desfășurate în toate domeniile, meseriile, ocupațiile sau profesiile pe care legea nu le interzice în mod expres pentru libera inițiativă.
+(3) Abrogat.
 
 ## Note
 
