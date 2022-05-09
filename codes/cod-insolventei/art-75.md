@@ -3,8 +3,8 @@ code: "cod-insolventei"
 kind: "article"
 article: "75"
 path: ["Titlul II","Capitolul I","Secțiunea a 3-a","Paragraful § 2."]
-since: "2020-07-11"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/227270"
+since: "2022-05-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/254159"
 ---
 
 # Articolul 75
@@ -23,6 +23,8 @@ c) procedurile extrajudiciare aflate pe rolul comisiilor sportive din cadrul fed
 (9) Pentru asigurarea resurselor în vederea continuării activității curente a debitorului în perioada de observație, sumele de bani care fac obiectul cauzelor de preferință prevăzute la acest articol vor putea fi folosite de către administratorul judiciar cu acordul creditorului titular al garanției. În cazul refuzului acestui acord, judecătorul-sindic poate autoriza folosirea acestor sume de bani, cu acordarea în beneficiul creditorului titular al garanției a protecției corespunzătoare, conform prevederilor art. 87 alin. (3).
 
 ## Note
+
+> Decizie de respingere: HP nr. 16/2022, publicată în Monitorul Oficial nr. 460 din 9 mai 2022.
 
 > (la 22-04-2016, Lit. c) a alin. (2) al art. 75 a fost introdusă de art. unic din LEGEA nr. 62 din 12 aprilie 2016 publicată în MONITORUL OFICIAL nr. 295 din 19 aprilie 2016. )
 

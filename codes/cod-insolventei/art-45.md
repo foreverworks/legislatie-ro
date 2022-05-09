@@ -3,8 +3,8 @@ code: "cod-insolventei"
 kind: "article"
 article: "45"
 path: ["Titlul II","Capitolul I","Secțiunea a 2-a","Paragraful § 2."]
-since: "2020-07-11"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/227270"
+since: "2022-05-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/254159"
 ---
 
 # Articolul 45
@@ -34,6 +34,12 @@ r) orice alte atribuții prevăzute de lege.
 
 > Decizie de admitere: RIL nr. 4/2021, publicată în Monitorul Oficial nr. 426 din 22 aprilie 2021:
 > În aplicarea dispozițiilor art. 45 alin. (1) lit. a) și art. 43 alin. (7) din Legea nr. 85/2014 coroborate cu prevederile art. 480 alin. (2) și alin. (3) din Codul de procedură civilă, curtea de apel, învestită cu soluționarea apelului declarat împotriva hotărârii judecătorului-sindic prin care s-a respins o cerere de trecere a debitorului la procedura falimentului sau prin care confirmă un plan de reorganizare, admițând apelul, va anula hotărârea și va trimite cauza judecătorului-sindic, cu dispoziție obligatorie de trecere a debitorului în faliment.
+
+> Decizie de admitere: HP nr. 28/2022, publicată în Monitorul Oficial nr. 534 din 31 mai 2022:
+> Dispozițiile art. 45 alin. (1) lit. k) și o) din Legea nr. 85/2014 privind procedurile de prevenire a insolvenței și de insolvență, cu modificările și completările ulterioare, trebuie interpretate în sensul că judecătorul-sindic poate confirma un plan de reorganizare numai în măsura în care există o hotărâre de aprobare de către adunarea creditorilor a respectivului plan de reorganizare.
+
+> Decizie de admitere: HP nr. 28/2022, publicată în Monitorul Oficial nr. 534 din 31 mai 2022:
+> Dispozițiile art. 45 alin. (1) lit. k) și o) din Legea nr. 85/2014 privind procedurile de prevenire a insolvenței și de insolvență, cu modificările și completările ulterioare, trebuie interpretate în sensul că judecătorul-sindic poate confirma un plan de reorganizare numai în măsura în care există o hotărâre de aprobare de către adunarea creditorilor a respectivului plan de reorganizare.
 
 > Decizie de admitere: RIL nr. 17/2020, publicată în Monitorul Oficial nr. 61 din 20 ianuarie 2021:
 > În interpretarea și aplicarea unitară a dispozițiilor art. 41 alin. (1) și art. 45 alin. (2) teza I din Legea nr. 85/2014 privind procedurile de prevenire a insolvenței și de insolvență, art. 260 alin. (1) și (4) din Codul de procedură fiscală, art. 651 alin. (1), art. 714 alin. (1) și art. 719 alin. (1) și (7) din Codul de procedură civilă, competența materială de soluționare a contestațiilor privind executarea silită începută de creditorii bugetari în temeiul dispozițiilor art. 143 alin. (1) teza finală din Legea nr. 85/2014 aparține judecătorului-sindic învestit cu procedura de insolvență în care se formulează respectivele contestații, potrivit art. 45 alin. (1) lit. r) și alin. (2) din Legea nr. 85/2014.
