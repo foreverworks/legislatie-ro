@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 4"
 path: []
-since: "2022-03-28"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/252874"
+since: "2022-05-13"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/255127"
 ---
 
 # Anexa nr. 4
@@ -35,7 +35,7 @@ k) contribuție individuală la bugetul de stat.
 l) impozit asupra veniturilor suplimentare offshore, prevăzut de Legea nr. 256/2018 privind unele măsuri necesare pentru implementarea operațiunilor petroliere de către titularii de acorduri petroliere referitoare la perimetre petroliere offshore“;
 m) taxa lunară calculată la totalul taxelor de participare încasate lunar, datorată de organizatorii de jocuri de noroc online prevăzuți în Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare, și reglementată de Ordonanța de urgență a Guvernului nr. 114/2018 privind instituirea unor măsuri în domeniul investițiilor publice și a unor măsuri fiscal-bugetare, modificarea și completarea unor acte normative și prorogarea unor termene.
 n) plăți anticipate ale impozitului pentru unele venituri din activități independente, precum și pentru venituri din alte surse prevăzute la art. 114 alin. (2) lit. k ^1) din Legea nr. 227/2015, cu modificările și completările ulterioare.
-o) impozit pe venitul suplimentar realizat de producătorii de energie electrică. Impozitul se declară de către producătorii de energie electrică, cu excepția producătorilor de energie electrică pe bază de combustibili fosili, inclusiv cogenerare. Sunt exceptați și producătorii de energie electrică pe bază de biomasă, începând cu veniturile suplimentare realizate după data de 1 ianuarie 2022;
+o) impozit pe venitul suplimentar realizat de producătorii de energie electrică. Impozitul se declară de către producătorii de energie electrică, cu excepția producătorilor de energie electrică pentru capacitățile de producție puse în funcțiune după data de 22 martie 2022.
 p) redevența obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase, datorată potrivit Legii minelor nr. 85/2003, cu modificările și completările ulterioare, și redevența obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului, reprezentând terenuri cu destinație agricolă, datorată potrivit Ordonanței de urgență a Guvernului nr. 57/2019 privind Codul administrativ, cu modificările și completările ulterioare.
 1.2. Trimestrial, pentru obligațiile de plată reprezentând:
 a) plăți anticipate, în contul impozitului pe profit anual, pentru trimestrele I-III, datorate de instituțiile de credit - persoane juridice române și sucursalele din România ale instituțiilor de credit - persoane juridice străine;
@@ -184,7 +184,7 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 
 > (la 19-01-2021, Subpunctul 1.1. din Punctul 1. , Capitolul I. , Anexa nr. 4 a fost completat de Litera a), Punctul 4, Articolul I din ORDINUL nr. 51 din 18 ianuarie 2021, publicat în MONITORUL OFICIAL nr. 59 din 19 ianuarie 2021 )
 
-> (la 28-03-2022, Litera o) din Punctul 1.1. , Capitolul I. , Anexa nr. 4 a fost modificată de Litera a), Punctul 2, Articolul I din ORDINUL nr. 449 din 23 martie 2022, publicat în MONITORUL OFICIAL nr. 298 din 28 martie 2022 )
+> (la 13-05-2022, Litera o) din Punctul 1.1. , Capitolul I. , Anexa nr. 4 a fost modificată de Punctul 2, Articolul I din ORDINUL nr. 856 din 2 mai 2022, publicat în MONITORUL OFICIAL nr. 482 din 13 mai 2022 )
 
 > (la 23-02-2022, Punctul 1.1. din Capitolul I. , Anexa nr. 4 a fost completat de Litera c), Punctul 4, Articolul I din ORDINUL nr. 237 din 18 februarie 2022, publicat în MONITORUL OFICIAL nr. 178 din 23 februarie 2022 )
 

@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 3"
 path: []
-since: "2022-03-28"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/252874"
+since: "2022-05-13"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/255127"
 ---
 
 # Anexa nr. 3
@@ -91,11 +91,11 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 | 77. | Taxa lunară calculată la totalul taxelor de participare încasate lunar, datorată de organizatorii de jocuri de noroc online prevăzuți în Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare | Art. 53 din Ordonanța de urgență a Guvernului nr. 114/2018 privind instituirea unor măsuri în domeniul investițiilor publice și a unor măsuri fiscal-bugetare, modificarea și completarea unor acte normative și prorogarea unor termene |
 | 78. | Abrogată | Abrogată |
 | 79. | Plăți anticipate ale impozitului pentru unele venituri din activități independente, precum și pentru venituri din alte surse prevăzute la art. 114 alin. (2) lit. k^1) din Legea nr. 227/2015, cu modificările și completările ulterioare | art. 68^2, art. 115 alin. (1^2) și art. 132 din Legea nr. 227/2015, cu modificările și completările ulterioare |
-| 80. | Impozit pe venitul suplimentar realizat de producătorii de energie electrică | Legea nr. 259/2021 pentru aprobarea Ordonanței de urgență a Guvernului nr. 118/2021 privind stabilirea unei scheme de compensare pentru consumul de energie electrică și gaze naturale pentru sezonul rece 2021-2022, precum și pentru completarea Ordonanței Guvernului nr. 27/1996 privind acordarea de facilități persoanelor care domiciliază sau lucrează în unele localități din Munții Apuseni și în Rezervația Biosferei «Delta Dunării» |
+| 80. | Impozit pe venitul suplimentar realizat de producătorii de energie electrică | Ordonanța de urgență a Guvernului nr. 27/2022 privind măsurile aplicabile clienților finali din piața de energie electrică și gaze naturale în perioada 1 aprilie 2022-31 martie 2023, precum și pentru modificarea și completarea unor acte normative din domeniul energiei, cu modificările și completările ulterioare |
 | 81. | Redevență obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase | Legea minelor nr. 85/2003, cu modificările și completările ulterioare Hotărârea Guvernului nr. 70/2022 pentru aprobarea Procedurii privind încasarea redevenței obținute prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase |
 | 82. | Redevență obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului, reprezentând terenuri cu destinație agricolă | Ordonanța de urgență a Guvernului nr. 57/2019 privind Codul administrativ, cu modificările și completările ulterioare Hotărârea Guvernului nr. 70/2022 pentru aprobarea Procedurii privind încasarea redevenței obținute prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase |
 | 83 | Impozit pe profit datorat în conformitate cu prevederile art. 40^3 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare | Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
 
 ## Note
 
-> (la 28-03-2022, Anexa nr. 3 a fost modificată de Punctul 1, Articolul I din ORDINUL nr. 449 din 23 martie 2022, publicat în MONITORUL OFICIAL nr. 298 din 28 martie 2022 )
+> (la 13-05-2022, Anexa nr. 3 a fost modificată de Punctul 1, Articolul I din ORDINUL nr. 856 din 2 mai 2022, publicat în MONITORUL OFICIAL nr. 482 din 13 mai 2022 )
