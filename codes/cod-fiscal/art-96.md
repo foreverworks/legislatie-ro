@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "96"
 path: ["Titlul IV","Capitolul V"]
-since: "2021-09-03"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/245564"
+since: "2022-05-20"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/255151"
 ---
 
 # Articolul 96 - Determinarea câștigului net anual/pierderii nete anuale din transferul titlurilor de valoare și orice alte operațiuni cu instrumente financiare, precum și din transferul aurului de investiții
@@ -22,6 +22,9 @@ c) să depună anual, până în ultima zi a lunii februarie inclusiv a anului c
 
 > (la 24-12-2020, sintagma: aurului financiar a fost înlocuită de Alineatul (3), Articolul VI din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
+> Începând cu data de 01-01-2023, potrivit pct. 5 al art. I din LEGEA nr. 142 din 20 mai 2022, publicată în MONITORUL OFICIAL nr. 502 din 23 mai 2022, la articolul 96, denumirea marginală se modifică și va avea următorul cuprins:
+> Determinarea câștigului net anual/pierderii nete anuale din transferul titlurilor de valoare și orice alte operațiuni cu instrumente financiare, care nu sunt efectuate prin entitățile prevăzute la art. 96^1 alin. (1), precum și din transferul aurului de investiții
+
 > (la 24-12-2020, sintagma: aurului financiar a fost înlocuită de Alineatul (3), Articolul VI din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
 > (la 23-03-2018, Alineatul (2) din Articolul 96 , Capitolul V , Titlul IV a fost modificat de Punctul 28, Articolul I din ORDONANȚA DE URGENȚĂ nr. 18 din 15 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
@@ -32,4 +35,8 @@ c) să depună anual, până în ultima zi a lunii februarie inclusiv a anului c
 
 > (la 01-01-2021, Litera c) din Alineatul (3), Articolul 96 , Capitolul V , Titlul IV a fost modificată de Punctul 61, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
+> Începând cu data de 01-01-2023, potrivit pct. 6 al art. I din LEGEA nr. 142 din 20 mai 2022, publicată în MONITORUL OFICIAL nr. 502 din 23 mai 2022, la articolul 92, la articolul 96, alineatele (3) și (4) se abrogă.
+
 > (la 01-01-2021, Alineatul (4) din Articolul 96 , Capitolul V , Titlul IV a fost modificat de Punctul 62, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> Începând cu data de 01-01-2023, potrivit pct. 6 al art. I din LEGEA nr. 142 din 20 mai 2022, publicată în MONITORUL OFICIAL nr. 502 din 23 mai 2022, la articolul 92, la articolul 96, alineatele (3) și (4) se abrogă.

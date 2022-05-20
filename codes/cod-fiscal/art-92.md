@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "92"
 path: ["Titlul IV","Capitolul V"]
-since: "2021-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
+since: "2022-05-20"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/255151"
 ---
 
 # Articolul 92 - Definirea veniturilor din România din transferul titlurilor de valoare
@@ -17,4 +17,5 @@ b) veniturile din operațiuni cu instrumente financiare derivate, astfel cum sun
 
 > (la 24-12-2020, Articolul 92 din Capitolul V , Titlul IV a fost modificat de Punctul 58, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
-> Conform literei d) a alineatului (1) din articolul VII din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, prin derogare de la prevederile art. 4 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, precum și cu modificările și completările aduse prin prezenta lege, prevederile art. I punctele 58, 69, 72, 99, 101, 108, 112, 122, 125 și 130 se aplică începând cu veniturile aferente lunii ianuarie 2021.
+> Începând cu data de 01-01-2023, potrivit pct. 1 al art. I din LEGEA nr. 142 din 20 mai 2022, publicată în MONITORUL OFICIAL nr. 502 din 23 mai 2022, la articolul 92, litera b) se modifică și va avea următorul cuprins:
+> b) veniturile din operațiuni cu instrumente financiare derivate, astfel cum sunt definite la art. 7 pct. 23, realizate printr-un intermediar definit potrivit legislației în materie, rezident fiscal român sau nerezident care are în România un sediu permanent ce are calitatea de intermediar, la care persoana fizică are deschis contul.

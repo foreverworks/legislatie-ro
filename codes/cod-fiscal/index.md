@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2022-04-29"
-document_id: 254039
-source: "https://legislatie.just.ro/Public/DetaliiDocument/254039"
+consolidation: "2022-05-20"
+document_id: 255151
+source: "https://legislatie.just.ro/Public/DetaliiDocument/255151"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2022-04-29. Source: https://legislatie.just.ro/Public/DetaliiDocument/254039
+Legea nr. 227/2015, consolidated form in force from 2022-05-20. Source: https://legislatie.just.ro/Public/DetaliiDocument/255151
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -185,6 +185,8 @@ Legea nr. 227/2015, consolidated form in force from 2022-04-29. Source: https://
 - [Articolul 137 - Categorii de venituri supuse contribuțiilor de asigurări sociale](art-137.md)
 - [Articolul 138 - Cotele de contribuții de asigurări sociale](art-138.md)
 - [Articolul 138^1 - Prevederi speciale pentru domeniul construcțiilor](art-138_1.md)
+- [Articolul 138^2 - Prevederi speciale pentru sectorul agricol](art-138_2.md)
+- [Articolul 138^3 - Prevederi specifice sectorului agricol](art-138_3.md)
 - [Articolul 139 - Baza de calcul al contribuției de asigurări sociale în cazul persoanelor fizice care realizează venituri din salarii sau asimilate salariilor](art-139.md)
 - [Articolul 139^1 - Baza anuală de calcul al contribuției de asigurări sociale datorate pentru venituri asimilate salariilor pentru activitatea desfășurată în străinătate](art-139_1.md)
 - [Articolul 140 - Baza de calcul al contribuției de asigurări sociale datorate de angajatori sau persoane asimilate acestora](art-140.md)

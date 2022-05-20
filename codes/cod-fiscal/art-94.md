@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "94"
 path: ["Titlul IV","Capitolul V"]
-since: "2021-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
+since: "2022-05-20"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/255151"
 ---
 
 # Articolul 94 - Determinarea câștigului/pierderii din transferul titlurilor de valoare, altele decât instrumentele financiare derivate, precum și din transferul aurului de investiții
@@ -42,3 +42,12 @@ f) la momentul încheierii tranzacției, pe baza documentelor justificative, în
 > (la 24-12-2020, Alineatul (3) din Articolul 94 , Capitolul V , Titlul IV a fost modificat de Punctul 60, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
 > (la 24-12-2020, sintagma: aur financiar a fost înlocuită de Alineatul (3), Articolul VI din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> Începând cu data de 01-01-2023, potrivit pct. 2 al art. I din LEGEA nr. 142 din 20 mai 2022, publicată în MONITORUL OFICIAL nr. 502 din 23 mai 2022, la articolul 94, alineatul (10) se modifică și va avea următorul cuprins:
+> (10) Determinarea câștigului/pierderii din transferul titlurilor de valoare, altele decât instrumentele financiare derivate, se efectuează, după caz:
+> a) la data încheierii tranzacției, pe baza documentelor justificative, de către entitățile prevăzute la art. 96^1 alin. (1), dacă operațiunea se efectuează prin una dintre entitățile prevăzute la art. 96^1 alin. (1);
+> b) la data efectuării plăților prețului tranzacției, pe baza documentelor justificative, de către beneficiarul de venit, dacă operațiunea nu se efectuează prin una dintre entitățile prevăzute la art. 96^1 alin. (1);
+> c) la data încheierii tranzacției de vânzare în lipsă, indiferent de modalitatea prin care se realizează decontarea acesteia, de către entitățile prevăzute la art. 96^1 alin. (1), pe baza documentelor justificative, în cazul tranzacțiilor de vânzare în lipsă. Dacă tranzacția nu se efectuează prin una dintre entitățile prevăzute la art. 96^1 alin. (1), determinarea câștigului/pierderii se efectuează de către beneficiarul de venit, pe baza documentelor justificative;
+> d) la data plății comisionului aferent operațiunii de împrumut de valori mobiliare prevăzute în contractul de împrumut, în cazul operațiunii de împrumut de valori mobiliare. Determinarea câștigului se face de către entitățile prevăzute la art. 96^1 alin. (1), pe baza documentelor justificative. Dacă operațiunea nu se efectuează prin una dintre entitățile prevăzute la art. 96^1 alin. (1), determinarea câștigului se efectuează de către beneficiarul de venit, pe baza documentelor justificative;
+> e) la data stabilirii valorii de răscumpărat a titlurilor de participare, în cazul răscumpărării titlurilor de participare la organismele de plasament colectiv, de către entitățile prevăzute la art. 96^1 alin. (1). Dacă operațiunea nu se efectuează prin una dintre entitățile prevăzute la art. 96^1 alin. (1), obligația determinării câștigului/pierderii revine beneficiarului de venit;
+> f) la momentul încheierii tranzacției, pe baza documentelor justificative, în cazul transferului dreptului de proprietate asupra titlurilor de participare la organismele de plasament colectiv ca urmare a tranzacționării acestora pe piețe reglementate sau sisteme alternative de tranzacționare, de către entitățile prevăzute la art. 96^1 alin. (1). Dacă tranzacția nu se efectuează prin una dintre entitățile prevăzute la art. 96^1 alin. (1), obligația determinării câștigului/pierderii revine beneficiarului de venit.
