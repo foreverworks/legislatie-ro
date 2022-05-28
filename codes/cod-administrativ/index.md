@@ -2,14 +2,14 @@
 code: "cod-administrativ"
 title: "Codul administrativ"
 act: "OUG nr. 57/2019"
-consolidation: "2022-01-13"
-document_id: 249654
-source: "https://legislatie.just.ro/Public/DetaliiDocument/249654"
+consolidation: "2022-05-28"
+document_id: 255242
+source: "https://legislatie.just.ro/Public/DetaliiDocument/255242"
 ---
 
 # Codul administrativ
 
-OUG nr. 57/2019, consolidated form in force from 2022-01-13. Source: https://legislatie.just.ro/Public/DetaliiDocument/249654
+OUG nr. 57/2019, consolidated form in force from 2022-05-28. Source: https://legislatie.just.ro/Public/DetaliiDocument/255242
 
 - [Articolul 1 - Obiectul de reglementare](art-1.md)
 - [Articolul 2 - Autoritățile administrației publice centrale](art-2.md)
@@ -304,6 +304,7 @@ OUG nr. 57/2019, consolidated form in force from 2022-01-13. Source: https://leg
 - [Articolul 291 - Acceptarea donațiilor și a legatelor](art-291.md)
 - [Articolul 292 - Trecerea unui bun din domeniul public al statului în domeniul public al unei unități administrativ-teritoriale](art-292.md)
 - [Articolul 292^1 - Procedura de trecere a unui bun din domeniul public al statului, neînscris în cartea funciară, în domeniul public al unei unități administrativ-teritoriale](art-292_1.md)
+- [Articolul 292^2](art-292_2.md)
 - [Articolul 293 - Trecerea unui bun din domeniul public al unei unități administrativ-teritoriale în domeniul public al statului](art-293.md)
 - [Articolul 294 - Trecerea unui bun din domeniul public al unei unități administrativ-teritoriale în domeniul public al altei unități administrativ-teritoriale](art-294.md)
 - [Articolul 295 - Trecerea unui bun din domeniul public al unui județ în domeniul public al altui județ limitrof](art-295.md)
@@ -623,6 +624,7 @@ OUG nr. 57/2019, consolidated form in force from 2022-01-13. Source: https://leg
 - [Articolul 608](art-608.md)
 - [Articolul 609](art-609.md)
 - [Articolul 610](art-610.md)
+- [Articolul 610^1](art-610_1.md)
 - [Articolul 611](art-611.md)
 - [Articolul 612](art-612.md)
 - [Articolul 613](art-613.md)
