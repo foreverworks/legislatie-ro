@@ -2,14 +2,14 @@
 code: "cod-penal"
 title: "Codul penal"
 act: "Legea nr. 286/2009"
-consolidation: "2022-05-30"
-document_id: 255278
-source: "https://legislatie.just.ro/Public/DetaliiDocument/255278"
+consolidation: "2022-06-09"
+document_id: 255329
+source: "https://legislatie.just.ro/Public/DetaliiDocument/255329"
 ---
 
 # Codul penal
 
-Legea nr. 286/2009, consolidated form in force from 2022-05-30. Source: https://legislatie.just.ro/Public/DetaliiDocument/255278
+Legea nr. 286/2009, consolidated form in force from 2022-06-09. Source: https://legislatie.just.ro/Public/DetaliiDocument/255329
 
 - [Articolul 1 - Legalitatea incriminării](art-1.md)
 - [Articolul 2 - Legalitatea sancțiunilor de drept penal](art-2.md)
@@ -386,7 +386,7 @@ Legea nr. 286/2009, consolidated form in force from 2022-05-30. Source: https://
 - [Articolul 366 - Sancționarea tentativei](art-366.md)
 - [Articolul 367 - Constituirea unui grup infracțional organizat](art-367.md)
 - [Articolul 368 - Instigarea publică](art-368.md)
-- [Articolul 369 - Incitarea la ură sau discriminare](art-369.md)
+- [Articolul 369 - Incitarea la violență, ură sau discriminare](art-369.md)
 - [Articolul 370 - Încercarea de a determina săvârșirea unei infracțiuni](art-370.md)
 - [Articolul 371 - Tulburarea ordinii și liniștii publice](art-371.md)
 - [Articolul 372 - Portul sau folosirea fără drept de obiecte periculoase](art-372.md)
