@@ -2,14 +2,14 @@
 code: "cod-procedura-penala"
 title: "Codul de procedură penală"
 act: "Legea nr. 135/2010"
-consolidation: "2022-05-24"
-document_id: 254135
-source: "https://legislatie.just.ro/Public/DetaliiDocument/254135"
+consolidation: "2022-06-11"
+document_id: 255204
+source: "https://legislatie.just.ro/Public/DetaliiDocument/255204"
 ---
 
 # Codul de procedură penală
 
-Legea nr. 135/2010, consolidated form in force from 2022-05-24. Source: https://legislatie.just.ro/Public/DetaliiDocument/254135
+Legea nr. 135/2010, consolidated form in force from 2022-06-11. Source: https://legislatie.just.ro/Public/DetaliiDocument/255204
 
 - [Articolul 1 - Normele de procedură penală și scopul acestora](art-1.md)
 - [Articolul 2 - Legalitatea procesului penal](art-2.md)
@@ -491,7 +491,7 @@ Legea nr. 135/2010, consolidated form in force from 2022-05-24. Source: https://
 - [Articolul 462 - Soluțiile după rejudecare](art-462.md)
 - [Articolul 463 - Calea de atac](art-463.md)
 - [Articolul 464 - Efectele respingerii cererii de revizuire](art-464.md)
-- [Articolul 465 - Revizuirea în cazul hotărârilor Curții Europene a Drepturilor Omului](art-465.md)
+- [Articolul 465 - Revizuirea în cazul hotărârilor și avizelor Curții Europene a Drepturilor Omului](art-465.md)
 - [Articolul 466 - Redeschiderea procesului penal în cazul judecării în lipsa persoanei condamnate](art-466.md)
 - [Articolul 467 - Cererea de redeschidere a procesului penal](art-467.md)
 - [Articolul 468 - Măsurile premergătoare](art-468.md)
