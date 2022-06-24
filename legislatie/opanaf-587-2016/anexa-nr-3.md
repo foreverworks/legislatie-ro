@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 3"
 path: []
-since: "2022-05-13"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/255127"
+since: "2022-06-24"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/256248"
 ---
 
 # Anexa nr. 3
@@ -95,7 +95,9 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 | 81. | Redevență obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase | Legea minelor nr. 85/2003, cu modificările și completările ulterioare Hotărârea Guvernului nr. 70/2022 pentru aprobarea Procedurii privind încasarea redevenței obținute prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase |
 | 82. | Redevență obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului, reprezentând terenuri cu destinație agricolă | Ordonanța de urgență a Guvernului nr. 57/2019 privind Codul administrativ, cu modificările și completările ulterioare Hotărârea Guvernului nr. 70/2022 pentru aprobarea Procedurii privind încasarea redevenței obținute prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase |
 | 83 | Impozit pe profit datorat în conformitate cu prevederile art. 40^3 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare | Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
+| 84 | Taxă datorată Comitetului Olimpic și Sportiv Român | Legea nr. 30/2022 pentru modificarea și completarea art. 13 din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc și pentru completarea art. 20^2 alin. (3) din Legea educației fizice și sportului nr. 69/2000 |
+| 85 | Taxă datorată Comitetului Național Paralimpic | Legea nr. 30/2022 pentru modificarea și completarea art. 13 din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc și pentru completarea art. 20^2 alin. (3) din Legea educației fizice și sportului nr. 69/2000 |
 
 ## Note
 
-> (la 13-05-2022, Anexa nr. 3 a fost modificată de Punctul 1, Articolul I din ORDINUL nr. 856 din 2 mai 2022, publicat în MONITORUL OFICIAL nr. 482 din 13 mai 2022 )
+> (la 24-06-2022, Anexa nr. 3 a fost modificată de Punctul 1, Articolul I din ORDINUL nr. 1.150 din 23 iunie 2022, publicat în MONITORUL OFICIAL nr. 619 din 24 iunie 2022 )

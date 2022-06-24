@@ -2,14 +2,14 @@
 code: "opanaf-587-2016"
 title: "Ordinul privind formularele 100 și 710"
 act: "OPANAF nr. 587/2016"
-consolidation: "2022-05-13"
-document_id: 255127
-source: "https://legislatie.just.ro/Public/DetaliiDocument/255127"
+consolidation: "2022-06-24"
+document_id: 256248
+source: "https://legislatie.just.ro/Public/DetaliiDocument/256248"
 ---
 
 # Ordinul privind formularele 100 și 710
 
-OPANAF nr. 587/2016, consolidated form in force from 2022-05-13. Source: https://legislatie.just.ro/Public/DetaliiDocument/255127
+OPANAF nr. 587/2016, consolidated form in force from 2022-06-24. Source: https://legislatie.just.ro/Public/DetaliiDocument/256248
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
