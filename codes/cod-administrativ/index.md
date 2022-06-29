@@ -2,14 +2,14 @@
 code: "cod-administrativ"
 title: "Codul administrativ"
 act: "OUG nr. 57/2019"
-consolidation: "2022-05-28"
-document_id: 255242
-source: "https://legislatie.just.ro/Public/DetaliiDocument/255242"
+consolidation: "2022-06-29"
+document_id: 256304
+source: "https://legislatie.just.ro/Public/DetaliiDocument/256304"
 ---
 
 # Codul administrativ
 
-OUG nr. 57/2019, consolidated form in force from 2022-05-28. Source: https://legislatie.just.ro/Public/DetaliiDocument/255242
+OUG nr. 57/2019, consolidated form in force from 2022-06-29. Source: https://legislatie.just.ro/Public/DetaliiDocument/256304
 
 - [Articolul 1 - Obiectul de reglementare](art-1.md)
 - [Articolul 2 - Autoritățile administrației publice centrale](art-2.md)
@@ -313,6 +313,7 @@ OUG nr. 57/2019, consolidated form in force from 2022-05-28. Source: https://leg
 - [Articolul 298 - Prerogative](art-298.md)
 - [Articolul 299 - Conținutul actului prin care se constituie dreptul de administrare](art-299.md)
 - [Articolul 300 - Drepturi și obligații](art-300.md)
+- [Articolul 300^1](art-300_1.md)
 - [Articolul 301 - Radierea dreptului de administrare](art-301.md)
 - [Articolul 302 - Obiectul dreptului de concesiune](art-302.md)
 - [Articolul 303 - Titularii dreptului de concesiune](art-303.md)
