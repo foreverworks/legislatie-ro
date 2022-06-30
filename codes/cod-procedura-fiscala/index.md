@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2022-05-18"
-document_id: 255170
-source: "https://legislatie.just.ro/Public/DetaliiDocument/255170"
+consolidation: "2022-06-30"
+document_id: 256345
+source: "https://legislatie.just.ro/Public/DetaliiDocument/256345"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2022-05-18. Source: https://legislatie.just.ro/Public/DetaliiDocument/255170
+Legea nr. 207/2015, consolidated form in force from 2022-06-30. Source: https://legislatie.just.ro/Public/DetaliiDocument/256345
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
@@ -75,7 +75,7 @@ Legea nr. 207/2015, consolidated form in force from 2022-05-18. Source: https://
 - [Articolul 60 - Obligații declarative cu privire la rezidenții altor state membre ale Uniunii Europene](art-60.md)
 - [Articolul 61 - Obligația instituțiilor de credit, instituțiilor de plată și instituțiilor emitente de monedă electronică de a furniza informații](art-61.md)
 - [Articolul 61^1 - Registrul central electronic pentru conturi de plăți și conturi bancare](art-61_1.md)
-- [Articolul 62 - Obligația instituțiilor financiare de a furniza informații privind contribuabilii nerezidenți](art-62.md)
+- [Articolul 62 - Obligația instituțiilor financiare raportoare de a furniza informații privind conturile financiare ale contribuabililor nerezidenți](art-62.md)
 - [Articolul 62^1 - Accesul organului fiscal central la informații privind combaterea spălării banilor](art-62_1.md)
 - [Articolul 63 - Expertiza](art-63.md)
 - [Articolul 64 - Prezentarea de înscrisuri](art-64.md)
@@ -424,7 +424,7 @@ Legea nr. 207/2015, consolidated form in force from 2022-05-18. Source: https://
 - [Articolul 352 - Aplicarea legii noi și ultraactivarea legii vechi](art-352.md)
 - [Articolul 353 - Intrarea în vigoare](art-353.md)
 - [Articolul 354 - Abrogări](art-354.md)
-- [Anexa nr. 1 - NORME](anexa-nr-1.md)
-- [Anexa nr. 2 - NORME SUPLIMENTARE](anexa-nr-2.md)
+- [Anexa nr. 1](anexa-nr-1.md)
+- [Anexa nr. 2](anexa-nr-2.md)
 - [Anexa nr. 3](anexa-nr-3.md)
 - [Anexa nr. 4](anexa-nr-4.md)
