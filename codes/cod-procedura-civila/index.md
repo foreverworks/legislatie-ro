@@ -2,14 +2,14 @@
 code: "cod-procedura-civila"
 title: "Codul de procedură civilă"
 act: "Legea nr. 134/2010"
-consolidation: "2022-06-11"
-document_id: 255192
-source: "https://legislatie.just.ro/Public/DetaliiDocument/255192"
+consolidation: "2022-07-02"
+document_id: 255367
+source: "https://legislatie.just.ro/Public/DetaliiDocument/255367"
 ---
 
 # Codul de procedură civilă
 
-Legea nr. 134/2010, consolidated form in force from 2022-06-11. Source: https://legislatie.just.ro/Public/DetaliiDocument/255192
+Legea nr. 134/2010, consolidated form in force from 2022-07-02. Source: https://legislatie.just.ro/Public/DetaliiDocument/255367
 
 - [Articolul 1 - Obiectul și scopul Codului de procedură civilă](art-1.md)
 - [Articolul 2 - Aplicabilitatea generală a Codului de procedură civilă](art-2.md)
@@ -165,6 +165,7 @@ Legea nr. 134/2010, consolidated form in force from 2022-06-11. Source: https://
 - [Articolul 152 - Cererea greșit denumită](art-152.md)
 - [Articolul 153 - Obligația de a cita părțile](art-153.md)
 - [Articolul 154 - Organe competente și modalități de comunicare](art-154.md)
+- [Articolul 154^1 - Comunicarea hotărârilor judecătorești](art-154_1.md)
 - [Articolul 155 - Locul citării](art-155.md)
 - [Articolul 156 - Obligația alegerii locului citării](art-156.md)
 - [Articolul 157 - Cuprinsul citației](art-157.md)
