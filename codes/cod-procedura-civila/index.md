@@ -2,14 +2,14 @@
 code: "cod-procedura-civila"
 title: "Codul de procedură civilă"
 act: "Legea nr. 134/2010"
-consolidation: "2022-07-02"
-document_id: 255367
-source: "https://legislatie.just.ro/Public/DetaliiDocument/255367"
+consolidation: "2022-07-11"
+document_id: 256300
+source: "https://legislatie.just.ro/Public/DetaliiDocument/256300"
 ---
 
 # Codul de procedură civilă
 
-Legea nr. 134/2010, consolidated form in force from 2022-07-02. Source: https://legislatie.just.ro/Public/DetaliiDocument/255367
+Legea nr. 134/2010, consolidated form in force from 2022-07-11. Source: https://legislatie.just.ro/Public/DetaliiDocument/256300
 
 - [Articolul 1 - Obiectul și scopul Codului de procedură civilă](art-1.md)
 - [Articolul 2 - Aplicabilitatea generală a Codului de procedură civilă](art-2.md)
@@ -536,8 +536,8 @@ Legea nr. 134/2010, consolidated form in force from 2022-07-02. Source: https://
 - [Articolul 521 - Conținutul și efectele hotărârii](art-521.md)
 - [Articolul 522 - Subiectele contestației și motivele ei](art-522.md)
 - [Articolul 523 - Retragerea contestației](art-523.md)
-- [Articolul 524 - Forma contestației. Procedura înaintea instanței care judecă procesul](art-524.md)
-- [Articolul 525 - Procedura de soluționare a plângerii](art-525.md)
+- [Articolul 524 - Forma contestației](art-524.md)
+- [Articolul 525 - Competența. Procedura de soluționare](art-525.md)
 - [Articolul 526 - Sancționarea contestatorului de rea-credință](art-526.md)
 - [Articolul 527 - Domeniu de aplicare](art-527.md)
 - [Articolul 528 - Competența](art-528.md)
