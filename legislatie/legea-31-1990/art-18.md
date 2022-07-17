@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "18"
 path: ["Titlul II","Capitolul II"]
-since: "2018-08-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/202991"
+since: "2022-07-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257120"
 ---
 
 # Articolul 18
@@ -17,3 +17,6 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/202991"
 ## Note
 
 > (la 01-12-2006, Alin. (1) al art. 18 a fost modificat de pct. 15 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006. )
+
+> Începând cu data de 26-11-2022, în conformitate cu prevederile punctului 11 al articolului 129 coroborate cu dispozițiile alineatului (1) al articolului 141, Secțiunea a 10-a, Capitolul IV din LEGEA nr. 265 din 22 iulie 2022, publicată în MONITORUL OFICIAL nr. 750 din 26 iulie 2022, alineatul (3) al articolului 18 se va modifica și, va avea următorul cuprins:
+> (3) Registratorul de registrul comerțului dispune înregistrarea în registrul comerțului a prospectului de emisiune.

@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "93"
 path: ["Titlul III","Capitolul IV","Secțiunea I"]
-since: "2018-08-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/202991"
+since: "2022-07-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257120"
 ---
 
 # Articolul 93
@@ -21,5 +21,8 @@ d) avantajele acordate fondatorilor.
 ## Note
 
 > (la 01-12-2006, Alin. (1) al art. 93 a fost modificat de pct. 41 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006. )
+
+> Începând cu data de 26-11-2022, în conformitate cu prevederile punctului 32 al articolului 129 coroborate cu dispozițiile alineatului (1) al articolului 141, Secțiunea a 10-a, Capitolul IV din LEGEA nr. 265 din 22 iulie 2022, publicată în MONITORUL OFICIAL nr. 750 din 26 iulie 2022, litera b) a alineatului (2) al articolului 93 se va modifica și, va avea următorul cuprins:
+> b) data actului constitutiv, numărul de ordine din registrul comerțului și codul unic de înregistrare;
 
 > (la 01-12-2006, Alin. (4) al art. 93 a fost modificat de pct. 41 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006. )

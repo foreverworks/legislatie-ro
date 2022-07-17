@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "46"
 path: ["Titlul II","Capitolul IV"]
-since: "2017-07-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/169689"
+since: "2022-07-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257120"
 ---
 
 # Articolul 46
@@ -15,3 +15,5 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/169689"
 ## Note
 
 > *) Art. 61, respectiv art. 531 din actualul Cod de procedură civilă din 1 iulie 2010, republicat în MONITORUL OFICIAL nr. 247 din 10 aprilie 2015.
+
+> Începând cu data de 26-11-2022, în conformitate cu prevederile punctului 22 al articolului 129 coroborate cu dispozițiile alineatului (1) al articolului 141, Secțiunea a 10-a, Capitolul IV din LEGEA nr. 265 din 22 iulie 2022, publicată în MONITORUL OFICIAL nr. 750 din 26 iulie 2022, articolul 46 se abrogă.
