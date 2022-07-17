@@ -2,9 +2,9 @@
 code: "cod-insolventei"
 kind: "article"
 article: "58"
-path: ["Titlul II","Capitolul I","Secțiunea a 2-a","Paragraful § 5."]
-since: "2020-07-11"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/227270"
+path: ["Titlul II","Capitolul I","Secțiunea a 2-a","§ 5."]
+since: "2022-07-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
 ---
 
 # Articolul 58
@@ -22,9 +22,13 @@ i) sesizarea de urgență a judecătorului-sindic în cazul în care constată c
 j) denunțarea unor contracte încheiate de debitor;
 k) verificarea creanțelor și, atunci când este cazul, formularea de obiecțiuni la acestea, notificarea creditorilor în cazul neînscrierii sau înscrierii parțiale a creanțelor, precum și întocmirea tabelelor de creanțe;
 l) încasarea creanțelor, urmărirea încasării creanțelor referitoare la bunurile din averea debitorului sau la sumele de bani transferate de către debitor înainte de deschiderea procedurii, formularea și susținerea acțiunilor în pretenții pentru încasarea creanțelor debitorului, pentru aceasta putând angaja avocați;
-m) încheierea de tranzacții, descărcarea de datorii, descărcarea fideijusorilor, renunțarea la garanții reale, cu condiția confirmării acestor operațiuni de către judecătorul-sindic;
+m) încheierea de tranzacții, descărcarea de obligații, descărcarea fidejusorilor, renunțarea la garanții reale, cu condiția confirmării acestor operațiuni de către judecătorul-sindic;
 n) sesizarea judecătorului-sindic în legătură cu orice problemă care ar cere o soluționare de către acesta;
 o) inventarierea bunurilor debitorului;
 p) dispunerea evaluării bunurilor debitorului, astfel încât aceasta să fie realizată până la data stabilită pentru depunerea tabelului definitiv al creanțelor;
 q) transmiterea spre publicare în BPI a unui anunț cu privire la depunerea la dosar a raportului de evaluare, în termen de două zile de la depunere.
 (2) Judecătorul-sindic poate stabili în sarcina administratorului judiciar, prin încheiere, orice alte atribuții în afara celor prevăzute la alin. (1), cu excepția celor prevăzute de lege în competența exclusivă a acestuia.
+
+## Note
+
+> (la 17-07-2022, Litera m) din Alineatul (1) , Articolul 58 , Paragraful § 5. , Sectiunea a 2-a , Capitolul I , Titlul II a fost modificată de Punctul 63, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )

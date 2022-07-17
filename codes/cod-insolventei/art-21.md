@@ -3,15 +3,14 @@ code: "cod-insolventei"
 kind: "article"
 article: "21"
 path: ["Titlul I","Capitolul III","Secțiunea 1"]
-since: "2015-12-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/173886"
+since: "2022-07-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
 ---
 
 # Articolul 21
 
-(1) Adunarea creditorilor concordatari are următoarele atribuții:
-a) aprobă rapoartele administratorului concordatar privitoare la activitatea debitorului și la îndeplinirea obligațiilor asumate prin concordat;
-b) desemnează reprezentantul creditorilor;
-c) este titularul acțiunii în rezoluțiune a concordatului preventiv.
-(2) În cursul derulării procedurii, adunarea creditorilor concordatari poate fi convocată de administratorul concordatar, din oficiu sau la cererea creditorilor reprezentând cel puțin 10% din valoarea totală a creanțelor concordatare.
-(3) Adunarea creditorilor concordatari adoptă hotărâri cu majoritatea de voturi stabilită prin raportare la valoarea creanțelor creditorilor concordatari prezenți.
+Dacă unul sau mai mulți creditori deținând cel puțin 30% din valoarea totală a creanțelor afectate de planul de restructurare solicită convocarea creditorilor într-o ședință colectivă, administratorul concordatar este obligat să îi convoace în termen de maximum 5 zile de la data primirii cererii. Convocarea este transmisă creditorilor prin mijloace de comunicare rapidă și care asigură confirmarea primirii acesteia.
+
+## Note
+
+> (la 17-07-2022, Articolul 21 din Sectiunea 1 , Capitolul III , Titlul I a fost modificat de Punctul 37, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )

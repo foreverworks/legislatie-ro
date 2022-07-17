@@ -3,20 +3,24 @@ code: "cod-insolventei"
 kind: "article"
 article: "19"
 path: ["Titlul I","Capitolul III","Secțiunea 1"]
-since: "2015-12-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/173886"
+since: "2022-07-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
 ---
 
 # Articolul 19
 
-Atribuțiile administratorului concordatar sunt următoarele:
-a) întocmește tabelul creditorilor, care include și creditorii contestați sau ale căror creanțe sunt în litigiu, și tabelul creditorilor concordatari; o creanță a unui creditor cu mai mulți debitori solidari aflați în procedură de concordat va fi înscrisă în toate tablourile creditorilor cu valoarea nominală a creanței deținute până ce aceasta va fi complet acoperită;
-b) elaborează, împreună cu debitorul, oferta de concordat, cu elementele componente ale acesteia, respectiv proiectul de concordat și planul de redresare;
-c) face demersuri pentru soluționarea pe cale amiabilă a oricărei dispute între debitor și creditori ori între creditori;
-d) solicită judecătorului-sindic omologarea concordatului preventiv;
-e) supraveghează îndeplinirea obligațiilor asumate de către debitor prin concordatul preventiv;
-f) informează, de urgență, adunarea creditorilor concordatari asupra neîndeplinirii sau îndeplinirii necorespunzătoare de către debitor a obligațiilor sale;
-g) întocmește și transmite adunării creditorilor concordatari rapoarte lunare sau trimestriale asupra activității sale și a debitorului; raportul administratorului concordatar va conține și opinia acestuia privind existența sau, după caz, inexistența unor motive de rezoluțiune a concordatului preventiv;
-h) convoacă adunarea creditorilor concordatari;
-i) cere instanței închiderea procedurii concordatului preventiv;
-j) îndeplinește orice alte atribuții prevăzute de prezentul capitol, instituite prin concordatul preventiv ori stabilite de judecătorul-sindic.
+Principalele atribuții ale administratorului concordatar sunt următoarele:
+a) întocmește raportul privind starea de dificultate a debitorului, lista creanțelor și lista creanțelor în litigiu;
+b) elaborează sau, după caz, asistă debitorul în elaborarea planului de restructurare;
+c) asistă debitorul sau, la cererea acestuia, negociază planul de restructurare și face demersuri pentru soluționarea pe cale amiabilă a oricărei dispute între debitor și creditori ori între creditori;
+d) poate solicita judecătorului-sindic verificarea legalității constituirii categoriilor și subcategoriilor de creanțe;
+e) convoacă, dacă este cazul, ședințe colective ale creditorilor titulari ai unor creanțe afectate și întocmește procesul-verbal al acestora;
+f) supraveghează îndeplinirea obligațiilor asumate de către debitor prin planul de restructurare;
+g) întocmește, depune la dosarul cauzei și transmite creditorilor afectați rapoarte trimestriale asupra activității sale și a debitorului;
+h) monitorizează și, dacă este cazul, asistă debitorul la implementarea planului de restructurare prin orice acțiuni prevăzute prin acesta sau care sunt necesare în vederea realizării planului, cum ar fi: măsuri operaționale, valorificare de active, valorificarea întreprinderii sau a unei părți din aceasta ca ansamblu independent;
+i) solicită instanței închiderea procedurii concordatului preventiv;
+j) îndeplinește orice alte atribuții prevăzute de prezentul capitol, instituite prin planul de restructurare ori stabilite de judecătorul-sindic.
+
+## Note
+
+> (la 17-07-2022, Articolul 19 din Sectiunea 1 , Capitolul III , Titlul I a fost modificat de Punctul 35, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )

@@ -2,9 +2,9 @@
 code: "cod-insolventei"
 kind: "article"
 article: "45"
-path: ["Titlul II","Capitolul I","Secțiunea a 2-a","Paragraful § 2."]
-since: "2022-05-09"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/254159"
+path: ["Titlul II","Capitolul I","Secțiunea a 2-a","§ 2."]
+since: "2022-07-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
 ---
 
 # Articolul 45

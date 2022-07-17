@@ -2,9 +2,9 @@
 code: "cod-insolventei"
 kind: "article"
 article: "64"
-path: ["Titlul II","Capitolul I","Secțiunea a 2-a","Paragraful § 6."]
-since: "2020-07-11"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/227270"
+path: ["Titlul II","Capitolul I","Secțiunea a 2-a","§ 6."]
+since: "2022-07-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
 ---
 
 # Articolul 64
@@ -19,6 +19,10 @@ f) verificarea creanțelor și, atunci când este cazul, formularea de obiecțiu
 g) urmărirea încasării creanțelor din averea debitorului, rezultate din transferul de bunuri sau de sume de bani efectuat de acesta înaintea deschiderii procedurii, încasarea creanțelor, formularea și susținerea acțiunilor în pretenții pentru încasarea creanțelor debitorului, pentru aceasta putând angaja avocați;
 h) primirea plăților pe seama debitorului și consemnarea lor în contul averii debitorului;
 i) vânzarea bunurilor din averea debitorului, potrivit prevederilor prezentei legi;
-j) sub condiția confirmării de către judecătorul-sindic, încheierea de tranzacții, descărcarea de datorii, descărcarea fideijusorilor, renunțarea la garanții reale;
+j) sub condiția confirmării de către judecătorul-sindic, încheierea de tranzacții, descărcarea de obligații, descărcarea fidejusorilor, renunțarea la garanții reale;
 k) sesizarea judecătorului-sindic cu orice problemă care ar cere o soluționare de către acesta;
 l) orice alte atribuții stabilite prin încheiere de către judecătorul-sindic.
+
+## Note
+
+> (la 17-07-2022, Litera j) din Articolul 64 , Paragraful § 6. , Sectiunea a 2-a , Capitolul I , Titlul II a fost modificată de Punctul 66, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )

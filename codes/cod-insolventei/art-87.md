@@ -2,9 +2,9 @@
 code: "cod-insolventei"
 kind: "article"
 article: "87"
-path: ["Titlul II","Capitolul I","Secțiunea a 3-a","Paragraful § 2."]
-since: "2020-07-11"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/227270"
+path: ["Titlul II","Capitolul I","Secțiunea a 3-a","§ 2."]
+since: "2022-07-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
 ---
 
 # Articolul 87
@@ -16,4 +16,8 @@ b) sub conducerea administratorului judiciar, dacă debitorului i s-a ridicat dr
 (3) În cazul propunerilor de înstrăinare a bunurilor din averea debitorului grevate de cauze de preferință, creditorul titular are următoarele drepturi:
 a) dreptul de a beneficia de o protecție corespunzătoare a creanței sale, potrivit prevederilor art. 78;
 b) dreptul de a beneficia de distribuiri de sume în condițiile art. 159 alin. (1) pct. 3 și art. 161 pct. 1, în condițiile în care nu poate beneficia de o protecție corespunzătoare a creanței, beneficiind de o cauză de preferință, conform prevederilor art. 78.
-(4) Finanțările acordate debitorului în perioada de observație în vederea desfășurării activităților curente, cu aprobarea adunării creditorilor, beneficiază de prioritate la restituire, potrivit prevederilor art. 159 alin. (1) pct. 2 sau, după caz, potrivit prevederilor art. 161 pct. 2. Aceste finanțări se vor garanta, în principal, prin afectarea unor bunuri sau drepturi care nu formează obiectul unor cauze de preferință, iar în subsidiar, dacă nu există astfel de bunuri sau drepturi disponibile, cu acordul creditorilor beneficiari ai respectivelor cauze de preferință. În ipoteza în care acordul acestor creditori nu va fi obținut, prioritatea la restituire a acestor creanțe, prevăzută de art. 159 alin. (1) pct. 2, va diminua regimul de îndestulare al creditorilor beneficiari ai cauzelor de preferință, proporțional, prin raportare la întreaga valoare a bunurilor sau drepturilor care formează obiectul acestor cauze de preferință. În cazul inexistenței sau al insuficienței bunurilor care să fie grevate de cauze de preferință în favoarea creditorilor ce acordă finanțare în perioada de observație în vederea desfășurării activităților curente, pentru partea negarantată a creanței, aceștia vor beneficia de prioritate potrivit prevederilor art. 161 pct. 2.
+(4) Finanțările intermediare acordate debitorului, cu aprobarea adunării creditorilor, beneficiază de prioritate la restituire, potrivit prevederilor art. 159 alin. (1) pct. 2 sau, după caz, potrivit prevederilor art. 161 pct. 2. Aceste finanțări se vor garanta, în principal, prin afectarea unor bunuri sau drepturi care nu formează obiectul unor cauze de preferință, iar în subsidiar, dacă nu există astfel de bunuri sau drepturi disponibile, cu acordul creditorilor beneficiari ai respectivelor cauze de preferință. În ipoteza în care acordul acestor creditori nu va fi obținut, prioritatea la restituire a acestor creanțe, prevăzută la art. 159 alin. (1) pct. 2, va diminua regimul de îndestulare al creditorilor beneficiari ai cauzelor de preferință, proporțional, prin raportare la întreaga valoare a bunurilor sau drepturilor care formează obiectul acestor cauze de preferință. În cazul inexistenței sau al insuficienței bunurilor care să fie grevate de cauze de preferință în favoarea creditorilor ce acordă finanțare intermediară, pentru partea negarantată a creanței, aceștia vor beneficia de prioritate potrivit prevederilor art. 161 pct. 2.
+
+## Note
+
+> (la 17-07-2022, Alineatul (4) din Articolul 87 , Paragraful § 2. , Sectiunea a 3-a , Capitolul I , Titlul II a fost modificat de Punctul 72, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )

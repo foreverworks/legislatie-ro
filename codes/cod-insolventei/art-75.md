@@ -2,9 +2,9 @@
 code: "cod-insolventei"
 kind: "article"
 article: "75"
-path: ["Titlul II","Capitolul I","Secțiunea a 3-a","Paragraful § 2."]
-since: "2022-05-09"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/254159"
+path: ["Titlul II","Capitolul I","Secțiunea a 3-a","§ 2."]
+since: "2022-07-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
 ---
 
 # Articolul 75
@@ -19,7 +19,7 @@ c) procedurile extrajudiciare aflate pe rolul comisiilor sportive din cadrul fed
 (5) În cazul bunurilor debitorului deja adjudecate sau al sumelor indisponibilizate prin proceduri de executare silită până la data deschiderii procedurii, organele de executare vor vira sumele corespunzătoare în contul prevăzut la art. 39 alin. (2), mai puțin onorariul acestora și celelalte cheltuieli de executare efectuate; debitorul își păstrează toate drepturile prevăzute de respectiva procedură.
 (6) Sumele provenite din executările silite vor fi plătite de administratorul judiciar/lichidatorul judiciar către creditorii titulari ai cauzei de preferință asupra bunurilor adjudecate în termen de 30 de zile, chiar și în perioada de observație. Asupra acestor sume nu se vor aplica onorariul și cheltuielile aferente procedurii insolvenței.
 (7) Sumele de bani existente în contul debitorului la data deschiderii procedurii și asupra cărora este constituită o ipotecă mobiliară, precum și garanțiile în numerar (cash colateral) vor fi distribuite la simpla cerere a creditorului de către administratorul judiciar/lichidatorul judiciar creditorului titular al ipotecii mobiliare, pentru acoperirea creanțelor exigibile ale acestuia, în termen de 5 zile de la cererea creditorului. În cazul sumelor aferente unui cont escrow, în caz de opoziție, acestea vor fi transferate în contul prevăzut la art. 39 după verificarea de către judecătorul-sindic a îndeplinirii condițiilor de fond ale contractului.
-(8) Sumele de bani existente în contul debitorului la data deschiderii procedurii și asupra cărora este constituită o ipotecă mobiliară, precum și garanțiile în numerar (cash colateral) vor fi distribuite la simpla cerere a creditorului de către administratorul judiciar/lichidatorul judiciar creditorului titular al ipotecii mobiliare, pentru acoperirea creanțelor exigibile ale acestuia, în termen de 5 zile de la cererea creditorului. În cazul sumelor aferente unui cont escrow, în caz de opoziție, acestea vor fi transferate în contul prevăzut la art. 39 alin. (2) după verificarea de către judecătorul-sindic a îndeplinirii condițiilor de fond ale contractului.
+(8) Abrogat.
 (9) Pentru asigurarea resurselor în vederea continuării activității curente a debitorului în perioada de observație, sumele de bani care fac obiectul cauzelor de preferință prevăzute la acest articol vor putea fi folosite de către administratorul judiciar cu acordul creditorului titular al garanției. În cazul refuzului acestui acord, judecătorul-sindic poate autoriza folosirea acestor sume de bani, cu acordarea în beneficiul creditorului titular al garanției a protecției corespunzătoare, conform prevederilor art. 87 alin. (3).
 
 ## Note
@@ -35,3 +35,5 @@ c) procedurile extrajudiciare aflate pe rolul comisiilor sportive din cadrul fed
 > (la 11-07-2020, Alineatul (4) din Articolul 75 , Sectiunea a 3-a , Capitolul I , Titlul II a fost modificat de Punctul 7, ARTICOLUL UNIC din LEGEA nr. 113 din 8 iulie 2020, publicată în MONITORUL OFICIAL nr. 600 din 08 iulie 2020 )
 
 > Conform pct. 23 al art. unic din LEGEA nr. 113 din 8 iulie 2020, publicată în MONITORUL OFICIAL nr. 600 din 8 iulie 2020, care modifică art. IX din ORDONANȚA DE URGENȚĂ nr. 88 din 27 septembrie 2018, publicată în MONITORUL OFICIAL nr. 840 din 2 octombrie 2018, termenele prevăzute la art. 75 alin. (3) și art. 143 alin. (1) și (3), precum și prevederile art. 75 alin. (4) din Legea nr. 85/2014 privind procedurile de prevenire a insolvenței și de insolvență, publicată în Monitorul Oficial al României, Partea I, nr. 466 din 25 iunie 2014, cu modificările și completările ulterioare, astfel cum au fost modificate prin prezenta ordonanță de urgență, se aplică și pentru cererile de deschidere a procedurii formulate în cadrul proceselor începute după data intrării în vigoare a acesteia, inclusiv celor nesoluționate până la data intrării în vigoare a prezentei ordonanțe de urgență.
+
+> (la 17-07-2022, Alineatul (8) din Articolul 75 , Paragraful § 2. , Sectiunea a 3-a , Capitolul I , Titlul II a fost abrogat de Punctul 69, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )

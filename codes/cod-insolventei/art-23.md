@@ -3,15 +3,24 @@ code: "cod-insolventei"
 kind: "article"
 article: "23"
 path: ["Titlul I","Capitolul III","Secțiunea 1"]
-since: "2015-12-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/173886"
+since: "2022-07-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
 ---
 
 # Articolul 23
 
-(1) Orice debitor aflat în dificultate financiară, mai puțin cei excluși conform prevederilor art. 16, poate introduce la tribunalul competent o cerere de deschidere a procedurii de concordat preventiv. Prin cererea sa, debitorul propune un administrator concordatar provizoriu dintre practicienii în insolvență autorizați potrivit legii.
-(2) Judecătorul-sindic numește administratorul concordatar provizoriu prin încheiere executorie.
-(3) În termen de 30 de zile de la numirea sa, administratorul concordatar elaborează, împreună cu debitorul, lista creditorilor și oferta de concordat preventiv.
-(4) Oferta de concordat preventiv se notifică de către administratorul concordatar provizoriu creditorilor prin mijloace de comunicare rapidă și care asigură posibilitatea confirmării primirii acesteia.
-(5) Oferta de concordat preventiv va fi depusă în dosarul deschis potrivit alin. (1) și, pentru opozabilitate față de terți, se depune la grefa tribunalului, unde va fi înregistrată într-un registru special. Despre depunerea și notificarea acesteia se face mențiune în registrul în care este înregistrat debitorul.
-(6) Oferta de concordat preventiv va cuprinde și proiectul de concordat preventiv, la care se vor anexa declarația debitorului privind starea de dificultate financiară în care se află, precum și lista creditorilor cunoscuți, inclusiv cei ale căror creanțe sunt contestate integral sau parțial, cu precizarea cuantumului și a cauzelor de preferință acceptate de debitor.
+(1) Orice debitor aflat în dificultate, cu excepțiile prevăzute la lit. a), b) și c) ale art. 16, poate introduce la tribunalul competent o cerere de deschidere a procedurii de concordat preventiv.
+(2) Cererea va cuprinde:
+a) raportul administratorului concordatar, care analizează starea de dificultate;
+b) indicarea administratorului concordatar contractat, documentele care îi atestă acestuia calitatea de practician în insolvență activ și asigurarea profesională valabilă;
+c) declarația debitorului potrivit căreia acesta nu se află în una dintre situațiile prevăzute la lit. a) și b) ale art. 16.
+(3) O procedură de concordat preventiv va putea fi deschisă și la cererea unuia sau mai multor creditori care dețin o creanță certă și lichidă, cu condiția obținerii acordului prealabil al debitorului aflat în dificultate. Cererea va fi însoțită de următoarele documente:
+a) acordul debitorului, exprimat în scris, împreună cu indicarea practicianului ales de acesta;
+b) justificarea dificultății, prin raportul administratorului concordatar, fie de către debitor, fie de către creditorul care formulează cererea;
+c) declarația debitorului potrivit căreia acesta nu se află în una dintre situațiile prevăzute la lit. a), b) și c) ale art. 16.
+(4) În cazul în care creditorul are acordul debitorului, dar lipsesc celelalte documente care trebuie să însoțească cererea, judecătorul-sindic poate acorda un termen pentru depunerea acestora.
+(5) Judecătorul-sindic, prin încheiere executorie, constatând îndeplinite condițiile prevăzute de art. 16, deschide procedura de concordat preventiv și numește administratorul concordatar contractat de către debitor. Încheierea se comunică, în vederea efectuării mențiunii, și către registrul în care debitorul este înregistrat.
+
+## Note
+
+> (la 17-07-2022, Articolul 23 din Sectiunea 1 , Capitolul III , Titlul I a fost modificat de Punctul 39, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )

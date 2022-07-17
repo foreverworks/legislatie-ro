@@ -3,12 +3,15 @@ code: "cod-insolventei"
 kind: "article"
 article: "30"
 path: ["Titlul I","Capitolul III","Secțiunea a 2-a"]
-since: "2015-12-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/173886"
+since: "2022-07-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
 ---
 
 # Articolul 30
 
-(1) Dispunând omologarea, judecătorul-sindic suspendă toate procedurile de executare silită.
-(2) La cererea administratorului concordatar, sub condiția acordării de garanții creditorilor de către debitor, judecătorul-sindic poate impune creditorilor nesemnatari ai concordatului preventiv un termen de maximum 18 luni de amânare a scadenței creanței lor, perioadă în care nu vor curge dobânzi, penalități, precum și orice alte cheltuieli aferente creanțelor. Prevederile referitoare la amânarea scadenței creanței nu sunt aplicabile în privința contractelor financiare calificate și a operațiunilor de compensare bilaterală în baza unui contract financiar calificat sau a unui acord de compensare bilaterală.
-(3) Concordatul va fi opozabil creditorilor bugetari, cu condiția respectării prevederilor legale cu privire la ajutorul de stat din legislația internă și europeană, potrivit prevederilor art. 24 alin. (5).
+(1) Creditorul a cărui creanță nu este afectată este obligat ca, anterior demarării oricăror proceduri de executare silită, să notifice debitorul în acest sens. În termen de cel mult 30 de zile de la primirea notificării, debitorul poate derula negocieri referitoare la condițiile de aderare la planul de restructurare, inclusiv prin stabilirea unor condiții de acordare a unei protecții corespunzătoare, negociere la care creditorul este obligat să participe.
+(2) Prin excepție de la prevederile alin. (1), pentru creanțele bugetare neafectate se aplică procedura medierii prevăzută la art. 230^1 din Legea nr. 207/2015, cu modificările și completările ulterioare, și, dacă este cazul, prevederile art. 5^2 alin. (2).
+
+## Note
+
+> (la 17-07-2022, Articolul 30 din Sectiunea a 2-a , Capitolul III , Titlul I a fost modificat de Punctul 49, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )

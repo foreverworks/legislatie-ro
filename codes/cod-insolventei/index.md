@@ -2,30 +2,62 @@
 code: "cod-insolventei"
 title: "Codul insolvenței"
 act: "Legea nr. 85/2014"
-consolidation: "2022-05-09"
-document_id: 254159
-source: "https://legislatie.just.ro/Public/DetaliiDocument/254159"
+consolidation: "2022-07-17"
+document_id: 257116
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
 ---
 
 # Codul insolvenței
 
-Legea nr. 85/2014, consolidated form in force from 2022-05-09. Source: https://legislatie.just.ro/Public/DetaliiDocument/254159
+Legea nr. 85/2014, consolidated form in force from 2022-07-17. Source: https://legislatie.just.ro/Public/DetaliiDocument/257116
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
 - [Articolul 3](art-3.md)
 - [Articolul 4](art-4.md)
 - [Articolul 5](art-5.md)
+- [Articolul 5^1](art-5_1.md)
+- [Articolul 5^2](art-5_2.md)
+- [Articolul 5^3](art-5_3.md)
+- [Articolul 5^4](art-5_4.md)
+- [Articolul 5^5](art-5_5.md)
+- [Articolul 5^6](art-5_6.md)
 - [Articolul 6](art-6.md)
+- [Articolul 6^1](art-6_1.md)
+- [Articolul 6^2](art-6_2.md)
+- [Articolul 6^3](art-6_3.md)
+- [Articolul 6^4](art-6_4.md)
 - [Articolul 7](art-7.md)
 - [Articolul 8](art-8.md)
 - [Articolul 9](art-9.md)
+- [Articolul 9^1](art-9_1.md)
+- [Articolul 9^2](art-9_2.md)
+- [Articolul 9^3](art-9_3.md)
+- [Articolul 9^4](art-9_4.md)
+- [Articolul 9^5](art-9_5.md)
+- [Articolul 9^6](art-9_6.md)
+- [Articolul 9^7](art-9_7.md)
+- [Articolul 9^8](art-9_8.md)
+- [Articolul 9^9](art-9_9.md)
 - [Articolul 10](art-10.md)
 - [Articolul 11](art-11.md)
 - [Articolul 12](art-12.md)
 - [Articolul 13](art-13.md)
 - [Articolul 14](art-14.md)
 - [Articolul 15](art-15.md)
+- [Articolul 15^1](art-15_1.md)
+- [Articolul 15^2](art-15_2.md)
+- [Articolul 15^3](art-15_3.md)
+- [Articolul 15^4](art-15_4.md)
+- [Articolul 15^5](art-15_5.md)
+- [Articolul 15^6](art-15_6.md)
+- [Articolul 15^7](art-15_7.md)
+- [Articolul 15^8](art-15_8.md)
+- [Articolul 15^9](art-15_9.md)
+- [Articolul 15^10](art-15_10.md)
+- [Articolul 15^11](art-15_11.md)
+- [Articolul 15^12](art-15_12.md)
+- [Articolul 15^13](art-15_13.md)
 - [Articolul 16](art-16.md)
 - [Articolul 17](art-17.md)
 - [Articolul 18](art-18.md)
@@ -36,10 +68,13 @@ Legea nr. 85/2014, consolidated form in force from 2022-05-09. Source: https://l
 - [Articolul 23](art-23.md)
 - [Articolul 24](art-24.md)
 - [Articolul 25](art-25.md)
+- [Articolul 25^1](art-25_1.md)
+- [Articolul 25^2](art-25_2.md)
 - [Articolul 26](art-26.md)
 - [Articolul 27](art-27.md)
 - [Articolul 28](art-28.md)
 - [Articolul 29](art-29.md)
+- [Articolul 29^1](art-29_1.md)
 - [Articolul 30](art-30.md)
 - [Articolul 31](art-31.md)
 - [Articolul 32](art-32.md)
@@ -48,9 +83,11 @@ Legea nr. 85/2014, consolidated form in force from 2022-05-09. Source: https://l
 - [Articolul 35](art-35.md)
 - [Articolul 36](art-36.md)
 - [Articolul 37](art-37.md)
+- [Articolul 37^1](art-37_1.md)
 - [Articolul 38](art-38.md)
 - [Articolul 39](art-39.md)
 - [Articolul 40](art-40.md)
+- [Articolul 40^1](art-40_1.md)
 - [Articolul 41](art-41.md)
 - [Articolul 42](art-42.md)
 - [Articolul 43](art-43.md)
@@ -150,6 +187,7 @@ Legea nr. 85/2014, consolidated form in force from 2022-05-09. Source: https://l
 - [Articolul 136](art-136.md)
 - [Articolul 137](art-137.md)
 - [Articolul 138](art-138.md)
+- [Articolul 138^1](art-138_1.md)
 - [Articolul 139](art-139.md)
 - [Articolul 140](art-140.md)
 - [Articolul 141](art-141.md)
@@ -364,6 +402,7 @@ Legea nr. 85/2014, consolidated form in force from 2022-05-09. Source: https://l
 - [Articolul 337](art-337.md)
 - [Articolul 338](art-338.md)
 - [Articolul 339](art-339.md)
+- [Articolul 339^1](art-339_1.md)
 - [Articolul 340](art-340.md)
 - [Articolul 341](art-341.md)
 - [Articolul 342](art-342.md)

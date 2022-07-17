@@ -3,8 +3,8 @@ code: "cod-insolventei"
 kind: "article"
 article: "5"
 path: ["Titlul PRELIMINAR","Capitolul II","Secțiunea a 2-a"]
-since: "2020-07-11"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/227270"
+since: "2022-07-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
 ---
 
 # Articolul 5
@@ -20,13 +20,17 @@ b) efectuarea operațiunilor de încasări și plăți aferente acestora;
 c) asigurarea finanțării capitalului de lucru în limite curente;
 3. Abrogat.
 4. administrator special este persoana fizică sau juridică desemnată de adunarea generală a acționarilor/asociaților/membrilor debitorului, împuternicită să le reprezinte interesele în procedură și, atunci când debitorului i se permite să își administreze activitatea, să efectueze, în numele și pe contul acestuia, actele de administrare necesare;
+4^1. ansamblu independent reprezintă un grup de bunuri ale debitorului care asigură realizarea unor bunuri sau servicii și permite desfășurarea activității întreprinderii;
 5. averea debitorului reprezintă totalitatea bunurilor și drepturilor sale patrimoniale, inclusiv cele dobândite în cursul procedurii insolvenței, care pot face obiectul executării silite potrivit Codului de procedură civilă;
+5^1. avertizarea timpurie reprezintă alertarea asupra existenței unor circumstanțe care ar putea da naștere stării de dificultate sau de insolvență a debitorului și care îi pot semnala acestuia necesitatea de a acționa fără întârziere și/sau furnizarea, cu titlu gratuit, a unor informații cu privire la soluții de redresare;
 6. Buletinul procedurilor de insolvență, denumit în continuare BPI, este publicația editată de Oficiul Național al Registrului Comerțului, care are drept scop publicarea citațiilor, convocărilor, notificărilor și comunicărilor actelor de procedură efectuate de instanțele judecătorești, administratorul judiciar/lichidatorul judiciar după deschiderea procedurii de insolvență prevăzute de prezenta lege, precum și a altor acte care, potrivit legii, trebuie publicate;
 7. centrul principalelor interese ale debitorului, în situația procedurii de insolvență cu element de extraneitate, este, până la proba contrarie, după caz:
 a) sediul social al persoanei juridice;
 b) sediul profesional al persoanei fizice care exercită o activitate economică sau o profesie independentă;
 c) domiciliul persoanei fizice care nu exercită o activitate economică sau o profesie independentă;
 8. cererea comună de deschidere a procedurii insolvenței este cererea formulată de debitor sau creditor, având drept scop deschiderea procedurii insolvenței în mod concomitent împotriva a 2 sau a mai multor membri ai grupului de societăți, în cadrul unor dosare separate, repartizate spre soluționare aceluiași judecător-sindic;
+8^1. contracte în derulare reprezintă acele contracte care nu au fost executate în totalitate sau substanțial de toate părțile la data confirmării acordului de restructurare sau, după caz, la data deschiderii procedurii concordatului preventiv sau insolvenței;
+8^2. contracte în derulare esențiale reprezintă contractele din categoria prevăzută la pct. 8^1 necesare pentru continuarea activității curente, inclusiv cele care au ca obiect furnizarea unor bunuri sau servicii, a cărei suspendare ar duce la întreruperea acesteia, acestea incluzând fără a se limita la contracte de leasing, licență, franciză, furnizare pe termen lung, cum ar fi energie electrică, apă, telecomunicații, gaze;
 9. controlul este capacitatea de a determina sau influența în mod dominant, direct ori indirect, politica financiară și operațională a unei societăți sau deciziile la nivelul organelor societare. O persoană va fi considerată ca deținând controlul atunci când:
 a) deține în mod direct sau indirect o participație calificată de cel puțin 40% din drepturile de vot ale respectivei societăți și niciun alt asociat sau acționar nu deține în mod direct ori indirect un procentaj superior al drepturilor de vot;
 b) deține în mod direct sau indirect majoritatea drepturilor de vot în adunarea generală a societății respective;
@@ -52,20 +56,24 @@ e) lichidarea bunurilor și drepturilor din averea instituției de credit debito
 16. categoria de creanțe defavorizate este considerată a fi categoria de creanțe pentru care planul de reorganizare prevede cel puțin una dintre modificările următoare pentru creanțele categoriei respective:
 a) o reducere a cuantumului creanței și/sau a accesoriilor acesteia la care creditorul este îndreptățit potrivit prezentei legi;
 b) o reducere a garanțiilor ori reeșalonarea plăților în defavoarea creditorului, fără acordul expres al acestuia;
-17. concordat preventiv este un contract încheiat între debitorul în dificultate financiară, pe de o parte, și creditorii care dețin cel puțin 75% din valoarea creanțelor acceptate și necontestate, pe de altă parte, omologat de judecătorul-sindic, contract prin care debitorul propune un plan de redresare și de realizare a creanțelor acestor creditori, iar creditorii acceptă să sprijine eforturile debitorului de depășire a dificultății în care se află;
+16^1. creanțele în litigiu reprezintă creanțele a căror existență sau întindere este contestată și în privința cărora nu s-a pronunțat o hotărâre definitivă până la data întocmirii acordului de restructurare sau, după caz, a deschiderii procedurii de concordat;
+16^2. creanțe neafectate reprezintă creanțele care nu sunt modificate în mod direct de un acord de restructurare sau de un concordat preventiv; orice creanță neinclusă în lista creanțelor afectate este creanță neafectată;
+17. Abrogat.
 18. creanțe salariale sunt creanțele ce izvorăsc din raporturi de muncă și raporturi asimilate între debitor și angajații acestuia. Aceste creanțe sunt înregistrate din oficiu în tabelul de creanțe de către administratorul judiciar/lichidatorul judiciar;
 19. creditor îndreptățit să participe la procedură este acel titular al unui drept de creanță asupra averii debitorului, care a înregistrat o cerere de înscriere a creanței, în urma admiterii căreia acesta dobândește drepturile și obligațiile reglementate de prezenta lege pentru fiecare stadiu al procedurii. Calitatea de creditor încetează ca urmare a neînscrierii sau a înlăturării din tabelele creditorilor întocmite succesiv în procedură, precum și prin închiderea procedurii; au calitatea de creditor, fără a depune personal declarațiile de creanță, salariații debitorului;
 20. creditor îndreptățit să solicite deschiderea procedurii insolvenței este creditorul a cărui creanță asupra patrimoniului debitorului este certă, lichidă și exigibilă de mai mult de 60 de zile. Prin creanță certă, în sensul prezentei legi, se înțelege acea creanță a cărei existență rezultă din însuși actul de creanță sau și din alte acte, chiar neautentice, emanate de la debitor sau recunoscute de dânsul. Creditorii vor putea solicita deschiderea procedurii insolvenței doar în cazul în care, după compensarea datoriilor reciproce, de orice natură, suma datorată acestora va depăși suma prevăzută la pct. 72;
 21. creditor cu creanțe curente sau creditor curent este acel creditor ce deține creanțe certe, lichide și exigibile, născute în timpul procedurii de insolvență, și care are dreptul de a i se achita cu prioritate creanța, conform documentelor din care rezultă;
 22. creditori chirografari sunt creditorii debitorului înscriși în tabelele de creanțe care nu beneficiază de o cauză de preferință. Sunt creditori chirografari și creditorii care beneficiază de cauze de preferință, ale căror creanțe nu sunt acoperite în totalitate de valoarea privilegiilor, a ipotecilor sau a gajurilor deținute, pentru partea de creanță neacoperită. Simpla înscriere în Arhiva Electronică de Garanții Reale Mobiliare a unei creanțe nu determină transformarea acesteia în creanță care beneficiază de o cauză de preferință;
-23. creditori indispensabili sunt creditorii chirografari care furnizează servicii, materii prime, materiale sau utilități fără de care activitatea debitorului nu se poate desfășura și care nu pot fi înlocuiți de niciun alt furnizor care oferă servicii, materii prime, materiale sau utilități de același fel, în aceleași condiții financiare;
+23. creditori indispensabili sunt furnizorii care nu pot fi înlocuiți în condiții economice sau financiare rezonabile, raportat la continuarea activității debitorului;
 24. creditor străin este creditorul al cărui domiciliu sau, după caz, sediu este stabilit într-un stat străin;
 25. data deschiderii procedurii reprezintă:
 a) în cazul cererii debitorului de deschidere a procedurii, data pronunțării încheierii judecătorului-sindic, prevăzută la art. 71;
 b) în cazul cererii creditorului de deschidere a procedurii, data pronunțării sentinței judecătorului-sindic, prevăzută la art. 72;
 c) în cazul insolvenței transfrontaliere, momentul la care hotărârea de deschidere a procedurii produce efecte, chiar dacă aceasta nu are caracter definitiv;
 26. debitor este persoana fizică sau juridică care poate fi subiect al unei proceduri prevăzute de prezenta lege;
-27. debitor în dificultate financiară este debitorul care, deși execută sau este capabil să execute obligațiile exigibile, are un grad de lichiditate pe termen scurt redus și/sau un grad de îndatorare pe termen lung ridicat, ce pot afecta îndeplinirea obligațiilor contractuale în raport cu resursele generate din activitatea operațională sau cu resursele atrase prin activitatea financiară;
+26^1. descărcare definitivă de obligații reprezintă stingerea, în condițiile prezentei legi, a diferențelor dintre datoriile existente la data deschiderii procedurii și a datoriilor reduse printr-un acord de restructurare, plan de concordat sau de reorganizare, după caz, ca urmare a închiderii procedurii pentru motivul îndeplinirii cu succes a acordului/planului propus în condițiile legii. În cazul falimentului, aceasta operează în baza hotărârii definitive de închidere a procedurii;
+26^2. dificultatea reprezintă starea generată de orice împrejurare care determină o afectare temporară a activității ce dă naștere unei amenințări reale și grave la adresa capacității viitoare a debitorului de a-și plăti datoriile la scadență, dacă nu sunt luate măsuri adecvate; debitorul în stare de dificultate este capabil să își execute obligațiile pe măsură ce devin scadente;
+27. Abrogat.
 28. extras al raportului de activitate reprezintă un rezumat al măsurilor luate de administratorul judiciar/lichidatorul judiciar. Menționarea următoarelor elemente este obligatorie:
 a) persoanele de specialitate desemnate potrivit prevederilor art. 61, precum și onorariul acestora;
 b) actele de dispoziție asupra averii debitorului și documentele încheiate în acest sens, inclusiv procesul-verbal de adjudecare sau contractul de vânzare, după caz;
@@ -74,9 +82,9 @@ d) situația încasărilor și plăților, în sinteză;
 e) promovarea unor acțiuni prevăzute la art. 117-122 sau la art. 169;
 f) măsuri privind acordarea unei protecții corespunzătoare creditorului care beneficiază de o cauză de preferință;
 g) stadiul efectuării inventarierii, dacă este cazul;
-29. insolvența este acea stare a patrimoniului debitorului care se caracterizează prin insuficiența fondurilor bănești disponibile pentru plata datoriilor certe, lichide și exigibile, astfel:
-a) insolvența debitorului se prezumă atunci când acesta, după 60 de zile de la scadență, nu a plătit datoria sa față de creditor; prezumția este relativă;
-b) insolvența este iminentă atunci când se dovedește că debitorul nu va putea plăti la scadență datoriile exigibile angajate, cu fondurile bănești disponibile la data scadenței;
+28^1. finanțare intermediară înseamnă orice finanțare, inclusiv constituire de garanții, credit furnizor cu termen de plată mai mare de 90 de zile, acordată de un creditor existent sau un creditor nou, pentru perioada suspendării executărilor silite individuale, în procedura concordatului preventiv și pe durata perioadei de observație, în procedura insolvenței. Aceasta trebuie să fie rezonabilă și imediat necesară pentru ca activitatea debitorului să se poată derula în continuare sau pentru ca valoarea afacerii debitorului să fie păstrată ori sporită;
+28^2. finanțare nouă înseamnă orice finanțare, inclusiv constituire de garanții, credit furnizor cu termen de plată mai mare de 90 de zile, acordată de un creditor existent sau un creditor nou, în vederea punerii în aplicare a unui acord/plan de restructurare/plan de reorganizare și inclusă în acesta;
+29. insolvența este acea stare a patrimoniului debitorului care se caracterizează prin insuficiența fondurilor bănești disponibile pentru plata datoriilor certe, lichide și exigibile și care se prezumă atunci când debitorul, după 60 de zile de la scadență, nu a plătit datoria sa față de creditor; prezumția este relativă;
 30. insolvența instituției de credit este acea stare a instituției de credit aflate în una dintre următoarele situații:
 a) incapacitatea vădită de plată a datoriilor exigibile cu disponibilitățile bănești;
 b) scăderea sub 2% a indicatorului de solvabilitate a instituției de credit;
@@ -89,7 +97,7 @@ c) retragerea autorizației în cazul asigurătorului rezidual rezultat din proc
 33. instrumente financiare sunt valori mobiliare, titluri de participare ale organismelor de plasament colectiv, instrumente ale pieței monetare, contracte futures, inclusiv contracte care implică plata unor diferențe în numerar, contracte forward pe rata dobânzii, swap-uri pe rata dobânzii, cursul de schimb și acțiuni, opțiuni pe orice instrument financiar prevăzut în aceste categorii, inclusiv contracte care implică plata unor diferențe în numerar, precum și opțiuni pe cursul de schimb, rata dobânzii și instrumente financiare derivate pe mărfuri și orice alt instrument admis la tranzacționare pe o piață reglementată într-un stat membru sau pentru care s-a făcut o cerere de admitere la tranzacționare pe o astfel de piață;
 34. înțelegere de garantare este orice contract/instrument de garantare a unui acord de netting sau a unor contracte financiare calificate, incluzând: gajuri, scrisori de garanție, garanții personale și altele asemenea;
 35. grup de societăți înseamnă două sau mai multe societăți interconectate prin control și/sau deținerea participațiilor calificate;
-36. mandat ad-hoc este o procedură confidențială, declanșată la cererea debitorului în dificultate financiară, prin care un mandatar ad-hoc, desemnat de instanță, negociază cu creditorii în scopul realizării unei înțelegeri între unul sau mai mulți dintre aceștia și debitor, în vederea depășirii stării de dificultate în care se află;
+36. Abrogat.
 37. membru al grupului poate fi oricare din societățile grupului, indiferent dacă este societatea-mamă sau un membru controlat al grupului;
 38. membru controlat al grupului este acea societate controlată de societatea-mamă;
 39. obligație de cooperare reprezintă îndatorirea instanțelor și a practicienilor în insolvență de a asigura coordonarea procedurală prin următoarele mijloace:
@@ -104,8 +112,11 @@ c) conversia într-o singură monedă a oricărei valori, calculată potrivit li
 d) compensarea, până la obținerea unei sume nete (off-set), a oricăror valori calculate potrivit lit. b) și convertite potrivit prevederilor lit. c);
 41. participație calificată înseamnă fracțiunea de capital cuprinsă între 20% și 50% deținută de către o persoană în altă societate;
 42. perioada de observație este perioada cuprinsă între data deschiderii procedurii insolvenței și data confirmării planului de reorganizare sau, după caz, a intrării în faliment;
+42^1. perioada suspectă reprezintă oricare dintre intervalele prevăzute de prezenta lege, anterioare deschiderii unei proceduri de insolvență, în care sunt încheiate acte sau operațiuni frauduloase ale debitorului în dauna drepturilor creditorilor, supuse verificării potrivit prevederilor prezentei legi;
 43. piața reglementată este sistemul de tranzacționare prevăzut de art. 125 din Legea nr. 297/2004 privind piața de capital, cu modificările și completările ulterioare;
+43^1. procedura acordului de restructurare reprezintă procedura de prevenire a insolvenței prin care debitorul supune confirmării judecătorului-sindic un acord de restructurare negociat în prealabil cu creditorii ale căror creanțe sunt afectate și aprobat în condițiile prezentei legi, în baza căruia își redresează activitatea și își achită total sau parțial creanțele afectate în perioada stabilită prin acordul de restructurare;
 44. procedura colectivă este procedura în care creditorii participă împreună la urmărirea și recuperarea creanțelor lor, în modalitățile prevăzute de prezenta lege;
+44^1. procedura concordatului preventiv reprezintă procedura judiciară de prevenire a insolvenței, a cărei deschidere suspendă executările silite în condițiile prezentei legi, iar debitorul își redresează activitatea și își achită total sau parțial creanțele afectate în baza unui plan de restructurare votat de creditorii ale căror creanțe sunt afectate și omologat de judecătorul-sindic;
 45. procedura falimentului este procedura de insolvență, concursuală, colectivă și egalitară, care se aplică debitorului în vederea lichidării averii acestuia pentru acoperirea pasivului, urmată de radierea debitorului din registrul în care este înmatriculat;
 46. procedura generală reprezintă procedura de insolvență prevăzută de prezenta lege, prin care un debitor care îndeplinește condițiile prevăzute la art. 38 alin. (1), fără a le îndeplini simultan și pe cele de la art. 38 alin. (2), intră, după perioada de observație, succesiv, în procedura de reorganizare judiciară și în procedura falimentului sau, separat, numai în reorganizare judiciară ori doar în procedura falimentului;
 47. procedura simplificată reprezintă procedura de insolvență prevăzută de prezenta lege, prin care debitorul care îndeplinește condițiile prevăzute la art. 38 alin. (2) intră direct în procedura falimentului, fie odată cu deschiderea procedurii insolvenței, fie după o perioadă de observație de maximum 20 de zile, perioadă în care vor fi analizate elementele prevăzute la art. 38 alin. (2) lit. c) și d);
@@ -114,8 +125,8 @@ d) compensarea, până la obținerea unei sume nete (off-set), a oricăror valor
 50. procedura străină principală este procedura străină de insolvență care se desfășoară în statul în care se situează centrul principalelor interese ale debitorului;
 51. procedura străină secundară este procedura străină de insolvență, alta decât cea principală, care se desfășoară în statul în care debitorul își are stabilit un sediu;
 52. profesia liberală este profesia exercitată în baza unei calificări profesionale, cu titlu personal, pe propria răspundere și în mod independent, implicând activități de natură intelectuală în interesul clientului și servind interesul public. Caracteristice pentru aceste profesii sunt: existența unui cod de etică, pregătirea profesională continuă și confidențialitatea relațiilor cu clientul;
-53. programul de plată a creanțelor este graficul de achitare a acestora menționat în planul de reorganizare care include:
-a) cuantumul sumelor pe care debitorul se obligă să le plătească creditorilor, dar nu mai mult decât sumele datorate conform tabelului definitiv de creanțe; în cazul creditorilor beneficiari ai unei cauze de preferință sumele vor putea include și dobânzile;
+53. programul de plată a creanțelor este graficul de achitare a creanțelor, menționat în acordul de restructurare, în planul de restructurare sau în planul de reorganizare, care include:
+a) cuantumul sumelor pe care debitorul se obligă să le plătească creditorilor; dar nu mai mult decât sumele datorate conform listei creanțelor afectate sau tabelului definitiv de creanțe; în cazul creditorilor beneficiari ai unei cauze de preferință sumele vor putea include și dobânzile;
 b) termenele la care debitorul urmează să plătească aceste sume;
 54. reorganizare judiciară este procedura ce se aplică debitorului în insolvență, persoană juridică, în vederea achitării datoriilor acestuia, conform programului de plată a creanțelor. Procedura de reorganizare presupune întocmirea, aprobarea, confirmarea, implementarea și respectarea unui plan, numit plan de reorganizare, care poate să prevadă, nelimitativ, împreună sau separat:
 a) restructurarea operațională și/sau financiară a debitorului;
@@ -125,7 +136,7 @@ c) restrângerea activității prin lichidarea parțială sau totală a activulu
 56. reprezentant străin este persoana fizică sau juridică, incluzând persoanele desemnate cu titlu provizoriu, autorizate, în cadrul unei proceduri străine să administreze reorganizarea sau lichidarea bunurilor și a activității debitorului sau să acționeze ca reprezentant al unei proceduri străine;
 57. sediul este orice punct de lucru în care debitorul exercită, cu mijloace umane și materiale și cu caracter netranzitoriu, o activitate economică sau o profesie independentă;
 58. sediul principal este, în situația procedurii de insolvență cu element de extraneitate, locul în care se află, într-un mod verificabil de către terți, centrul principal de conducere, supraveghere și gestiune a activității statutare a persoanei juridice, chiar dacă hotărârile organului de conducere respectiv sunt adoptate potrivit directivelor transmise de membri, acționari sau asociați din alte state;
-59. sediul profesional este locul în care funcționează, într-un mod verificabil de către terți, conducerea activității economice ori a exercitării profesiei independente a persoanei fizice;
+59. sediul profesional este locul în care funcționează, într-un mod verificabil de către terți, conducerea activității economice ori a exercitării profesiei liberale a persoanei fizice;
 60. sistemul alternativ de tranzacționare este sistemul de tranzacționare prevăzut la art. 2 alin. (1) pct. 26 din Legea nr. 297/2004, cu modificările și completările ulterioare;
 61. societate înseamnă orice entitate de drept privat constituită în temeiul Legii societăților nr. 31/1990, republicată, cu modificările și completările ulterioare;
 62. societate-mamă este societatea care exercită controlul sau influența dominantă asupra celorlalte societăți din grup;
@@ -134,7 +145,7 @@ c) restrângerea activității prin lichidarea parțială sau totală a activulu
 a) pentru bunurile corporale - statul pe teritoriul căruia este situat bunul;
 b) pentru bunurile și drepturile pe care proprietarul sau titularul trebuie să le înscrie într-un registru public - statul sub a cărui autoritate este păstrat registrul;
 c) pentru creanțe - statul pe teritoriul căruia se află centrul principalelor interese ale debitorului creanței, astfel cum este determinat la pct. 7;
-65. subansamblul funcțional reprezintă un grup de bunuri ale debitorului care asigură realizarea unui produs finit, de sine stătător, sau permite desfășurarea unei afaceri independente;
+65. Abrogat.
 66. supravegherea exercitată de administratorul judiciar, în condițiile în care nu s-a ridicat dreptul de administrare al debitorului, constă în analiza permanentă a activității acestuia, avizarea prealabilă atât a măsurilor care implică patrimonial debitorul, cât și a celor menite să conducă la restructurarea/ reorganizarea acestuia și urmărirea operațiunilor efectuate în baza avizului prealabil. Avizarea se efectuează având la bază o raportare întocmită de către administratorul special, care menționează și faptul că au fost verificate și că sunt îndeplinite condițiile privind realitatea și oportunitatea operațiunilor juridice supuse avizării. Supravegherea operațiunilor de gestionare a patrimoniului debitorului se face prin avizul prealabil acordat cel puțin cu privire la următoarele operațiuni:
 a) plățile, atât prin contul bancar, cât și prin casierie; aceasta se poate realiza fie prin avizarea fiecărei plăți, fie prin instrucțiuni generale cu privire la efectuarea plăților;
 b) încheierea contractelor în perioada de observație și în perioada de reorganizare;
@@ -149,7 +160,7 @@ i) înstrăinarea de active imobilizate din patrimoniul societății la care deb
 68. tabelul definitiv consolidat de creanțe cuprinde totalitatea creanțelor care figurează ca admise în tabelul definitiv de creanțe și cele din tabelul suplimentar necontestate, precum și cele rezultate în urma soluționării contestațiilor la tabelul suplimentar. În situația în care s-a dispus intrarea în faliment după confirmarea unui plan de reorganizare, tabelul definitiv consolidat va cuprinde: totalitatea creanțelor ce figurează ca admise în tabelul definitiv de creanțe, cele din tabelul suplimentar necontestate, cele rezultate în urma soluționării contestațiilor la tabelul suplimentar, din care se vor deduce sumele achitate pe parcursul derulării planului de reorganizare;
 69. tabelul preliminar de creanțe cuprinde toate creanțele scadente sau nescadente, sub condiție sau în litigiu, născute înainte de data deschiderii procedurii, acceptate de către administratorul judiciar în urma verificării acestora. În tabel vor fi menționate atât suma solicitată de către creditor, cât și suma acceptată și rangul de prioritate, iar în situația creditorului aflat în procedura insolvenței se va arăta și administratorul judiciar/lichidatorul judiciar desemnat. În cazul procedurii simplificate, în acest tabel se vor înregistra și creanțele născute după deschiderea procedurii și până la momentul intrării în faliment;
 70. tabelul suplimentar cuprinde toate creanțele născute după data deschiderii procedurii generale și până la data începerii procedurii falimentului, acceptate de către lichidatorul judiciar în urma verificării acestora. În tabel vor fi menționate atât suma solicitată de către creditor, cât și suma acceptată și rangul de preferință;
-71. testul creditorului privat reprezintă analiza comparativă a gradului de îndestulare a creanței bugetare prin raportare la un creditor privat diligent, în cadrul unei proceduri de prevenire a insolvenței sau reorganizare, comparativ cu o procedură de faliment. Analiza are la bază un raport de evaluare întocmit de un evaluator sau un alt specialist și se raportează inclusiv la durata unei proceduri de faliment comparativ cu programul de plăți propus. Nu constituie ajutor de stat situația în care testul creditorului privat atestă faptul că distribuțiile pe care le-ar primi creditorul bugetar în cazul unei proceduri de prevenire a insolvenței sau reorganizare sunt superioare celor pe care le-ar primi într-o procedură de faliment;
+71. testul creditorului privat reprezintă analiza comparativă a gradului de îndestulare a creanței bugetare prin raportare la un creditor mediu diligent, în cadrul unei proceduri de prevenire a insolvenței sau reorganizare, comparativ cu o procedură de faliment. Analiza are la bază un raport de evaluare întocmit de un evaluator autorizat și se raportează inclusiv la durata unei proceduri de faliment comparativ cu programul de plăți propus. Nu constituie ajutor de stat situația în care testul creditorului privat atestă faptul că distribuțiile pe care le-ar primi creditorul bugetar în cazul unei proceduri de prevenire a insolvenței sau reorganizare sunt superioare celor pe care le-ar primi într-o procedură de faliment. Testul creditorului privat poate fi efectuat și la solicitarea părții care propune un acord/plan de restructurare sau un plan de reorganizare, pe cheltuiala acesteia, de un expert independent, inclusiv de practicianul în insolvență din cadrul procedurii, și va fi comunicat creditorului bugetar odată cu acordul de restructurare/planul de restructurare sau odată cu planul de reorganizare;
 72. valoarea-prag reprezintă cuantumul minim al creanței, pentru a putea fi introdusă cererea de deschidere a procedurii de insolvență. Valoarea-prag este de 50.000 lei atât pentru creditori, cât și pentru debitori, inclusiv pentru cererile formulate de lichidatorul numit în procedura de lichidare prevăzută de Legea societăților nr. 31/1990, republicată, cu modificările și completările ulterioare, pentru creanțe de altă natură decât cele salariale, iar pentru salariați este de 6 salarii medii brute pe economie/salariat.
 73. fondul de comerț reprezintă ansamblul bunurilor mobile și imobile, corporale și necorporale - mărci, firme, embleme, brevete de invenții, vad comercial -, utilizate de un operator economic în vederea desfășurării activității sale;
 74. activitate de interes public reprezintă orice activitate de interes general, local sau național, care, pentru a răspunde nevoilor sociale, se desfășoară în mod regulat și continuu.
@@ -160,20 +171,62 @@ i) înstrăinarea de active imobilizate din patrimoniul societății la care deb
 
 > (la 14-12-2015, Pct. 3 al alin. (1) al art. 5 a fost abrogat de pct. 1 al art. 630 din LEGEA nr. 312 din 4 decembrie 2015 publicată în MONITORUL OFICIAL nr. 920 din 11 decembrie 2015. )
 
+> (la 17-07-2022, Alineatul (1) din Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost completat de Punctul 6, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
+
+> (la 17-07-2022, Alineatul (1) din Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost completat de Punctul 7, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
+
+> (la 17-07-2022, Alineatul (1) din Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost completat de Punctul 8, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
+
+> (la 17-07-2022, Alineatul (1) din Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost completat de Punctul 8, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
+
 > (la 11-07-2020, Alineatul (1) din Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost completat de Punctul 3, ARTICOLUL UNIC din LEGEA nr. 113 din 8 iulie 2020, publicată în MONITORUL OFICIAL nr. 600 din 08 iulie 2020 )
+
+> (la 17-07-2022, Alineatul (1) din Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost completat de Punctul 9, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
+
+> (la 17-07-2022, Alineatul (1) din Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost completat de Punctul 9, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
+
+> (la 17-07-2022, Punctul 17. din Alineatul (1) , Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost abrogat de Punctul 10, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
 
 > Decizie de admitere: HP nr. 19/2020, publicată în Monitorul Oficial nr. 244 din 25 martie 2020:
 > În interpretarea și aplicarea dispozițiilor art. 90 alin. (1) și (2) și art. 5 pct. 20 din Legea nr. 85/2014 privind procedurile de prevenire a insolvenței și de insolvență, cu modificările și completările ulterioare, coroborate cu prevederile art. 1.617 alin. (1) și (3) din Codul civil, stabilește că:
 > Renunțarea la compensație este compatibilă cu procedura insolvenței, cu excepția situației în care creanța ce face obiectul compensației aparține creditorului îndreptățit să solicite deschiderea procedurii.
 > Este admisibilă invocarea compensației legale a datoriilor reciproce dintre un creditor înscris la masa credală și debitorul aflat în insolvență, de către un alt creditor îndreptățit să participe la procedură, dacă acesta din urmă poate dovedi prejudiciul cauzat prin refuzul sau neglijența debitorului insolvent și a practicianului în insolvență în exercitarea acestui drept.
 
+> (la 17-07-2022, Punctul 23. din Alineatul (1) , Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost modificat de Punctul 11, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
+
+> (la 17-07-2022, Alineatul (1) din Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost completat de Punctul 12, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
+
+> (la 17-07-2022, Alineatul (1) din Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost completat de Punctul 12, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
+
+> (la 17-07-2022, Punctul 27. din Alineatul (1) , Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost abrogat de Punctul 13, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
+
+> (la 17-07-2022, Alineatul (1) din Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost completat de Punctul 14, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
+
+> (la 17-07-2022, Alineatul (1) din Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost completat de Punctul 14, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
+
+> (la 17-07-2022, Punctul 29. din Alineatul (1) , Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost modificat de Punctul 15, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
+
 > (la 11-07-2020, Litera b) din Punctul 31. , Alineatul (1) , Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost modificată de Punctul 1, ARTICOLUL UNIC din LEGEA nr. 113 din 8 iulie 2020, publicată în MONITORUL OFICIAL nr. 600 din 08 iulie 2020 )
 
 > (la 02-10-2018, Punctul 31. din Alineatul (1) , Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost modificat de Punctul 1, Articolul I din ORDONANȚA DE URGENȚĂ nr. 88 din 27 septembrie 2018, publicată în MONITORUL OFICIAL nr. 840 din 02 octombrie 2018 )
 
+> (la 17-07-2022, Punctul 36. din Alineatul (1) , Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost abrogat de Punctul 16, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
+
+> (la 17-07-2022, Alineatul (1) din Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost completat de Punctul 17, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
+
+> (la 17-07-2022, Alineatul (1) din Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost completat de Punctul 18, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
+
+> (la 17-07-2022, Alineatul (1) din Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost completat de Punctul 19, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
+
+> (la 17-07-2022, Punctul 53. din Alineatul (1) , Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost modificat de Punctul 20, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
+
+> (la 17-07-2022, Punctul 59. din Alineatul (1) , Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost modificat de Punctul 20, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
+
+> (la 17-07-2022, Punctul 65. din Alineatul (1) , Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost abrogat de Punctul 21, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
+
 > (la 02-10-2018, Punctul 66. din Alineatul (1) , Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost modificat de Punctul 1, Articolul I din ORDONANȚA DE URGENȚĂ nr. 88 din 27 septembrie 2018, publicată în MONITORUL OFICIAL nr. 840 din 02 octombrie 2018 )
 
-> (la 02-10-2018, Punctul 71. din Alineatul (1) , Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost modificat de Punctul 1, Articolul I din ORDONANȚA DE URGENȚĂ nr. 88 din 27 septembrie 2018, publicată în MONITORUL OFICIAL nr. 840 din 02 octombrie 2018 )
+> (la 17-07-2022, Punctul 71. din Alineatul (1) , Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost modificat de Punctul 22, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
 
 > (la 11-07-2020, Punctul 72. din Alineatul (1) , Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost modificat de Punctul 2, ARTICOLUL UNIC din LEGEA nr. 113 din 8 iulie 2020, publicată în MONITORUL OFICIAL nr. 600 din 08 iulie 2020 )
 

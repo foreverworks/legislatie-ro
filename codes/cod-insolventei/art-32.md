@@ -3,11 +3,14 @@ code: "cod-insolventei"
 kind: "article"
 article: "32"
 path: ["Titlul I","Capitolul III","Secțiunea a 2-a"]
-since: "2015-12-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/173886"
+since: "2022-07-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
 ---
 
 # Articolul 32
 
-(1) Orice creditor care obține un titlu executoriu asupra debitorului în cursul procedurii poate formula cerere de aderare la concordat sau poate să își recupereze creanța prin orice alte modalități prevăzute de lege.
-(2) Cererea de aderare se depune la administratorul concordatar, care o include în tabelul creditorilor concordatari.
+Pentru creditorii care dețin creanțe născute după data omologării planului de restructurare și neachitate la scadență, dispozițiile art. 30 se aplică în mod corespunzător.
+
+## Note
+
+> (la 17-07-2022, Articolul 32 din Sectiunea a 2-a , Capitolul III , Titlul I a fost modificat de Punctul 51, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )

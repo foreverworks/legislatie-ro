@@ -3,8 +3,8 @@ code: "cod-insolventei"
 kind: "article"
 article: "39"
 path: ["Titlul II","Capitolul I","Secțiunea 1"]
-since: "2017-02-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/185284"
+since: "2022-07-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
 ---
 
 # Articolul 39
@@ -14,11 +14,13 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/185284"
 (3) Disponibilitățile bănești vor putea fi păstrate într-un cont special de depozit bancar.
 (4) În lipsa disponibilităților în contul debitorului, se va utiliza fondul de lichidare, plățile urmând a fi făcute potrivit prevederilor Ordonanței de urgență a Guvernului nr. 86/2006 privind organizarea activității practicienilor în insolvență, republicată, cu modificările și completările ulterioare, pe baza unui buget previzionat.
 (5) În cadrul adunării creditorilor, administratorul judiciar va putea solicita creditorilor avansarea sumelor necesare continuării procedurii.
-(6) În scopul și în limitele necesare acoperirii cheltuielilor de procedură, oricând pe parcursul procedurii, în lipsă de lichidități în patrimoniul debitorului, administratorul judiciar/lichidatorul judiciar va identifica bunuri valorificabile libere de sarcini, care nu sunt esențiale pentru reorganizare, și va proceda la valorificarea de urgență, la minim valoarea de lichidare a acestora, stabilită de un evaluator. Până la desemnarea comitetului creditorilor decizia de valorificare aparține administratorului judiciar/lichidatorului judiciar. Propunerea de valorificare, inclusă în raportul prevăzut la art. 59 alin. (1), care se depune la dosarul cauzei și se publică în extras în BPI, poate fi contestată de orice parte interesată în termen de 3 zile de la publicarea extrasului raportului în BPI. După desemnarea comitetului creditorilor, valorificarea se va face cu acordul comitetului, potrivit prevederilor art. 87 alin. (2).
+(6) În scopul și în limitele necesare acoperirii cheltuielilor de procedură, oricând pe parcursul procedurii, în lipsă de lichidități în patrimoniul debitorului, administratorul judiciar/lichidatorul judiciar va identifica bunuri valorificabile libere de sarcini, care nu sunt esențiale pentru reorganizare, și va proceda la valorificarea de urgență la minim valoarea de lichidare a acestora, stabilită de un evaluator autorizat. Până la desemnarea comitetului creditorilor decizia de valorificare aparține administratorului judiciar/lichidatorului judiciar. Propunerea de valorificare, inclusă în raportul prevăzut la art. 59 alin. (1), care se depune la dosarul cauzei și se publică în extras în BPI, poate fi contestată de orice parte interesată în termen de 3 zile de la publicarea extrasului raportului în BPI. După desemnarea comitetului creditorilor, valorificarea se va face cu acordul comitetului, potrivit prevederilor art. 87 alin. (2).
 (7) Fondul prevăzut la alin. (4) va fi susținut de la bugetul de stat, prin bugetul Ministerului Justiției, precum și din preluarea a 2,0% din sumele recuperate în cadrul procedurilor de insolvență, inclusiv din fondurile obținute din vânzarea bunurilor din averea debitorului, sumă care va fi inclusă în categoria cheltuielilor aferente procedurii în sensul alin. (1).
 (8) Sumele prevăzute la alin. (1) vor fi plătite cu prioritate în momentul existenței disponibilului în contul debitorului. Sumele plătite din fondul de lichidare pentru cheltuielile de procedură sunt considerate avansuri și vor fi restituite de către practicianul în insolvență din averea debitoarei la momentul existenței lor.
 (9) Uniunea Națională a Practicienilor în Insolvență din România va comunica Oficiului Național al Registrului Comerțului și instanțelor judecătorești pe lângă care funcționează registrul societăților agricole, respectiv registrul asociațiilor și fundațiilor, numărul contului și unitatea la care acesta este deschis și orice modificări ulterioare ale acestuia.
 
 ## Note
+
+> (la 17-07-2022, Alineatul (6) din Articolul 39 , Sectiunea 1 , Capitolul I , Titlul II a fost modificat de Punctul 58, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
 
 > (la 01-02-2017, Alineatul (7) din Articolul 39 , Sectiunea 1 , Capitolul I , Titlul II a fost modificat de Punctul 1, Articolul XIII din LEGEA nr. 1 din 6 ianuarie 2017, publicată în MONITORUL OFICIAL nr. 15 din 06 ianuarie 2017 )
