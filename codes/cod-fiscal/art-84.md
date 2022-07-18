@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "84"
 path: ["Titlul IV","Capitolul IV"]
-since: "2022-03-17"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/252152"
+since: "2022-07-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257144"
 ---
 
 # Articolul 84 - Stabilirea venitului net anual din cedarea folosinței bunurilor
@@ -23,6 +23,11 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/252152"
 (11) Opțiunea de a determina venitul net în sistem real, pe baza datelor din contabilitate, potrivit prevederilor art. 68, este obligatorie pentru contribuabil pe o perioadă de 2 ani fiscali consecutivi și se consideră reînnoită pentru o nouă perioadă dacă contribuabilul nu solicită revenirea la sistemul anterior, prin completarea corespunzătoare a declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice și depunerea formularului la organul fiscal competent până la data de 25 mai inclusiv a anului următor expirării perioadei de 2 ani. În cazul contribuabililor care încep activitatea în cursul anului fiscal, opțiunea pentru determinarea venitului net în sistem real se exercită în termen de 30 de zile de la începerea activității.
 
 ## Note
+
+> Începând cu data de 01-01-2023, potrivit pct. 43 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 84, alineatul (3) se modifică și va avea următorul cuprins:
+> (3) În cazul veniturilor din cedarea folosinței bunurilor, altele decât veniturile din arendă și din închirierea în scop turistic a camerelor situate în locuințe proprietate personală, venitul brut reprezintă venitul impozabil.
+
+> Potrivit literei e) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 43 al art. I se aplică începând cu veniturile aferente anului 2023.
 
 > (la 01-01-2021, Articolul 84 din Capitolul IV , Titlul IV a fost completat de Punctul 49, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 

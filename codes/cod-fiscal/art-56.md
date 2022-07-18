@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "56"
 path: ["Titlul III"]
-since: "2022-03-11"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/252054"
+since: "2022-07-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257144"
 ---
 
 # Articolul 56 - Plata impozitului și depunerea declarațiilor fiscale
@@ -42,6 +42,9 @@ c) până la termenele prevăzute la alin. (3) și (4), după caz.
 
 > (la 20-01-2019, Litera b) din Alineatul (1^4) , Articolul 56 , Titlul III a fost modificată de Punctul 4, Articolul I din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019 )
 
+> Începând cu data de 01-01-2023, potrivit pct. 21 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 56 alineatul (1^4), litera b) se modifică și va avea următorul cuprins:
+> b) până la data de 25 inclusiv a lunii următoare primului trimestru pentru care datorează impozit pe profit, în situațiile prevăzute la art. 52; microîntreprinderile care devin plătitoare de impozit pe profit, potrivit art. 52, în primul trimestru al anului fiscal, nu au obligația depunerii declarației informative privind beneficiarii sponsorizărilor;
+
 > (la 01-04-2018, Articolul 56 din Titlul III a fost completat de Punctul 5, Articolul I din ORDONANȚA DE URGENȚĂ nr. 25 din 29 martie 2018, publicată în MONITORUL OFICIAL nr. 291 din 30 martie 2018 )
 
 > (la 16-04-2020, Articolul 56 din Titlul III a fost completat de Punctul 1, Articolul I din ORDONANȚA DE URGENȚĂ nr. 48 din 9 aprilie 2020, publicată în MONITORUL OFICIAL nr. 319 din 16 aprilie 2020 )
@@ -53,6 +56,13 @@ c) până la termenele prevăzute la alin. (3) și (4), după caz.
 > (la 27-07-2020, Articolul 56 din Titlul III a fost completat de Punctul 3, Articolul I din LEGEA nr. 153 din 24 iulie 2020, publicată în MONITORUL OFICIAL nr. 659 din 24 iulie 2020 )
 
 > Conform art. IV din LEGEA nr. 153 din 24 iulie 2020, publicată în Monitorul Oficial nr. 659 din 24 iulie 2020, prevederile art. I se aplică începând cu luna august.
+
+> Începând cu data de 01-01-2023, potrivit pct. 22 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 56, după alineatul (1^7) se introduc trei noi alineate, alin. (1^8)-(1^10), cu următorul cuprins:
+> (1^8) Microîntreprinderile care efectuează sponsorizări/ cheltuieli conform alin. (2^2) și pun în funcțiune aparate de marcat electronice fiscale scad aceste sume din impozitul pe veniturile microîntreprinderilor în următoarea ordine:
+> a) sumele aferente sponsorizărilor efectuate conform alin. (1^1), alin. (1^5), cheltuieli efectuate conform alin. (2^2), precum și sumele reportate, după caz;
+> b) costul de achiziție al aparatelor de marcat electronice fiscale, potrivit alin. (1^6), și sumele reportate, după caz.
+> (1^9) Reducerea de impozit, conform prevederilor Ordonanței de urgență a Guvernului nr. 153/2020 pentru instituirea unor măsuri fiscale de stimulare a menținerii/creșterii capitalurilor proprii, precum și pentru completarea unor acte normative, se aplică la impozitul pe veniturile microîntreprinderilor după scăderea sumelor menționate la alin. (1^8).
+> (1^10) Prin excepție de la prevederile alin. (1^4) lit. a), pe perioada aplicării prevederilor Ordonanței de urgență a Guvernului nr. 153/2020, declarația informativă prevăzută la alin. (1^3) se depune până la data de 25 iunie inclusiv a anului următor.
 
 > (la 02-01-2022, Articolul 56 din Titlul III a fost completat de Punctul 2 al articolului I din LEGEA nr. 322 din 29 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1245 din 30 decembrie 2021 )
 

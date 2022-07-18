@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "60"
 path: ["Titlul IV","Capitolul I"]
-since: "2022-05-20"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/255151"
+since: "2022-07-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257144"
 ---
 
 # Articolul 60 - Scutiri
@@ -46,8 +46,9 @@ a) angajatorii desfășoară activități în sectorul construcții care cuprind
 2352 - Fabricarea varului și ipsosului;
 2399 - Fabricarea altor produse din minerale nemetalice n.c.a.;
 (iii) 711 - Activități de arhitectură, inginerie și servicii de consultanță tehnică;
-b) angajatorii realizează cifră de afaceri din activitățile menționate la lit. a) și alte activități specifice domeniului construcții în limita a cel puțin 80% din cifra de afaceri totală. Pentru societățile comerciale nou-înființate, respectiv înregistrate la registrul comerțului începând cu luna ianuarie a anului 2019, cifra de afaceri se calculează cumulat de la începutul anului, inclusiv luna în care se aplică scutirea, iar pentru societățile comerciale existente la data de 1 ianuarie a fiecărui an se consideră ca bază de calcul cifra de afaceri realizată cumulat pe anul fiscal anterior. Pentru societățile comerciale existente la data de 1 ianuarie al fiecărui an care au avut o cifra de afaceri din activitățile menționate la lit. a) realizată cumulat pe anul fiscal anterior de peste 80% inclusiv, facilitățile fiscale se vor acorda pe toata durata anului în curs, iar pentru societățile comerciale existente la aceeași dată care nu realizează această limită minimă a cifrei de afaceri se va aplica principiul societăților comerciale nou-înființate. Această cifră de afaceri se realizează pe bază de contract sau comandă și acoperă manoperă, materiale, utilaje, transport, echipamente, dotări, precum și alte activități auxiliare necesare activităților menționate la lit. a). Cifra de afaceri va cuprinde inclusiv producția realizată și nefacturată;
-c) veniturile brute lunare din salarii și asimilate salariilor prevăzute la art. 76 alin. (1)-(3), realizate de persoanele fizice pentru care se aplică scutirea sunt calculate la un salariu brut de încadrare pentru 8 ore de muncă/zi de minimum 3.000 lei lunar. Scutirea se aplică pentru sumele din venitul brut lunar de până la 30.000 lei, obținut din salarii și asimilate salariilor prevăzute la art. 76 alin. (1)-(3), realizate de persoanele fizice. Partea din venitul brut lunar ce depășește 30.000 lei nu va beneficia de facilități fiscale;
+b) angajatorii realizează cifră de afaceri din activitățile prevăzute la lit. a) în limita a cel puțin 80% din cifra de afaceri totală. Pentru angajatorii nou-înființați, respectiv înregistrați la registrul comerțului/înregistrați fiscal în cursul anului, cifra de afaceri se calculează cumulat de la data înregistrării, inclusiv luna în care se aplică scutirea, iar pentru angajatorii existenți la data de 1 ianuarie a fiecărui an, cifra de afaceri se calculează cumulat pentru perioada corespunzătoare din anul curent, inclusiv luna în care se aplică scutirea. Această cifră de afaceri se realizează pe bază de contract sau comandă și acoperă manoperă, materiale, utilaje, transport, echipamente, dotări, precum și alte activități auxiliare necesare activităților prevăzute la lit. a). Cifra de afaceri va cuprinde inclusiv producția realizată și nefacturată;
+b^1) pentru determinarea ponderii cifrei de afaceri realizată efectiv din activitatea de construcții în cifra de afaceri totală, indicatorul cifra de afaceri realizată efectiv din activitatea de construcții cuprinde numai veniturile din activitatea desfășurată pe teritoriul României, iar indicatorul cifra de afaceri totală cuprinde atât veniturile din activitatea desfășurată pe teritoriul României, cât și în afara României. Prin activitatea desfășurată pe teritoriul României se înțelege activitatea desfășurată efectiv în România în scopul realizării de produse și prestări de servicii;
+c) veniturile brute lunare din salarii și asimilate salariilor prevăzute la art. 76 alin. (1)-(3), realizate de persoanele fizice pentru care se aplică scutirea sunt calculate la un salariu brut de încadrare pentru 8 ore de muncă/zi de minimum 3.000 lei lunar. Scutirea se aplică pentru sumele din venitul brut lunar de până la 10.000 lei inclusiv, obținut din salarii și asimilate salariilor prevăzute la art. 76 alin. (1)-(3), realizate de persoanele fizice. Partea din venitul brut lunar ce depășește 10.000 lei nu beneficiază de facilități fiscale;
 d) scutirea se aplică potrivit procedurii aprobate prin ordin al ministrului finanțelor, iar Declarația privind obligațiile de plată a contribuțiilor sociale, impozitului pe venit și evidența nominală a persoanelor asigurate reprezintă declarație pe propria răspundere pentru îndeplinirea condițiilor de aplicare a scutirii.
 e) abrogată;
 6. Prosumatorii persoane fizice, altele decât cele organizate conform Ordonanței de urgență a Guvernului nr. 44/2008 privind desfășurarea activităților economice de către persoanele fizice autorizate, întreprinderile individuale și întreprinderile familiale, aprobată cu modificări și completări prin Legea nr. 182/2016, pentru veniturile obținute din vânzarea energiei electrice la furnizorii de energie electrică cu care respectivii prosumatori au încheiate contracte de furnizare a energiei electrice, dacă centralele electrice de producere a energiei electrice din surse regenerabile pe care le dețin au puterea electrică instalată de cel mult 27 kW pe loc de consum.
@@ -61,8 +62,9 @@ a) angajatorii care desfășoară pe teritoriul României activități în secto
 015 - Activități în ferme mixte (cultura vegetală combinată cu creșterea animalelor);
 016 - Activități auxiliare agriculturii și activități după recoltare;
 2. cod CAEN 10: Industria alimentară;
-b) angajatorii realizează cifră de afaceri din activitățile menționate la lit. a) în limita a cel puțin 80% din cifra de afaceri totală. Pentru angajatorii nou-înființați, respectiv înregistrați la registrul comerțului/înregistrați fiscal începând cu luna iunie 2022, cifra de afaceri se calculează cumulat de la data înregistrării, inclusiv luna în care se aplică scutirea, iar pentru angajatorii existenți la data de 1 iunie 2022 se consideră ca bază de calcul cifra de afaceri realizată cumulat de la începutul anului, respectiv cumulat de la data înregistrării în cazul celor constituiți/înregistrați în perioada cuprinsă între începutul anului și data de 1 iunie 2022, inclusiv luna în care se aplică scutirea. Pentru angajatorii existenți la data de 1 ianuarie a fiecărui an ulterior datei de 1 iunie 2022, cifra de afaceri din activitățile menționate la lit. a) se calculează cumulat pentru perioada corespunzătoare din anul curent, inclusiv luna în care se aplică scutirea. Această cifră de afaceri se realizează pe bază de contract sau comandă și acoperă manoperă, materiale, utilaje, transport, echipamente, dotări, precum și alte activități auxiliare necesare activităților menționate la lit. a). Cifra de afaceri va cuprinde inclusiv producția realizată și nefacturată;
-c) veniturile brute lunare din salarii și asimilate salariilor prevăzute la art. 76 alin. (1)-(3), realizate de persoanele fizice pentru care se aplică scutirea, sunt calculate la un salariu brut de încadrare pentru 8 ore de muncă/zi de minimum 3.000 lei lunar. Scutirea se aplică pentru sumele din venitul brut lunar de până la 30.000 lei, obținut din salarii și asimilate salariilor prevăzute la art. 76 alin. (1)-(3), realizate de persoanele fizice. Partea din venitul brut lunar ce depășește 30.000 lei nu va beneficia de facilități fiscale;
+b) angajatorii realizează cifră de afaceri din activitățile prevăzute la lit. a) în limita a cel puțin 80% din cifra de afaceri totală. Pentru angajatorii nou-înființați, respectiv înregistrați la registrul comerțului/înregistrați fiscal începând cu luna iunie 2022, cifra de afaceri se calculează cumulat de la data înregistrării, inclusiv luna în care se aplică scutirea, iar pentru angajatorii existenți la data de 1 iunie 2022 se consideră ca bază de calcul cifra de afaceri realizată cumulat de la începutul anului, respectiv cumulat de la data înregistrării în cazul celor constituiți/înregistrați în perioada cuprinsă între începutul anului și data de 1 iunie 2022, inclusiv luna în care se aplică scutirea. Pentru angajatorii existenți la data de 1 ianuarie a fiecărui an ulterior datei de 1 iunie 2022, cifra de afaceri se calculează cumulat pentru perioada corespunzătoare din anul curent, inclusiv luna în care se aplică scutirea. Această cifră de afaceri se realizează pe bază de contract, comandă sau alte documente specifice sectorului agricol și industriei alimentare și acoperă manoperă, materiale, utilaje, transport, echipamente, dotări. Cifra de afaceri va cuprinde inclusiv producția realizată și nefacturată;
+c) veniturile brute lunare din salarii și asimilate salariilor prevăzute la art. 76 alin. (1)-(3), realizate de persoanele fizice pentru care se aplică scutirea, sunt calculate la un salariu brut de încadrare pentru 8 ore de muncă/zi de minimum 3.000 lei lunar. Scutirea se aplică pentru sumele din venitul brut lunar de până la 10.000 lei inclusiv, obținut din salarii și asimilate salariilor prevăzute la art. 76 alin. (1)-(3), realizate de persoanele fizice.
+Partea din venitul brut lunar ce depășește 10.000 lei nu beneficiază de facilități fiscale;
 d) scutirea se aplică potrivit procedurii aprobate prin ordin al ministrului finanțelor.
 
 ## Note
@@ -76,6 +78,21 @@ d) scutirea se aplică potrivit procedurii aprobate prin ordin al ministrului fi
 > (la 17-06-2017, Punctul 3. din Articolul 60 , Capitolul I , Titlul IV a fost modificat de Punctul 1, Articolul I din LEGEA nr. 136 din 13 iunie 2017, publicată în MONITORUL OFICIAL nr. 440 din 14 iunie 2017 )
 
 > (la 06-01-2017, Articolul 60 din Capitolul I , Titlul IV a fost completat de Punctul 7, Articolul I din ORDONANȚA DE URGENȚĂ nr. 3 din 6 ianuarie 2017, publicată în MONITORUL OFICIAL nr. 16 din 06 ianuarie 2017 )
+
+> Începând cu data de 01-01-2023, potrivit pct. 23 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 60 punctul 4 se abrogă.
+
+> Începând cu data de 01-01-2023, potrivit pct. 24 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 60, partea dispozitivă a punctului 5 se modifică și va avea următorul cuprins:
+> 5. persoanele fizice, pentru veniturile realizate din salarii și asimilate salariilor prevăzute la art. 76 alin. (1)-(3), pentru activitatea desfășurată în România, în baza contractului individual de muncă, până la 31 decembrie 2028 inclusiv, pentru care sunt îndeplinite cumulativ următoarele condiții:
+
+> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 24 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
+
+> (la 18-07-2022, Litera b) din Punctul 5. , Articolul 60 , Capitolul I , Titlul IV a fost modificată de Punctul 26, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
+
+> (la 18-07-2022, Punctul 5. din Articolul 60 , Capitolul I , Titlul IV a fost completat de Punctul 25, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
+
+> (la 18-07-2022, Litera c) din Punctul 5. , Articolul 60 , Capitolul I , Titlul IV a fost modificată de Punctul 26, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
+
+> Potrivit literei g) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 26 referitor la modificarea art. 60 pct. 5 lit. c), se aplică veniturilor aferente lunii august 2022.
 
 > (la 20-05-2022, Litera d) din Punctul 5. , Articolul 60 , Capitolul I , Titlul IV a fost modificată de Punctul 1, Articolul I din LEGEA nr. 135 din 13 mai 2022, publicată în MONITORUL OFICIAL nr. 489 din 17 mai 2022 )
 
@@ -101,6 +118,17 @@ d) scutirea se aplică potrivit procedurii aprobate prin ordin al ministrului fi
 > (2) Prevederile alin. (1) se aplică indemnizațiilor acordate din bugetul de asigurări pentru șomaj sau bugetul de stat începând cu luna aprilie 2020.
 
 > (la 24-12-2020, Punctul 6. din Articolul 60 , Capitolul I , Titlul IV a fost modificat de Punctul 28, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> Începând cu data de 01-01-2023, potrivit pct. 27 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 60, partea dispozitivă a punctului 7 se modifică și va avea următorul cuprins:
+> 7. persoanele fizice, pentru veniturile realizate din salarii și asimilate salariilor prevăzute la art. 76 alin. (1)-(3), pentru activitatea desfășurată în România, în baza contractului individual de muncă, până la 31 decembrie 2028 inclusiv, pentru care sunt îndeplinite cumulativ următoarele condiții:
+
+> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 27 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
+
+> (la 18-07-2022, Litera b) din Punctul 7. , Articolul 60 , Capitolul I , Titlul IV a fost modificată de Punctul 28, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
+
+> (la 18-07-2022, Litera c) din Punctul 7. , Articolul 60 , Capitolul I , Titlul IV a fost modificată de Punctul 28, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
+
+> Potrivit literei g) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 28 referitor la modificarea art. 60 pct. 7 lit. c), se aplică veniturilor aferente lunii august 2022.
 
 > (la 20-05-2022, Articolul 60 din Capitolul I , Titlul IV a fost completat de Punctul 3, Articolul I din LEGEA nr. 135 din 13 mai 2022, publicată în MONITORUL OFICIAL nr. 489 din 17 mai 2022 )
 

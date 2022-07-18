@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "48"
 path: ["Titlul III"]
-since: "2021-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
+since: "2022-07-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257144"
 ---
 
 # Articolul 48 - Reguli de aplicare a sistemului de impunere pe veniturile microîntreprinderii
@@ -23,9 +23,24 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
 
 ## Note
 
+> Începând cu data de 01-01-2023, potrivit pct. 9 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 48, alineatul (1) se modifică și va avea următorul cuprins:
+> (1) Impozitul reglementat de prezentul titlu este opțional.
+
+> Începând cu data de 01-01-2023, potrivit pct. 9 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 48, alineatul (2) se modifică și va avea următorul cuprins:
+> (2) Persoanele juridice române, cu excepția celor de la art. 47 alin. (2), pot opta să aplice impozitul reglementat de prezentul titlu începând cu anul fiscal următor celui în care îndeplinesc condițiile de microîntreprindere prevăzute la art. 47 alin. (1) și dacă nu au mai fost plătitoare de impozit pe veniturile microîntreprinderilor ulterior datei de 1 ianuarie 2023, potrivit prevederilor prezentului titlu.
+
+> Începând cu data de 01-01-2023, potrivit pct. 10 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 48, după alineatul (2) se introduce un nou alineat, alin. (2^1), cu următorul cuprins:
+> (2^1) Microîntreprinderile nu pot opta pentru plata impozitului pe profit în cursul anului fiscal, opțiunea putând fi exercitată începând cu anul fiscal următor, cu excepțiile prevăzute la art. 52. Opțiunea se comunică organelor fiscale competente, potrivit prevederilor Legii nr. 207/2015 privind Codul de procedură fiscală, cu modificările și completările ulterioare.
+
 > (la 24-07-2017, Alineatul (3) din Articolul 48 , Titlul III a fost modificat de Punctul 2^2, Punctul 3, Articolul I din LEGEA nr. 177 din 18 iulie 2017, publicată în MONITORUL OFICIAL nr. 584 din 21 iulie 2017 )
 
+> Începând cu data de 01-01-2023, potrivit pct. 11 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 48, alineatul (3) se modifică și va avea următorul cuprins:
+> (3) O persoană juridică română care este nou-înființată poate opta să plătească impozit pe veniturile microîntreprinderilor începând cu primul an fiscal, dacă condițiile prevăzute la art. 47 alin. (1) lit. d) și h) sunt îndeplinite la data înregistrării în registrul comerțului, iar cea de la lit. g) în termen de 30 de zile inclusiv de la data înregistrării persoanei juridice respective.
+
 > (la 01-04-2018, Articolul 48 din Titlul III a fost completat de Punctul 3, Articolul I din ORDONANȚA DE URGENȚĂ nr. 25 din 29 martie 2018, publicată în MONITORUL OFICIAL nr. 291 din 30 martie 2018 )
+
+> Începând cu data de 01-01-2023, potrivit pct. 11 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 48, alineatul (3^1) se modifică și va avea următorul cuprins:
+> (3^1) În sensul prezentului titlu, în cazul în care raportul de muncă este suspendat, potrivit legii, condiția referitoare la deținerea unui salariat se consideră îndeplinită dacă perioada de suspendare este mai mică de 30 de zile și situația este înregistrată pentru prima dată în anul fiscal respectiv. În caz contrar sunt aplicabile, în mod corespunzător, dispozițiile art. 52 alin. (2).
 
 > (la 01-01-2018, Alineatul (4) din Articolul 48 , Titlul III a fost abrogat de Punctul 9, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
 
@@ -39,4 +54,8 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
 
 > (la 06-01-2017, Articolul 48 din Titlul III a fost completat de Punctul 3, Articolul I din ORDONANȚA DE URGENȚĂ nr. 3 din 6 ianuarie 2017, publicată în MONITORUL OFICIAL nr. 16 din 06 ianuarie 2017 )
 
+> Începând cu data de 01-01-2023, potrivit pct. 12 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 48, alineatul (7) se abrogă.
+
 > (la 24-07-2017, Articolul 48 din Titlul III a fost completat de Punctul 3^1, Punctul 4, Articolul I din LEGEA nr. 177 din 18 iulie 2017, publicată în MONITORUL OFICIAL nr. 584 din 21 iulie 2017 )
+
+> Începând cu data de 01-01-2023, potrivit pct. 12 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 48, alineatul (8) se abrogă.

@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "69"
 path: ["Titlul IV","Capitolul II"]
-since: "2021-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
+since: "2022-07-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257144"
 ---
 
 # Articolul 69 - Stabilirea venitului net anual pe baza normelor de venit
@@ -34,6 +34,11 @@ b) publicarea acestora, anual, în cursul trimestrului IV al anului anterior cel
 > (la 23-03-2018, Alineatul (6) din Articolul 69 , Capitolul II , Titlul IV a fost modificat de Punctul 9, Articolul I din ORDONANȚA DE URGENȚĂ nr. 18 din 15 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
 
 > (la 23-03-2018, Alineatul (9) din Articolul 69 , Capitolul II , Titlul IV a fost modificat de Punctul 9, Articolul I din ORDONANȚA DE URGENȚĂ nr. 18 din 15 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
+
+> Începând cu data de 01-01-2023, potrivit pct. 30 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 69, alineatul (9) se modifică și va avea următorul cuprins:
+> (9) Contribuabilii, pentru care venitul net se determină pe bază de norme de venit și care în anul fiscal anterior au înregistrat un venit brut anual mai mare decât echivalentul în lei al sumei de 25.000 euro, începând cu anul fiscal următor au obligația determinării venitului net anual în sistem real. Cursul de schimb valutar utilizat pentru determinarea echivalentului în lei al sumei de 25.000 euro este cursul de schimb mediu anual comunicat de Banca Națională a României, la sfârșitul anului fiscal. Această categorie de contribuabili are obligația să completeze corespunzător și să depună declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice până la data de 25 mai inclusiv a anului următor celui de realizare a venitului.
+
+> Potrivit literei e) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 30 al art. I se aplică începând cu veniturile aferente anului 2023.
 
 > Art. V din ORDONANȚA nr. 6 din 28 ianuarie 2020, publicată în Monitorul Oficial nr. 72 din 31 ianuarie 2020, în anul 2020, prevede:
 > Articolul V

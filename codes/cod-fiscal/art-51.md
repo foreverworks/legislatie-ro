@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "51"
 path: ["Titlul III"]
-since: "2021-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
+since: "2022-07-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257144"
 ---
 
 # Articolul 51 - Cotele de impozitare
@@ -29,6 +29,9 @@ b) au încheiate contracte de administrare sau mandat, potrivit legii, în cazul
 
 > (la 01-01-2016, Alin. (1) al art. 51 a fost modificat de pct. 5 al art. I din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015. )
 
+> Începând cu data de 01-01-2023, potrivit pct. 13 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 51, alineatul (1) se modifică și va avea următorul cuprins:
+> (1) Cota de impozit pe veniturile microîntreprinderilor este de 1%.
+
 > (la 24-12-2020, Alineatul (2) din Articolul 51 , Titlul III a fost abrogat de Punctul 22, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
 > (la 24-12-2020, Alineatul (3) din Articolul 51 , Titlul III a fost abrogat de Punctul 22, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
@@ -37,4 +40,8 @@ b) au încheiate contracte de administrare sau mandat, potrivit legii, în cazul
 
 > (la 01-01-2018, Alineatul (5) din Articolul 51 , Titlul III a fost modificat de Punctul 10, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
 
+> Începând cu data de 01-01-2023, potrivit pct. 14 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 51, alineatul (5) se abrogă.
+
 > (la 01-01-2018, Alineatul (6) din Articolul 51 , Titlul III a fost modificat de Punctul 10, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
+
+> Începând cu data de 01-01-2023, potrivit pct. 14 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 51, alineatul (6) se abrogă.

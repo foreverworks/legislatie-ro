@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "76"
 path: ["Titlul IV","Capitolul III"]
-since: "2022-04-03"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/252944"
+since: "2022-07-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257144"
 ---
 
 # Articolul 76 - Definirea veniturilor din salarii și asimilate salariilor
@@ -81,7 +81,7 @@ t) primele de asigurare voluntară de sănătate, precum și serviciile medicale
 u) avantajele în natură acordate persoanelor fizice care realizează venituri din salarii și asimilate salariilor ca urmare a ocupării unor funcții considerate de către angajator/plătitor esențiale pentru desfășurarea activității și care se află în izolare preventivă la locul de muncă sau în zone special dedicate în care nu au acces persoane din exterior, pentru o perioadă stabilită de angajator/plătitor, în cazul instituirii stării de asediu, de urgență sau de alertă, potrivit legii.
 v) contravaloarea cheltuielilor suportate de angajator/plătitor cu efectuarea testelor medicale de diagnosticare a infecției COVID-19, din inițiativa acestuia, pentru persoanele fizice care realizează venituri din salarii și asimilate salariilor, în scopul depistării și prevenirii răspândirii coronavirusului SARS-CoV-2, pentru asigurarea desfășurării activității în condiții de securitate și sănătate în muncă, pe perioada instituirii stării de urgență sau de alertă, potrivit legii.
 w) sumele acordate angajaților care desfășoară activități în regim de telemuncă pentru susținerea cheltuielilor cu utilitățile la locul în care angajații își desfășoară activitatea, precum electricitate, încălzire, apă și abonamentul de date, și achiziția mobilierului și a echipamentelor de birou, în limitele stabilite de angajator prin contractul de muncă sau regulamentul intern, în limita unui plafon lunar de 400 lei corespunzător numărului de zile din luna în care persoana fizică desfășoară activitate în regim de telemuncă. Sumele vor fi acordate fără necesitatea de prezentare a documentelor justificative;
-y) acoperirea costurilor cu testarea epidemiologică și/sau vaccinarea angajaților pentru împiedicarea răspândirii bolilor care pun în pericol sănătatea angajaților și cea publică.
+y) contravaloarea cheltuielilor suportate de angajator/plătitor cu acoperirea costurilor cu testarea epidemiologică și/sau vaccinarea pentru persoanele fizice care realizează venituri din salarii și asimilate salariilor, în scopul împiedicării răspândirii bolilor care pun în pericol sănătatea acestora și cea publică.
 x) sumele plătite de angajator pentru educația timpurie a copiilor angajaților;
 (5) Avantajele primite în bani și în natură și imputate salariatului în cauză nu se impozitează.
 (6) Indemnizațiile și orice alte sume de aceeași natură, impozabile, primite pe perioada delegării în altă localitate, în România și în străinătate, se consideră venituri aferente lunii în care se aprobă decontul. Impozitul se calculează și se reține prin cumularea cu veniturile din salarii și asimilate salariilor aferente lunii respective, iar plata impozitului la bugetul de stat se efectuează lunar sau trimestrial, potrivit prevederilor art. 80 și 82, după caz.
@@ -90,6 +90,17 @@ x) sumele plătite de angajator pentru educația timpurie a copiilor angajațilo
 ## Note
 
 > (la 03-04-2022, Litera k) din Alineatul (2) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 1, Articolul II din LEGEA nr. 72 din 30 martie 2022, publicată în MONITORUL OFICIAL nr. 315 din 31 martie 2022 )
+
+> Începând cu data de 01-01-2023, potrivit pct. 31 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 76 alineatul (2), litera k) se modifică și va avea următorul cuprins:
+> k) indemnizația de delegare, indemnizația de detașare, inclusiv indemnizația specifică detașării transnaționale, prestațiile suplimentare primite de lucrătorii mobili prevăzuți în Hotărârea Guvernului nr. 38/2008 privind organizarea timpului de muncă al persoanelor care efectuează activități mobile de transport rutier, cu modificările ulterioare, precum și orice alte sume de aceeași natură, altele decât cele acordate pentru acoperirea cheltuielilor de transport și cazare, primite de salariați potrivit legislației în materie, pe perioada desfășurării activității în altă localitate, în țară sau în străinătate, în interesul serviciului, pentru partea care depășește plafonul neimpozabil stabilit astfel:
+> (i) în țară, 2,5 ori nivelul legal stabilit pentru indemnizație, prin hotărâre a Guvernului, pentru personalul autorităților și instituțiilor publice, în limita a 3 salarii de bază corespunzătoare locului de muncă ocupat;
+> (ii) în străinătate, 2,5 ori nivelul legal stabilit pentru diurnă, prin hotărâre a Guvernului, pentru personalul român trimis în străinătate pentru îndeplinirea unor misiuni cu caracter temporar, în limita a 3 salarii de bază corespunzătoare locului de muncă ocupat.
+> Plafonul aferent valorii a 3 salarii de bază corespunzătoare locului de muncă ocupat se calculează prin raportarea celor 3 salarii la numărul de zile lucrătoare din luna respectivă, iar rezultatul se multiplică cu numărul de zile din perioada de delegare/detașare/desfășurare a activității în altă localitate, în țară sau în străinătate;
+
+> Începând cu data de 01-01-2023, potrivit pct. 32 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 76 alineatul (2), după litera k) se introduce o nouă literă, lit. k^1), cu următorul cuprins:
+> k^1) prestațiile suplimentare primite de salariați în baza clauzei de mobilitate potrivit legii, altele decât cele prevăzute la alin. (2) lit. k), pentru partea care depășește limitele prevăzute la alin. (4^1) lit. a);
+
+> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 31 și 32 ale art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
 
 > Decizie de respingere: HP nr. 74/2021, publicată în Monitorul Oficial nr. 1174 din 13 decembrie 2021.
 
@@ -107,6 +118,16 @@ x) sumele plătite de angajator pentru educația timpurie a copiilor angajațilo
 
 > Conform literei c) a alineatului (1) al articolului VII din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, prin derogare de la prevederile art. 4 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, precum și cu modificările și completările aduse prin prezenta lege, prevederile art. I punctele 34-36, 38-40, 43, 44, 46, 97, 98, 100, 102-107, 109-111, 118 referitor la art. 154 alin. (1) lit. d) și r), precum și punctele 121, 123, 124, 126-129, 138-141 se aplică începând cu veniturile aferente lunii următoare publicării în Monitorul Oficial al României, Partea I, a prezentei legi.
 
+> Începând cu data de 01-01-2023, potrivit pct. 33 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 76 alineatul (3), după litera a) se introduce o nouă literă, lit. a^1), cu următorul cuprins:
+> a^1) veniturile prevăzute la alin. (4^1) lit. d)-g), pentru partea care depășește limitele prevăzute la alin. (4^1);
+
+> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 33 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
+
+> Începând cu data de 01-01-2023, potrivit pct. 34 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 76 alineatul (3), litera b) se modifică și va avea următorul cuprins:
+> b) cazare, hrană, îmbrăcăminte, personal pentru munci casnice, precum și alte bunuri sau servicii oferite gratuit ori la un preț mai mic decât prețul pieței, altele decât cele care se încadrează în limitele prevăzute la alin. (4^1) lit. b) și c);
+
+> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 34 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
+
 > (la 26-03-2018, Litera g) din Alineatul (3) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 3, Articolul I din LEGEA nr. 72 din 22 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
 
 > (la 29-12-2018, Litera h) din Alineatul (3) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 2, Articolul 66, Capitolul III din ORDONANȚA DE URGENȚĂ nr. 114 din 28 decembrie 2018, publicată în MONITORUL OFICIAL nr. 1116 din 29 decembrie 2018 )
@@ -117,17 +138,36 @@ x) sumele plătite de angajator pentru educația timpurie a copiilor angajațilo
 
 > (la 18-12-2021, Litera a) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 1, Articolul XXIV din ORDONANȚA DE URGENȚĂ nr. 130 din 17 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1202 din 18 decembrie 2021. )
 
-> Conform literei b) a alineatului (1) al articolului XXV din ORDONANȚA DE URGENȚĂ nr. 130 din 17 decembrie 2021, publicată în Monitorul Oficial nr. 1202 din 18 decembrie 2021, prevederile pct. 1 al articolului XXIV se aplică începând cu veniturile aferente lunii următoare publicării în Monitorul Oficial al României, Partea I, a prezentei ordonanțe de urgență.
+> Începând cu data de 01-01-2023, potrivit pct. 35 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 76 alineatul (4), litera a) se modifică și va avea următorul cuprins:
+> a) ajutoarele de înmormântare, ajutoarele pentru bolile grave și incurabile, ajutoarele pentru dispozitive medicale, ajutoarele pentru naștere/adopție, ajutoarele pentru pierderi produse în gospodăriile proprii ca urmare a calamităților naturale, veniturile reprezentând cadouri în bani și/sau în natură, inclusiv tichete cadou, oferite salariaților, precum și cele oferite pentru copiii minori ai acestora, contravaloarea transportului la și de la locul de muncă al salariatului, acordate de angajator pentru salariații proprii sau alte persoane, astfel cum este prevăzut în contractul de muncă sau în regulamentul intern.
+> Nu sunt impozabile nici veniturile de natura celor prevăzute mai sus, realizate de persoane fizice, dacă aceste venituri sunt primite în baza unor legi speciale și/sau finanțate din buget, cu excepția indemnizațiilor de vacanță acordate potrivit legii.
+> În cazul cadourilor în bani și/sau în natură, inclusiv tichetele cadou, oferite de angajatori, veniturile sunt neimpozabile, în măsura în care valoarea acestora pentru fiecare persoană în parte, cu fiecare ocazie din cele de mai jos, nu depășește 300 lei:
+> (i) cadouri oferite angajaților, precum și cele oferite pentru copiii minori ai acestora, cu ocazia Paștelui, Crăciunului și a sărbătorilor similare ale altor culte religioase;
+> (ii) cadouri oferite angajatelor cu ocazia zilei de 8 martie;
+> (iii) cadouri oferite angajaților în beneficiul copiilor minori ai acestora cu ocazia zilei de 1 iunie.
+
+> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 35 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
 
 > (la 03-04-2022, Litera h) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 2, Articolul II din LEGEA nr. 72 din 30 martie 2022, publicată în MONITORUL OFICIAL nr. 315 din 31 martie 2022 )
 
-> Conform articolul III din LEGEA nr. 72 din 30 martie 2022, publicată în MONITORUL OFICIAL nr. 315 din 31 martie 2022, prevederile art. II se aplică începând cu veniturile aferente lunii următoare celei în care intră în vigoare prezenta lege.
+> Începând cu data de 01-01-2023, potrivit pct. 36 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 76 alineatul (4), litera h) se modifică și va avea următorul cuprins:
+> h) indemnizația de delegare, indemnizația de detașare, inclusiv indemnizația specifică detașării transnaționale, prestațiile suplimentare primite de lucrătorii mobili prevăzuți în Hotărârea Guvernului nr. 38/2008, cu modificările ulterioare, precum și orice alte sume de aceeași natură, primite de salariați potrivit legislației în materie, pe perioada desfășurării activității în altă localitate, în țară sau în străinătate, în interesul serviciului, în limita plafonului neimpozabil stabilit la alin. (2) lit. k), precum și cele primite pentru acoperirea cheltuielilor de transport și cazare;
+
+> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 36 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
 
 > Decizie de respingere: HP nr. 74/2021, publicată în Monitorul Oficial nr. 1174 din 13 decembrie 2021.
 
 > (la 01-01-2018, Litera o) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 3, Articolul I din ORDONANȚA nr. 25 din 30 august 2017, publicată în MONITORUL OFICIAL nr. 706 din 31 august 2017 )
 
+> Începând cu data de 01-01-2023, potrivit pct. 37 al art. I coroborat articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 76, alineatul (4), litera ș) se abrogă.
+
+> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 37 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
+
 > (la 24-12-2020, Litera t) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 37, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> Începând cu data de 01-01-2023, potrivit pct. 37 al art. I coroborat articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 76, alineatul (4), litera t) se abrogă.
+
+> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 37 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
 
 > (la 24-12-2020, Alineatul (4) din Articolul 76 , Capitolul III , Titlul IV a fost completat de Punctul 38, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
@@ -139,13 +179,17 @@ x) sumele plătite de angajator pentru educația timpurie a copiilor angajațilo
 
 > (la 26-10-2020, Alineatul (4) din Articolul 76 , Capitolul III , Titlul IV a fost completat de Punctul 2, Articolul 20, Capitolul III din ORDONANȚA DE URGENȚĂ nr. 181 din 22 octombrie 2020, publicată în MONITORUL OFICIAL nr. 988 din 26 octombrie 2020 )
 
+> Începând cu data de 01-01-2023, potrivit pct. 37 al art. I coroborat articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 76, alineatul (4), litera v) se abrogă.
+
+> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 37 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
+
 > (la 24-12-2020, Alineatul (4) din Articolul 76 , Capitolul III , Titlul IV a fost completat de Punctul 40, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
-> Conform literei c) a alineatului (1) al articolului VII din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, prin derogare de la prevederile art. 4 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, precum și cu modificările și completările aduse prin prezenta lege, prevederile art. I punctele 34-36, 38-40, 43, 44, 46, 97, 98, 100, 102-107, 109-111, 118 referitor la art. 154 alin. (1) lit. d) și r), precum și punctele 121, 123, 124, 126-129, 138-141 se aplică începând cu veniturile aferente lunii următoare publicării în Monitorul Oficial al României, Partea I, a prezentei legi.
+> Începând cu data de 01-01-2023, potrivit pct. 37 al art. I coroborat articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 76, alineatul (4), litera w) se abrogă.
 
-> (la 24-12-2020, Alineatul (4) din Articolul 76 , Capitolul III , Titlul IV a fost completat de Punctul 40, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 37 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
 
-> Conform literei c) a alineatului (1) al articolului VII din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, prin derogare de la prevederile art. 4 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, precum și cu modificările și completările aduse prin prezenta lege, prevederile art. I punctele 34-36, 38-40, 43, 44, 46, 97, 98, 100, 102-107, 109-111, 118 referitor la art. 154 alin. (1) lit. d) și r), precum și punctele 121, 123, 124, 126-129, 138-141 se aplică începând cu veniturile aferente lunii următoare publicării în Monitorul Oficial al României, Partea I, a prezentei legi.
+> (la 18-07-2022, Litera y) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 38, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
 > (la 18-11-2020, Litera v) a alin. (4) din Articolul 76 , Capitolul III , Titlul IV a fost înlocuită cu litera x) din același alineat de RECTIFICAREA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1101 din 18 noiembrie 2020 )
 
@@ -158,3 +202,22 @@ x) sumele plătite de angajator pentru educația timpurie a copiilor angajațilo
 > Articolul XXVI
 > (1) Aplicarea prevederilor art. 25 alin. (4) lit. i^1) și i^2), art. 76 alin. (4) lit. x) și art. 142 lit. z) din Legea nr. 227/2015, cu modificările și completările ulterioare, se suspendă începând cu data de 1 ianuarie 2022 și până la data de 31 decembrie 2022 inclusiv.
 > (2) Pe perioada suspendării prevăzută la alin. (1), cheltuielile pentru funcționarea corespunzătoare a creșelor și grădinițelor aflate în administrarea contribuabililor sunt considerate cheltuieli cu deductibilitate limitată de natura celor prevăzute la art. 25 alin. (3) lit. b) din Legea nr. 227/2015, cu modificările și completările ulterioare, și intră sub incidența limitei de 5% stabilite pentru acestea, aplicată asupra valorii cheltuielilor cu salariile personalului, potrivit Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare.
+
+> Începând cu data de 01-01-2023, potrivit pct. 39 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 76, după alineatul (4) se introduc două noi alineate, alin. (4^1) și (4^2), cu următorul cuprins:
+> (4^1) Următoarele venituri cumulate lunar nu reprezintă venit impozabil în înțelesul impozitului pe venit, în limita plafonului lunar de cel mult 33% din salariul de bază corespunzător locului de muncă ocupat:
+> a) prestațiile suplimentare primite de salariați în baza clauzei de mobilitate potrivit legii, altele decât cele prevăzute la alin. (2) lit. k), în limita a 2,5 ori nivelul legal stabilit pentru indemnizația de delegare/detașare, prin hotărâre a Guvernului, pentru personalul autorităților și instituțiilor publice;
+> b) contravaloarea hranei acordate de către angajator pentru angajații proprii, persoane fizice care realizează venituri din salarii sau asimilate salariilor, în alte situații decât cea prevăzută la alin. (4) lit. c), astfel cum este prevăzut în contractul de muncă sau în regulamentul intern, în limita valorii maxime, potrivit legii, a unui tichet de masă/persoană/zi, prevăzută la data acordării, în conformitate cu legislația în vigoare. La stabilirea plafonului lunar neimpozabil nu se iau în calcul numărul de zile din luna în care persoana fizică desfășoară activitate în regim de telemuncă sau muncă la domiciliu sau se află în concediu de odihnă/medical/delegare. Prin hrană se înțelege hrana preparată în unități proprii sau achiziționată de la unități specializate. Prevederile nu sunt aplicabile angajaților care beneficiază de tichete de masă, în conformitate cu legislația în vigoare;
+> c) cazarea și contravaloarea chiriei pentru spațiile de cazare/de locuit puse de către angajatori la dispoziția angajaților proprii, persoane fizice care realizează venituri din salarii sau asimilate salariilor, astfel cum este prevăzut în contractul de muncă sau în regulamentul intern, în limita unui plafon neimpozabil de 20% din salariul de bază minim brut pe țară garantat în plată/lună/persoană, în următoarele condiții:
+> (i) angajatul, soțul/soția acestuia nu dețin o locuință în proprietate personală sau în folosință în localitatea în care își desfășoară activitatea;
+> (ii) spațiul de cazare/de locuit se află în unitățile proprii, inclusiv de tip hotelier sau într-un imobil închiriat în acest scop de la o terță persoană, de către angajator;
+> (iii) contractul de închiriere dintre angajator și terță persoană este încheiat în condițiile legii;
+> (iv) plafonul neimpozabil se acordă unuia dintre soți, în cazul în care ambii soți desfășoară activitate în aceeași localitate, la același angajator sau la angajatori diferiți, pe baza declarației pe propria răspundere a acestuia.
+> La determinarea plafonului de 20% din salariul de bază minim brut pe țară garantat în plată se ia în calcul valoarea cea mai mică a salariului minim brut pe țară, în vigoare în luna pentru care se acordă avantajele.
+> Verificarea îndeplinirii condițiilor se efectuează pe baza documentelor justificative și constituie responsabilitatea angajatorului;
+> d) contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului, pentru angajații proprii și membrii de familie ai acestora, acordate de angajator, astfel cum este prevăzut în contractul de muncă, regulamentul intern, sau primite în baza unor legi speciale și/sau finanțate din buget, în limita unui plafon anual, pentru fiecare angajat, reprezentând nivelul unui câștig salarial mediu brut utilizat la fundamentarea bugetului asigurărilor sociale de stat pe anul în care au fost acordate;
+> e) contribuțiile la un fond de pensii facultative potrivit Legii nr. 204/2006, cu modificările și completările ulterioare, și cele reprezentând contribuții la scheme de pensii facultative, calificate astfel în conformitate cu legislația privind pensiile facultative de către Autoritatea de Supraveghere Financiară, administrate de către entități autorizate stabilite în state membre ale Uniunii Europene sau aparținând Spațiului Economic European, suportate de angajator pentru angajații proprii, în limita a 400 euro anual pentru fiecare persoană;
+> f) primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament, suportate de angajator pentru angajații proprii, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro, pentru fiecare persoană;
+> g) sumele acordate angajaților care desfășoară activități în regim de telemuncă pentru susținerea cheltuielilor cu utilitățile la locul în care angajații își desfășoară activitatea, precum electricitate, încălzire, apă și abonamentul de date, și achiziția mobilierului și a echipamentelor de birou, în limitele stabilite de angajator prin contractul de muncă sau regulamentul intern, în limita unui plafon lunar de 400 lei corespunzător numărului de zile din luna în care persoana fizică desfășoară activitate în regim de telemuncă. Sumele sunt acordate fără necesitatea de prezentare a documentelor justificative.
+> (4^2) Ordinea în care veniturile prevăzute la alin. (4^1) se includ în plafonul lunar de cel mult 33% din salariul de bază corespunzător locului de muncă ocupat se stabilește de angajator.
+
+> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 39 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.

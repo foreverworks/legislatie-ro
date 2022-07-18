@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "62"
 path: ["Titlul IV","Capitolul I"]
-since: "2021-09-03"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/245564"
+since: "2022-07-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257144"
 ---
 
 # Articolul 62 - Venituri neimpozabile
@@ -12,7 +12,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/245564"
 În înțelesul impozitului pe venit, următoarele venituri nu sunt impozabile:
 a) ajutoarele, indemnizațiile și alte forme de sprijin cu destinație specială, primite de la bugetul de stat, bugetul asigurărilor sociale de stat, bugetele fondurilor speciale, bugetele locale și din alte fonduri publice sau colectate public, inclusiv cele din fonduri externe nerambursabile, precum și cele de aceeași natură primite de la organizații neguvernamentale, potrivit statutelor proprii, sau de la alte persoane;
 b) indemnizațiile pentru incapacitate temporară de muncă acordate, potrivit legii, persoanelor fizice, altele decât cele care obțin venituri din salarii și asimilate salariilor;
-c) indemnizațiile pentru: risc maternal, maternitate, creșterea copilului și îngrijirea copilului bolnav, potrivit legii;
+c) indemnizațiile pentru: risc maternal, maternitate, creșterea copilului și îngrijirea copilului bolnav, îngrijirea pacientului cu afecțiuni oncologice, potrivit legii;
 d) recompense acordate conform legii din fonduri publice;
 e) veniturile realizate din valorificarea, prin centrele de colectare, a bunurilor mobile sub forma deșeurilor care fac obiectul programelor naționale finanțate din bugetul de stat sau din alte fonduri publice;
 f) veniturile de orice fel, în bani sau în natură, primite la predarea deșeurilor din patrimoniul personal;
@@ -43,6 +43,8 @@ y) prima de stat acordată pentru economisirea și creditarea în sistem colecti
 z) alte venituri care nu sunt impozabile, astfel cum sunt precizate la fiecare categorie de venit.
 
 ## Note
+
+> (la 18-07-2022, Litera c) din Articolul 62 , Capitolul I , Titlul IV a fost modificată de Punctul 29, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
 > (la 03-09-2021, Litera m) din Articolul 62 , Capitolul I , Titlul IV a fost modificată de Punctul 13, Articolul I din ORDONANȚA nr. 8 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021 )
 

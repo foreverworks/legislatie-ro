@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "78"
 path: ["Titlul IV","Capitolul III"]
-since: "2021-02-26"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/237799"
+since: "2022-07-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257144"
 ---
 
 # Articolul 78 - Determinarea impozitului pe veniturile din salarii și asimilate salariilor
@@ -34,6 +34,11 @@ b) plătitorilor de venituri rezidenți fiscali români, când avantajele în ba
 > (la 24-12-2020, Litera (ii) din Alineatul (2) , Articolul 78 , Capitolul III , Titlul IV a fost modificată de Punctul 42, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
 > (la 26-03-2018, Punctul (iv) din Litera a), Alineatul (2), Articolul 78, Capitolul III , Titlul IV a fost modificat de Punctul 4, Articolul I din LEGEA nr. 72 din 22 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
+
+> Începând cu data de 01-01-2023, potrivit pct. 41 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 78 alineatul (2) litera a), punctul (iv) se modifică și va avea următorul cuprins:
+> (iv) primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament, suportate de angajați, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro. Contractul de asigurare, respectiv abonamentul vizează servicii medicale furnizate angajatului și/sau oricărei persoane aflate în întreținerea sa, așa cum este definită la art. 77 alin. (5).
+
+> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 41 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
 
 > (la 01-01-2018, Litera b) din Alineatul (2) , Articolul 78 , Capitolul III , Titlul IV a fost modificată de Punctul 23, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
 

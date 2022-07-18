@@ -3,15 +3,15 @@ code: "cod-fiscal"
 kind: "article"
 article: "24"
 path: ["Titlul II","Capitolul II"]
-since: "2021-09-03"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/245564"
+since: "2022-07-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257144"
 ---
 
 # Articolul 24 - Regimul fiscal al dividendelor primite din statele membre ale Uniunii Europene
 
 (1) La calculul rezultatului fiscal sunt neimpozabile și:
 a) dividendele distribuite unei persoane juridice române, societate-mamă, de o filială a sa situată într-un stat membru, inclusiv cele distribuite sediului său permanent situat într-un alt stat membru decât cel al filialei, dacă persoana juridică română întrunește cumulativ următoarele condiții:
-1. are una dintre următoarele forme de organizare: societate în nume colectiv, societate în comandită simplă, societate pe acțiuni, societate în comandită pe acțiuni, societate cu răspundere limitată;
+1. este constituită ca o «societate pe acțiuni», «societate în comandită pe acțiuni», «societate cu răspundere limitată», «societate în nume colectiv», «societate în comandită simplă» sau are forma de organizare a unei alte persoane juridice aflate sub incidența legislației române;
 2. plătește impozit pe profit, potrivit prevederilor titlului II, fără posibilitatea unei opțiuni sau exceptări, sau un alt impozit care substituie impozitul pe profit, potrivit legislației naționale;
 3. deține minimum 10% din capitalul social al filialei situate într-un alt stat membru, care distribuie dividendele;
 4. la data înregistrării venitului din dividende deține participația minimă prevăzută la pct. 3, pe o perioadă neîntreruptă de cel puțin un an;
@@ -35,6 +35,8 @@ c) stat terț - oricare alt stat care nu este stat membru al Uniunii Europene.
 (7) Dispozițiile prezentului articol transpun prevederile Directivei 2011/96/UE a Consiliului din 30 noiembrie 2011 privind regimul fiscal comun care se aplică societăților-mamă și filialelor acestora din diferite state membre, publicată în Jurnalul Oficial al Uniunii Europene seria L nr. 345 din 29 decembrie 2011, cu amendamentele ulterioare.
 
 ## Note
+
+> (la 18-07-2022, Punctul 1. din Litera a) , Alineatul (1) , Articolul 24 , Capitolul II , Titlul II a fost modificat de Punctul 2, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
 > (la 03-09-2021, Punctul 2. din Litera a) , Alineatul (1) , Articolul 24 , Capitolul II , Titlul II a fost modificat de Punctul 2, Articolul I din ORDONANȚA nr. 8 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021 )
 

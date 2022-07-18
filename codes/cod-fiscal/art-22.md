@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "22"
 path: ["Titlul II","Capitolul II"]
-since: "2021-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
+since: "2022-07-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257144"
 ---
 
 # Articolul 22 - Scutirea de impozit a profitului reinvestit
@@ -31,11 +31,19 @@ d) sunt scoase din patrimoniu ca urmare a îndeplinirii unor obligații prevăzu
 
 > (la 01-01-2017, Alineatul (1) din Articolul 22 , Capitolul II , Titlul II a fost modificat de Punctul 4, Articolul I din ORDONANȚA DE URGENȚĂ nr. 84 din 16 noiembrie 2016, publicată în MONITORUL OFICIAL nr. 977 din 06 decembrie 2016 )
 
+> Începând cu data de 01-01-2023, potrivit pct. 1 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 22, alineatul (1) se modifică și va avea următorul cuprins:
+> (1) Profitul investit în echipamente tehnologice, active utilizate în activitatea de producție și procesare, activele reprezentând retehnologizare, calculatoare electronice și echipamente periferice, mașini și aparate de casă, de control și de facturare, în programe informatice, precum și pentru dreptul de utilizare a programelor informatice, produse și/sau achiziționate, inclusiv în baza contractelor de leasing financiar, și puse în funcțiune, folosite în scopul desfășurării activității economice, este scutit de impozit. Activele corporale, cu excepția activelor utilizate în activitatea de producție și procesare, activele reprezentând retehnologizare, pentru care se aplică scutirea de impozit sunt cele prevăzute în subgrupa 2.1, respectiv în clasa 2.2.9 din Catalogul privind clasificarea și duratele normale de funcționare a mijloacelor fixe, aprobat prin hotărâre a Guvernului. Activele utilizate în activitatea producție, procesare și activele reprezentând retehnologizare sunt cele stabilite prin ordin al ministrului finanțelor.
+
+> Conform alin. (1) al art. II din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, ordinul ministrului finanțelor prevăzut la art. I pct. 1 se emite în termen de 120 de zile de la data publicării în Monitorul Oficial al României, Partea I, a prezentei ordonanțe.
+
 > (la 23-11-2020, Articolul 22 din Capitolul II , Titlul II a fost completat de Punctul 1, ARTICOLUL UNIC din LEGEA nr. 262 din 20 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1112 din 20 noiembrie 2020 )
 
 > (la 01-01-2021, Alineatul (2) din Articolul 22 , Capitolul II , Titlul II a fost modificat de Punctul 6, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
 > (la 24-12-2020, Alineatul (4) din Articolul 22 , Capitolul II , Titlul II a fost modificat de Punctul 6, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> Începând cu data de 01-01-2023, potrivit pct. 1 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 22, alineatul (4) se modifică și va avea următorul cuprins:
+> (4) În cazul contribuabililor prevăzuți la art. 47 care devin plătitori de impozit pe profit în conformitate cu prevederile art. 52, pentru aplicarea facilității se ia în considerare profitul contabil brut cumulat de la începutul trimestrului respectiv investit în activele prevăzute la alin. (1), puse în funcțiune începând cu trimestrul în care aceștia au devenit plătitori de impozit pe profit.
 
 > (la 24-12-2020, Alineatul (5) din Articolul 22 , Capitolul II , Titlul II a fost modificat de Punctul 6, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 

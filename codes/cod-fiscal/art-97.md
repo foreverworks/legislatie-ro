@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "97"
 path: ["Titlul IV","Capitolul V"]
-since: "2022-05-20"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/255151"
+since: "2022-07-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257144"
 ---
 
 # Articolul 97 - Reținerea impozitului din veniturile din investiții
@@ -30,6 +30,11 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/255151"
 > (la 01-01-2018, Prima teză a alineatului (5) a articolului 97, Capitolul V, Titlul IV a fost modificată de Punctul 28, Articolul I ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
 
 > (la 03-09-2021, Alineatul (7) din Articolul 97 , Capitolul V , Titlul IV a fost modificat de Punctul 17, Articolul I din ORDONANȚA nr. 8 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021 )
+
+> Începând cu data de 01-01-2023, potrivit pct. 44 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 97 alineatul (7), prima teză se modifică și va avea următorul cuprins:
+> (7) Veniturile sub formă de dividende, inclusiv câștigul obținut ca urmare a deținerii de titluri de participare definite de legislația în materie la organisme de plasament colectiv se impozitează cu o cotă de 8% din suma acestora, impozitul fiind final. (...)
+
+> Potrivit literei a) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 44 al art. I se aplică veniturilor din dividende distribuite după data de 1 ianuarie 2023.
 
 > Începând cu data de 01-01-2023, potrivit pct. 8 al art. I din LEGEA nr. 142 din 20 mai 2022, publicată în MONITORUL OFICIAL nr. 502 din 23 mai 2022, la articolul 97, după alineatul (8) se introduc cinci noi alineate, alineatele (8^1)-(8^5), cu următorul cuprins:
 > (8^1) Veniturile sub forma câștigurilor din transferul titlurilor de valoare și din operațiuni cu instrumente financiare derivate, determinate conform art. 94 și 95, pentru transferuri/operațiuni efectuate prin entitățile prevăzute la art. 96^1 alin. (1), se impun prin reținere la sursă astfel:

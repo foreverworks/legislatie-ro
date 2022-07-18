@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "53"
 path: ["Titlul III"]
-since: "2021-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
+since: "2022-07-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257144"
 ---
 
 # Articolul 53 - Baza impozabilă
@@ -40,6 +40,12 @@ d) rezervele reprezentând facilități fiscale, constituite în perioada în ca
 
 > (la 24-12-2020, Alineatul (1) din Articolul 53 , Titlul III a fost completat de Punctul 23, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
+> Începând cu data de 01-01-2023, potrivit pct. 16 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 53 alineatul (1), după litera n) se introduce o nouă literă, lit. o), cu următorul cuprins:
+> o) dividendele primite de la o filială a microîntreprinderii, persoană juridică situată într-un alt stat membru al Uniunii Europene, în măsura în care atât microîntreprinderea, cât și filiala îndeplinesc condițiile prevăzute la art. 24; dispozițiile prezentei litere prevalează față de cele ale lit. m).
+
 > (la 24-12-2020, Litera b) din Alineatul (2) , Articolul 53 , Titlul III a fost modificată de Punctul 24, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> Începând cu data de 01-01-2023, potrivit pct. 17 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 53 alineatul (2), litera b) se modifică și va avea următorul cuprins:
+> b) în trimestrul IV sau în ultimul trimestru al perioadei impozabile, în cazul contribuabililor care își încetează existența, diferența favorabilă dintre veniturile din diferențe de curs valutar/veniturile financiare aferente creanțelor și datoriilor cu decontare în funcție de cursul unei valute, rezultate din evaluarea sau decontarea acestora, și cheltuielile din diferențe de curs valutar/cheltuielile financiare aferente, înregistrate cumulat de la începutul anului; în cazul microîntreprinderilor care devin plătitoare de impozit pe profit, potrivit art. 52, această diferență reprezintă elemente similare veniturilor în primul trimestru pentru care datorează impozit pe profit; în cazul microîntreprinderilor care devin plătitoare de impozit pe profit, potrivit art. 52, în primul trimestru al anului fiscal, diferența respectivă nu reprezintă elemente similare veniturilor în acest prim trimestru;
 
 > (la 27-07-2020, Alineatul (3) din Articolul 53 , Titlul III a fost abrogat de Punctul 2, Articolul I din LEGEA nr. 153 din 24 iulie 2020, publicată în MONITORUL OFICIAL nr. 659 din 24 iulie 2020 )
