@@ -2,14 +2,14 @@
 code: "cod-procedura-penala"
 title: "Codul de procedură penală"
 act: "Legea nr. 135/2010"
-consolidation: "2022-06-11"
-document_id: 255204
-source: "https://legislatie.just.ro/Public/DetaliiDocument/255204"
+consolidation: "2022-07-24"
+document_id: 255369
+source: "https://legislatie.just.ro/Public/DetaliiDocument/255369"
 ---
 
 # Codul de procedură penală
 
-Legea nr. 135/2010, consolidated form in force from 2022-06-11. Source: https://legislatie.just.ro/Public/DetaliiDocument/255204
+Legea nr. 135/2010, consolidated form in force from 2022-07-24. Source: https://legislatie.just.ro/Public/DetaliiDocument/255369
 
 - [Articolul 1 - Normele de procedură penală și scopul acestora](art-1.md)
 - [Articolul 2 - Legalitatea procesului penal](art-2.md)
@@ -272,7 +272,7 @@ Legea nr. 135/2010, consolidated form in force from 2022-06-11. Source: https://
 - [Articolul 250^2 - Verificarea măsurii asigurătorii](art-250_2.md)
 - [Articolul 251 - Organele care aduc la îndeplinire măsurile asigurătorii](art-251.md)
 - [Articolul 252 - Procedura sechestrului](art-252.md)
-- [Articolul 252^1 - Cazuri speciale de valorificare a bunurilor mobile sechestrate](art-252_1.md)
+- [Articolul 252^1 - Cazuri speciale de valorificare a bunurilor mobile și imobile sechestrate](art-252_1.md)
 - [Articolul 252^2 - Valorificarea bunurilor mobile sechestrate în cursul urmăririi penale](art-252_2.md)
 - [Articolul 252^3 - Valorificarea bunurilor mobile sechestrate în cursul judecății](art-252_3.md)
 - [Articolul 252^4 - Contestarea modului de valorificare a bunurilor mobile sechestrate](art-252_4.md)
