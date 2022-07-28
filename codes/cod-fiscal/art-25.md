@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "25"
 path: ["Titlul II","Capitolul II"]
-since: "2022-03-11"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/252054"
+since: "2022-07-28"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257239"
 ---
 
 # Articolul 25 - Cheltuieli
@@ -96,7 +96,7 @@ Unitățile locale de cult prevăzute la art. 13 alin. (2) lit. l) nu au obliga�
 (6) Compania Națională "Imprimeria Națională" - S. A. deduce la calculul rezultatului fiscal:
 a) cheltuielile aferente producerii și emiterii permiselor de ședere temporară/permanentă pentru cetățenii străini, în condițiile reglementărilor legale;
 b) cheltuielile aferente producerii și eliberării cărții electronice de identitate, a cărții de identitate, a cărții de alegător aferente și a cărții de identitate provizorii, în condițiile prevăzute la art. 10 alin. (2) din Ordonanța Guvernului nr. 69/2002 privind unele măsuri pentru operaționalizarea sistemului informatic de emitere și punere în circulație a documentelor electronice de identitate și rezidență, republicată, cu modificările și completările ulterioare;
-c) cheltuielile aferente producerii și eliberării cărții electronice de rezidență și a cărții de rezidență în condițiile prevăzute la art. 10 alin. (3) din Ordonanța Guvernului nr. 69/2002, republicată, cu modificările și completările ulterioare.
+c) abrogată.
 (7) Sunt cheltuieli deductibile pentru determinarea rezultatului fiscal cheltuielile efectuate de operatorii economici cu evaluarea/reevaluarea activelor fixe corporale care aparțin domeniului public al statului sau al unităților administrativ-teritoriale, primite în administrare/concesiune, după caz, cheltuieli efectuate la solicitarea conducătorului instituției titulare a dreptului de proprietate.
 (8) Sunt cheltuieli deductibile pentru determinarea rezultatului fiscal cheltuielile efectuate de operatorii economici cu înscrierea în cărțile funciare sau cărțile de publicitate imobiliară, după caz, a dreptului de proprietate a statului sau a unităților administrativ-teritoriale asupra bunurilor publice primite în administrare/concesiune, după caz, cheltuieli efectuate la solicitarea conducătorului instituției titulare a dreptului de proprietate.
 (9) Sunt cheltuieli deductibile pentru determinarea rezultatului fiscal cheltuielile efectuate pentru organizarea și desfășurarea învățământului profesional și tehnic, învățământului dual preuniversitar și universitar, potrivit reglementărilor legale din domeniul educației naționale.
@@ -170,6 +170,8 @@ c) cheltuielile aferente producerii și eliberării cărții electronice de rezi
 > (la 11-03-2022, Alineatul (4) din Articolul 25 , Capitolul II , Titlul II a fost completat de Punctul 1, Articolul XV din ORDONANȚA DE URGENȚĂ nr. 20 din 7 martie 2022, publicată în MONITORUL OFICIAL nr. 231 din 08 martie 2022 )
 
 > (la 04-04-2020, Alineatul (4^1) din Articolul 25 , Capitolul II , Titlul II a fost modificat de Punctul 3, Articolul II din LEGEA nr. 32 din 31 martie 2020, publicată în MONITORUL OFICIAL nr. 271 din 01 aprilie 2020 )
+
+> (la 28-07-2022, Litera c) a alineatului (6) din Articolul 25 , Capitolul II , Titlul II a fost abrogată de Articolul IV din LEGEA nr. 247 din 20 iulie 2022, publicată în MONITORUL OFICIAL nr. 746 din 25 iulie 2022 )
 
 > (la 09-11-2020, Alineatul (9) din Articolul 25 , Capitolul II , Titlul II a fost modificat de Punctul 4, ARTICOLUL UNIC din LEGEA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1041 din 06 noiembrie 2020 )
 
