@@ -3,14 +3,14 @@ code: "cod-administrativ"
 kind: "article"
 article: "89"
 path: ["PARTEA a III-a","Titlul III"]
-since: "2019-09-12"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/217750"
+since: "2022-07-28"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257218"
 ---
 
 # Articolul 89 - Formele de asociere a unităților administrativ-teritoriale
 
 (1) Două sau mai multe unități administrativ-teritoriale au dreptul ca, în limitele competenței autorităților lor deliberative și executive, să coopereze și să se asocieze, în condițiile legii, formând asociații de dezvoltare intercomunitară, cu personalitate juridică, de drept privat. Asociațiile de dezvoltare intercomunitară sunt persoane juridice de utilitate publică.
-(2) Asociațiile de dezvoltare intercomunitară se constituie în condițiile legii, în scopul realizării în comun a unor proiecte de dezvoltare de interes zonal sau regional ori al furnizării în comun a unor servicii publice. Zonele metropolitane și aglomerările urbane constituite cu acordul expres al consiliilor locale ale unităților administrativ-teritoriale componente au ca scop dezvoltarea infrastructurilor și a obiectivelor de dezvoltare de interes comun. Autoritățile deliberative și executive de la nivelul fiecărei unități administrativ-teritoriale componente își păstrează autonomia locală, în condițiile legii.
+(2) Asociațiile de dezvoltare intercomunitară se constituie în condițiile legii, în scopul realizării în comun a unor proiecte de dezvoltare de interes zonal sau regional ori al furnizării în comun a unor servicii publice. Zonele metropolitane constituite cu acordul expres al consiliilor locale ale unităților administrativ-teritoriale componente au ca scop dezvoltarea infrastructurilor și a obiectivelor de dezvoltare de interes comun. Autoritățile deliberative și executive de la nivelul fiecărei unități administrativ-teritoriale componente își păstrează autonomia locală, în condițiile legii.
 (3) Unitățile administrativ-teritoriale cooperează pentru organizarea și exercitarea unor activități în scopul realizării unor atribuții stabilite prin lege autorităților administrației publice locale, cu precădere în domeniile ce privesc activitățile de control, audit, inspecție, urbanism și amenajarea teritoriului, cadastru, precum și în orice alte domenii în care hotărăsc consiliile locale respective, pe principii de eficiență, eficacitate și economicitate, la nivelul asociațiilor de dezvoltare intercomunitară ai căror membri sunt sau la nivelul structurilor județene cu personalitate juridică ale structurilor asociative ori la nivelul structurilor asociative ale autorităților administrației publice locale recunoscute ca fiind de utilitate publică, potrivit legii.
 (4) Prin excepție de la prevederile art. 240 alin. (2)-(6), personalul de specialitate din cadrul asociațiilor de dezvoltare intercomunitară sau al structurilor județene cu personalitate juridică ale structurilor asociative ori la nivelul structurilor asociative ale autorităților administrației publice locale recunoscute ca fiind de utilitate publică, care exercită activitățile prevăzute la alin. (3), fundamentează, contrasemnează sau avizează din punct de vedere tehnic, după caz, actele autorităților administrației publice locale din unitățile administrativ-teritoriale prevăzute la alin. (3).
 (5) În situația în care asociațiile de dezvoltare intercomunitară nu dispun de resurse financiare suficiente pentru asigurarea integrală a cheltuielilor secțiunii de funcționare, acestea cooperează în condițiile alin. (3), care se aplică în mod corespunzător.
@@ -25,3 +25,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/217750"
 (14) Autoritățile administrației publice locale din România pot încheia acorduri de înfrățire/cooperare cu autoritățile administrației publice locale din alte state, prioritar cu autoritățile administrației publice locale din statele în care se află comunități de români, programe comune culturale, sportive, de tineret și educaționale, stagii de pregătire profesională și alte acțiuni care contribuie la dezvoltarea relațiilor de prietenie, inclusiv finanțarea acestora.
 (15) Responsabilitatea privind acordurile de cooperare sau de asociere încheiate de unitățile administrativ-teritoriale revine în exclusivitate acestora.
 (16) Guvernul poate aproba programe de finanțare pentru activitățile prevăzute la alin. (1)-(3), (6)-(9) și (12)-(14).
+
+## Note
+
+> (la 28-07-2022, Alineatul (2) din Articolul 89 , Titlul III , PARTEA a III-a a fost modificat de Punctul 3, Articolul 23, Capitolul VI din LEGEA nr. 246 din 20 iulie 2022, publicată în MONITORUL OFICIAL nr. 745 din 25 iulie 2022 )

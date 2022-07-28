@@ -3,8 +3,8 @@ code: "cod-administrativ"
 kind: "article"
 article: "5"
 path: ["PARTEA I","Titlul II"]
-since: "2019-09-12"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/217750"
+since: "2022-07-28"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257218"
 ---
 
 # Articolul 5 - Definiții generale
@@ -14,7 +14,7 @@ a) activitățile de administrație social-comunitară - acțiunile prin care se
 b) administrația publică - totalitatea activităților desfășurate, în regim de putere publică, de organizare a executării și executare în concret a legii și de prestare de servicii publice, în scopul satisfacerii interesului public;
 c) administrația publică centrală - totalitatea activităților desfășurate, în regim de putere publică, de organizare a executării și de executare în concret a legii și de prestare de servicii publice, în scopul satisfacerii interesului public național/general;
 d) administrația publică locală - totalitatea activităților desfășurate, în regim de putere publică, de organizare a executării și de executare în concret a legii și de prestare de servicii publice, în scopul satisfacerii interesului public local;
-e) aglomerările urbane - asociațiile de dezvoltare intercomunitară constituite pe bază de parteneriat între municipii, altele decât cele care sunt prevăzute la lit. i), pe de o parte, și orașe împreună cu localitățile urbane și rurale aflate în zona de influență, pe de altă parte;
+e) abrogată;
 f) aleșii locali - primarul, viceprimarul, consilierii locali, președintele consiliului județean, vicepreședinții consiliului județean și consilierii județeni; în exercitarea mandatului lor, aleșii locali îndeplinesc o funcție de autoritate publică;
 g) aparatul de specialitate al primarului, respectiv al consiliului județean - totalitatea compartimentelor funcționale, fără personalitate juridică, de la nivelul unității/subdiviziunii administrativ-teritoriale, precum și secretarul general al unității/subdiviziunii administrativ-teritoriale; primarul, consilierii personali sau personalul din cadrul cabinetului acestuia, președintele consiliului județean, consilierii personali sau personalul din cadrul cabinetului acestuia, viceprimarul, vicepreședintele consiliului județean, administratorul public nu fac parte din aparatul de specialitate;
 h) aria geografică a beneficiarilor - aria geografică de domiciliu a majorității beneficiarilor unui serviciu public descentralizat într-o perioadă de timp dată;
@@ -54,4 +54,10 @@ mm) subdiviziunile administrativ-teritoriale ale municipiilor - sectoarele munic
 nn) standardele de calitate - ansamblul normativelor de calitate în furnizarea unui serviciu public și/sau de utilitate publică, stabilite prin acte normative;
 oo) standardele de cost - costurile normative utilizate pentru determinarea cuantumului resurselor alocate bugetelor locale ale unităților administrativ-teritoriale în vederea furnizării unui serviciu public și/sau de utilitate publică la standardul de calitate stabilit prin acte normative;
 pp) unitățile administrativ-teritoriale - comune, orașe, municipii și județe;
-qq) zona metropolitană - asociația de dezvoltare intercomunitară constituită pe bază de parteneriat între capitala României sau municipiile de rangul I ori municipiile reședință de județ și unitățile administrativ-teritoriale aflate în zona limitrofă.
+qq) zona metropolitană - asociația de dezvoltare intercomunitară constituită pe bază de parteneriat între capitala României sau municipiile reședință de județ ori municipii, altele decât cele reședință de județ, pe de o parte, și unități administrativ-teritoriale aflate în teritoriul metropolitan, pe de altă parte.
+
+## Note
+
+> (la 28-07-2022, Litera e) din Articolul 5 , Titlul II , PARTEA I a fost abrogată de Punctul 1, Articolul 23, Capitolul VI din LEGEA nr. 246 din 20 iulie 2022, publicată în MONITORUL OFICIAL nr. 745 din 25 iulie 2022 )
+
+> (la 28-07-2022, Litera qq) din Articolul 5 , Titlul II , PARTEA I a fost modificată de Punctul 2, Articolul 23, Capitolul VI din LEGEA nr. 246 din 20 iulie 2022, publicată în MONITORUL OFICIAL nr. 745 din 25 iulie 2022 )
