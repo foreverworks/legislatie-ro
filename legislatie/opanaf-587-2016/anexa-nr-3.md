@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 3"
 path: []
-since: "2022-06-24"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/256248"
+since: "2022-07-29"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257285"
 ---
 
 # Anexa nr. 3
@@ -85,9 +85,9 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 | 71. | Taxa pentru videoloterie | pct. 3 lit. A din anexa la Ordonanța de urgență a Guvernului nr. 77/2009, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare; art. 13 alin. (3) din Normele metodologice de punere în aplicare a Ordonanței de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobate prin Hotărârea Guvernului nr. 111/2016 |
 | 72. | Impozit specific unor activități | art. 1 și 8 din Legea nr. 170/2016 privind impozitul specific unor activități |
 | 73. | Abrogată. |  |
-| 74. | Impozit asupra veniturilor suplimentare offshore | Legea nr. 256/2018 privind unele măsuri necesare pentru implementarea operațiunilor petroliere de către titularii de acorduri petroliere referitoare la perimetre petroliere offshore |
-| 75. | Compensații aferente dreptului de trecere în schimbul limitărilor aduse dreptului de folosință | Legea nr. 256/2018 privind unele măsuri necesare pentru implementarea operațiunilor petroliere de către titularii de acorduri petroliere referitoare la perimetre petroliere offshore |
-| 76. | Despăgubiri acordate pentru toate pagubele cauzate prin exercitarea dreptului de trecere | Legea nr. 256/2018 privind unele măsuri necesare pentru implementarea operațiunilor petroliere de către titularii de acorduri petroliere referitoare la perimetre petroliere offshore“ |
+| 74. | Impozit asupra veniturilor suplimentare datorate de titularii de acorduri petroliere referitoare la perimetrele offshore și onshore de adâncime | Legea nr. 256/2018 privind unele măsuri necesare pentru implementarea operațiunilor petroliere de către titularii de acorduri petroliere referitoare la perimetre petroliere offshore și onshore de adâncime, republicată |
+| 75. | Compensații aferente dreptului de trecere în schimbul limitărilor aduse dreptului de folosință | Legea nr. 256/2018 privind unele măsuri necesare pentru implementarea operațiunilor petroliere de către titularii de acorduri petroliere referitoare la perimetre petroliere offshore și onshore de adâncime, republicată |
+| 76. | Despăgubiri acordate pentru toate pagubele cauzate prin exercitarea dreptului de trecere | Legea nr. 256/2018 privind unele măsuri necesare pentru implementarea operațiunilor petroliere de către titularii de acorduri petroliere referitoare la perimetre petroliere offshore și onshore de adâncime, republicată |
 | 77. | Taxa lunară calculată la totalul taxelor de participare încasate lunar, datorată de organizatorii de jocuri de noroc online prevăzuți în Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare | Art. 53 din Ordonanța de urgență a Guvernului nr. 114/2018 privind instituirea unor măsuri în domeniul investițiilor publice și a unor măsuri fiscal-bugetare, modificarea și completarea unor acte normative și prorogarea unor termene |
 | 78. | Abrogată | Abrogată |
 | 79. | Plăți anticipate ale impozitului pentru unele venituri din activități independente, precum și pentru venituri din alte surse prevăzute la art. 114 alin. (2) lit. k^1) din Legea nr. 227/2015, cu modificările și completările ulterioare | art. 68^2, art. 115 alin. (1^2) și art. 132 din Legea nr. 227/2015, cu modificările și completările ulterioare |
@@ -100,4 +100,4 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 
 ## Note
 
-> (la 24-06-2022, Anexa nr. 3 a fost modificată de Punctul 1, Articolul I din ORDINUL nr. 1.150 din 23 iunie 2022, publicat în MONITORUL OFICIAL nr. 619 din 24 iunie 2022 )
+> (la 29-07-2022, Anexa nr. 3 a fost modificată de Punctul 1, Articolul I din ORDINUL nr. 1.341 din 21 iulie 2022, publicat în MONITORUL OFICIAL nr. 761 din 29 iulie 2022 )

@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 4"
 path: []
-since: "2022-06-24"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/256248"
+since: "2022-07-29"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257285"
 ---
 
 # Anexa nr. 4
@@ -30,9 +30,9 @@ f) taxa anuală de autorizare a jocurilor de noroc, regularizată periodic, în 
 g) contribuții pentru finanțarea unor cheltuieli de sănătate, prevăzute de Legea nr. 95/2006 privind reforma în domeniul sănătății, republicată, cu modificările ulterioare;
 h) impozit pe monopolul natural din sectorul energiei electrice și al gazului natural, prevăzut de Ordonanța Guvernului nr. 5/2013 privind stabilirea unor măsuri speciale de impozitare a activităților cu caracter de monopol natural din sectorul energiei electrice și al gazului natural, cu modificările ulterioare;
 i) impozit pe veniturile din activitățile de exploatare a resurselor naturale, altele decât gazele naturale, prevăzut de Ordonanța Guvernului nr. 6/2013 privind instituirea unor măsuri speciale pentru impozitarea exploatării resurselor naturale, altele decât gazele naturale, aprobată cu modificări și completări prin Legea nr. 261/2013, cu modificările ulterioare;
-j) impozit asupra veniturilor suplimentare obținute ca urmare a dereglementării prețurilor din sectorul gazelor naturale, prevăzut de Ordonanța Guvernului nr. 7/2013 privind instituirea impozitului asupra veniturilor suplimentare obținute ca urmare a dereglementării prețurilor din sectorul gazelor naturale, cu modificările și completările ulterioare;
+j) până la data de 25 a lunii următoare celei în care titularii care desfășoară operațiuni petroliere în perimetrele offshore și onshore de adâncime au primit raportul de evaluare, pentru obligațiile de plată reprezentând despăgubiri acordate pentru toate pagubele cauzate prin exercitarea dreptului de trecere;
 k) contribuție individuală la bugetul de stat.
-l) impozit asupra veniturilor suplimentare offshore, prevăzut de Legea nr. 256/2018 privind unele măsuri necesare pentru implementarea operațiunilor petroliere de către titularii de acorduri petroliere referitoare la perimetre petroliere offshore“;
+l) impozit asupra veniturilor suplimentare datorate de titularii de acorduri petroliere referitoare la perimetrele offshore și onshore de adâncime, prevăzut de Legea nr. 256/2018 privind unele măsuri necesare pentru implementarea operațiunilor petroliere de către titularii de acorduri petroliere referitoare la perimetre petroliere offshore și onshore de adâncime, republicată;
 m) taxa lunară calculată la totalul taxelor de participare încasate lunar, datorată de organizatorii de jocuri de noroc online prevăzuți în Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare, și reglementată de Ordonanța de urgență a Guvernului nr. 114/2018 privind instituirea unor măsuri în domeniul investițiilor publice și a unor măsuri fiscal-bugetare, modificarea și completarea unor acte normative și prorogarea unor termene.
 n) plăți anticipate ale impozitului pentru unele venituri din activități independente, precum și pentru venituri din alte surse prevăzute la art. 114 alin. (2) lit. k ^1) din Legea nr. 227/2015, cu modificările și completările ulterioare.
 o) impozit pe venitul suplimentar realizat de producătorii de energie electrică. Impozitul se declară de către producătorii de energie electrică, cu excepția producătorilor de energie electrică pentru capacitățile de producție puse în funcțiune după data de 22 martie 2022.
@@ -163,7 +163,7 @@ Rândul 1 "Suma datorată" - se înscrie suma reprezentând contribuțiile trime
 Rândul 3 "Suma de plată" - se înscrie, după caz, suma de la rândul 1 sau diferența dintre suma înscrisă la rândul 1 și suma înscrisă la rândul 2, în funcție de rezultatul regularizării.
 Rândul 4 "Suma de restituit" - se completează, dacă este cazul, în funcție de rezultatul regularizării, înscriindu-se diferența dintre suma înscrisă la rândul 2 și suma înscrisă la rândul 1.
 3.2.6. Abrogat.
-3.2.7. Obligațiile prevăzute la pozițiile 74-76 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, datorate la bugetul de stat, se declară de către plătitorii care datorează impozit asupra veniturilor suplimentare offshore, compensații aferente dreptului de trecere în schimbul limitărilor aduse dreptului de folosință și despăgubiri acordate pentru toate pagubele cauzate prin exercitarea dreptului de trecere, în conformitate cu prevederile Legii nr. 256/2018 privind unele măsuri necesare pentru implementarea operațiunilor petroliere de către titularii de acorduri petroliere referitoare la perimetre petroliere offshore.
+3.2.7. Obligațiile prevăzute la pozițiile 74-76 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, datorate la bugetul de stat, se declară de către plătitorii care datorează impozit asupra veniturilor suplimentare, compensații aferente dreptului de trecere în schimbul limitărilor aduse dreptului de folosință și despăgubiri acordate pentru toate pagubele cauzate prin exercitarea dreptului de trecere, în conformitate cu prevederile Legii nr. 256/2018 privind unele măsuri necesare pentru implementarea operațiunilor petroliere de către titularii de acorduri petroliere referitoare la perimetre petroliere offshore și onshore de adâncime, republicată.
 3.2.8. Obligația prevăzută la poziția 77 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, datorată la bugetul de stat, se declară de către organizatorii de jocuri de noroc online prevăzuți în Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare, în conformitate cu prevederile Ordonanței de urgență a Guvernului nr. 114/2018.
 3.2.9. Obligațiile datorate la bugetul de stat, prevăzute la pozițiile 81 și 82 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, se declară de către plătitori în conformitate cu Legea minelor nr. 85/2003, cu modificările și completările ulterioare, Ordonanța de urgență a Guvernului nr. 57/2019 privind Codul administrativ, cu modificările și completările ulterioare, precum și Hotărârea Guvernului nr. 70/2022 pentru aprobarea Procedurii privind încasarea redevenței obținute prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase.
 3.2.10. Obligațiile prevăzute la pozițiile 84 și 85 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, se declară de către operatorii economici organizatori de jocuri de noroc, potrivit Legii nr. 30/2022 pentru modificarea și completarea art. 13 din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc și pentru completarea art. 20^2 alin. (3) din Legea educației fizice și sportului nr. 69/2000.
@@ -182,7 +182,9 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 
 > (la 22-03-2016, Lit. f) a subpct. 1.1 al pct. 1 de la cap. I din anexa 4 a fost modificată de lit. a) a pct. 2 al art. I din ORDINUL nr. 1.053 din 17 martie 2016 publicat în MONITORUL OFICIAL nr. 209 din 22 martie 2016. )
 
-> (la 17-12-2018, Punctul 1.1. din Punctul I. , Anexa nr. 4 a fost completat de Punctul 2, Articolul I din ORDINUL nr. 3.105 din 11 decembrie 2018, publicat în MONITORUL OFICIAL nr. 1067 din 17 decembrie 2018 )
+> (la 29-07-2022, Litera j) din Subpunctul 1.1. , Punctul 1. din Capitolul I. , Anexa nr. 4 a fost modificată de Litera a), Punctul 2, Articolul I din ORDINUL nr. 1.341 din 21 iulie 2022, publicat în MONITORUL OFICIAL nr. 761 din 29 iulie 2022 )
+
+> (la 29-07-2022, Litera l) din Subpunctul 1.1. , , Punctul 1. din Capitolul I. , Anexa nr. 4 a fost modificată de Litera a), Punctul 2, Articolul I din ORDINUL nr. 1.341 din 21 iulie 2022, publicat în MONITORUL OFICIAL nr. 761 din 29 iulie 2022 )
 
 > (la 21-02-2019, Subpunctul 1.1. din Punctul I. , Capitolul I , Anexa nr. 4 a fost completat de Litera a), Punctul 2, Articolul I din ORDINUL nr. 426 din 20 februarie 2019, publicat în MONITORUL OFICIAL nr. 140 din 21 februarie 2019 )
 
@@ -262,7 +264,7 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 
 > (la 10-03-2017, Subpct. 3.2.6, pct. 3 de la Cap. II din Anexa 4 , Anexa 3 a fost abrogat de Punctul 13, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )
 
-> (la 17-12-2018, Subpunctul 3, Punctul II. din Anexa nr. 4 a fost completat de Litera b), Punctul 3, Articolul I din ORDINUL nr. 3.105 din 11 decembrie 2018, publicat în MONITORUL OFICIAL nr. 1067 din 17 decembrie 2018 )
+> (la 29-07-2022, Subpunctul 3.2.7. din Punctul 3. , Capitolul II. , Anexa nr. 4 a fost modificat de Litera b), Punctul 2, Articolul I din ORDINUL nr. 1.341 din 21 iulie 2022, publicat în MONITORUL OFICIAL nr. 761 din 29 iulie 2022 )
 
 > (la 21-02-2019, Secțiunea B din Punctul 3. , Capitolul II. , Anexa nr. 4 a fost completată de Litera e), Punctul 3, Articolul I din ORDINUL nr. 426 din 20 februarie 2019, publicat în MONITORUL OFICIAL nr. 140 din 21 februarie 2019 )
 
