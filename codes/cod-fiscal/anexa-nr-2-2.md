@@ -3,28 +3,21 @@ code: "cod-fiscal"
 kind: "annex"
 article: "Anexa nr. 2"
 path: ["Titlul VIII"]
-since: "2022-07-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/257144"
+since: "2022-08-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257295"
 ---
 
 # Anexa nr. 2
 
-| Nr. crt. | Denumirea produsului | U.M. | Acciza (lei/U.M.) |
-| --- | --- | --- | --- |
-| 0 | 1 | 2 | 3 |
-| 1 | Lichid care conține nicotină | ml | 0,5 |
-| 2 | Tutunul conținut în produse din tutun încălzit | kg | 384 |
-Anexe la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal
+| Nr crt. | Denumirea produsului | U.M. | Acciza (lei/U.M.) / 2022 | Acciza (lei/U.M.) / 2023 | Acciza (lei/U.M.) / 2024 | Acciza (lei/U.M.) / 2025 | Acciza (lei/U.M.) / 2026 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+| 1 | Lichid care conține nicotină | ml | 0,64 | 0,72 | 0,81 | 0,91 | 1,03 |
+| 2 | Tutunul conținut în produse din tutun încălzit | kg | 594,97 | 834,63 | 1.094,93 | 1.146,62 | 1.198,28 |
 
 ## Note
 
-> Începând cu data de 01-08-2022, potrivit pct. 105 al art. I coroborat cu litera h) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, Anexa nr. 2 de la titlul VIII „Accize și alte taxe speciale“ se modifică și se înlocuiește cu următoarea anexă:
-> Anexa nr. 2
-> | Nr crt. | Denumirea produsului | U.M. | Acciza (lei/U.M.) / 2022 | Acciza (lei/U.M.) / 2023 | Acciza (lei/U.M.) / 2024 | Acciza (lei/U.M.) / 2025 | Acciza (lei/U.M.) / 2026 |
-> | --- | --- | --- | --- | --- | --- | --- | --- |
-> | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-> | 1 | Lichid care conține nicotină | ml | 0,64 | 0,72 | 0,81 | 0,91 | 1,03 |
-> | 2 | Tutunul conținut în produse din tutun încălzit | kg | 594,97 | 834,63 | 1.094,93 | 1.146,62 | 1.198,28 |
+> (la 01-08-2022, Anexa nr. 2 din Titlul VIII a fost modificată de Punctul 105, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
 > Reproducem mai jos prevederile art. IV din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022:
 > Articolul IV
