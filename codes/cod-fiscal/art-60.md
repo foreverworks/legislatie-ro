@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "60"
 path: ["Titlul IV","Capitolul I"]
-since: "2022-07-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/257144"
+since: "2022-08-10"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258031"
 ---
 
 # Articolul 60 - Scutiri
@@ -93,6 +93,7 @@ d) scutirea se aplică potrivit procedurii aprobate prin ordin al ministrului fi
 > (la 18-07-2022, Litera c) din Punctul 5. , Articolul 60 , Capitolul I , Titlul IV a fost modificată de Punctul 26, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
 > Potrivit literei g) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 26 referitor la modificarea art. 60 pct. 5 lit. c), se aplică veniturilor aferente lunii august 2022.
+> Potrivit RECTIFICARII nr. 16 din 15 iulie 2022, publicate în MONITORUL OFICIAL nr. 794 din 10 august 2022, în cuprinsul Ordonanței Guvernului nr. 16/2022 pentru modificarea și completarea Legii nr. 227/2015 privind Codul fiscal, la art. IX lit. g), în loc de: „... pct. 54, 55, 58, 68, 69 și 80 se aplică veniturilor aferente lunii august 2022;“ se va citi: „... pct. 58, 68, 69 și 80 se aplică începând cu veniturile aferente lunii august 2022;“
 
 > (la 20-05-2022, Litera d) din Punctul 5. , Articolul 60 , Capitolul I , Titlul IV a fost modificată de Punctul 1, Articolul I din LEGEA nr. 135 din 13 mai 2022, publicată în MONITORUL OFICIAL nr. 489 din 17 mai 2022 )
 
@@ -129,6 +130,7 @@ d) scutirea se aplică potrivit procedurii aprobate prin ordin al ministrului fi
 > (la 18-07-2022, Litera c) din Punctul 7. , Articolul 60 , Capitolul I , Titlul IV a fost modificată de Punctul 28, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
 > Potrivit literei g) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 28 referitor la modificarea art. 60 pct. 7 lit. c), se aplică veniturilor aferente lunii august 2022.
+> Potrivit RECTIFICARII nr. 16 din 15 iulie 2022, publicate în MONITORUL OFICIAL nr. 794 din 10 august 2022, în cuprinsul Ordonanței Guvernului nr. 16/2022 pentru modificarea și completarea Legii nr. 227/2015 privind Codul fiscal, la art. IX lit. g), în loc de: „... pct. 54, 55, 58, 68, 69 și 80 se aplică veniturilor aferente lunii august 2022;“ se va citi: „... pct. 58, 68, 69 și 80 se aplică începând cu veniturile aferente lunii august 2022;“
 
 > (la 20-05-2022, Articolul 60 din Capitolul I , Titlul IV a fost completat de Punctul 3, Articolul I din LEGEA nr. 135 din 13 mai 2022, publicată în MONITORUL OFICIAL nr. 489 din 17 mai 2022 )
 
