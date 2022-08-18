@@ -2,14 +2,14 @@
 code: "cod-procedura-civila"
 title: "Codul de procedură civilă"
 act: "Legea nr. 134/2010"
-consolidation: "2022-07-11"
-document_id: 256300
-source: "https://legislatie.just.ro/Public/DetaliiDocument/256300"
+consolidation: "2022-08-18"
+document_id: 257061
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257061"
 ---
 
 # Codul de procedură civilă
 
-Legea nr. 134/2010, consolidated form in force from 2022-07-11. Source: https://legislatie.just.ro/Public/DetaliiDocument/256300
+Legea nr. 134/2010, consolidated form in force from 2022-08-18. Source: https://legislatie.just.ro/Public/DetaliiDocument/257061
 
 - [Articolul 1 - Obiectul și scopul Codului de procedură civilă](art-1.md)
 - [Articolul 2 - Aplicabilitatea generală a Codului de procedură civilă](art-2.md)
@@ -237,7 +237,7 @@ Legea nr. 134/2010, consolidated form in force from 2022-07-11. Source: https://
 - [Articolul 223 - Judecarea cauzei în lipsa părții legal citate](art-223.md)
 - [Articolul 224 - Discutarea cererilor și excepțiilor](art-224.md)
 - [Articolul 225 - Folosirea traducătorului și interpretului](art-225.md)
-- [Articolul 226 - Ascultarea minorilor](art-226.md)
+- [Articolul 226 - Ascultarea minorilor și a majorilor puși sub ocrotire](art-226.md)
 - [Articolul 227 - Prezența personală a părților în vederea soluționării amiabile a litigiului](art-227.md)
 - [Articolul 228 - Imposibilitatea și refuzul de a semna](art-228.md)
 - [Articolul 229 - Termen în cunoștință](art-229.md)
@@ -828,7 +828,7 @@ Legea nr. 134/2010, consolidated form in force from 2022-07-11. Source: https://
 - [Articolul 813 - Obiectul urmăririi](art-813.md)
 - [Articolul 814 - Urmărirea imobilelor înscrise în cartea funciară](art-814.md)
 - [Articolul 815 - Întinderea urmăririi](art-815.md)
-- [Articolul 816 - Imobilele minorilor și interzișilor](art-816.md)
+- [Articolul 816 - Imobilele minorilor și ale persoanelor care beneficiază de consiliere judiciară sau tutelă specială](art-816.md)
 - [Articolul 817 - Urmărirea imobilelor ipotecate](art-817.md)
 - [Articolul 818 - Urmărirea imobilelor proprietate comună](art-818.md)
 - [Articolul 819 - Competența](art-819.md)
@@ -948,14 +948,6 @@ Legea nr. 134/2010, consolidated form in force from 2022-07-11. Source: https://
 - [Articolul 933 - Condiții](art-933.md)
 - [Articolul 934 - Culpa în destrămarea căsătoriei](art-934.md)
 - [Articolul 935 - Divorțul pentru separarea în fapt îndelungată](art-935.md)
-- [Articolul 936 - Instanța competentă](art-936.md)
-- [Articolul 937 - Conținutul cererii](art-937.md)
-- [Articolul 938 - Măsuri prealabile](art-938.md)
-- [Articolul 939 - Internarea provizorie](art-939.md)
-- [Articolul 940 - Judecata](art-940.md)
-- [Articolul 941 - Comunicarea hotărârii](art-941.md)
-- [Articolul 942 - Numirea tutorelui](art-942.md)
-- [Articolul 943 - Ridicarea interdicției](art-943.md)
 - [Articolul 944 - Instanța competentă](art-944.md)
 - [Articolul 945 - Măsuri prealabile](art-945.md)
 - [Articolul 946 - Judecata](art-946.md)
