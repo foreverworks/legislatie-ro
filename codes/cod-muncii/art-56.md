@@ -3,15 +3,15 @@ code: "cod-muncii"
 kind: "article"
 article: "56"
 path: ["Titlul II","Capitolul V","Secțiunea 1"]
-since: "2019-05-11"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/213153"
+since: "2022-08-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/255220"
 ---
 
 # Articolul 56
 
 (1) Contractul individual de muncă existent încetează de drept:
 a) la data decesului salariatului sau al angajatorului persoană fizică, precum și în cazul dizolvării angajatorului persoană juridică, de la data la care angajatorul și-a încetat existența conform legii;
-b) la data rămânerii irevocabile a hotărârii judecătorești de declarare a morții sau a punerii sub interdicție a salariatului sau a angajatorului persoană fizică;
+b) la data rămânerii definitivă a hotărârii judecătorești de declarare a morții sau a instituirii tutelei speciale a salariatului sau a angajatorului persoană fizică;
 c) la data îndeplinirii cumulative a condițiilor de vârstă standard și a stagiului minim de cotizare pentru pensionare sau, cu caracter excepțional, pentru salariata care optează în scris pentru continuarea executării contractului individual de muncă, în termen de 30 de zile calendaristice anterior împlinirii condițiilor de vârstă standard și a stagiului minim de cotizare pentru pensionare, la vârsta de 65 de ani; la data comunicării deciziei de pensie în cazul pensiei de invaliditate de gradul III, pensiei anticipate parțiale, pensiei anticipate, pensiei pentru limită de vârstă cu reducerea vârstei standard de pensionare; la data comunicării deciziei medicale asupra capacității de muncă în cazul invalidității de gradul I sau II;
 d) ca urmare a constatării nulității absolute a contractului individual de muncă, de la data la care nulitatea a fost constatată prin acordul părților sau prin hotărâre judecătorească definitivă;
 e) ca urmare a admiterii cererii de reintegrare în funcția ocupată de salariat a unei persoane concediate nelegal sau pentru motive neîntemeiate, de la data rămânerii definitive a hotărârii judecătorești de reintegrare;
@@ -25,6 +25,8 @@ j) retragerea acordului părinților sau al reprezentanților legali, în cazul 
 (4) Pe baza unei cereri formulate cu 30 de zile înainte de data îndeplinirii cumulative a condițiilor de vârstă standard și a stagiului minim de cotizare pentru pensionare și cu aprobarea angajatorului, salariatul poate fi menținut în aceeași funcție maximum 3 ani peste vârsta standard de pensionare, cu posibilitatea prelungirii anuale a contractului individual de muncă.
 
 ## Note
+
+> (la 18-08-2022, Litera b) din Alineatul (1) , Articolul 56 , Sectiunea 1 , Capitolul V , Titlul II a fost modificată de Punctul 2, Articolul 12, Capitolul III din LEGEA nr. 140 din 17 mai 2022, publicată în MONITORUL OFICIAL nr. 500 din 20 mai 2022 )
 
 > (la 11-05-2019, Litera c) din Alineatul (1) , Articolul 56 , Sectiunea 1 , Capitolul V , Titlul II a fost modificată de Punctul 1, ARTICOLUL UNIC din LEGEA nr. 93 din 6 mai 2019, publicată în MONITORUL OFICIAL nr. 354 din 08 mai 2019 )
 
