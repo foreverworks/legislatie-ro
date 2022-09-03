@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "65"
 path: ["Titlul III","Capitolul V","Secțiunea a 3-a"]
-since: "2020-12-24"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234657"
+since: "2022-09-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258163"
 ---
 
 # Articolul 65 - Constatarea la fața locului
@@ -22,11 +22,11 @@ g) alte mențiuni considerate relevante.
 (4) Deținătorii terenurilor ori incintelor respective trebuie înștiințați într-un termen rezonabil despre constatare, cu excepția controlului inopinat. Persoanele fizice trebuie informate asupra dreptului de a refuza intrarea în domiciliu sau reședință.
 (5) În caz de refuz, intrarea în domiciliul sau în reședința persoanei fizice se face cu autorizarea instanței judecătorești competente, dispozițiile privind ordonanța președințială din Codul de procedură civilă, republicat, fiind aplicabile.
 (6) La cererea organului fiscal, organele de poliție, jandarmerie ori alți agenți ai forței publice sunt obligați să îi acorde sprijinul pentru aplicarea prevederilor prezentului articol.
-(7) Competența de efectuare a constatării la fața locului de către organul fiscal central se poate delega altui organ fiscal central din cadrul A.N.A.F., în condițiile stabilite prin ordin al președintelui A.N.A.F.
+(7) Competența de efectuare a constatării la fața locului de către organul fiscal central se poate delega altui organ fiscal central din cadrul A.N.A.F. sau Autorității Vamale Române, în condițiile stabilite prin ordin al președintelui A.N.A.F. și/sau al președintelui Autorității Vamale Române, după caz, în funcție de obligațiile fiscale pe care le administrează fiecare autoritate.
 (8) În cazul delegării competenței potrivit alin. (7), organul fiscal central căruia i s-a delegat competența înștiințează în scris contribuabilul/plătitorul despre delegarea de competență.
 
 ## Note
 
-> (la 24-12-2020, Articolul 65 din Sectiunea a 3-a , Capitolul V , Titlul III a fost completat de Punctul 14, Articolul I din LEGEA nr. 295 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1266 din 21 decembrie 2020 )
+> (la 03-09-2022, Alineatul (7) din Articolul 65 , Sectiunea a 3-a , Capitolul V , Titlul III a fost modificat de Punctul 5, Articolul I din ORDONANȚA nr. 31 din 31 august 2022, publicată în MONITORUL OFICIAL nr. 857 din 31 august 2022 )
 
 > (la 24-12-2020, Articolul 65 din Sectiunea a 3-a , Capitolul V , Titlul III a fost completat de Punctul 14, Articolul I din LEGEA nr. 295 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1266 din 21 decembrie 2020 )

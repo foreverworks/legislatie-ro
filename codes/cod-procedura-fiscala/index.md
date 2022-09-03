@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2022-07-30"
-document_id: 258161
-source: "https://legislatie.just.ro/Public/DetaliiDocument/258161"
+consolidation: "2022-09-03"
+document_id: 258163
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258163"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2022-07-30. Source: https://legislatie.just.ro/Public/DetaliiDocument/258161
+Legea nr. 207/2015, consolidated form in force from 2022-09-03. Source: https://legislatie.just.ro/Public/DetaliiDocument/258163
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
@@ -179,6 +179,7 @@ Legea nr. 207/2015, consolidated form in force from 2022-07-30. Source: https://
 - [Articolul 160 - Solicitarea certificatului de atestare fiscală de către alte persoane decât contribuabilul](art-160.md)
 - [Articolul 161 - Plata obligațiilor fiscale în cazuri speciale](art-161.md)
 - [Articolul 162 - Publicarea listelor debitorilor care înregistrează obligații fiscale restante](art-162.md)
+- [Articolul 162^1 - Publicarea listelor contribuabililor care nu au obligații restante](art-162_1.md)
 - [Articolul 163 - Dispoziții privind efectuarea plății](art-163.md)
 - [Articolul 164 - Dispoziții privind corectarea erorilor din documentele de plată](art-164.md)
 - [Articolul 165 - Ordinea stingerii obligațiilor fiscale](art-165.md)

@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "47"
 path: ["Titlul III","Capitolul IV"]
-since: "2022-07-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/257224"
+since: "2022-09-03"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258163"
 ---
 
 # Articolul 47 - Comunicarea actului administrativ fiscal
@@ -35,7 +35,7 @@ f) mențiuni cu privire la data la care se consideră comunicat actul administra
 g) semnătura celui care a afișat înștiințarea.
 (13) Actul administrativ fiscal emis pe suport hârtie poate fi comunicat și prin remiterea, sub semnătură, la sediul organului fiscal emitent ori de câte ori contribuabilul/plătitorul sau împuternicitul ori curatorul acestora se prezintă la sediul organului fiscal și solicită acest lucru.
 (14) Ori de câte ori comunicarea se realizează prin publicitate, potrivit alin. (5) sau prin afișare potrivit alin. (9), organul fiscal întocmește un proces-verbal. Procesul-verbal se întocmește și în situația în care contribuabilul/plătitorul ori împuternicitul sau curatorul acestora primește actul administrativ fiscal, dar refuză să semneze dovada de înmânare ori, din motive întemeiate, nu o poate semna.
-(15) Actul administrativ fiscal emis în formă electronică se comunică prin mijloace electronice de transmitere la distanță ori de câte ori contribuabilul/plătitorul a optat pentru această modalitate de emitere și de comunicare, iar acesta se consideră comunicat în termen de 15 zile de la data transmiterii actului către contribuabil/plătitor ori împuternicitul sau curatorul acestora.
+(15) Actul administrativ fiscal emis în formă electronică se comunică prin mijloace electronice de transmitere la distanță potrivit alin. (16) sau (17), după caz, iar acesta se consideră comunicat la data punerii la dispoziția contribuabilului/plătitorului prin aceste mijloace.
 (16) În cazul actelor administrative fiscale emise de către organul fiscal central, mijloacele electronice de transmitere la distanță, procedura de comunicare a actelor administrative fiscale prin mijloace electronice de transmitere la distanță, precum și condițiile în care aceasta se realizează se aprobă prin ordin al președintelui A.N.A.F., cu avizul Autorității pentru Digitalizarea României. Actele administrative fiscale emise de organul fiscal central care se transmit obligatoriu prin asemenea mijloace se stabilesc prin ordin al președintelui A.N.A.F.
 (16^1) În scopul comunicării actelor administrative prevăzute la alin. (16), organul fiscal central poate să înregistreze din oficiu contribuabilii/plătitorii în sistemul de comunicare electronică prin mijloace electronice de transmitere la distanță. Procedura de înregistrare din oficiu se aprobă prin ordin al președintelui A.N.A.F.
 (16^2) Comunicarea actelor administrative fiscale prevăzute la art. 46 alin. (6), pentru contribuabilii/plătitorii care au fost înregistrați din oficiu potrivit alin. (16^1) și nu au accesat sistemul de comunicare electronică în termen de 15 zile de la comunicarea datelor referitoare la înregistrare, se realizează doar prin publicitate potrivit alin. (5)-(7).
@@ -45,6 +45,8 @@ g) semnătura celui care a afișat înștiințarea.
 (19) În termen de cel mult 10 zile lucrătoare de la data emiterii actului administrativ fiscal, organul fiscal trebuie să inițieze acțiunile pentru comunicarea actului.
 
 ## Note
+
+> (la 03-09-2022, Alineatul (15) din Articolul 47 , Capitolul IV , Titlul III a fost modificat de Punctul 1, Articolul I din ORDONANȚA nr. 31 din 31 august 2022, publicată în MONITORUL OFICIAL nr. 857 din 31 august 2022 )
 
 > (la 03-02-2022, Alineatul (16) din Articolul 47 , Capitolul IV , Titlul III a fost modificat de Punctul 4, Articolul I din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022 )
 
