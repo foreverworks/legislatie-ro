@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "30"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 9-a"]
-since: "2020-10-16"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/230788"
+since: "2022-09-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 9-a, punctul 30
@@ -18,7 +18,7 @@ Exemplul nr. 3: Un antrepozit de producție țigarete poate fabrica filtre pentr
 (4) Antrepozitarul autorizat care intenționează să desfășoare în antrepozitul fiscal de producție și activități de producție prevăzute la alin. (3) anunță în scris această intenție la autoritatea vamală teritorială și depune la această autoritate manualul de procedură corespunzător produselor neaccizabile pe care intenționează să le realizeze în antrepozitul fiscal de producție pe care îl deține.
 (5) În antrepozitul fiscal de producție este permisă desfășurarea tuturor activităților care fac parte din procesul de producție a produselor accizabile înscrise în autorizația de antrepozit fiscal, inclusiv a activităților prevăzute la alin. (3), începând cu procesarea materiilor prime până la realizarea produsului finit, așa cum este acesta descris în manualul de procedură, depus la momentul autorizării antrepozitului fiscal de producție, sau la momentul în care antrepozitarul autorizat a anunțat că intenționează să desfășoare în antrepozitul fiscal de producție și activități de producție prevăzute la alin. (3).
 (6) În situația în care funcționarea instalației pentru îmbutelierea apei și a băuturilor nealcoolice, plate sau carbogazoase, influențează declarația prevăzută la pct. 22 alin. (5), aceasta va fi modificată în mod corespunzător de către antrepozitarul autorizat.
-(7) Autoritatea vamală teritorială transmite o copie a documentului prevăzut la alin. (4), precum și a oricăror altor documente anexate de către antrepozitarul autorizat către autoritatea fiscală teritorială.
+(7) Autoritatea vamală teritorială transmite o copie a documentului prevăzut la alin. (4), precum și a oricăror altor documente anexate de către antrepozitarul autorizat către autoritatea vamală teritorială competentă pentru autorizare doar în situația în care autoritatea vamală teritorială diferă de autoritatea vamală teritorială competentă pentru autorizare.
 (8) Un loc poate fi autorizat/reautorizat ca antrepozit fiscal de depozitare atunci când volumul mediu trimestrial al intrărilor/ieșirilor de produse accizabile estimate/depozitate la nivelul unui an calendaristic depășește următoarele limite:
 a) bere - 1.500 hl de produs;
 b) vinuri și băuturi fermentate - 1.500 hl de produs;
@@ -31,10 +31,10 @@ h) produse energetice - 3.500 tone, cu excepția antrepozitelor fiscale de depoz
 i) arome alimentare, extracte și concentrate alcoolice - 15 hl de alcool pur;
 j) antrepozitele fiscale autorizate în exclusivitate pentru a efectua operațiuni de distribuție a băuturilor alcoolice și de tutunuri prelucrate destinate consumului sau vânzării la bordul navelor și aeronavelor - o cantitate a cărei valoare la prețul de livrare să nu fie mai mică de 473.801 lei.
 (9) Nu intră sub incidența prevederilor alin. (8) lit. b) antrepozitarii autorizați care dețin atât antrepozite fiscale pentru producția de vinuri, cât și antrepozite fiscale pentru depozitarea vinurilor.
-(10) Până pe data de 31 iulie, respectiv 31 ianuarie a fiecărui an, inclusiv, autoritățile vamale teritoriale verifică și transmit către autoritatea fiscală teritorială o situație privind îndeplinirea condiției prevăzute la alin. (8) de către antrepozitarii autorizați pentru depozitarea produselor accizabile, precum și propuneri, după caz.
+(10) Până pe data de 31 iulie, respectiv 31 ianuarie a fiecărui an, inclusiv, autoritățile vamale teritoriale verifică și transmit către autoritatea vamală teritorială competentă pentru autorizare o situație privind îndeplinirea condiției prevăzute la alin. (8) de către antrepozitarii autorizați pentru depozitarea produselor accizabile, precum și propuneri, după caz, doar în cazul în care autoritatea vamală teritorială diferă de autoritatea vamală teritorială competentă pentru autorizare.
 (11) Locurile destinate producției de vinuri sau de băuturi fermentate, altele decât berea și vinurile, trebuie să fie dotate cu vase litrate.
-(12) Locurile destinate producției de alcool etilic și de distilate ca materie primă și locurile destinate producției de băuturi alcoolice obținute exclusiv din prelucrarea alcoolului și a distilatelor trebuie să fie dotate cu mijloace de măsurare legală pentru determinarea concentrației alcoolice, avizate de Biroul Român de Metrologie Legală.
-(13) În cazul antrepozitelor fiscale de producție de alcool și de distilate, coloanele de distilare și rafinare trebuie să fie dotate cu contoare pentru determinarea cantității de produse obținute și a concentrației alcoolice avizate și sigilate conform reglementărilor specifice stabilite de Biroul Român de Metrologie Legală.
+(12) Locurile destinate producției de alcool etilic și de distilate ca materie primă și locurile destinate producției de băuturi alcoolice obținute exclusiv din prelucrarea alcoolului și a distilatelor trebuie să fie dotate cu mijloace de măsurare legală pentru determinarea concentrației alcoolice, avizate de Biroul Român de Metrologie Legală sau de un laborator de metrologie agreat de acesta.
+(13) În cazul antrepozitelor fiscale de producție de alcool și de distilate, coloanele de distilare și rafinare trebuie să fie dotate cu contoare pentru determinarea cantității de produse obținute și a concentrației alcoolice avizate și sigilate de Biroul Român de Metrologie Legală sau de un laborator de metrologie agreat de acesta, conform reglementărilor specifice stabilite de Biroul Român de Metrologie Legală.
 (14) În cazul antrepozitarilor autorizați pentru producția de alcool etilic, contoarele se amplasează la ieșirea din coloanele de distilare pentru alcoolul brut, la ieșirea din coloanele de rafinare pentru alcoolul etilic rafinat și la ieșirea din coloanele aferente alcoolului tehnic, astfel încât să fie contorizate toate cantitățile de alcool rezultate.
 (15) În cazul antrepozitarilor autorizați pentru producția de distilate, contoarele se amplasează la ieșirea din coloanele de distilare sau, după caz, la ieșirea din instalațiile de distilare.
 (16) Sunt interzise folosirea conductelor mobile, a furtunurilor elastice sau a altor conducte de acest fel, utilizarea rezervoarelor necalibrate, precum și amplasarea înaintea contoarelor a unor canele sau robinete, prin care se pot extrage cantități de alcool sau distilate necontorizate.
@@ -45,7 +45,7 @@ j) antrepozitele fiscale autorizate în exclusivitate pentru a efectua operațiu
 (20) Locurile destinate producției de alcool etilic și distilate, ca materie primă, trebuie să fie dotate cu un sistem de supraveghere prin camere video a punctelor unde sunt amplasate contoarele și rezervoarele de alcool și distilate, precum și a căilor de acces în antrepozitul fiscal. Stocarea imaginilor culese prin intermediul camerelor video se face pe casete video sau în memoria sistemului, durata de stocare a imaginilor înregistrate fiind de minimum 30 de zile calendaristice. Sistemul de supraveghere trebuie să funcționeze permanent, inclusiv în perioadele de nefuncționare a antrepozitului, chiar și în condițiile întreruperii alimentării cu energie electrică de la rețeaua de distribuție.
 (21) Nu intră sub incidența prevederilor alin. (20) micile distilerii prevăzute la alin. (19).
 (22) Într-un antrepozit fiscal de depozitare se pot depozita produse din grupa băuturilor alcoolice, în stare îmbuteliată, în partide separate, respectiv bere, vinuri, băuturi fermentate, altele decât bere și vinuri, produse intermediare, băuturi spirtoase.
-(23) Un loc poate fi autorizat ca antrepozit fiscal de depozitare de alcool etilic și de distilate în stare vărsată numai dacă deține rezervoare calibrate avizate de Biroul Român de Metrologie Legală.
+(23) Un loc poate fi autorizat ca antrepozit fiscal de depozitare de alcool etilic și de distilate în stare vărsată numai dacă deține rezervoare calibrate avizate de Biroul Român de Metrologie Legală sau de un laborator de metrologie agreat de acesta.
 (24) Un loc poate fi autorizat ca antrepozit fiscal de producție sau de depozitare de produse energetice numai dacă este echipat cu rezervoare standardizate distincte pentru fiecare produs în parte, calibrate de Biroul Român de Metrologie Legală sau de un laborator de metrologie agreat de acesta.
 (25) Obligativitatea calibrării rezervoarelor aferente tancurilor plutitoare și a barjelor pentru depozitarea produselor energetice intervine potrivit reglementărilor specifice ale Biroului Român de Metrologie Legală.
 (26) Locurile destinate producției sau depozitării de produse energetice trebuie să fie dotate cu mijloace de măsurare a debitului volumic sau masic.
@@ -55,10 +55,16 @@ j) antrepozitele fiscale autorizate în exclusivitate pentru a efectua operațiu
 
 ## Note
 
-> (la 25-05-2018, Alineatul (7) din Punctul 30. , Subsectiunea a 3-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 101, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
+> (la 09-09-2022, Alineatul (7) din Punctul 30. , Subsectiunea a 3-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 30, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
-> (la 25-05-2018, Alineatul (10) din Punctul 30. , Subsectiunea a 3-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 101, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
+> (la 09-09-2022, Alineatul (10) din Punctul 30. , Subsectiunea a 3-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 30, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
+
+> (la 09-09-2022, Alineatul (12) din Punctul 30. , Subsectiunea a 3-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 30, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
+
+> (la 09-09-2022, Alineatul (13) din Punctul 30. , Subsectiunea a 3-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 30, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
 > (la 16-10-2020, Punctul 30. din Subsectiunea a 3-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost completat de Punctul 33, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
+
+> (la 09-09-2022, Alineatul (23) din Punctul 30. , Subsectiunea a 3-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 30, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
 > (la 16-10-2020, Alineatul (24) din Punctul 30. , Subsectiunea a 3-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 34, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )

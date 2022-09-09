@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "8"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 3-a"]
-since: "2020-10-16"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/230788"
+since: "2022-09-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 3-a, punctul 8
@@ -77,13 +77,14 @@ b) înregistrează întârzieri de la plata altor obligații fiscale de natura c
 (36) În toate situațiile, valoarea accizelor care constituie baza de calcul pentru stabilirea/actualizarea garanției se determină prin aplicarea nivelurilor accizelor în vigoare la momentul constituirii garanției, prevăzute în anexa nr. 1 la titlul VIII - Accize și alte taxe speciale din Codul fiscal, actualizate potrivit art. 342 din Codul fiscal.
 (37) Orice antrepozitar autorizat poate să asigure, la cerere, o singură garanție care să acopere riscul de neplată a accizelor pentru toate antrepozitele fiscale ale acelui antrepozitar autorizat. Valoarea garanției totale va fi egală cu suma garanțiilor aferente fiecărui antrepozit fiscal deținut de către antrepozitarul autorizat.
 (38) În cazul antrepozitarului autorizat pentru producție de alcool etilic și băuturi alcoolice în sistem integrat, garanția va fi stabilită în funcție de producția realizată cea mai mare, respectiv a alcoolului etilic ca materie primă sau a băuturilor alcoolice.
-(39) În cazul antrepozitarului autorizat, destinatarului înregistrat și expeditorului înregistrat, autoritatea fiscală teritorială aprobă reducerea garanției, la cerere, după cum urmează:
+(39) În cazul antrepozitarului autorizat, destinatarului înregistrat și expeditorului înregistrat, autoritatea vamală teritorială competentă pentru autorizare aprobă reducerea garanției, la cerere, după cum urmează:
 a) cu 50%, în situația în care în ultimii 2 ani consecutivi de activitate pentru care a fost autorizat nu a înregistrat obligații fiscale restante la bugetul general consolidat, de natura celor administrate de Agenția Națională de Administrare Fiscală, în sensul art. 157 din Codul de procedură fiscală, pentru care s-a dispus executarea garanției și a fost începută procedura de executare silită;
 b) cu 75%, în situația în care în ultimii 3 ani consecutivi de activitate pentru care a fost autorizat nu a înregistrat obligații fiscale restante la bugetul general consolidat, de natura celor administrate de Agenția Națională de Administrare Fiscală, în sensul art. 157 din Codul de procedură fiscală, pentru care s-a dispus executarea garanției și a fost începută procedura de executare silită.
 (39^1) Valoarea garanției reduse pentru antrepozitarii autorizați nu poate fi mai mică decât limita minimă stabilită potrivit alin. (9) sau (11), după caz.
-(40) Nivelul de reducere a garanției stabilit potrivit prevederilor alin. (39) rămâne în vigoare până la o decizie ulterioară a autorității fiscale teritoriale, chiar dacă în acest interval de timp a intervenit actualizarea garanției.
+(40) Nivelul de reducere a garanției stabilit potrivit prevederilor alin. (39) rămâne în vigoare până la o decizie ulterioară a autorității vamale teritoriale competente pentru autorizare, chiar dacă în acest interval de timp a intervenit actualizarea garanției.
 (41) Nivelul de reducere a garanției stabilit potrivit prevederilor alin. (39) rămâne neschimbat în cazul în care antrepozitarul autorizat solicită autorizarea unui nou loc ca antrepozit fiscal sau solicită reautorizarea.
 (42) Garanția poate fi deblocată, total sau parțial, la solicitarea operatorului economic, cu viza autorității fiscale teritoriale, numai după verificarea asupra conformării cu prevederile legale ale titlului VIII din Codul fiscal.
+(43) În sensul alin. (39) lit. a) și b), prin 2 ani, respectiv 3 ani consecutivi de activitate se înțelege ultimele 24 de luni, respectiv 36 de luni consecutive de activitate, după caz, anterioare momentului depunerii cererii de reducere a garanției.
 
 ## Note
 
@@ -107,8 +108,12 @@ b) cu 75%, în situația în care în ultimii 3 ani consecutivi de activitate pe
 
 > (la 25-05-2018, Alineatul (35) din Punctul 8., Subsectiunea a 3-a, Sectiunea a 3-a , Capitolul I , Titlul VIII a fost modificat de Punctul 93, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
 
+> (la 09-09-2022, Partea introductivă a alineatului (39) din Punctul 8. , Subsectiunea a 3-a , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost modificată de Punctul 11, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
+
 > (la 25-05-2018, Alineatul (39) din Punctul 8., Subsectiunea a 3-a, Sectiunea a 3-a, Capitolul I, Titlul VIII a fost modificat de Punctul 93, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
 
 > (la 16-10-2020, Punctul 8. din Subsectiunea a 3-a , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost completat de Punctul 29, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
 
-> (la 25-05-2018, Alineatul (40) din Punctul 8., Subsectiunea a 3-a, Sectiunea a 3-a, Capitolul I, Titlul VIII a fost modificat de Punctul 93, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
+> (la 09-09-2022, Alineatul (40) din Punctul 8. , Subsectiunea a 3-a , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost modificat de Punctul 12, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
+
+> (la 09-09-2022, Punctul 8. din Subsectiunea a 3-a , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost completat de Punctul 13, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )

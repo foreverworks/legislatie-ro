@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "61"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 13-a"]
-since: "2020-10-16"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/230788"
+since: "2022-09-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 13-a, punctul 61
@@ -25,10 +25,11 @@ d) solicitantul nu înregistrează obligații fiscale restante la bugetul genera
 (10) Eliberarea autorizației de utilizator final este condiționată de prezentarea de către operatorul economic solicitant a dovezii privind constituirea unei garanții în favoarea autorității fiscale teritoriale, după cum urmează:
 a) pentru produsele energetice prevăzute la art. 355 alin. (3) lit. a)-e) și g) din Codul fiscal, nivelul garanției ce trebuie constituite reprezintă 50% din valoarea accizelor aferente cantităților de produse energetice înscrise în autorizația de utilizator final;
 b) pentru produsele energetice prevăzute la art. 355 alin. (2) din Codul fiscal, altele decât cele de la alin. (3) de la același articol, nivelul garanției ce trebuie constituite reprezintă o sumă echivalentă cu 50% din valoarea obținută prin aplicarea nivelului accizelor prevăzut la nr. crt. 12 din anexa nr. 1 de la titlul VIII din Codul fiscal, asupra cantităților de produse energetice înscrise în autorizația de utilizator final;
-(11) Garanția stabilită în conformitate cu prevederile alin. (10) se reduce după cum urmează:
+(11) Garanția stabilită în conformitate cu prevederile alin. (10) se reduce, la cerere, după cum urmează:
 a) cu 50%, în cazul în care operatorul economic și-a desfășurat activitatea în calitate de utilizator final de produse energetice în ultimii 2 ani consecutivi, fără încălcarea legislației fiscale în domeniul accizelor;
 b) cu 75%, în cazul în care operatorul economic și-a desfășurat activitatea în calitate de utilizator final de produse energetice în ultimii 3 ani consecutivi, fără încălcarea legislației fiscale în domeniul accizelor;
 c) cu 100%, în cazul în care operatorul economic și-a desfășurat activitatea în calitate de utilizator final de produse energetice în ultimii 4 ani consecutivi, fără încălcarea legislației fiscale în domeniul accizelor;
+(11^1) În sensul alin. (11), prin 2 ani, 3 ani, respectiv 4 ani consecutivi, fără încălcarea legislației fiscale în domeniul accizelor, se înțelege ultimele 24 de luni, 36 de luni, respectiv 48 de luni consecutive, după caz, anterioare momentului depunerii cererii de reducere a garanției.
 (12) Garanția se constituie sub formă de depozit în numerar și/sau de garanții personale, cu respectarea prevederilor pct. 8.
 (13) Garanția poate fi deblocată, total sau parțial, la solicitarea operatorului economic, cu viza autorității fiscale teritoriale, pe măsură ce operatorul economic face dovada utilizării produselor energetice în scopul pentru care acestea au fost achiziționate.
 (14) Garanția se execută atunci când se constată că produsele energetice achiziționate în regim de exceptare de la regimul de accizare au fost folosite în alt scop decât cel exceptat, și contravaloarea accizelor aferente acestor produse nu a fost plătită potrivit art. 345 alin. (2) lit. c) din Codul fiscal.
@@ -40,6 +41,10 @@ c) cu 100%, în cazul în care operatorul economic și-a desfășurat activitate
 
 > (la 21-03-2016, Alin. (3) al pct. 61 din titlul VIII din Codul fiscal a fost modificat de pct. 13 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
 
-> (la 16-10-2020, Alineatul (7) din Sectiunea a 13-a , Capitolul I , Titlul VIII a fost completat de Punctul 36, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
+> (la 16-10-2020, Alineatul (7), punctul 61 din Sectiunea a 13-a , Capitolul I , Titlul VIII a fost completat de Punctul 36, Litera C, ARTICOLUL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
+
+> (la 09-09-2022, Partea introductivă a alineatului (11), punctul 61 din Sectiunea a 13-a , Capitolul I , Titlul VIII a fost modificată de Punctul 57, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
+
+> (la 09-09-2022, Punctul 61, Sectiunea a 13-a din Capitolul I , Titlul VIII a fost completat de Punctul 58, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
 > (la 21-03-2016, Alin. (17) al pct. 61 din titlul VIII din Codul fiscal a fost introdus de pct. 14 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

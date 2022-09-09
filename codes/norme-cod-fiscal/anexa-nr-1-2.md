@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "annex"
 article: "Anexa nr. 1"
 path: ["Titlul VIII"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2022-09-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
 ---
 
 # Anexa nr. 1 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal
@@ -25,3 +25,7 @@ amănuntul pe sortimente de țigarete
 
 | Director general Numele și prenumele .................... Semnătura .............. | Director economic Numele și prenumele .................... Semnătura .............. |
 | --- | --- |
+
+## Note
+
+> Începând cu data de 1 ianuarie 2023, potrivit alin. (2) al art. IV, coroborat cu pct. 86 al art. I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022, anexa nr. 1 la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal se abrogă.

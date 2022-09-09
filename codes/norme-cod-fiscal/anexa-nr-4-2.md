@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "annex"
 article: "Anexa nr. 4"
 path: ["Titlul VIII"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2022-09-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
 ---
 
 # Anexa nr. 4 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal
@@ -27,3 +27,7 @@ destinatarului înregistrat/importatorului autorizat
 Numele și prenumele ................
 Semnătura ................
 Data ............
+
+## Note
+
+> Începând cu data de 1 ianuarie 2023, potrivit alin. (2) al art. IV, coroborat cu pct. 89 al art. I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022, anexa nr. 4 la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal se abrogă.

@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "140"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 17-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2022-09-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 140
@@ -17,6 +17,10 @@ a) produsul nu este disponibil pentru a fi folosit în România datorită vărs�
 b) produsul nu este disponibil pentru a fi folosit în România datorită evaporării sau altor cauze care reprezintă rezultatul natural al deplasării produsului;
 c) este o consecință a autorizării de către autoritatea vamală teritorială.
 (3) Pentru pierderile neadmise de autoritatea vamală teritorială ca neimpozabile în România potrivit alin. (1) se datorează accize, calculate pe baza nivelurilor accizelor în vigoare la momentul constatării lor.
-(4) În cazul prevăzut la alin. (3), accizele devin exigibile la data emiterii deciziei de impunere de către autoritatea vamală teritorială și se plătesc în termen de 5 zile de la această dată. Autoritatea vamală teritorială stabilește cuantumul accizelor datorate și emite decizia de impunere potrivit procedurii stabilite prin ordin al președintelui Agenției Naționale de Administrare Fiscală.
+(4) În cazul prevăzut la alin. (3), accizele devin exigibile la data emiterii deciziei de impunere de către autoritatea vamală centrală sau teritorială, după caz, și se plătesc în termen de 5 zile de la această dată. Autoritatea vamală centrală sau teritorială stabilește cuantumul accizelor datorate și emite decizia de impunere potrivit procedurii stabilite prin ordin al președintelui Autorității Vamale Române.
 (5) Pentru produsele accizabile eliberate pentru consum într-un stat membru, destinate livrării în România, în cazul distrugerii totale sau pierderii iremediabile a acestora intervenite și constatate în cursul transportului pe teritoriul altui stat membru decât cel în care au fost eliberate pentru consum, ca urmare a unui caz fortuit ori de forță majoră, nu intervine exigibilitatea accizelor, dacă autoritatea competentă din statul membru în care acestea au avut loc ori au fost constatate a acceptat ca fiind satisfăcătoare dovezile prezentate de expeditor sau transportator.
 (6) În cazurile prevăzute la alin. (1) și (5) garanțiile depuse în conformitate cu prevederile pct. 137 alin. (2) lit. a) și pct. 139 alin. (2) se eliberează.
+
+## Note
+
+> (la 09-09-2022, Alineatul (4), punctul 140 din Subsectiunea a 6-a , Sectiunea a 17-a , Capitolul I , Titlul VIII a fost modificat de Punctul 76, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )

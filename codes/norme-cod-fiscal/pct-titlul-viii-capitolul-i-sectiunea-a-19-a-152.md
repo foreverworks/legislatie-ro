@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "152"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 19-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2022-09-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 19-a, punctul 152
@@ -18,4 +18,8 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
 (7) Semestrial, până la data de 25 inclusiv a lunii următoare semestrului, marcajele deteriorate în procesul de marcare, se distrug, sub supraveghere fiscală, de către operatorii economici cu drept de marcare, în condițiile prevăzute de legislația în domeniu.
 (8) Marcajele neutilizate în termenul prevăzut la alin. (1) sau deteriorate, expediate unui antrepozit fiscal de producție sau unui alt antrepozit fiscal desemnat de acesta, situat în alt stat membru, pot fi supuse operațiunii de distrugere în cadrul acestui antrepozit, în condițiile stabilite de autoritățile competente din statul membru respectiv. În acest caz dovada distrugerii marcajelor este reprezentată de o scrisoare de confirmare din partea antrepozitului fiscal respectiv transmisă operatorului economic cu drept de marcare din România și care poartă viza autorității competente din statul membru în care a avut loc operațiunea de distrugere.
 (9) Distrugerea într-un antrepozit fiscal de producție din România, atunci când se impune, a marcajelor achiziționate de clienți prin autoritățile competente din țările lor de rezidență, este permisă dacă este admisă de acele autorități. În acest caz, antrepozitul fiscal înștiințează autoritatea vamală teritorială în vederea desemnării unui reprezentant care să asigure supravegherea fiscală și semnarea procesului-verbal întocmit după încheierea operațiunii respective.
-(10) Distrugerea marcajelor neutilizate și a celor deteriorate se face cu aprobarea și sub supravegherea autorității vamale teritoriale, conform procedurii stabilite prin ordin al președintelui Agenției Naționale de Administrare Fiscală.
+(10) Distrugerea marcajelor neutilizate și a celor deteriorate se face cu aprobarea și sub supravegherea autorității vamale teritoriale, conform procedurii stabilite prin ordin al președintelui Autorității Vamale Române.
+
+## Note
+
+> (la 09-09-2022, Alineatul (10), punctul 152 din Subsectiunea a 4-a , Sectiunea a 19-a , Capitolul I , Titlul VIII a fost modificat de Punctul 81, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )

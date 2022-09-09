@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "171"
 path: ["Titlul VIII","Capitolul III","Secțiunea 1"]
-since: "2018-11-12"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
+since: "2022-09-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
 ---
 
 # Titlul VIII, Capitolul III, Secțiunea 1, punctul 171
@@ -29,6 +29,15 @@ b) suspendarea activității de producție a produselor accizabile prin sigilare
 (4) La propunerea organului de control, pentru situațiile prevăzute la alin. (2) lit. b), d), e) și f), autorizațiile de antrepozit fiscal, destinatar înregistrat, expeditor înregistrat sau importator autorizat, după caz, pot fi suspendate de către autoritatea care le-a emis.
 
 ## Note
+
+> Începând cu data de 8 octombrie 2022, potrivit alin. (1) al art. IV, coroborat cu pct. 84 al art. I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022, la punctul 171 alineatul (1), litera a) se modifică și va avea următorul cuprins:
+> a) neînscrierea distinctă în facturi și/sau în avize de însoțire a valorii accizelor, a mențiunii accize percepute ori a mențiunii exceptat/scutit de accize, după caz, potrivit pct. 6 alin. (13), pct. 7 alin. (2), alin. (4)-(6), pct. 12 alin. (12), pct. 81 alin. (2);
+
+> Începând cu data de 8 octombrie 2022, potrivit alin. (1) al art. IV, coroborat cu pct. 84 al art. I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022, la punctul 171 alineatul (1), litera b) se modifică și va avea următorul cuprins:
+> b) nerespectarea de către persoana fizică a obligațiilor prevăzute la pct. 12 alin. (5)-(7);
+
+> Începând cu data de 8 octombrie 2022, potrivit alin. (1) al art. IV, coroborat cu pct. 84 al art. I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022, la punctul 171 alineatul (1), litera c) se modifică și va avea următorul cuprins:
+> c) depunerea cu date incomplete sau incorecte a situațiilor lunare centralizatoare prevăzute la pct. 39 alin. (2) și (2^1), pct. 46 alin. (2), pct. 52 alin. (3), pct. 58 alin. (3);
 
 > (la 21-03-2016, Alin. (1) al pct. 171 din titlul VIII din Codul fiscal a fost modificat de pct. 30 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
 

@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "2"
 path: ["Titlul VIII","Capitolul I","Secțiunea 1"]
-since: "2018-11-12"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
+since: "2022-09-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea 1, punctul 2
@@ -15,7 +15,7 @@ b) în cazul pierderilor iremediabile apărute ca urmare a unor cauze care țin 
 c) în cazul în care distrugerea totală este autorizată de către autoritatea vamală teritorială. Distrugerea se autorizează dacă produsele accizabile nu îndeplinesc condițiile de comercializare și nici nu pot fi procesate ori transformate în vederea obținerii unor produse care pot fi comercializate, cu condiția ca operatorul economic să prezinte autorității vamale teritoriale documente doveditoare în acest sens.
 (2) Pierderile se evidențiază în cazul de la alin. (1) lit. a):
 a) în contabilitatea operatorului economic, în cazul produselor accizabile din antrepozitul fiscal;
-b) în raportul de eveniment prevăzut în ordinul președintelui Agenției Naționale de Administrare Fiscală, în cazul produselor deplasate în regim suspensiv de accize.
+b) în raportul de eveniment prevăzut în ordinul președintelui Autorității Vamale Române în cazul produselor deplasate în regim suspensiv de accize.
 (3) În cazul pierderilor iremediabile apărute ca urmare a unor cauze care țin de natura produselor accizabile, acestea se evidențiază după cum urmează:
 a) în situațiile de raportare prevăzute în prezentul titlu, în cazul produselor accizabile din antrepozitul fiscal. Stabilirea regimului pierderilor se efectuează cu ocazia inventarierii anuale a patrimoniului, utilizând studiile realizate la solicitarea antrepozitarului autorizat;
 b) în raportul de primire, în cazul produselor deplasate în regim suspensiv de accize. Stabilirea regimului pierderilor se realizează utilizând studiile realizate la solicitarea plătitorilor de accize prevăzuți la pct. 3 alin. (2) sau (3), după caz.
@@ -26,9 +26,13 @@ Antrepozitarii autorizați, destinatarii înregistrați și expeditorii înregis
 a) la nivelul prevăzut pentru produsul cu care acesta a fost asimilat din punct de vedere al nivelului accizelor;
 b) la nivelul prevăzut pentru motorină, în cazul în care pentru respectivul produs antrepozitarul autorizat nu a obținut asimilarea din punctul de vedere al nivelului accizelor.
 (6) În cazul pierderilor de bioetanol aflat sub regim suspensiv de accize, destinat utilizării în producția de produse energetice, pe care autoritatea vamală teritorială le consideră impozabile, se datorează accize la nivelul prevăzut pentru benzina fără plumb, dacă acesta este denaturat potrivit pct. 78, respectiv la nivelul prevăzut pentru alcoolul etilic, dacă acesta este nedenaturat.
-(7) În toate situațiile în care distrugerea sau pierderea produselor accizabile nu se admite ca neimpozabilă, accizele devin exigibile la data emiterii deciziei de impunere de către autoritatea vamală teritorială și se plătesc în termen de 5 zile de la această dată. Autoritatea vamală teritorială stabilește cuantumul accizelor datorate și emite decizia de impunere potrivit procedurii stabilite prin ordin al președintelui Agenției Naționale de Administrare Fiscală.
+(7) În toate situațiile în care distrugerea sau pierderea produselor accizabile nu se admite ca neimpozabilă, accizele devin exigibile la data emiterii deciziei de impunere de către autoritatea vamală centrală sau teritorială, după caz, și se plătesc în termen de 5 zile de la această dată. Autoritatea vamală centrală sau teritorială, după caz, stabilește cuantumul accizelor datorate și emite decizia de impunere potrivit procedurii stabilite prin ordin al președintelui Autorității Vamale Române.
 (8) Abrogat.
 
 ## Note
+
+> (la 09-09-2022, Litera b), Alineatul (2) , Punctul 2, Subsectiunea a 2-a , Sectiunea 1 , Capitolul I , Titlul VIII a fost modificată de Punctul 1, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
+
+> (la 09-09-2022, Alineatul (7) al punctului 2 din Subsectiunea a 2-a , Sectiunea 1 , Capitolul I , Titlul VIII a fost modificat de Punctul 2, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
 > (la 21-03-2016, Alin. (8) al pct. 2 din titlul VIII din Codul fiscal a fost abrogat de pct. 1 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

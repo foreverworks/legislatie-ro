@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "94"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 14-a"]
-since: "2021-09-15"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/245661"
+since: "2022-09-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 14-a, punctul 94
@@ -12,8 +12,17 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/245661"
 (1) Scutirea de la plata accizelor prevăzută la art. 399 alin. (1) lit. c), d) și h) din Codul fiscal se acordă direct dacă:
 a) energia electrică provine de la operatori economici autorizați de Autoritatea Națională de Reglementare în Domeniul Energiei (ANRE);
 b) produsele energetice prevăzute la art. 355 alin. (2) din Codul fiscal sunt aprovizionate direct de la un antrepozit fiscal, de la un destinatar înregistrat, de la un importator, sau provin din achiziții intracomunitare proprii ori din operațiuni proprii de import;
-c) anulată;
+c) abrogată;
 d) gazul natural prevăzut la art. 355 alin. (3) lit. f) din Codul fiscal provine de la un distribuitor autorizat sau redistribuitor autorizat, în sensul prevăzut la pct. 15 alin. (1).
+(1^1) Pentru cărbune și cocs, scutirea de la plata accizelor prevăzută la art. 399 alin. (1) lit. c), d) și h) din Codul fiscal se acordă:
+a) direct, dacă centralele de producție de energie electrică sau producție combinată de energie electrică și termică achiziționează direct cărbunele și cocsul prevăzut la art. 355 alin. (3) lit. h) din Codul fiscal de la operatorii economici prevăzuți la pct. 16 alin. (1);
+b) indirect, dacă centralele de producție de energie electrică sau producție combinată de energie electrică și termică achiziționează cărbunele și cocsul prevăzut la art. 355 alin. (3) lit. h) din Codul fiscal de la alți operatorii economici decât cei prevăzuți la pct. 16 alin. (1).
+(1^2) Operatorii economici prevăzuți la pct. 16 alin. (1) livrează cărbune și cocs către centralele de producție de energie electrică sau producție combinată de energie electrică și termică la prețuri fără accize, în baza autorizațiilor de utilizator final deținute de acestea.
+(1^3) Operatorii, alții decât cei prevăzuți la pct. 16 alin. (1), achiziționează cărbunele și cocsul la prețuri cu accize și îl livrează către centralele de producție de energie electrică sau producție combinată de energie electrică și termică la prețuri fără accize, în baza autorizațiilor de utilizator final deținute de acestea.
+(1^4) Pentru cantitățile de cărbune și cocs livrate către centralele de producție de energie electrică sau producție combinată de energie electrică și termică la prețuri fără accize, operatorii, alții decât cei prevăzuți la pct. 16 alin. (1), au dreptul să solicite restituirea accizelor. În acest sens, depun la autoritatea fiscală teritorială cererea de restituire de accize, însoțită de:
+a) copia facturii de achiziție a cărbunelui și cocsului, în care acciza să fie evidențiată distinct;
+b) dovada plății accizelor către furnizor, constând în documentul de plată confirmat de banca la care utilizatorul are contul deschis;
+c) dovada cantității de cărbune și cocs livrată centralelor de producție de energie electrică sau producție combinată de energie electrică și termică la prețuri fără accize, constând întro situație centralizatoare a beneficiarilor livrărilor și a documentelor aferente cantităților efectiv livrate.
 (2) În vederea aplicării scutirii directe conform pct. 95, beneficiarii scutirilor de la plata accizelor prevăzute la art. 399 alin. (1) lit. c), d) și h) din Codul fiscal solicită autorității vamale teritoriale în raza căreia își au sediul eliberarea de autorizații de utilizator final.
 (3) Nu intră sub incidența prevederilor alin. (2):
 a) energia electrică prevăzută la art. 358 din Codul fiscal;
@@ -27,8 +36,16 @@ c) produsele energetice prevăzute la art. 355 alin. (1) altele decât cele de l
 
 ## Note
 
-> (la 15-09-2021, Prevederea cu privire la lit. c) alin. (1), pct. 94, titlul VIII a fost anulată de DECIZIA nr. 2.073 din 31 martie 2021, publicată în MONITORUL OFICIAL nr. 884 din 15 septembrie 2021 )
+> (la 09-09-2022, Litera c) din Punctul 94. , Subsectiunea a 4-a , Sectiunea a 14-a , Capitolul I , Titlul VIII a fost abrogată de Punctul 69, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
 > (la 21-03-2016, Alin. (1) al pct. 94 din titlul VIII din Codul fiscal a fost modificat de pct. 21 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
+
+> (la 09-09-2022, Punctul 94. din Subsectiunea a 4-a , Sectiunea a 14-a , Capitolul I , Titlul VIII a fost completat de Punctul 70, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
+
+> (la 09-09-2022, Punctul 94. din Subsectiunea a 4-a , Sectiunea a 14-a , Capitolul I , Titlul VIII a fost completat de Punctul 70, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
+
+> (la 09-09-2022, Punctul 94. din Subsectiunea a 4-a , Sectiunea a 14-a , Capitolul I , Titlul VIII a fost completat de Punctul 70, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
+
+> (la 09-09-2022, Punctul 94. din Subsectiunea a 4-a , Sectiunea a 14-a , Capitolul I , Titlul VIII a fost completat de Punctul 70, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
 > (la 21-03-2016, Alin. (3) al pct. 94 din titlul VIII din Codul fiscal a fost modificat de pct. 21 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

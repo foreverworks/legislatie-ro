@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "43"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 10-a"]
-since: "2018-11-12"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
+since: "2022-09-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 10-a, punctul 43
@@ -19,9 +19,9 @@ a) identitatea acesteia;
 b) amplasarea și capacitatea maximă de depozitare a locurilor unde se recepționează produsele accizabile;
 c) tipurile de produse accizabile, identificate prin încadrarea în nomenclatorul codurilor de produse accizabile ce urmează a fi recepționate în fiecare locație;
 d) capacitatea acesteia de a asigura garanția conform prevederilor pct. 8 alin. (20) și (21).
-(7) Destinatarii înregistrați care primesc produse energetice în vrac potrivit pct. 14 alin. (1) trebuie să facă dovada deținerii, sub orice formă, de rezervoare fixe, standardizate, calibrate de Biroul Român de Metrologie Legală, în locul în care urmează a fi recepționate produsele energetice.
+(7) Destinatarii înregistrați care primesc produse energetice în vrac potrivit pct. 14 alin. (1) trebuie să facă dovada deținerii, sub orice formă, de rezervoare fixe, standardizate, calibrate de Biroul Român de Metrologie Legală sau de un laborator de metrologie agreat de acesta, în locul în care urmează a fi recepționate produsele energetice.
 (8) În acțiunea de verificare, autoritatea vamală teritorială poate solicita sprijinul organelor cu atribuții de control pentru furnizarea unor elemente de preinvestigare în ceea ce privește îndeplinirea condițiilor de autorizare a fiecărui solicitant.
 
 ## Note
 
-> (la 21-03-2016, Alin. (7) al pct. 43 din titlul VIII din Codul fiscal a fost modificat de pct. 6 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
+> (la 09-09-2022, Alineatul (7), punctul 43 din Subsectiunea a 3-a , Sectiunea a 10-a , Capitolul I , Titlul VIII a fost modificat de Punctul 44, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )

@@ -2,14 +2,14 @@
 code: "norme-cod-fiscal"
 title: "Normele metodologice de aplicare a Codului fiscal"
 act: "HG nr. 1/2016"
-consolidation: "2021-09-15"
-document_id: 245661
-source: "https://legislatie.just.ro/Public/DetaliiDocument/245661"
+consolidation: "2022-09-09"
+document_id: 258926
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
 ---
 
 # Normele metodologice de aplicare a Codului fiscal
 
-HG nr. 1/2016, consolidated form in force from 2021-09-15. Source: https://legislatie.just.ro/Public/DetaliiDocument/245661
+HG nr. 1/2016, consolidated form in force from 2022-09-09. Source: https://legislatie.just.ro/Public/DetaliiDocument/258926
 
 - [Titlul I, Capitolul I, Secțiunea 1, punctul 1](pct-titlul-i-capitolul-i-sectiunea-1-1.md)
 - [Titlul I, Capitolul I, Secțiunea a 2-a, punctul 2](pct-titlul-i-capitolul-i-sectiunea-a-2-a-2.md)
@@ -662,6 +662,8 @@ HG nr. 1/2016, consolidated form in force from 2021-09-15. Source: https://legis
 - [Anexa nr. 6 - la normele metodologice de aplicare a prevederilor titlului VII din Codul fiscal](anexa-nr-6.md)
 - [Anexa nr. 1 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-1-2.md)
 - [Anexa nr. 2 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-2-2.md)
+- [Anexa nr. 2^1 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-2_1.md)
+- [Anexa nr. 2^2 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-2_2.md)
 - [Anexa nr. 3 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-3-2.md)
 - [Anexa nr. 4 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-4-2.md)
 - [Anexa nr. 5 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-5-2.md)
@@ -688,7 +690,7 @@ HG nr. 1/2016, consolidated form in force from 2021-09-15. Source: https://legis
 - [Anexa nr. 25 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-25.md)
 - [Anexa nr. 26 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-26.md)
 - [Anexa nr. 27 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-27.md)
-- [Anexa nr. 28 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-28.md)
+- [Anexa nr. 28](anexa-nr-28.md)
 - [Anexa nr. 29 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-29.md)
 - [Anexa nr. 30 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-30.md)
 - [Anexa nr. 31 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-31.md)

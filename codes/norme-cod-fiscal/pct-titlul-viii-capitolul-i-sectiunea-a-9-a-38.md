@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "38"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 9-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2022-09-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 9-a, punctul 38
@@ -18,7 +18,7 @@ b) să determine concentrația zaharometrică a berii, conform standardelor în 
 (5) În situațiile prevăzute la alin. (3) și (4), sigiliile se aplică și pe toate elementele de asamblare-racordare ale aparatelor de măsură și control, pe orice orificii și robineți existenți pe întregul flux tehnologic continuu sau discontinuu.
 (6) În cazul producției de alcool, aparatele și piesele de pe tot circuitul coloanelor de distilare și rafinare, precum și de pe tot circuitul instalațiilor de distilare trebuie îmbinate în așa fel încât să poată fi sigilate.
 (7) Sigiliile prevăzute la alin. (2) aparțin autorității vamale teritoriale, sunt înseriate și poartă, în mod obligatoriu, însemnele acestei autorități. Operațiunile de sigilare și desigilare, atunci când se impun, se efectuează de către reprezentantul desemnat de autoritatea vamală teritorială, astfel încât să nu se deterioreze aparatele și piesele componente.
-(8) Stabilirea tipului de sigilii, prevăzut la alin. (7), și a caracteristicilor acestora, uniformizarea și/sau personalizarea, precum și coordonarea tuturor operațiunilor ce se impun revin Agenției Naționale de Administrare Fiscală.
+(8) Stabilirea tipului de sigilii, prevăzut la alin. (7), și a caracteristicilor acestora, uniformizarea și/sau personalizarea, precum și coordonarea tuturor operațiunilor ce se impun revin Autorității Vamale Române.
 (9) Sigiliile prevăzute la alin. (2) sunt complementare sigiliilor metrologice aplicate contoarelor.
 (10) Se interzice antrepozitarilor autorizați deteriorarea sau înlăturarea sigiliilor aplicate de către reprezentantul autorității vamale teritoriale. În cazul în care sigiliul este deteriorat accidental sau în caz de avarie, antrepozitarul autorizat este obligat să solicite prezența unui reprezentant al autorității vamale teritoriale pentru constatarea cauzelor deteriorării accidentale a sigiliului sau ale avariei.
 (11) Atunci când intervine necesitatea sigilării și desigilării aparatelor și pieselor de pe tot fluxul tehnologic se procedează după cum urmează:
@@ -36,3 +36,7 @@ d) dacă timpul de remediere a contoarelor depășește 24 de ore, se întrerupe
 (16) Toți antrepozitarii autorizați trebuie să dețină un sistem computerizat de evidență a produselor accizabile aflate în antrepozite, a celor intrate sau ieșite, a celor pierdute prin deteriorare, spargere, furt, precum și a accizelor aferente acestor categorii de produse.
 (17) În cazul antrepozitelor fiscale autorizate pentru producția de alcool etilic și distilate, sistemul computerizat trebuie să asigure și evidența materiilor prime introduse în fabricație, precum și a semifabricatelor aflate pe linia de fabricație. Cantitățile de alcool și de distilate obținute se evidențiază în hectolitri de alcool pur, conform definiției de la art. 336 pct. 12 din Codul fiscal.
 (18) Nu intră sub incidența prevederilor alin. (17) antrepozitele fiscale, mici distilerii, care utilizează pentru realizarea producției instalații tip alambic.
+
+## Note
+
+> (la 09-09-2022, Alineatul (8), punctul 38 din Subsectiunea a 5-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 38, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )

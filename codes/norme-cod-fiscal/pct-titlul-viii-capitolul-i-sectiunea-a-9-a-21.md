@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "21"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 9-a"]
-since: "2018-05-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
+since: "2022-09-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 9-a, punctul 21
@@ -16,12 +16,12 @@ c) produse energetice.
 (2) În antrepozitul fiscal de producție sunt permise primirea și depozitarea în regim suspensiv de accize a produselor accizabile utilizate ca materie primă în procesul de producție de produse accizabile și a produselor accizabile rezultate din activitatea de producție pentru care a fost autorizat antrepozitul fiscal.
 (3) În antrepozitul fiscal de depozitare produse energetice este permisă deținerea în regim suspensiv de accize și a biocombustibililor și biocarburanților prevăzuți la pct. 113 alin. (2), precum și a aditivilor utilizați exclusiv pentru amestecul cu combustibilii pentru încălzire și combustibilii pentru motor tradiționali.
 (4) În sensul art. 362 alin. (1) din Codul fiscal, produsele accizabile pentru care accizele au fost plătite pot fi amestecate în afara antrepozitului fiscal, între ele sau cu produse neaccizabile, cu condiția ca accizele aferente produselor accizabile care fac obiectul amestecului să fi fost plătite anterior și suma plătită să nu fie mai mică decât contravaloarea accizei care ar putea fi aplicată asupra amestecului.
-(5) În aplicarea art. 362 alin. (2) lit. a) din Codul fiscal, prin gospodărie individuală se înțelege gospodăria care aparține unei persoane fizice producătoare, a cărei producție este consumată de către aceasta și membrii familiei sale.
-(6) Gospodăriile individuale care produc pentru consumul propriu bere, vinuri și/sau băuturi fermentate, altele decât bere și vinuri, au obligația de a depune o declarație la autoritatea vamală teritorială în raza căreia își au domiciliul până pe data de 15 ianuarie inclusiv a anului următor celui în care se produc aceste produse. Declarația se întocmește potrivit modelului prevăzut în anexa nr. 6, care face parte integrantă din prezentele norme metodologice.
-(7) Autoritatea vamală teritorială ține o evidență a gospodăriilor individuale menționate la alin. (6), în care se înscriu datele de identificare ale acestora, precum și informații privind cantitățile de produse declarate.
-(8) În situația în care gospodăria individuală intenționează să vândă bere, vinuri sau băuturi fermentate, altele decât bere și vinuri, aceasta are obligația de a se autoriza în calitate de antrepozitar autorizat.
-(9) În aplicarea art. 362 alin. (2) lit. a) din Codul fiscal, producția de vinuri pentru consumul propriu al unei gospodării individuale din recolta proprie poate fi realizată în sistem de prestări de servicii numai în antrepozite fiscale autorizate pentru producția de vinuri.
-(10) Antrepozitele fiscale autorizate pentru producția de vinuri primesc pentru prelucrare, în sistem de prestări de servicii, strugurii aparținând unei gospodării individuale numai dacă aceasta prezintă carnetul de viticultor, eliberat conform normelor emise de Ministerul Agriculturii și Dezvoltării Rurale, care este valabil pentru anul de producție viticolă.
+(5) Abrogat.
+(6) Abrogat.
+(7) Abrogat.
+(8) Abrogat.
+(9) Producția de vinuri pentru consumul propriu al unei persoane fizice din recolta proprie poate fi realizată în sistem de prestări de servicii numai în antrepozite fiscale autorizate pentru producția de vinuri.
+(10) Antrepozitele fiscale autorizate pentru producția de vinuri primesc pentru prelucrare, în sistem de prestări de servicii, strugurii aparținând unei persoane fizice numai dacă aceasta prezintă carnetul de viticultor, eliberat conform normelor emise de Ministerul Agriculturii și Dezvoltării Rurale, care este valabil pentru anul de producție viticolă.
 (11) Persoanele juridice care dețin în proprietate suprafețe viticole pot preda struguri către prelucrare în vederea realizării de vin în sistem de prestări de servicii numai către antrepozite fiscale autorizate pentru producție de vinuri.
 (12) În cazurile prevăzute la alin. (9) și (11), antrepozitele fiscale sunt obligate să țină o evidență distinctă care să cuprindă informații cu privire la: numele gospodăriei individuale/persoanei juridice, cantitatea de struguri primită pentru prelucrare, cantitatea de vin rezultată, cantitatea de vin preluată de beneficiar, data preluării, numele și semnătura persoanei care a preluat vinul. Se vor păstra copii ale carnetelor de viticultor prezentate de gospodăriile individuale. Cantitățile de vin preluate de gospodăriile individuale sau persoanele juridice sunt însoțite de avizul de însoțire a mărfii emis de antrepozitul fiscal care a efectuat prestarea de servicii.
 (13) Pentru cantitățile de vin preluate de gospodăriile individuale și de persoanele juridice prevăzute la alin. (11), antrepozitele fiscale care au efectuat prestarea de servicii au obligația ca lunar, până la data de 25 inclusiv a lunii următoare celei de raportare, să comunice informațiile prevăzute la alin. (12) autorității vamale teritoriale în raza căreia își au domiciliul membrii gospodăriilor individuale/persoanei juridice.
@@ -50,5 +50,17 @@ b) pentru producția de produse energetice, cu:
 (32) Producția de arome alimentare, extracte și concentrate alcoolice care au o concentrație alcoolică ce depășește 1,2% în volum și care utilizează ca materie primă alcool etilic pentru care accizele nu au fost percepute, intră sub incidența regimului de antrepozitare. În acest caz, sistemul informatizat se aplică numai pentru deplasările de astfel de produse pe teritoriul național. În cazul deplasării intracomunitare din România în alt stat membru de astfel de produse se aplică prevederile legislației statului membru de destinație.
 
 ## Note
+
+> (la 09-09-2022, Alineatul (5) din Punctul 21. , Subsectiunea 1 , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost abrogat de Punctul 27, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
+
+> (la 09-09-2022, Alineatul (6) din Punctul 21. , Subsectiunea 1 , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost abrogat de Punctul 27, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
+
+> (la 09-09-2022, Alineatul (7) din Punctul 21. , Subsectiunea 1 , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost abrogat de Punctul 27, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
+
+> (la 09-09-2022, Alineatul (8) din Punctul 21. , Subsectiunea 1 , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost abrogat de Punctul 27, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
+
+> (la 09-09-2022, Alineatul (9) din Punctul 21. , Subsectiunea 1 , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 28, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
+
+> (la 09-09-2022, Alineatul (10) din Punctul 21. , Subsectiunea 1 , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 28, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
 > (la 25-05-2018, Alineatul (18) din Punctul 21. , Subsectiunea 1 , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 99, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )

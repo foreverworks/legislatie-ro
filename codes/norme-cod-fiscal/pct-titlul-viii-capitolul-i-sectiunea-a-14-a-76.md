@@ -3,17 +3,17 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "76"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 14-a"]
-since: "2018-11-12"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
+since: "2022-09-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 14-a, punctul 76
 
-(1) În cazul importului de produse accizabile dintr-o țară terță, regimul de scutire de accize prevăzut la art. 395 alin. (1) din Codul fiscal se acordă direct în baza certificatului de scutire prevăzut în anexa nr. 28, care face parte integrantă din prezentele norme metodologice.
+(1) În cazul importului de produse accizabile dintr-o țară terță, regimul de scutire de accize prevăzut la art. 395 alin. (1) din Codul fiscal se acordă direct în baza certificatului de scutire prevăzut în anexa II din Regulamentul de punere în aplicare (UE) nr. 282/2011, cu modificările și completările ulterioare.
 (2) Certificatul de scutire se întocmește de beneficiar în două exemplare vizate de autoritatea vamală teritorială care deservește beneficiarul, pentru fiecare operațiune în parte.
 (3) Transportul produselor accizabile de la biroul vamal de intrare în România, ori de la un birou vamal de intrare pe teritoriul Uniunii Europene, până la beneficiar, este însoțit de un exemplar al certificatului de scutire și de documentul vamal.
 (4) După încheierea deplasării, beneficiarul păstrează documentele prevăzute la alin. (3). În cazul transportului produselor accizabile de la biroul vamal de intrare în România până la beneficiar, cel de-al doilea exemplar al certificatului de scutire se păstrează de biroul vamal de intrare în România.
-(5) În baza certificatului de scutire prevăzut în anexa nr. 28, scutirea de la plata accizelor se acordă direct și în cazul în care beneficiarii scutirii achiziționează produsele accizabile de la un importator care a pus în liberă circulație respectivele produse, cu plata accizelor.
+(5) În baza certificatului de scutire prevăzut în anexa II din Regulamentul de punere în aplicare (UE) nr. 282/2011, cu modificările și completările ulterioare, scutirea de la plata accizelor se acordă direct și în cazul în care beneficiarii scutirii achiziționează produsele accizabile de la un importator care a pus în liberă circulație respectivele produse, cu plata accizelor.
 (6) În situația de la alin. (5), un exemplar al certificatului de scutire însoțește transportul produselor accizabile de la importator către beneficiar și se păstrează de către acesta, iar al doilea exemplar se păstrează de către importator.
 (7) Importatorul livrează beneficiarului scutirii produsele accizabile la prețuri fără accize și va solicita restituirea accizelor aferente cantităților astfel livrate.
 (8) În vederea restituirii sumelor reprezentând accizele, importatorul depune până la data de 25 inclusiv a lunii următoare celei pentru care se solicită restituirea, la autoritatea fiscală teritorială la care este înregistrat ca plătitor de impozite și taxe, următoarele documente:
@@ -27,5 +27,9 @@ Nedepunerea în termen a documentelor prevăzute la lit. a)-d) nu conduce la pie
 (11) În cazul deciziei de admitere în totalitate sau în parte, autoritatea fiscală teritorială procedează la restituirea accizelor în condițiile art. 168 din Codul de procedură fiscală.
 
 ## Note
+
+> (la 09-09-2022, Alineatul (1), Punctul 76. din Subsectiunea 1 , Sectiunea a 14-a , Capitolul I , Titlul VIII a fost modificat de Punctul 60, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
+
+> (la 09-09-2022, Alineatul (5), Punctul 76 din Subsectiunea 1 , Sectiunea a 14-a , Capitolul I , Titlul VIII a fost modificat de Punctul 60, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
 > (la 21-03-2016, Alin. (8) al pct. 76 din titlul VIII din Codul fiscal a fost modificat de pct. 17 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
