@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 5"
 path: []
-since: "2019-02-21"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/210781"
+since: "2022-09-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258938"
 ---
 
 # Anexa nr. 5
@@ -20,6 +20,7 @@ a) situația în care corecția se datorează îndeplinirii sau neîndeplinirii 
 b) situația în care prin hotărâri judecătorești definitive s-au stabilit în sarcina plătitorului obligații de plată reprezentând venituri sau diferențe de venituri către beneficiarii acestora care generează obligații fiscale aferente unor perioade pentru care s-a anulat rezerva verificării ulterioare.
 În situația în care contribuabilul/plătitorul depune declarația după anularea rezervei verificării ulterioare, se bifează rubrica "Declarație depusă după anularea rezervei verificării ulterioare" și se completează temeiul legal pentru corectarea creanței fiscale, în rubrica prevăzută în acest scop.
 În situația îndeplinirii de către succesorii persoanelor/entităților care și-au încetat existența a obligațiilor fiscale aferente perioadei în care persoana/entitatea a avut calitatea de subiect de drept fiscal, se bifează rubrica ”Declarație depusă potrivit art. 90 alin. (4) din Legea nr. 207/2015 privind Codul de procedură fiscală” și se completează codul de identificare fiscală al succesorului. De asemenea, la secțiunea ”Date de identificare a contribuabilului/plătitorului”, la rubrica ”Cod de identificare fiscală” se înscrie codul de identificare fiscală al entității care și-a încetat existența.
+Rubrica «Declarație depusă potrivit art. 9 din anexa nr. 6 laOrdonanța de urgență a Guvernului nr. 27/2022» se bifează în situația în care producătorii de energie electrică depun declarația la 15 zile de la publicarea de către OPCOM a prețurilor finale aferente pieței de echilibrare pentru luna de decontare, potrivit art. 9 din anexa nr. 6 laOrdonanța de urgență a Guvernului nr. 27/2022 privind măsurile aplicabile clienților finali din piața de energie electrică și gaze naturale în perioada 1 aprilie 2022-31 martie 2023, precum și pentru modificarea și completarea unor acte normative din domeniul energiei, aprobată cu modificări și completări prin Legea nr. 206/2022, cu modificările și completările ulterioare.
 Declarația rectificativă se depune la organul fiscal în a cărui evidență fiscală contribuabilul este înregistrat ca plătitor de impozite și taxe.
 Declarația privind obligațiile de plată la bugetul de stat se completează cu ajutorul programului de asistență.
 Declarația rectificativă se depune prin mijloace electronice de transmitere la distanță, în conformitate cu prevederile legale în vigoare.
@@ -41,6 +42,8 @@ Rândurile 1-4 se completează după caz, înscriindu-se suma corectă reprezent
 ## Note
 
 > (la 13-10-2017, Capitolul I din Anexa nr. 5 a fost completat de Punctul 4, Articolul I din ORDINUL nr. 2.935 din 11 octombrie 2017, publicat în MONITORUL OFICIAL nr. 812 din 13 octombrie 2017 )
+
+> (la 12-09-2022, Capitolul I. din Anexa nr. 5 a fost completat de Punctul 4, Articolul I din ORDINUL nr. 1.635 din 12 septembrie 2022, publicat în MONITORUL OFICIAL nr. 897 din 12 septembrie 2022 )
 
 > (la 28-12-2017, Ultimul paragraf din Capitolul I., Anexa nr. 5 a fost modificat de Punctul 10, Articolul I din ORDINUL nr. 3.781 din 22 decembrie 2017, publicat în MONITORUL OFICIAL nr. 1037 din 28 decembrie 2017 )
 

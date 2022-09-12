@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 3"
 path: []
-since: "2022-08-23"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/258107"
+since: "2022-09-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258938"
 ---
 
 # Anexa nr. 3
@@ -94,11 +94,12 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 | 80. | Impozit pe venitul suplimentar realizat de producătorii de energie electrică | Ordonanța de urgență a Guvernului nr. 27/2022 privind măsurile aplicabile clienților finali din piața de energie electrică și gaze naturale în perioada 1 aprilie 2022-31 martie 2023, precum și pentru modificarea și completarea unor acte normative din domeniul energiei, cu modificările și completările ulterioare |
 | 81. | Redevență obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase | Legea minelor nr. 85/2003, cu modificările și completările ulterioare Hotărârea Guvernului nr. 70/2022 pentru aprobarea Procedurii privind încasarea redevenței obținute prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase |
 | 82. | Redevență obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului, reprezentând terenuri cu destinație agricolă | Ordonanța de urgență a Guvernului nr. 57/2019 privind Codul administrativ, cu modificările și completările ulterioare Hotărârea Guvernului nr. 70/2022 pentru aprobarea Procedurii privind încasarea redevenței obținute prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase |
-| 83 | Impozit pe profit datorat în conformitate cu prevederile art. 40^3 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare | Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
-| 84 | Taxă datorată Comitetului Olimpic și Sportiv Român | Legea nr. 30/2022 pentru modificarea și completarea art. 13 din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc și pentru completarea art. 20^2 alin. (3) din Legea educației fizice și sportului nr. 69/2000 |
-| 85 | Taxă datorată Comitetului Național Paralimpic | Legea nr. 30/2022 pentru modificarea și completarea art. 13 din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc și pentru completarea art. 20^2 alin. (3) din Legea educației fizice și sportului nr. 69/2000 |
-| 86 | Taxa de promovare a activităților de jocuri de noroc | Art. 1^2 din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare |
+| 83. | Impozit pe profit datorat în conformitate cu prevederile art. 40^3 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare | Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
+| 84. | Taxă datorată Comitetului Olimpic și Sportiv Român | Legea nr. 30/2022 pentru modificarea și completarea art. 13 din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc și pentru completarea art. 20^2 alin. (3) din Legea educației fizice și sportului nr. 69/2000 |
+| 85. | Taxă datorată Comitetului Național Paralimpic | Legea nr. 30/2022 pentru modificarea și completarea art. 13 din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc și pentru completarea art. 20^2 alin. (3) din Legea educației fizice și sportului nr. 69/2000 |
+| 86. | Taxa de promovare a activităților de jocuri de noroc | Art. 1^2 din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare |
+| 87. | Contribuție la Fondul de Tranziție Energetică | Ordonanța de urgență a Guvernului nr. 27/2022 privind măsurile aplicabile clienților finali din piața de energie electrică și gaze naturale în perioada 1 aprilie 2022-31 martie 2023, precum și pentru modificarea și completarea unor acte normative din domeniul energiei, aprobată cu modificări și completări prin Legea nr. 206/2022, cu modificările și completările ulterioare |
 
 ## Note
 
-> (la 23-08-2022, Anexa nr. 3 a fost modiifcată de Punctul 1, Articolul I din ORDINUL nr. 1.542 din 23 august 2022, publicat în MONITORUL OFICIAL nr. 829 din 23 august 2022 )
+> (la 12-09-2022, Anexa nr. 3 a fost completată de Punctul 2, Articolul I din ORDINUL nr. 1.635 din 12 septembrie 2022, publicat în MONITORUL OFICIAL nr. 897 din 12 septembrie 2022 )

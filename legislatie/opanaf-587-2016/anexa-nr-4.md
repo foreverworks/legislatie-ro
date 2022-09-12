@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 4"
 path: []
-since: "2022-08-23"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/258107"
+since: "2022-09-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258938"
 ---
 
 # Anexa nr. 4
@@ -38,6 +38,7 @@ n) plăți anticipate ale impozitului pentru unele venituri din activități ind
 o) impozit pe venitul suplimentar realizat de producătorii de energie electrică. Impozitul se declară de către producătorii de energie electrică, cu excepția producătorilor de energie electrică pentru capacitățile de producție puse în funcțiune după data de 22 martie 2022.
 p) redevența obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase, datorată potrivit Legii minelor nr. 85/2003, cu modificările și completările ulterioare, și redevența obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului, reprezentând terenuri cu destinație agricolă, datorată potrivit Ordonanței de urgență a Guvernului nr. 57/2019 privind Codul administrativ, cu modificările și completările ulterioare.
 r) taxa datorată Comitetului Olimpic și Sportiv Român și taxa datorată Comitetului Național Paralimpic.
+s) contribuție la Fondul de Tranziție Energetică.
 1.2. Trimestrial, pentru obligațiile de plată reprezentând:
 a) plăți anticipate, în contul impozitului pe profit anual, pentru trimestrele I-III, datorate de instituțiile de credit - persoane juridice române și sucursalele din România ale instituțiilor de credit - persoane juridice străine;
 b) plăți anticipate, în contul impozitului pe profit anual, pentru trimestrele I-III, datorate de către contribuabilii care au optat, potrivit legii, pentru declararea și plata impozitului pe profit anual, cu plăți anticipate, efectuate trimestrial;
@@ -63,7 +64,7 @@ h) abrogată;
 i) anual, cel mai târziu până la data de 31 martie a fiecărui an pentru obligațiile de plată reprezentând compensații aferente dreptului de trecere în schimbul limitărilor aduse dreptului de folosință. Pentru primul an, până la data de 25 a lunii următoare celei în care titularul acordului a primit raportul de evaluare, proporțional cu perioada din an pentru care se exercită dreptul de trecere;
 j) până la data de 25 a lunii următoare celei în care titularii care desfășoară operațiuni petroliere offshore au primit raportul de evaluare, pentru obligațiile de plată reprezentând despăgubiri acordate pentru toate pagubele cauzate prin exercitarea dreptului de trecere.
 k) abrogată;
-l) până la data de 25 inclusiv a lunii următoare celei în care organizatorul de jocuri de noroc sau, după caz, prestatorul serviciilor de publicitate, a încheiat un contract de publicitate.
+l) până la data de 25 inclusiv a lunii următoare celei în care organizatorul de jocuri de noroc sau, după caz, prestatorul serviciilor de publicitate a încheiat un contract de publicitate. În cazul contractelor care prevăd plăți periodice către prestator, declarația se depune până în ultima zi a lunii în care este scadentă rata contractuală periodică.
 1.4. Semestrial, pentru obligațiile de plată reprezentând:
 a) impozitul specific unor activități, respectiv până la data de 25 inclusiv a lunii următoare semestrului, conform prevederilor Legii nr. 170/2016, cu modificările și completările ulterioare. Pe perioada aplicării prevederilor art. I din Ordonanța de urgență a Guvernului nr. 153/2020, pentru plătitorii de impozit specific unor activități, prin derogare de la prevederile art. 8 din Legea nr. 170/2016, cu modificările și completările ulterioare, termenul pentru depunerea declarației aferente semestrului II este până la data de 25 iunie inclusiv a anului următor;
 b) redevența obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase, datorată potrivit Legii minelor nr. 85/2003, cu modificările și completările ulterioare, și redevența obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului, reprezentând terenuri cu destinație agricolă, datorată potrivit Ordonanței de urgență a Guvernului nr. 57/2019 privind Codul administrativ, cu modificările și completările ulterioare.
@@ -128,7 +129,7 @@ Rândul 2 "Suma de plată" - se înscrie suma de la rândul 1.
 3.1.9. Abrogat.
 3.1.10. Prin excepție de la subpct. 3.1.1 și 3.1.2, pentru pozițiile 1-3 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, contribuabilii pot completa rândul 1 «Suma datorată» în conformitate cu prevederile art. VIII din Ordonanța de urgență a Guvernului nr. 29/2020 privind unele măsuri economice și fiscal-bugetare.
 3.1.11. Abrogat.
-3.2. Tabelul de la pct. II «Impozite, taxe și alte obligații care nu se plătesc în contul unic» din anexa nr. 1 la ordin se completează pentru declararea obligațiilor de plată prevăzute la pozițiile 11, 25-27, 29-51, 57-63, 65-71, 74-77, 80-86 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin.
+3.2. Tabelul de la pct. II «Impozite, taxe și alte obligații care nu se plătesc în contul unic» din anexa nr. 1 la ordin se completează pentru declararea obligațiilor de plată prevăzute la pozițiile 11, 25-27, 29-51, 57-63, 65-71, 74-77, 80-87 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin;
 Rândul 1 "Suma datorată" - se înscrie suma reprezentând impozitul/taxa/contribuția datorat/datorată în perioada de raportare, conform legii.
 Rândul 2 "Suma deductibilă/datorată anterior" - se înscrie suma reprezentând suma deductibilă sau suma datorată anterior potrivit legii.
 Rândul 3 "Suma de plată" - se înscrie suma de la rândul 1 sau diferența dintre suma înscrisă la rândul 1 și suma înscrisă la rândul 2, după caz.
@@ -168,6 +169,7 @@ Rândul 4 "Suma de restituit" - se completează, dacă este cazul, în funcție 
 3.2.10. Obligațiile prevăzute la pozițiile 84 și 85 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, se declară de către operatorii economici organizatori de jocuri de noroc, potrivit Legii nr. 30/2022 pentru modificarea și completarea art. 13 din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc și pentru completarea art. 20^2 alin. (3) din Legea educației fizice și sportului nr. 69/2000.
 La pozițiile menționate, operatorii economici organizatori de jocuri de noroc declară un procent de 1% din totalul taxelor datorate care se constituie ca venit al Comitetului Olimpic și Sportiv Român și un procent de 0,2% din totalul taxelor datorate care se constituie ca venit al Comitetului Național Paralimpic.
 3.2.11. Obligația prevăzută la poziția 86 din Nomenclatorul obligațiilor de plată la bugetul de stat se stabilește de către organizatorii de jocuri de noroc sau, după caz, prestatorul serviciilor de publicitate, în conformitate cu dispozițiile art. 1^2 din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare.
+3.2.12. Obligația prevăzută la poziția 87 din Nomenclatorul obligațiilor de plată la bugetul de stat se declară, de către producătorii de energie electrică, entitățile agregate de producere a energiei electrice, traderii, furnizorii care desfășoară activitatea de trading și agregatorii care tranzacționează, începând cu 1 septembrie 2022, cantități de energie electrică și/sau gaze naturale pe piața angro, în conformitate cu dispozițiile art. 15 din Ordonanța de urgență a Guvernului nr. 27/2022 privind măsurile aplicabile clienților finali din piața de energie electrică și gaze naturale în perioada 1 aprilie 2022-31 martie 2023, precum și pentru modificarea și completarea unor acte normative din domeniul energiei, aprobată cu modificări și completări prin Legea nr. 206/2022, cu modificările și completările ulterioare. Capacităților de producție puse în funcțiune după data de 1 septembrie 2022, precum și companiilor care furnizează servicii publice de termie care produc energie electrică prin cogenerare nu le sunt aplicabile prevederile art. 15 alin. (1) dinOrdonanța de urgență a Guvernului nr. 27/2022, aprobată cu modificări și completări prin Legea nr. 206/2022, cu modificările și completările ulterioare.
 3.3. Declarația privind obligațiile de plată la bugetul de stat se completează și se depune și de către contribuabilii care beneficiază de facilități fiscale, cărora le revin, potrivit legislației în vigoare, obligațiile declarative pentru impozitele, taxele și obligațiile scutite de la plată, cuprinse în Nomenclatorul obligațiilor scutite de la plată, potrivit legii.
 Tabelul de la punctul III «Impozite, taxe și alte obligații scutite de la plată, potrivit legii» din formular se completează pentru declararea obligațiilor scutite de la plată, cuprinse în nomenclatorul prevăzut în anexa nr. 3^1 la ordin.
 Contribuabilii care beneficiază de facilități fiscale, în conformitate cu prevederile Legii cooperației agricole nr. 566/2004, cu modificările și completările ulterioare, inclusiv cele aduse prin Legea nr. 164/2016, declară trimestrial, până la data de 25 inclusiv a lunii următoare trimestrului, suma reprezentând facilitatea fiscală, prevăzută de lege.
@@ -196,6 +198,8 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 
 > (la 24-06-2022, Punctul 1.1. din Capitolul I. , Anexa nr. 4 a fost completat de Litera a), Punctul 2, Articolul I din ORDINUL nr. 1.150 din 23 iunie 2022, publicat în MONITORUL OFICIAL nr. 619 din 24 iunie 2022 )
 
+> (la 12-09-2022, Punctul 1.1. din Capitolul I. , Anexa nr. 4 a fost completat de Litera a), Punctul 3, Articolul I din ORDINUL nr. 1.635 din 12 septembrie 2022, publicat în MONITORUL OFICIAL nr. 897 din 12 septembrie 2022 )
+
 > (la 23-02-2022, Litera d) din Punctul 1.2. , Capitolul I. , Anexa nr. 4 a fost modificată de Litera d), Punctul 4, Articolul I din ORDINUL nr. 237 din 18 februarie 2022, publicat în MONITORUL OFICIAL nr. 178 din 23 februarie 2022 )
 
 > (la 18-05-2018, Litera g) din subpunctul 1.2. , Cap. I. , Anexa nr. 4 a fost eliminată de Litera b), Punctul 6, Articolul I din ORDINUL nr. 1.203 din 10 mai 2018, publicat în MONITORUL OFICIAL nr. 424 din 18 mai 2018 )
@@ -220,7 +224,7 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 
 > (la 21-04-2020, Litera k) din subunctul 1.3. , Punctul 1. , Capitolul I. , Anexa nr. 4 a fost abrogată de Litera b), Punctul 4, Articolul I din ORDINUL nr. 935 din 14 aprilie 2020, publicat în MONITORUL OFICIAL nr. 325 din 21 aprilie 2020 )
 
-> (la 23-08-2022, Punctul 1.3. din Capitolul I. , Anexa nr. 4 a fost completat de Litera a), Punctul 2, Articolul I din ORDINUL nr. 1.542 din 23 august 2022, publicat în MONITORUL OFICIAL nr. 829 din 23 august 2022 )
+> (la 12-09-2022, Litera l) din Punctul 1.3. , Capitolul I. , Anexa nr. 4 a fost modificată de Litera a), Punctul 3, Articolul I din ORDINUL nr. 1.635 din 12 septembrie 2022, publicat în MONITORUL OFICIAL nr. 897 din 12 septembrie 2022 )
 
 > (la 23-02-2022, Punctul 1.4. din Capitolul I. , Anexa nr. 4 a fost modificat de Litera g), Punctul 4, Articolul I din ORDINUL nr. 237 din 18 februarie 2022, publicat în MONITORUL OFICIAL nr. 178 din 23 februarie 2022 )
 
@@ -254,7 +258,7 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 
 > (la 19-01-2021, Subpunctul 3.1.11. din Punctul 3. , Capitolul II. , Anexa nr. 4 a fost abrogat de Litera b), Punctul 4, Articolul I din ORDINUL nr. 51 din 18 ianuarie 2021, publicat în MONITORUL OFICIAL nr. 59 din 19 ianuarie 2021 )
 
-> (la 23-08-2022, Primul paragraf al Subpunctului 3.2. din Punctul 3. , Capitolul II. , Anexa nr. 4 a fost modificat de Litera b), Punctul 2, Articolul I din ORDINUL nr. 1.542 din 23 august 2022, publicat în MONITORUL OFICIAL nr. 829 din 23 august 2022 )
+> (la 12-09-2022, Primul paragraf din Punctul 3.2., Punctul 3., Capitolul II., Anexa nr. 4 a fost modificat de Litera b), Punctul 3, Articolul I din ORDINUL nr. 1.635 din 12 septembrie 2022, publicat în MONITORUL OFICIAL nr. 897 din 12 septembrie 2022 )
 
 > (la 21-02-2019, Litera a) din Subpunctul 3.2.2. , Secțiunea B , Punctul 3. , Capitolul II. , Anexa nr. 4 a fost eliminată de Litera d), Punctul 3, Articolul I din ORDINUL nr. 426 din 20 februarie 2019, publicat în MONITORUL OFICIAL nr. 140 din 21 februarie 2019 )
 
@@ -277,5 +281,7 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 > (la 24-06-2022, Punctul 3. din Capitolul II. , Anexa nr. 4 a fost completat de Litera c), Punctul 2, Articolul I din ORDINUL nr. 1.150 din 23 iunie 2022, publicat în MONITORUL OFICIAL nr. 619 din 24 iunie 2022 )
 
 > (la 23-08-2022, Punctul 3. din Capitolul II. , Anexa nr. 4 a fost completat de Litera b), Punctul 2, Articolul I din ORDINUL nr. 1.542 din 23 august 2022, publicat în MONITORUL OFICIAL nr. 829 din 23 august 2022 )
+
+> (la 12-09-2022, Punctul 3. din Capitolul II. , Anexa nr. 4 a fost completat de Litera b), Punctul 3, Articolul I din ORDINUL nr. 1.635 din 12 septembrie 2022, publicat în MONITORUL OFICIAL nr. 897 din 12 septembrie 2022 )
 
 > (la 18-05-2018, Secțiunea B din Punctul 3. , Capitolul II. din Anexa nr. 4 a fost completată de Litera e), Punctul 6, Articolul I din ORDINUL nr. 1.203 din 10 mai 2018, publicat în MONITORUL OFICIAL nr. 424 din 18 mai 2018 )
