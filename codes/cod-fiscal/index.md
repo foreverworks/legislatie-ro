@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2022-08-10"
-document_id: 258031
-source: "https://legislatie.just.ro/Public/DetaliiDocument/258031"
+consolidation: "2022-09-15"
+document_id: 258171
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258171"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2022-08-10. Source: https://legislatie.just.ro/Public/DetaliiDocument/258031
+Legea nr. 227/2015, consolidated form in force from 2022-09-15. Source: https://legislatie.just.ro/Public/DetaliiDocument/258171
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
