@@ -2,14 +2,14 @@
 code: "cod-muncii"
 title: "Codul muncii"
 act: "Legea nr. 53/2003"
-consolidation: "2022-08-18"
-document_id: 255220
-source: "https://legislatie.just.ro/Public/DetaliiDocument/255220"
+consolidation: "2022-10-06"
+document_id: 259068
+source: "https://legislatie.just.ro/Public/DetaliiDocument/259068"
 ---
 
 # Codul muncii
 
-Legea nr. 53/2003, consolidated form in force from 2022-08-18. Source: https://legislatie.just.ro/Public/DetaliiDocument/255220
+Legea nr. 53/2003, consolidated form in force from 2022-10-06. Source: https://legislatie.just.ro/Public/DetaliiDocument/259068
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
