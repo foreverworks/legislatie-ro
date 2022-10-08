@@ -3,16 +3,16 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "171"
 path: ["Titlul VIII","Capitolul III","Secțiunea 1"]
-since: "2022-09-09"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
+since: "2022-10-08"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/264979"
 ---
 
 # Titlul VIII, Capitolul III, Secțiunea 1, punctul 171
 
 (1) Constituie contravenții, dacă nu au fost săvârșite în astfel de condiții încât să fie considerate potrivit legii infracțiuni, și se sancționează cu amendă de la 2.000 lei la 5.000 lei următoarele fapte:
-a) neînscrierea distinctă în facturi și/sau în avize de însoțire a valorii accizelor, a mențiunii accize percepute ori a mențiunii exceptat/scutit de accize, după caz, potrivit pct. 6 alin. (13), pct. 7 alin. (2), alin. (4)-(6), pct. 12 alin. (14), pct. 81 alin. (2), pct. 164 alin. (3);
-b) nerespectarea de către gospodăriile individuale a obligațiilor prevăzute la pct. 12 alin. (5)-(7);
-c) depunerea cu date incomplete sau incorecte a situațiilor lunare centralizatoare prevăzute la pct. 39 alin. (2), pct. 46 alin. (2), pct. 52 alin. (3), pct. 58 alin. (3);
+a) neînscrierea distinctă în facturi și/sau în avize de însoțire a valorii accizelor, a mențiunii accize percepute ori a mențiunii exceptat/scutit de accize, după caz, potrivit pct. 6 alin. (13), pct. 7 alin. (2), alin. (4)-(6), pct. 12 alin. (12), pct. 81 alin. (2);
+b) nerespectarea de către persoana fizică a obligațiilor prevăzute la pct. 12 alin. (5)-(7);
+c) depunerea cu date incomplete sau incorecte a situațiilor lunare centralizatoare prevăzute la pct. 39 alin. (2) și (2^1), pct. 46 alin. (2), pct. 52 alin. (3), pct. 58 alin. (3);
 d) nedepunerea la autoritatea vamală teritorială ori depunerea cu date incomplete sau incorecte a situațiilor lunare centralizatoare prevăzute la pct. 63, pct. 85, pct. 92 alin. (14), (16) și (18), pct. 93 alin. (9) și (11), pct. 97 alin. (1), pct. 102, pct. 110 alin. (1), pct. 139 alin. (16);
 (2) Următoarele fapte constituie contravenții, dacă nu au fost săvârșite în astfel de condiții încât să fie considerate potrivit legii infracțiuni:
 a) neutilizarea documentelor fiscale prevăzute la pct. 7;
@@ -30,14 +30,11 @@ b) suspendarea activității de producție a produselor accizabile prin sigilare
 
 ## Note
 
-> Începând cu data de 8 octombrie 2022, potrivit alin. (1) al art. IV, coroborat cu pct. 84 al art. I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022, la punctul 171 alineatul (1), litera a) se modifică și va avea următorul cuprins:
-> a) neînscrierea distinctă în facturi și/sau în avize de însoțire a valorii accizelor, a mențiunii accize percepute ori a mențiunii exceptat/scutit de accize, după caz, potrivit pct. 6 alin. (13), pct. 7 alin. (2), alin. (4)-(6), pct. 12 alin. (12), pct. 81 alin. (2);
+> (la 08-10-2022, Litera a) din Punctul 171. , Sectiunea 1 , Capitolul III , Titlul VIII a fost modificată de Punctul 84, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
-> Începând cu data de 8 octombrie 2022, potrivit alin. (1) al art. IV, coroborat cu pct. 84 al art. I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022, la punctul 171 alineatul (1), litera b) se modifică și va avea următorul cuprins:
-> b) nerespectarea de către persoana fizică a obligațiilor prevăzute la pct. 12 alin. (5)-(7);
+> (la 08-10-2022, Litera b) din Punctul 171. , Sectiunea 1 , Capitolul III , Titlul VIII a fost modificată de Punctul 84, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
-> Începând cu data de 8 octombrie 2022, potrivit alin. (1) al art. IV, coroborat cu pct. 84 al art. I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022, la punctul 171 alineatul (1), litera c) se modifică și va avea următorul cuprins:
-> c) depunerea cu date incomplete sau incorecte a situațiilor lunare centralizatoare prevăzute la pct. 39 alin. (2) și (2^1), pct. 46 alin. (2), pct. 52 alin. (3), pct. 58 alin. (3);
+> (la 08-10-2022, Litera c) din Punctul 171. , Sectiunea 1 , Capitolul III , Titlul VIII a fost modificată de Punctul 84, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
 > (la 21-03-2016, Alin. (1) al pct. 171 din titlul VIII din Codul fiscal a fost modificat de pct. 30 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
 
