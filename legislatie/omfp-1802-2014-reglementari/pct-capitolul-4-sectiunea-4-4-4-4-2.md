@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "4.4.2"
 path: ["Capitolul 4","Secțiunea 4.4"]
-since: "2019-07-19"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/215879"
+since: "2022-10-20"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/258892"
 ---
 
 # Capitolul 4, Secțiunea 4.4, punctul 4.4.2
@@ -159,6 +159,14 @@ Avansuri și alte imobilizări necorporale
 (2) Programele informatice, precum și celelalte imobilizări necorporale înregistrate la elementul "Alte imobilizări necorporale" se amortizează pe durata prevăzută pentru utilizarea lor de către entitatea care le deține.
 (3) În cazul programelor informatice achiziționate împreună cu licențele de utilizare, dacă se poate efectua o separare între cele două active, acestea sunt contabilizate și amortizate separat.
 (4) Prețul plătit pentru contractele de clienți transferate între entități cu titlu oneros se recunoaște la "Alte imobilizări necorporale", în condițiile în care clienții respectivi vor continua relațiile cu entitatea. Pentru recunoașterea ca activ a prețului plătit (cost de achiziție) aferent contractelor astfel achiziționate, acestea trebuie identificate (număr contract, denumire client, durată contract), iar entitatea trebuie să dispună de mijloace prin care să controleze relațiile cu clienții, astfel încât să poată controla beneficiile economice viitoare preconizate, care rezultă din relația cu acei clienți. Activul imobilizat reprezentând costul de achiziție al contractelor respective se amortizează pe durata acestor contracte.
+186^1. - (1) Sumele capitalizate conform art. III alin. (1) din Ordonanța de urgență a Guvernului nr. 119/2022 pentru modificarea și completarea Ordonanței de urgență a Guvernului nr. 27/2022 privind măsurile aplicabile clienților finali din piața de energie electrică și gaze naturale în perioada 1 aprilie 2022-31 martie 2023, precum și pentru modificarea și completarea unor acte normative din domeniul energiei, cu completările ulterioare, se înregistrează în contabilitate prin articolul contabil 208 «Alte imobilizări necorporale»/analitic distinct = 721 «Venituri din producția de imobilizări necorporale», după cum urmează:
+a) la data de 30 septembrie 2022, pentru sumele corespunzătoare perioadei 1 ianuarie 2022-30 septembrie 2022;
+b) la data de 31 decembrie 2022, pentru sumele corespunzătoare perioadei 1 octombrie 2022-31 decembrie 2022;
+c) la data de 31 martie 2023, pentru sumele corespunzătoare perioadei 1 ianuarie 2023-31 martie 2023;
+d) la data de 30 iunie 2023, pentru sumele corespunzătoare perioadei 1 aprilie 2023-30 iunie 2023;
+e) la data de 31 august 2023, pentru sumele corespunzătoare perioadei 1 iulie 2023 - 31 august 2023.
+(2) Determinarea sumelor prevăzute la alin. (1) se efectuează cu respectarea legislației specifice entităților care fac obiectul Ordonanței de urgență a Guvernului nr. 119/2022, cu completările ulterioare.
+(3) Amortizarea sumelor corespunzătoare activelor recunoscute potrivit alin. (1) se înregistrează în contabilitate începând cu data de 1 a lunii următoare fiecăreia dintre perioadele prevăzute la alin. (1), cu respectarea legislației aplicabile.
 Evaluarea la data bilanțului
 187. - O imobilizare necorporală trebuie prezentată în bilanț la valoarea de intrare, mai puțin ajustările cumulate de valoare.
 Cedarea
@@ -171,3 +179,5 @@ Cedarea
 > (la 12-01-2016, Alin. (3) al pct. 175 a fost introdus de pct. 9 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
 
 > (la 12-01-2016, Alin. (4) al pct. 175 a fost introdus de pct. 9 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
+
+> (la 20-10-2022, Punctul 4.4.2. din Sectiunea 4.4 , Capitolul 4 a fost completat de Articolul I din ORDINUL nr. 3.900 din 19 octombrie 2022, publicat în MONITORUL OFICIAL nr. 1023 din 20 octombrie 2022 )
