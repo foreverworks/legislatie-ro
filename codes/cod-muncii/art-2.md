@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "2"
 path: ["Titlul I","Capitolul I"]
-since: "2012-07-27"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/139946"
+since: "2022-10-22"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/260027"
 ---
 
 # Articolul 2
@@ -17,3 +17,8 @@ d) persoanelor care au dobândit statutul de refugiat și se încadrează cu con
 e) ucenicilor care prestează muncă în baza unui contract de ucenicie la locul de muncă;
 f) angajatorilor, persoane fizice și juridice;
 g) organizațiilor sindicale și patronale.
+h) persoanelor angajate, care prestează muncă legal pentru un angajator cu sediul în România.
+
+## Note
+
+> (la 22-10-2022, Articolul 2 din Capitolul I , Titlul I a fost completat de Punctul 2, Articolul I din LEGEA nr. 283 din 17 octombrie 2022, publicată în MONITORUL OFICIAL nr. 1013 din 19 octombrie 2022 )

@@ -2,14 +2,14 @@
 code: "cod-muncii"
 title: "Codul muncii"
 act: "Legea nr. 53/2003"
-consolidation: "2022-10-06"
-document_id: 259068
-source: "https://legislatie.just.ro/Public/DetaliiDocument/259068"
+consolidation: "2022-10-22"
+document_id: 260027
+source: "https://legislatie.just.ro/Public/DetaliiDocument/260027"
 ---
 
 # Codul muncii
 
-Legea nr. 53/2003, consolidated form in force from 2022-10-06. Source: https://legislatie.just.ro/Public/DetaliiDocument/259068
+Legea nr. 53/2003, consolidated form in force from 2022-10-22. Source: https://legislatie.just.ro/Public/DetaliiDocument/260027
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
@@ -169,7 +169,11 @@ Legea nr. 53/2003, consolidated form in force from 2022-10-06. Source: https://l
 - [Articolul 150](art-150.md)
 - [Articolul 151](art-151.md)
 - [Articolul 152](art-152.md)
+- [Articolul 152^1](art-152_1.md)
+- [Articolul 152^2](art-152_2.md)
 - [Articolul 153](art-153.md)
+- [Articolul 153^1](art-153_1.md)
+- [Articolul 153^2](art-153_2.md)
 - [Articolul 154](art-154.md)
 - [Articolul 155](art-155.md)
 - [Articolul 156](art-156.md)
@@ -296,6 +300,8 @@ Legea nr. 53/2003, consolidated form in force from 2022-10-06. Source: https://l
 - [Articolul 276](art-276.md)
 - [Articolul 277](art-277.md)
 - [Articolul 278](art-278.md)
+- [Articolul 278^1](art-278_1.md)
+- [Articolul 278^2](art-278_2.md)
 - [Articolul 279](art-279.md)
 - [Articolul 280](art-280.md)
 - [Articolul 281](art-281.md)

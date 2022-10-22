@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "51"
 path: ["Titlul II","Capitolul IV"]
-since: "2018-12-10"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/208423"
+since: "2022-10-22"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/260027"
 ---
 
 # Articolul 51
@@ -18,7 +18,10 @@ e) exercitarea unor funcții elective în cadrul organismelor profesionale const
 f) participarea la grevă.
 g) concediu de acomodare.
 (2) Contractul individual de muncă poate fi suspendat în situația absențelor nemotivate ale salariatului, în condițiile stabilite prin contractul colectiv de muncă aplicabil, contractul individual de muncă, precum și prin regulamentul intern.
+(3) Drepturile dobândite de salariat anterior momentului acordării concediilor prevăzute la alin. (1) și la art. 152^1 ori absentării de la locul de muncă în condițiile prevăzute la art. 152^2 se mențin pe toată durata concediului, respectiv a perioadei de absență.
 
 ## Note
 
 > (la 12-08-2016, Lit. g) a alin. (1) al art. 51 a fost introdusă de art. XII din LEGEA nr. 57 din 11 aprilie 2016 publicată în MONITORUL OFICIAL nr. 283 din 14 aprilie 2016. )
+
+> (la 22-10-2022, Articolul 51 din Capitolul IV , Titlul II a fost completat de Punctul 16, Articolul I din LEGEA nr. 283 din 17 octombrie 2022, publicată în MONITORUL OFICIAL nr. 1013 din 19 octombrie 2022 )

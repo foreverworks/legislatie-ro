@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "56"
 path: ["Titlul II","Capitolul V","Secțiunea 1"]
-since: "2022-08-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/255220"
+since: "2022-10-22"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/260027"
 ---
 
 # Articolul 56
@@ -29,6 +29,14 @@ j) retragerea acordului părinților sau al reprezentanților legali, în cazul 
 > (la 18-08-2022, Litera b) din Alineatul (1) , Articolul 56 , Sectiunea 1 , Capitolul V , Titlul II a fost modificată de Punctul 2, Articolul 12, Capitolul III din LEGEA nr. 140 din 17 mai 2022, publicată în MONITORUL OFICIAL nr. 500 din 20 mai 2022 )
 
 > (la 11-05-2019, Litera c) din Alineatul (1) , Articolul 56 , Sectiunea 1 , Capitolul V , Titlul II a fost modificată de Punctul 1, ARTICOLUL UNIC din LEGEA nr. 93 din 6 mai 2019, publicată în MONITORUL OFICIAL nr. 354 din 08 mai 2019 )
+
+> Decizie de admitere: HP nr. 54/2022, publicată în Monitorul Oficial nr. 1055 din 31 octombrie 2022:
+> În interpretarea și aplicarea dispozițiilor art. 56 alin. (1) lit. c) și art. 56 alin. (2) din Legea nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare, stabilește că:
+> Respingerea cererii de pensionare pentru limită de vârstă cu reducerea vârstei standard de pensionare în procedura revizuirii prevăzută la art. 107 din Legea nr. 263/2010 privind sistemul unitar de pensii publice, cu modificările și completările ulterioare, atrage aplicarea normelor de drept din Codul civil ce reglementează efectele nulității actului juridic, în privința deciziei de constatare a cazului de încetare de drept a contractului individual de muncă emise de angajator în temeiul dispozițiilor art. 56 alin. (2) coroborat cu art. 56 alin. (1) lit. c) din Codul muncii.
+
+> Decizie de admitere: HP nr. 54/2022, publicată în Monitorul Oficial nr. 1055 din 31 octombrie 2022:
+> În interpretarea și aplicarea dispozițiilor art. 56 alin. (1) lit. c) și art. 56 alin. (2) din Legea nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare, stabilește că:
+> Respingerea cererii de pensionare pentru limită de vârstă cu reducerea vârstei standard de pensionare în procedura revizuirii prevăzută la art. 107 din Legea nr. 263/2010 privind sistemul unitar de pensii publice, cu modificările și completările ulterioare, atrage aplicarea normelor de drept din Codul civil ce reglementează efectele nulității actului juridic, în privința deciziei de constatare a cazului de încetare de drept a contractului individual de muncă emise de angajator în temeiul dispozițiilor art. 56 alin. (2) coroborat cu art. 56 alin. (1) lit. c) din Codul muncii.
 
 > (la 14-11-2018, Articolul 56 din Sectiunea 1 , Capitolul V , Titlul II a fost completat de Punctul 2, Articolul IV din ORDONANȚA DE URGENȚĂ nr. 96 din 9 noiembrie 2018, publicată în MONITORUL OFICIAL nr. 963 din 14 noiembrie 2018 )
 

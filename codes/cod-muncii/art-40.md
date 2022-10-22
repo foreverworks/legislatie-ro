@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "40"
 path: ["Titlul II","Capitolul II"]
-since: "2012-07-27"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/139946"
+since: "2022-10-22"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/260027"
 ---
 
 # Articolul 40
@@ -26,3 +26,10 @@ f) să plătească toate contribuțiile și impozitele aflate în sarcina sa, pr
 g) să înființeze registrul general de evidență a salariaților și să opereze înregistrările prevăzute de lege;
 h) să elibereze, la cerere, toate documentele care atestă calitatea de salariat a solicitantului;
 i) să asigure confidențialitatea datelor cu caracter personal ale salariaților.
+j) să răspundă motivat, în scris, în termen de 30 de zile de la primirea solicitării salariatului, prevăzută la art. 39 alin. (1) lit. m^1).
+
+## Note
+
+> (la 22-10-2022, Alineatul (2) din Articolul 40 , Capitolul II , Titlul II a fost completat de Punctul 15, Articolul I din LEGEA nr. 283 din 17 octombrie 2022, publicată în MONITORUL OFICIAL nr. 1013 din 19 octombrie 2022 )
+
+> Conform articolului II din LEGEA nr. 283 din 17 octombrie 2022, publicată în MONITORUL OFICIAL nr. 1013 din 19 octombrie 2022, pentru salariatul care are raporturi de muncă stabilite anterior datei de intrare în vigoare a prezentei legi, informațiile suplimentare privind condițiile aplicabile raportului de muncă se comunică de către angajator, la cerere, în maximum 30 de zile lucrătoare de la data primirii solicitării scrise a salariatului. Lipsa unei astfel de solicitări nu exclude aplicarea drepturilor minime stabilite la art. 35 alin. (1), art. 39 alin. (1), art. 40 alin. (2) lit. j), art. 194 și art. 278^2 din Legea nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare, inclusiv cu cele aduse prin prezenta lege.
