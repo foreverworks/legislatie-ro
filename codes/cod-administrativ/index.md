@@ -2,14 +2,14 @@
 code: "cod-administrativ"
 title: "Codul administrativ"
 act: "OUG nr. 57/2019"
-consolidation: "2022-08-29"
-document_id: 258136
-source: "https://legislatie.just.ro/Public/DetaliiDocument/258136"
+consolidation: "2022-11-11"
+document_id: 260028
+source: "https://legislatie.just.ro/Public/DetaliiDocument/260028"
 ---
 
 # Codul administrativ
 
-OUG nr. 57/2019, consolidated form in force from 2022-08-29. Source: https://legislatie.just.ro/Public/DetaliiDocument/258136
+OUG nr. 57/2019, consolidated form in force from 2022-11-11. Source: https://legislatie.just.ro/Public/DetaliiDocument/260028
 
 - [Articolul 1 - Obiectul de reglementare](art-1.md)
 - [Articolul 2 - Autoritățile administrației publice centrale](art-2.md)
@@ -389,6 +389,7 @@ OUG nr. 57/2019, consolidated form in force from 2022-08-29. Source: https://leg
 - [Articolul 372 - Corpul funcționarilor publici](art-372.md)
 - [Articolul 373 - Principiile care stau la baza exercitării funcției publice](art-373.md)
 - [Articolul 374 - Exercitarea raporturilor de serviciu](art-374.md)
+- [Articolul 374^1](art-374_1.md)
 - [Articolul 375 - Exercitarea raporturilor de serviciu pe perioadă determinată](art-375.md)
 - [Articolul 376 - Drepturile și obligațiile funcționarilor publici numiți pe perioadă determinată](art-376.md)
 - [Articolul 377 - Exercitarea raportului de serviciu prin raportare la durata timpului de muncă](art-377.md)
@@ -549,6 +550,8 @@ OUG nr. 57/2019, consolidated form in force from 2022-08-29. Source: https://leg
 - [Articolul 532 - Actul administrativ de sancționare disciplinară](art-532.md)
 - [Articolul 533 - Actul administrativ de încetare a raporturilor de serviciu](art-533.md)
 - [Articolul 534 - Obligația de comunicare a actelor administrative privind cariera funcționarilor publici](art-534.md)
+- [Articolul 534^1 - Informații referitoare la raportul de serviciu al funcționarului public](art-534_1.md)
+- [Articolul 534^2 - Termenele de comunicare a informațiilor referitoare la raportul de serviciu al funcționarului public](art-534_2.md)
 - [Articolul 535 - Nulitatea de drept](art-535.md)
 - [Articolul 536 - Competența de soluționare a cauzelor care au ca obiect raportul de serviciu al funcționarului public](art-536.md)
 - [Articolul 537 - Contravențiile și sancțiunile](art-537.md)
