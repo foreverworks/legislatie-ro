@@ -3,8 +3,8 @@ code: "oug-44-2008"
 kind: "annex"
 article: "Anexă"
 path: []
-since: "2022-05-09"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/254138"
+since: "2022-11-26"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/91808"
 ---
 
 # Anexă
@@ -12,7 +12,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/254138"
 1. Documentația de susținere a cererii de înregistrare în registrul comerțului și de autorizare a funcționării PFA
 1.1 Carte de identitate sau pașaport - fotocopie certificată olograf de către titular privind conformitatea cu originalul
 1.2. Înscris care atestă dreptul de folosință asupra sediului profesional/punctului de lucru - orice act juridic care conferă dreptul de folosință și/sau atestă afectațiunea specială a spațiului, în fotocopie certificată olograf de către titular privind conformitatea cu originalul
-1.2^1. Declarație pe propria răspundere olografă privind îndeplinirea condițiilor legale pentru desfășurarea activităților ca persoană fizică autorizată/întreprindere individuală/întreprindere familială
+1.2^1. Abrogat.
 1.3. Declarație pe propria răspundere care să ateste îndeplinirea condițiilor legale de funcționare prevăzute de legislația specială din domeniul sanitar, sanitar-veterinar, protecției mediului și protecției muncii
 1.4. Fotocopii certificate olograf de pe documentele care atestă pregătirea profesională, dacă aceasta este cerută, potrivit unor prevederi legale speciale
 1.5. Fotocopii certificate olograf de pe documentele care atestă experiența profesională, dacă aceasta este cerută, potrivit unor prevederi legale speciale
@@ -36,9 +36,7 @@ Pregătirea sau experiența profesională se atestă, după caz, cu documente cu
 
 > (la 17-01-2017, Punctul 1 a fost modificat de Punctul 31, Articolul I din LEGEA nr. 182 din 17 octombrie 2016, publicată în MONITORUL OFICIAL nr. 828 din 19 octombrie 2016 )
 
-> (la 17-01-2017, Actul a fost completat de Punctul 32, Articolul I din LEGEA nr. 182 din 17 octombrie 2016, publicată în MONITORUL OFICIAL nr. 828 din 19 octombrie 2016 )
-
-> Începând cu data de 26-11-2022, în conformitate cu prevederile punctului 3 al articolului 130 coroborate cu dispozițiile alineatului (1) al articolului 141, Secțiunea a 10-a, Capitolul IV din LEGEA nr. 265 din 22 iulie 2022, publicată în MONITORUL OFICIAL nr. 750 din 26 iulie 2022, subpunctul 1.2^1, punctul 1 din anexă se abrogă.
+> (la 26-11-2022, Punctul 1.2^1. din Punctul 1. , Anexă a fost abrogat de Punctul 3, Articolul 130, Sectiunea a 10-a, Capitolul IV din LEGEA nr. 265 din 22 iulie 2022, publicată în MONITORUL OFICIAL nr. 750 din 26 iulie 2022 )
 
 > (la 17-01-2017, Punctul 1 a fost modificat de Punctul 33, Articolul I din LEGEA nr. 182 din 17 octombrie 2016, publicată în MONITORUL OFICIAL nr. 828 din 19 octombrie 2016 )
 
