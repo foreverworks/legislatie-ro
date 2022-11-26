@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "5"
 path: ["Titlul II","Capitolul I"]
-since: "2018-08-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/202991"
+since: "2022-11-26"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/261157"
 ---
 
 # Articolul 5
@@ -23,3 +23,5 @@ c) societatea pe acțiuni se constituie prin subscripție publică.
 ## Note
 
 > (la 13-06-2011, Lit. a) a alin. (6) al art. 5 a fost modificată de pct. 2 al art. 10, Secțiunea a 3-a, Cap. II din LEGEA nr. 71 din 3 iunie 2011, publicată în MONITORUL OFICIAL nr. 409 din 10 iunie 2011. )
+
+> A se vedea ORDINUL nr. 5.307/C din 21 noiembrie 2022, pentru aprobarea formatului formularului-tip de act constitutiv, a formatului cererii de înregistrare, a formatului, a elementelor de siguranță și a structurii certificatului de înregistrare, în formă letrică și electronică, a modelului declarației-tip pe propria răspundere cu privire la îndeplinirea condițiilor de funcționare/desfășurare a activității, a modelului certificatului constatator privind înregistrarea declarației pe propria răspundere cu privire la îndeplinirea condițiilor de funcționare/desfășurare a activității și a structurii identificatorului unic la nivel european - EUID, publicat în MONITORUL OFICIAL nr. 1131 din 24 noiembrie 2022.

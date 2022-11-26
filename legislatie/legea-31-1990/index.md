@@ -2,14 +2,14 @@
 code: "legea-31-1990"
 title: "Legea societăților"
 act: "Legea nr. 31/1990"
-consolidation: "2022-07-17"
-document_id: 257120
-source: "https://legislatie.just.ro/Public/DetaliiDocument/257120"
+consolidation: "2022-11-26"
+document_id: 261157
+source: "https://legislatie.just.ro/Public/DetaliiDocument/261157"
 ---
 
 # Legea societăților
 
-Legea nr. 31/1990, consolidated form in force from 2022-07-17. Source: https://legislatie.just.ro/Public/DetaliiDocument/257120
+Legea nr. 31/1990, consolidated form in force from 2022-11-26. Source: https://legislatie.just.ro/Public/DetaliiDocument/261157
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
@@ -17,6 +17,7 @@ Legea nr. 31/1990, consolidated form in force from 2022-07-17. Source: https://l
 - [Articolul 4](art-4.md)
 - [Articolul 5](art-5.md)
 - [Articolul 6](art-6.md)
+- [Articolul 6^1](art-6_1.md)
 - [Articolul 7](art-7.md)
 - [Articolul 8](art-8.md)
 - [Articolul 8^1](art-8_1.md)
@@ -307,6 +308,7 @@ Legea nr. 31/1990, consolidated form in force from 2022-07-17. Source: https://l
 - [Articolul 236](art-236.md)
 - [Articolul 237](art-237.md)
 - [Articolul 237^1](art-237_1.md)
+- [Articolul 237^2](art-237_2.md)
 - [Articolul 238](art-238.md)
 - [Articolul 239](art-239.md)
 - [Articolul 240](art-240.md)
@@ -356,6 +358,7 @@ Legea nr. 31/1990, consolidated form in force from 2022-07-17. Source: https://l
 - [Articolul 253](art-253.md)
 - [Articolul 254](art-254.md)
 - [Articolul 255](art-255.md)
+- [Articolul 255^1](art-255_1.md)
 - [Articolul 256](art-256.md)
 - [Articolul 257](art-257.md)
 - [Articolul 258](art-258.md)
@@ -407,4 +410,5 @@ Legea nr. 31/1990, consolidated form in force from 2022-07-17. Source: https://l
 - [Articolul 291](art-291.md)
 - [Articolul 292](art-292.md)
 - [Articolul 293](art-293.md)
+- [Articolul 293^1](art-293_1.md)
 - [Articolul 294](art-294.md)
