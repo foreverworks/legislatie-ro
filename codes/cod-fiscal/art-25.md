@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "25"
 path: ["Titlul II","Capitolul II"]
-since: "2022-07-28"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/257239"
+since: "2022-12-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/262008"
 ---
 
 # Articolul 25 - Cheltuieli
@@ -153,6 +153,10 @@ c) abrogată.
 > Articolul XXVI din ORDONANȚA DE URGENȚĂ nr. 130 din 17 decembrie 2021, publicată în Monitorul Oficial nr. 1202 din 18 decembrie 2021, prevede:
 > Articolul XXVI
 > (1) Aplicarea prevederilor art. 25 alin. (4) lit. i^1) și i^2), art. 76 alin. (4) lit. x) și art. 142 lit. z) din Legea nr. 227/2015, cu modificările și completările ulterioare, se suspendă începând cu data de 1 ianuarie 2022 și până la data de 31 decembrie 2022 inclusiv.
+> (2) Pe perioada suspendării prevăzută la alin. (1), cheltuielile pentru funcționarea corespunzătoare a creșelor și grădinițelor aflate în administrarea contribuabililor sunt considerate cheltuieli cu deductibilitate limitată de natura celor prevăzute la art. 25 alin. (3) lit. b) din Legea nr. 227/2015, cu modificările și completările ulterioare, și intră sub incidența limitei de 5% stabilite pentru acestea, aplicată asupra valorii cheltuielilor cu salariile personalului, potrivit Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare.
+> Articolul XXXVI, Capitolul I din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 9 decembrie 2022 prevede:
+> Articolul XXXVI
+> (1) Aplicarea prevederilor art. 25 alin. (4) lit. i^1) și i^2), art. 76 alin. (4) lit. x) și art. 142 lit. z) din Legea nr. 227/2015, cu modificările și completările ulterioare, se suspendă începând cu data de 1 ianuarie 2023 și până la data de 31 decembrie 2023 inclusiv.
 > (2) Pe perioada suspendării prevăzută la alin. (1), cheltuielile pentru funcționarea corespunzătoare a creșelor și grădinițelor aflate în administrarea contribuabililor sunt considerate cheltuieli cu deductibilitate limitată de natura celor prevăzute la art. 25 alin. (3) lit. b) din Legea nr. 227/2015, cu modificările și completările ulterioare, și intră sub incidența limitei de 5% stabilite pentru acestea, aplicată asupra valorii cheltuielilor cu salariile personalului, potrivit Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare.
 
 > (la 01-01-2018, Litera p) din Alineatul (4) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Punctul 3, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )

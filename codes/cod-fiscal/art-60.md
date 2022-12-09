@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "60"
 path: ["Titlul IV","Capitolul I"]
-since: "2022-08-10"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/258031"
+since: "2022-12-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/262008"
 ---
 
 # Articolul 60 - Scutiri
@@ -92,6 +92,10 @@ d) scutirea se aplică potrivit procedurii aprobate prin ordin al ministrului fi
 
 > (la 18-07-2022, Litera c) din Punctul 5. , Articolul 60 , Capitolul I , Titlul IV a fost modificată de Punctul 26, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
+> Începând cu data de 01-01-2023, potrivit pct. 3 al art. LII, Cap. II din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 9 decembrie 2022, coroborat cu prevederile literei a) a articolului LIII din același act normativ, la articolul 60 punctul 5, litera c) se modifică și va avea următorul cuprins:
+> c) veniturile brute lunare din salarii și asimilate salariilor prevăzute la art. 76 alin. (1)-(3), realizate de persoanele fizice pentru care se aplică scutirea sunt calculate la un salariu brut de încadrare pentru 8 ore de muncă/zi de minimum 4.000 lei lunar. Scutirea se aplică pentru sumele din venitul brut lunar de până la 10.000 lei inclusiv, obținut din salarii și asimilate salariilor prevăzute la art. 76 alin. (1)-(3), realizate de persoanele fizice. Partea din venitul brut lunar ce depășește 10.000 lei nu beneficiază de facilități fiscale;
+> Modificarea literei c) de la punctul 5 al articolului 60 se aplică începând cu veniturile aferente lunii ianuarie 2023.
+
 > Potrivit literei g) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 26 referitor la modificarea art. 60 pct. 5 lit. c), se aplică veniturilor aferente lunii august 2022.
 > Potrivit RECTIFICARII nr. 16 din 15 iulie 2022, publicate în MONITORUL OFICIAL nr. 794 din 10 august 2022, în cuprinsul Ordonanței Guvernului nr. 16/2022 pentru modificarea și completarea Legii nr. 227/2015 privind Codul fiscal, la art. IX lit. g), în loc de: „... pct. 54, 55, 58, 68, 69 și 80 se aplică veniturilor aferente lunii august 2022;“ se va citi: „... pct. 58, 68, 69 și 80 se aplică începând cu veniturile aferente lunii august 2022;“
 
@@ -119,6 +123,8 @@ d) scutirea se aplică potrivit procedurii aprobate prin ordin al ministrului fi
 > (2) Prevederile alin. (1) se aplică indemnizațiilor acordate din bugetul de asigurări pentru șomaj sau bugetul de stat începând cu luna aprilie 2020.
 
 > (la 24-12-2020, Punctul 6. din Articolul 60 , Capitolul I , Titlul IV a fost modificat de Punctul 28, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> A se vedea Nota de la art. 78.
 
 > Începând cu data de 01-01-2023, potrivit pct. 27 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 60, partea dispozitivă a punctului 7 se modifică și va avea următorul cuprins:
 > 7. persoanele fizice, pentru veniturile realizate din salarii și asimilate salariilor prevăzute la art. 76 alin. (1)-(3), pentru activitatea desfășurată în România, în baza contractului individual de muncă, până la 31 decembrie 2028 inclusiv, pentru care sunt îndeplinite cumulativ următoarele condiții:

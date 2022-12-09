@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "76"
 path: ["Titlul IV","Capitolul III"]
-since: "2022-07-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/257144"
+since: "2022-12-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/262008"
 ---
 
 # Articolul 76 - Definirea veniturilor din salarii și asimilate salariilor
@@ -130,11 +130,17 @@ x) sumele plătite de angajator pentru educația timpurie a copiilor angajațilo
 
 > (la 26-03-2018, Litera g) din Alineatul (3) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 3, Articolul I din LEGEA nr. 72 din 22 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
 
+> Începând cu data de 01-01-2023, potrivit pct. 4 al art. LII, Cap. II din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 9 decembrie 2022, coroborat cu prevederile literei a) a articolului LIII din același act normativ, la articolul 76 alineatul (3), litera g) se modifică și va avea următorul cuprins:
+> g) primele de asigurare, precum și serviciile medicale furnizate sub formă de abonament plătite de către suportator pentru angajații proprii sau alt beneficiar de venituri din salarii și asimilate salariilor, la momentul plății acestora, altele decât cele obligatorii și cele care se încadrează în condițiile prevăzute la alin. (4^1) lit. f);
+> Modificarea literei g) a alineatului (3) al articolului 76 se aplică începând cu veniturile aferente lunii ianuarie 2023.
+
 > (la 29-12-2018, Litera h) din Alineatul (3) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 2, Articolul 66, Capitolul III din ORDONANȚA DE URGENȚĂ nr. 114 din 28 decembrie 2018, publicată în MONITORUL OFICIAL nr. 1116 din 29 decembrie 2018 )
 
 > Potrivit lit. b), alin. (1) al art. 67 din ORDONANȚA DE URGENȚĂ nr. 114 din 28 decembrie 2018, publicată în MONITORUL OFICIAL nr. 1116 din 29 decembrie 2018, prevederile modificatoare de la pct. 1, 2, 4, 5, 10, 12-16, 18, 20 și 22 ale art. 66, se aplică începând cu veniturile aferente lunii ianuarie 2019.
 
 > (la 29-12-2018, Alineatul (3) din Articolul 76 , Capitolul III , Titlul IV a fost completat de Punctul 3, Articolul 66, Capitolul III din ORDONANȚA DE URGENȚĂ nr. 114 din 28 decembrie 2018, publicată în MONITORUL OFICIAL nr. 1116 din 29 decembrie 2018 )
+
+> A se vedea Nota de la art. 78.
 
 > (la 18-12-2021, Litera a) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 1, Articolul XXIV din ORDONANȚA DE URGENȚĂ nr. 130 din 17 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1202 din 18 decembrie 2021. )
 
@@ -203,8 +209,8 @@ x) sumele plătite de angajator pentru educația timpurie a copiilor angajațilo
 > (1) Aplicarea prevederilor art. 25 alin. (4) lit. i^1) și i^2), art. 76 alin. (4) lit. x) și art. 142 lit. z) din Legea nr. 227/2015, cu modificările și completările ulterioare, se suspendă începând cu data de 1 ianuarie 2022 și până la data de 31 decembrie 2022 inclusiv.
 > (2) Pe perioada suspendării prevăzută la alin. (1), cheltuielile pentru funcționarea corespunzătoare a creșelor și grădinițelor aflate în administrarea contribuabililor sunt considerate cheltuieli cu deductibilitate limitată de natura celor prevăzute la art. 25 alin. (3) lit. b) din Legea nr. 227/2015, cu modificările și completările ulterioare, și intră sub incidența limitei de 5% stabilite pentru acestea, aplicată asupra valorii cheltuielilor cu salariile personalului, potrivit Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare.
 
-> Începând cu data de 01-01-2023, potrivit pct. 39 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 76, după alineatul (4) se introduc două noi alineate, alin. (4^1) și (4^2), cu următorul cuprins:
-> (4^1) Următoarele venituri cumulate lunar nu reprezintă venit impozabil în înțelesul impozitului pe venit, în limita plafonului lunar de cel mult 33% din salariul de bază corespunzător locului de muncă ocupat:
+> Începând cu data de 01-01-2023, potrivit pct. 39 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, astfel cum a fost modificat de pct. 1 al art. LIV, Cap. II din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 9 decembrie 2022 la articolul 76, după alineatul (4) se introduc două noi alineate, alin. (4^1) și (4^2), cu următorul cuprins:
+> (4^1) Următoarele venituri cumulate lunar nu reprezintă venit impozabil în înțelesul impozitului pe venit, în limita plafonului lunar de cel mult 33% din salariul de bază corespunzător locului de muncă ocupat sau din solda lunară/salariul lunar acordată/acordat potrivit legii:
 > a) prestațiile suplimentare primite de salariați în baza clauzei de mobilitate potrivit legii, altele decât cele prevăzute la alin. (2) lit. k), în limita a 2,5 ori nivelul legal stabilit pentru indemnizația de delegare/detașare, prin hotărâre a Guvernului, pentru personalul autorităților și instituțiilor publice;
 > b) contravaloarea hranei acordate de către angajator pentru angajații proprii, persoane fizice care realizează venituri din salarii sau asimilate salariilor, în alte situații decât cea prevăzută la alin. (4) lit. c), astfel cum este prevăzut în contractul de muncă sau în regulamentul intern, în limita valorii maxime, potrivit legii, a unui tichet de masă/persoană/zi, prevăzută la data acordării, în conformitate cu legislația în vigoare. La stabilirea plafonului lunar neimpozabil nu se iau în calcul numărul de zile din luna în care persoana fizică desfășoară activitate în regim de telemuncă sau muncă la domiciliu sau se află în concediu de odihnă/medical/delegare. Prin hrană se înțelege hrana preparată în unități proprii sau achiziționată de la unități specializate. Prevederile nu sunt aplicabile angajaților care beneficiază de tichete de masă, în conformitate cu legislația în vigoare;
 > c) cazarea și contravaloarea chiriei pentru spațiile de cazare/de locuit puse de către angajatori la dispoziția angajaților proprii, persoane fizice care realizează venituri din salarii sau asimilate salariilor, astfel cum este prevăzut în contractul de muncă sau în regulamentul intern, în limita unui plafon neimpozabil de 20% din salariul de bază minim brut pe țară garantat în plată/lună/persoană, în următoarele condiții:
@@ -218,6 +224,11 @@ x) sumele plătite de angajator pentru educația timpurie a copiilor angajațilo
 > e) contribuțiile la un fond de pensii facultative potrivit Legii nr. 204/2006, cu modificările și completările ulterioare, și cele reprezentând contribuții la scheme de pensii facultative, calificate astfel în conformitate cu legislația privind pensiile facultative de către Autoritatea de Supraveghere Financiară, administrate de către entități autorizate stabilite în state membre ale Uniunii Europene sau aparținând Spațiului Economic European, suportate de angajator pentru angajații proprii, în limita a 400 euro anual pentru fiecare persoană;
 > f) primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament, suportate de angajator pentru angajații proprii, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro, pentru fiecare persoană;
 > g) sumele acordate angajaților care desfășoară activități în regim de telemuncă pentru susținerea cheltuielilor cu utilitățile la locul în care angajații își desfășoară activitatea, precum electricitate, încălzire, apă și abonamentul de date, și achiziția mobilierului și a echipamentelor de birou, în limitele stabilite de angajator prin contractul de muncă sau regulamentul intern, în limita unui plafon lunar de 400 lei corespunzător numărului de zile din luna în care persoana fizică desfășoară activitate în regim de telemuncă. Sumele sunt acordate fără necesitatea de prezentare a documentelor justificative.
-> (4^2) Ordinea în care veniturile prevăzute la alin. (4^1) se includ în plafonul lunar de cel mult 33% din salariul de bază corespunzător locului de muncă ocupat se stabilește de angajator.
+> (4^2) Ordinea în care veniturile prevăzute la alin. (4^1) se includ în plafonul lunar de cel mult 33% din salariul de bază corespunzător locului de muncă ocupat sau din solda lunară/salariul lunar acordată/acordat potrivit legii se stabilește de angajator.
 
 > Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 39 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
+> Conform art. LV, Cap. II din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 9 decembrie 2022, prin derogare de la prevederile art. 4 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, prevederile art. LIV intră în vigoare la data de 1 ianuarie 2023 și se aplică începând cu veniturile aferente lunii ianuarie 2023.
+> Articolul XXXVI din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 9 decembrie 2022 prevede:
+> Articolul XXXVI
+> (1) Aplicarea prevederilor art. 25 alin. (4) lit. i^1) și i^2), art. 76 alin. (4) lit. x) și art. 142 lit. z) din Legea nr. 227/2015, cu modificările și completările ulterioare, se suspendă începând cu data de 1 ianuarie 2023 și până la data de 31 decembrie 2023 inclusiv.
+> (2) Pe perioada suspendării prevăzută la alin. (1), cheltuielile pentru funcționarea corespunzătoare a creșelor și grădinițelor aflate în administrarea contribuabililor sunt considerate cheltuieli cu deductibilitate limitată de natura celor prevăzute la art. 25 alin. (3) lit. b) din Legea nr. 227/2015, cu modificările și completările ulterioare, și intră sub incidența limitei de 5% stabilite pentru acestea, aplicată asupra valorii cheltuielilor cu salariile personalului, potrivit Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare.
