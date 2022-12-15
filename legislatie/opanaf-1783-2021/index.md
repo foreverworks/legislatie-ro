@@ -2,14 +2,14 @@
 code: "opanaf-1783-2021"
 title: "Ordinul privind fișierul standard de control fiscal (SAF-T, D406)"
 act: "OPANAF nr. 1783/2021"
-consolidation: "2022-03-22"
-document_id: 252191
-source: "https://legislatie.just.ro/Public/DetaliiDocument/252191"
+consolidation: "2022-12-15"
+document_id: 262550
+source: "https://legislatie.just.ro/Public/DetaliiDocument/262550"
 ---
 
 # Ordinul privind fișierul standard de control fiscal (SAF-T, D406)
 
-OPANAF nr. 1783/2021, consolidated form in force from 2022-03-22. Source: https://legislatie.just.ro/Public/DetaliiDocument/252191
+OPANAF nr. 1783/2021, consolidated form in force from 2022-12-15. Source: https://legislatie.just.ro/Public/DetaliiDocument/262550
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
