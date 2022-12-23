@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "52"
 path: ["Titlul III"]
-since: "2022-07-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/257144"
+since: "2022-12-23"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/262587"
 ---
 
 # Articolul 52 - Reguli de ieșire din sistemul de impunere pe veniturile microîntreprinderii în cursul anului
@@ -20,7 +20,8 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/257144"
 > Începând cu data de 01-01-2023, potrivit pct. 15 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 52 se modifică și va avea următorul cuprins:
 > Articolul 52
 > Reguli de ieșire din sistemul de impunere pe veniturile microîntreprinderilor în cursul anului
-> (1) Dacă în cursul unui an fiscal o microîntreprindere realizează venituri mai mari de 500.000 euro sau ponderea veniturilor realizate din consultanță și/sau management în veniturile totale este de peste 20% inclusiv, aceasta datorează impozit pe profit începând cu trimestrul în care s-a depășit oricare dintre aceste limite, fără posibilitatea de a mai opta pentru perioada următoare să aplice prevederile prezentului titlu.
+> (1) Dacă în cursul unui an fiscal o microîntreprindere realizează venituri mai mari de 500.000 euro sau ponderea veniturilor realizate din consultanță și/sau management, cu excepția veniturilor din consultanță fiscală, corespunzătoare codului CAEN: 6920 - «Activități de contabilitate și audit financiar; consultanță în domeniul fiscal», în veniturile totale este de peste 20% inclusiv, aceasta datorează impozit pe profit începând cu trimestrul în care s-a depășit oricare dintre aceste limite, fără posibilitatea de a mai opta pentru perioada următoare să aplice prevederile prezentului titlu.
+> Potrivit pct. 4 al art. I din LEGEA nr. 370 din 20 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1228 din 20 decembrie 2022, care modifică pct. 15 al art. I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, alineatul (1) al articolului 52 se modifică începând cu data de 01.01.2023.
 > (2) În cazul în care, în cursul unui an fiscal, o microîntreprindere nu mai îndeplinește condiția prevăzută la art. 47 alin. (1) lit. g), aceasta datorează impozit pe profit începând cu trimestrul în care nu mai este îndeplinită această condiție.
 > (3) Prin excepție de la prevederile alin. (2), pentru o microîntreprindere cu un singur salariat, al cărui raport de muncă încetează, condiția prevăzută la art. 47 alin. (1) lit. g) se consideră îndeplinită dacă, în termen de 30 de zile de la încetarea raportului de muncă, este angajat un nou salariat cu contract individual de muncă pe durată nedeterminată sau pe durată determinată pe o perioadă de cel puțin 12 luni.
 > (4) Microîntreprinderile care în cursul unui trimestru încep să desfășoare activități dintre cele prevăzute de art. 47 alin. (3) lit. f)-i) datorează impozit pe profit începând cu trimestrul respectiv.

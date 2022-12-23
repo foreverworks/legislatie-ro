@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "20"
 path: ["Titlul II","Capitolul II"]
-since: "2016-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/171769"
+since: "2022-12-23"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/262587"
 ---
 
 # Articolul 20 - Deduceri pentru cheltuielile de cercetare-dezvoltare
@@ -17,3 +17,8 @@ b) aplicarea metodei de amortizare accelerată și în cazul aparaturii și echi
 (4) Stimulentele fiscale se acordă separat pentru activitățile de cercetare-dezvoltare din fiecare proiect desfășurat.
 (5) În aplicarea prevederilor prezentului articol se elaborează norme privind deducerile pentru cheltuielile de cercetare-dezvoltare, aprobate prin ordin comun al ministrului finanțelor publice și al ministrului educației și cercetării științifice.
 (6) Deducerile prevăzute de acest articol nu se recalculează în cazul nerealizării obiectivelor proiectului de cercetare-dezvoltare.
+
+## Note
+
+> Începând cu data de 01-01-2023, potrivit pct. 1 al art. I din LEGEA nr. 370 din 20 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1228 din 20 decembrie 2022, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 20, alineatul (3) se modifică și va avea următorul cuprins:
+> (3) Activitățile de cercetare-dezvoltare eligibile pentru acordarea deducerii suplimentare la determinarea rezultatului fiscal trebuie să fie din categoriile activităților de cercetare aplicativă și/sau de dezvoltare experimentală, relevante pentru activitatea desfășurată de către contribuabili.

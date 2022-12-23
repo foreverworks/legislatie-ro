@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "60"
 path: ["Titlul IV","Capitolul I"]
-since: "2022-12-09"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/262008"
+since: "2022-12-23"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/262587"
 ---
 
 # Articolul 60 - Scutiri
@@ -46,8 +46,8 @@ a) angajatorii desfășoară activități în sectorul construcții care cuprind
 2352 - Fabricarea varului și ipsosului;
 2399 - Fabricarea altor produse din minerale nemetalice n.c.a.;
 (iii) 711 - Activități de arhitectură, inginerie și servicii de consultanță tehnică;
-b) angajatorii realizează cifră de afaceri din activitățile prevăzute la lit. a) în limita a cel puțin 80% din cifra de afaceri totală. Pentru angajatorii nou-înființați, respectiv înregistrați la registrul comerțului/înregistrați fiscal în cursul anului, cifra de afaceri se calculează cumulat de la data înregistrării, inclusiv luna în care se aplică scutirea, iar pentru angajatorii existenți la data de 1 ianuarie a fiecărui an, cifra de afaceri se calculează cumulat pentru perioada corespunzătoare din anul curent, inclusiv luna în care se aplică scutirea. Această cifră de afaceri se realizează pe bază de contract sau comandă și acoperă manoperă, materiale, utilaje, transport, echipamente, dotări, precum și alte activități auxiliare necesare activităților prevăzute la lit. a). Cifra de afaceri va cuprinde inclusiv producția realizată și nefacturată;
-b^1) pentru determinarea ponderii cifrei de afaceri realizată efectiv din activitatea de construcții în cifra de afaceri totală, indicatorul cifra de afaceri realizată efectiv din activitatea de construcții cuprinde numai veniturile din activitatea desfășurată pe teritoriul României, iar indicatorul cifra de afaceri totală cuprinde atât veniturile din activitatea desfășurată pe teritoriul României, cât și în afara României. Prin activitatea desfășurată pe teritoriul României se înțelege activitatea desfășurată efectiv în România în scopul realizării de produse și prestări de servicii;
+b) angajatorii realizează cifră de afaceri din activitățile prevăzute la lit. a) în limita a cel puțin 80% din cifra de afaceri totală determinată potrivit prevederilor lit. b^1). Pentru angajatorii nou-înființați, respectiv înregistrați la registrul comerțului/ înregistrați fiscal în cursul anului, cifra de afaceri se calculează cumulat de la data înregistrării, inclusiv luna în care se aplică scutirea, iar pentru angajatorii existenți la data de 1 ianuarie a fiecărui an, cifra de afaceri se calculează cumulat pentru perioada corespunzătoare din anul curent, inclusiv luna în care se aplică scutirea. Această cifră de afaceri se realizează pe bază de contract sau comandă și acoperă manoperă, materiale, utilaje, transport, echipamente, dotări, precum și alte activități auxiliare necesare activităților prevăzute la lit. a). Cifra de afaceri va cuprinde inclusiv producția realizată și nefacturată;
+b^1) pentru determinarea ponderii cifrei de afaceri realizate efectiv din activitatea de construcții în cifra de afaceri totală, indicatorul cifra de afaceri realizată efectiv din activitatea de construcții cuprinde numai veniturile din activitatea de construcții desfășurată pe teritoriul României, iar indicatorul cifra de afaceri totală cuprinde veniturile din întreaga activitate desfășurată pe teritoriul României. Prin activitatea desfășurată pe teritoriul României se înțelege activitatea desfășurată efectiv în România în scopul realizării de produse și prestări de servicii;
 c) veniturile brute lunare din salarii și asimilate salariilor prevăzute la art. 76 alin. (1)-(3), realizate de persoanele fizice pentru care se aplică scutirea sunt calculate la un salariu brut de încadrare pentru 8 ore de muncă/zi de minimum 3.000 lei lunar. Scutirea se aplică pentru sumele din venitul brut lunar de până la 10.000 lei inclusiv, obținut din salarii și asimilate salariilor prevăzute la art. 76 alin. (1)-(3), realizate de persoanele fizice. Partea din venitul brut lunar ce depășește 10.000 lei nu beneficiază de facilități fiscale;
 d) scutirea se aplică potrivit procedurii aprobate prin ordin al ministrului finanțelor, iar Declarația privind obligațiile de plată a contribuțiilor sociale, impozitului pe venit și evidența nominală a persoanelor asigurate reprezintă declarație pe propria răspundere pentru îndeplinirea condițiilor de aplicare a scutirii.
 e) abrogată;
@@ -86,9 +86,9 @@ d) scutirea se aplică potrivit procedurii aprobate prin ordin al ministrului fi
 
 > Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 24 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
 
-> (la 18-07-2022, Litera b) din Punctul 5. , Articolul 60 , Capitolul I , Titlul IV a fost modificată de Punctul 26, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
+> (la 23-12-2022, Litera b) din Articolul 60 , Capitolul I , Titlul IV a fost modificată de Punctul 6, Articolul I din LEGEA nr. 370 din 20 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1228 din 20 decembrie 2022 )
 
-> (la 18-07-2022, Punctul 5. din Articolul 60 , Capitolul I , Titlul IV a fost completat de Punctul 25, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
+> (la 23-12-2022, Litera b^1) din Articolul 60 , Capitolul I , Titlul IV a fost modificată de Punctul 5, Articolul I din LEGEA nr. 370 din 20 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1228 din 20 decembrie 2022 )
 
 > (la 18-07-2022, Litera c) din Punctul 5. , Articolul 60 , Capitolul I , Titlul IV a fost modificată de Punctul 26, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 

@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "76"
 path: ["Titlul IV","Capitolul III"]
-since: "2022-12-09"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/262008"
+since: "2022-12-23"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/262587"
 ---
 
 # Articolul 76 - Definirea veniturilor din salarii și asimilate salariilor
@@ -130,7 +130,7 @@ x) sumele plătite de angajator pentru educația timpurie a copiilor angajațilo
 
 > (la 26-03-2018, Litera g) din Alineatul (3) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 3, Articolul I din LEGEA nr. 72 din 22 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
 
-> Începând cu data de 01-01-2023, potrivit pct. 4 al art. LII, Cap. II din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 9 decembrie 2022, coroborat cu prevederile literei a) a articolului LIII din același act normativ, la articolul 76 alineatul (3), litera g) se modifică și va avea următorul cuprins:
+> Începând cu data de 01-01-2023, potrivit pct. 4 al art. LII, Cap. II din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 9 decembrie 2022, coroborat cu prevederile literei a) a articolului LIII din același act normativ, cu modificările aduse prin RECTIFICAREA nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1245 din 22 decembrie 2022, la articolul 76 alineatul (3), litera g) se modifică și va avea următorul cuprins:
 > g) primele de asigurare, precum și serviciile medicale furnizate sub formă de abonament plătite de către suportator pentru angajații proprii sau alt beneficiar de venituri din salarii și asimilate salariilor, la momentul plății acestora, altele decât cele obligatorii și cele care se încadrează în condițiile prevăzute la alin. (4^1) lit. f);
 > Modificarea literei g) a alineatului (3) al articolului 76 se aplică începând cu veniturile aferente lunii ianuarie 2023.
 
