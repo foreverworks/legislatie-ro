@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2022-09-03"
-document_id: 258163
-source: "https://legislatie.just.ro/Public/DetaliiDocument/258163"
+consolidation: "2022-12-29"
+document_id: 262777
+source: "https://legislatie.just.ro/Public/DetaliiDocument/262777"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2022-09-03. Source: https://legislatie.just.ro/Public/DetaliiDocument/258163
+Legea nr. 207/2015, consolidated form in force from 2022-12-29. Source: https://legislatie.just.ro/Public/DetaliiDocument/262777
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
@@ -137,6 +137,7 @@ Legea nr. 207/2015, consolidated form in force from 2022-09-03. Source: https://
 - [Articolul 119 - Competența de efectuare a inspecției fiscale](art-119.md)
 - [Articolul 120 - Reguli speciale privind competența de efectuare a inspecției fiscale de către organul fiscal central](art-120.md)
 - [Articolul 121 - Selectarea contribuabililor/plătitorilor pentru inspecție fiscală](art-121.md)
+- [Articolul 121^1 - Notificarea de conformare emisă de organul fiscal central în cazul inspecției fiscale](art-121_1.md)
 - [Articolul 122 - Avizul de inspecție fiscală](art-122.md)
 - [Articolul 123 - Începerea inspecției fiscale](art-123.md)
 - [Articolul 124 - Obligația de colaborare a contribuabilului/plătitorului](art-124.md)
@@ -151,12 +152,13 @@ Legea nr. 207/2015, consolidated form in force from 2022-09-03. Source: https://
 - [Articolul 133 - Decizia de impunere provizorie](art-133.md)
 - [Articolul 134 - Obiectul controlului inopinat](art-134.md)
 - [Articolul 135 - Reguli privind desfășurarea controlului inopinat](art-135.md)
-- [Articolul 136](art-136.md)
-- [Articolul 137 - Reguli privind controlul operativ și inopinat](art-137.md)
+- [Articolul 136 - Competența, obiectul și regulile de efectuare a controlului antifraudă](art-136.md)
+- [Articolul 137 - Reguli privind controlul antifraudă](art-137.md)
 - [Articolul 137^1 - Rezultatele controlului antifraudă](art-137_1.md)
 - [Articolul 138 - Obiectul și regulile privind verificarea persoanelor fizice](art-138.md)
 - [Articolul 139 - Drepturile și obligațiile organului fiscal central](art-139.md)
 - [Articolul 140 - Perioada, locul și durata desfășurării verificării situației fiscale personale](art-140.md)
+- [Articolul 140^1 - Notificarea de conformare emisă de organul fiscal central în cazul verificării situației fiscale personale](art-140_1.md)
 - [Articolul 141 - Avizul de verificare](art-141.md)
 - [Articolul 142 - Suspendarea verificării](art-142.md)
 - [Articolul 143 - Dreptul de colaborare al persoanei fizice verificate](art-143.md)
@@ -165,6 +167,7 @@ Legea nr. 207/2015, consolidated form in force from 2022-09-03. Source: https://
 - [Articolul 146 - Decizia de impunere](art-146.md)
 - [Articolul 147 - Alte norme aplicabile](art-147.md)
 - [Articolul 148 - Sfera și obiectul verificării documentare](art-148.md)
+- [Articolul 148^1 - Reguli privind verificarea documentară](art-148_1.md)
 - [Articolul 149 - Rezultatul verificării documentare](art-149.md)
 - [Articolul 150 - Regimul actelor de sesizare a organelor de urmărire penală](art-150.md)
 - [Articolul 151 - Dispoziții finale privind controlul fiscal efectuat de organul fiscal central și local](art-151.md)

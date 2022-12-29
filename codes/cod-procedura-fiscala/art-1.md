@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "1"
 path: ["Titlul I"]
-since: "2022-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/250741"
+since: "2022-12-29"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/262777"
 ---
 
 # Articolul 1 - Definiții
@@ -38,6 +38,8 @@ b) impozitele, taxele și contribuțiile sociale colectate, în cazul în care p
 c) bunurile și veniturile impozabile, precum și alte elemente ale bazei de impozitare, dacă legea prevede declararea acestora;
 19. declarație informativă - actul întocmit de contribuabil/plătitor referitor la orice informații în legătură cu impozitele, taxele și contribuțiile sociale, bunurile și veniturile impozabile, precum și în legătură cu evidențele contabile și fiscale, inclusiv fișierul standard de control fiscal, dacă legea prevede declararea acestora, altele decât cele prevăzute la pct. 18;
 20. dobândă - obligația fiscală accesorie reprezentând echivalentul prejudiciului creat titularului creanței fiscale principale ca urmare a neachitării la scadență de către debitor a obligațiilor fiscale principale;
+20^1. dosarul administrativ al acțiunii de control fiscal - totalitatea documentelor și informațiilor care stau la baza constatărilor organului de control fiscal din punct de vedere faptic și legal, precum și cele emise în legătură cu administrarea mijloacelor de probă;
+20^2. dosarul fiscal - ansamblul documentelor și informațiilor primite sau elaborate, deținute de organul fiscal în legătură cu activitatea de administrare a creanțelor fiscale ale unui contribuabil/plătitor;
 21. drepturi vamale - drepturi de import și drepturi de export, astfel cum sunt definite de Legea nr. 86/2006 privind Codul vamal al României, cu modificările și completările ulterioare;
 22. executor fiscal - persoana din cadrul organului de executare cu atribuții de efectuare a executării silite;
 23. impozit - prelevare obligatorie, indiferent de denumire, realizată în baza legii, fără contraprestație, în scopul satisfacerii necesităților de interes general;
@@ -62,5 +64,9 @@ c) bunurile și veniturile impozabile, precum și alte elemente ale bazei de imp
 ## Note
 
 > (la 01-01-2022, Punctul 19. din Articolul 1 , Titlul I a fost modificat de Punctul 1, Articolul I din ORDONANȚA nr. 11 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021 )
+
+> (la 29-12-2022, Articolul 1 din Titlul I a fost completat de Punctul 1, Articolul I din ORDONANȚA DE URGENȚĂ nr. 188 din 28 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1272 din 29 decembrie 2022 )
+
+> (la 29-12-2022, Articolul 1 din Titlul I a fost completat de Punctul 1, Articolul I din ORDONANȚA DE URGENȚĂ nr. 188 din 28 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1272 din 29 decembrie 2022 )
 
 > (la 24-12-2020, Punctul 31. din Articolul 1 , Titlul I a fost modificat de Punctul 1, Articolul I din LEGEA nr. 295 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1266 din 21 decembrie 2020 )
