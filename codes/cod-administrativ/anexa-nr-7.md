@@ -3,8 +3,8 @@ code: "cod-administrativ"
 kind: "annex"
 article: "Anexa nr. 7"
 path: []
-since: "2021-06-11"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/242583"
+since: "2022-12-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/262702"
 ---
 
 # Anexa nr. 7
@@ -46,6 +46,13 @@ Articolul 6
 (1) Prin excepție de la prevederile art. 1 alin. (3) din prezenta anexă, se constituie la nivel național, prin ordin al președintelui Agenției Naționale a Funcționarilor Publici, o comisie de disciplină pentru analizarea faptelor sesizate ca abateri disciplinare și propunerea modului de soluționare a sesizării privitoare la faptele sesizate ca abateri disciplinare ale secretarilor generali ai județelor și ale secretarului general al municipiului București în componența prevăzută la art. 494 alin. (7) și (8) din prezentul cod.
 (2) Prevederile art. 2 alin. (3)-(8) din prezenta anexă se aplică în mod corespunzător.
 (3) Comisia de disciplină prevăzută la alin. (1) își desfășoară activitatea la sediul Agenției Naționale a Funcționarilor Publici.
+Articolul 6^1
+(1) Prin excepție de la prevederile art. 1 alin. (3) din prezenta anexă, se înființează la nivelul consorțiului administrativ, constituit în condițiile art. 89 alin. (8^1) din prezentul cod, o comisie de disciplină pentru analizarea faptelor sesizate ca abateri disciplinare și propunerea modului de soluționare a sesizării privitoare la faptele sesizate ca abateri disciplinare ale personalului nominalizat să îndeplinească activități în cadrul consorțiului, în exercitarea atribuțiilor prevăzute la art. 91^1 alin. (2) din prezentul cod.
+(2) Comisia de disciplină prevăzută la alin. (1) se desemnează prin act administrativ comun al autorităților executive ale unităților administrativ-teritoriale, membre ale consorțiului, și este compusă dintr-un număr impar de membri, după cum urmează:
+a) câte un membru desemnat de fiecare unitate administrativ-teritorială, membră a consorțiului administrativ;
+b) unul sau, după caz, doi membri desemnați, de comun acord, de către organizațiile sindicale reprezentative din unitățile administrativ-teritoriale, membre ale consorțiului.
+(3) Prevederile art. 2 alin. (2)-(8) din prezenta anexă se aplică în mod corespunzător.
+(4) Comisia de disciplină prevăzută la alin. (1) își desfășoară activitatea la sediul unei unități administrativ-teritoriale, membră a consorțiului administrativ, potrivit acordului de asociere. Secretariatul comisiei de disciplină este asigurat de către unitatea administrativ-teritorială membră a consorțiului administrativ la sediul căreia aceasta își desfășoară activitatea.
 Secțiunea a 3-a Competența comisiilor de disciplină
 Articolul 7
 (1) Comisia de disciplină competentă să desfășoare procedura angajării răspunderii administrativ-disciplinare este cea constituită pentru autoritatea sau instituția publică în cadrul căreia este numit funcționarul public a cărui faptă a fost sesizată ca abatere disciplinară la data săvârșirii faptei sesizate, cu excepțiile prevăzute de prezentul cod.
@@ -386,5 +393,7 @@ Articolul 57
 Orice referire și orice trimitere în actele normative în vigoare la Hotărârea Guvernului nr. 1.344/2007 privind normele de organizare și funcționare a comisiilor de disciplină, cu modificările și completările ulterioare, se vor considera referire la dispozițiile prezentei anexe.
 
 ## Note
+
+> (la 30-12-2022, Sectiunea a 2-a din Capitolul I , Anexa nr. 7 a fost completată de Punctul 10, Articolul I din LEGEA nr. 375 din 23 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1255 din 27 decembrie 2022 )
 
 > (la 11-06-2021, Actul a fost completat de Punctul 8, Punctul 3, Articolul I din LEGEA nr. 153 din 4 iunie 2021, publicată în MONITORUL OFICIAL nr. 577 din 08 iunie 2021 )

@@ -3,8 +3,8 @@ code: "cod-administrativ"
 kind: "article"
 article: "89"
 path: ["PARTEA a III-a","Titlul III"]
-since: "2022-07-28"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/257218"
+since: "2022-12-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/262702"
 ---
 
 # Articolul 89 - Formele de asociere a unităților administrativ-teritoriale
@@ -17,6 +17,8 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/257218"
 (6) Unitățile administrativ-teritoriale au dreptul ca, în limitele competenței autorităților lor deliberative și executive, să coopereze și să se asocieze și cu unități administrativ-teritoriale din străinătate, în condițiile legii, prin hotărâri ale autorităților deliberative de la nivelul acestora. De asemenea, pot adera la organizații internaționale ale autorităților administrației publice locale, în condițiile legii. Cheltuielile ocazionate de participarea la activitățile organizațiilor internaționale se suportă din bugetele locale respective.
 (7) Pentru protecția și promovarea intereselor lor comune, unitățile administrativ-teritoriale au dreptul de a adera la asociații naționale și internaționale, în condițiile legii.
 (8) Unitățile administrativ-teritoriale pot încheia între ele acorduri și pot participa, inclusiv prin alocare de fonduri, la inițierea și la realizarea unor programe de dezvoltare zonală sau regională, în baza hotărârilor adoptate de autoritățile deliberative de la nivelul acestora, în condițiile legii.
+(8^1) Două sau mai multe unități administrativ-teritoriale învecinate au dreptul ca, în limitele competenței autorităților lor deliberative și executive, să coopereze și să se asocieze, în condițiile legii, în consorții administrative, în scopul îmbunătățirii eficienței serviciilor publice, creșterii eficacității implementării investițiilor sau pentru eficientizarea utilizării resurselor umane specializate pentru atingerea intereselor colectivităților locale.
+(8^2) Consorțiile administrative nu au personalitate juridică.
 (9) Unitățile administrativ-teritoriale limitrofe zonelor de frontieră pot încheia între ele acorduri de cooperare transfrontalieră cu structuri similare din statele vecine, în condițiile legii.
 (10) Inițiativa unităților administrativ-teritoriale de a coopera și de a se asocia cu unități administrativ-teritoriale din străinătate, precum și de a adera la o asociație internațională a unităților administrativ-teritoriale va fi comunicată, prin intermediul primarilor, respectiv al președinților consiliilor județene, ministerului cu atribuții în domeniul afacerilor externe și ministerului cu atribuții în domeniul administrației publice. Proiectele de acord de cooperare pe care unitățile administrativ-teritoriale intenționează să le încheie cu unitățile administrativ-teritoriale din alte țări trebuie transmise spre avizare conformă ministerului cu atribuții în domeniul afacerilor externe și ministerului cu atribuții în domeniul administrației publice înainte de supunerea lor spre adoptare de către autoritățile deliberative.
 (11) Ministerul cu atribuții în domeniul afacerilor externe și ministerul cu atribuții în domeniul administrației publice emit avizele pentru proiectele de acorduri prevăzute la alin. (10) în termen de 30 de zile de la primirea solicitării. În caz contrar, autoritățile administrației publice locale consideră că nu sunt obiecții și proiectul respectiv poate fi supus spre aprobare autorității deliberative interesate.
@@ -29,3 +31,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/257218"
 ## Note
 
 > (la 28-07-2022, Alineatul (2) din Articolul 89 , Titlul III , PARTEA a III-a a fost modificat de Punctul 3, Articolul 23, Capitolul VI din LEGEA nr. 246 din 20 iulie 2022, publicată în MONITORUL OFICIAL nr. 745 din 25 iulie 2022 )
+
+> (la 30-12-2022, Articolul 89 din Titlul III , PARTEA a III-a a fost completat de Punctul 1, Articolul I din LEGEA nr. 375 din 23 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1255 din 27 decembrie 2022 )
+
+> (la 30-12-2022, Articolul 89 din Titlul III , PARTEA a III-a a fost completat de Punctul 1, Articolul I din LEGEA nr. 375 din 23 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1255 din 27 decembrie 2022 )

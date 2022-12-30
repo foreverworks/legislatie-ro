@@ -2,14 +2,14 @@
 code: "cod-administrativ"
 title: "Codul administrativ"
 act: "OUG nr. 57/2019"
-consolidation: "2022-12-09"
-document_id: 262028
-source: "https://legislatie.just.ro/Public/DetaliiDocument/262028"
+consolidation: "2022-12-30"
+document_id: 262702
+source: "https://legislatie.just.ro/Public/DetaliiDocument/262702"
 ---
 
 # Codul administrativ
 
-OUG nr. 57/2019, consolidated form in force from 2022-12-09. Source: https://legislatie.just.ro/Public/DetaliiDocument/262028
+OUG nr. 57/2019, consolidated form in force from 2022-12-30. Source: https://legislatie.just.ro/Public/DetaliiDocument/262702
 
 - [Articolul 1 - Obiectul de reglementare](art-1.md)
 - [Articolul 2 - Autoritățile administrației publice centrale](art-2.md)
@@ -102,6 +102,8 @@ OUG nr. 57/2019, consolidated form in force from 2022-12-09. Source: https://leg
 - [Articolul 89 - Formele de asociere a unităților administrativ-teritoriale](art-89.md)
 - [Articolul 90 - Finanțarea asociațiilor de dezvoltare intercomunitară](art-90.md)
 - [Articolul 91 - Organizarea și funcționarea asociațiilor de dezvoltare intercomunitară](art-91.md)
+- [Articolul 91^1 - Organizarea și funcționarea consorțiilor administrative](art-91_1.md)
+- [Articolul 91^2 - Răspunderea personalului care desfășoară activități în cadrul consorțiilor administrative](art-91_2.md)
 - [Articolul 92 - Participarea cu capital sau cu bunuri](art-92.md)
 - [Articolul 93 - Controlul administrativ și financiar](art-93.md)
 - [Articolul 94 - Folosirea limbii minorităților naționale](art-94.md)
@@ -157,7 +159,7 @@ OUG nr. 57/2019, consolidated form in force from 2022-12-09. Source: https://leg
 - [Articolul 144 - Referendumul local](art-144.md)
 - [Articolul 145 - Organizarea referendumului local](art-145.md)
 - [Articolul 146 - Organizarea alegerilor după dizolvarea consiliului local sau după validarea rezultatului referendumului](art-146.md)
-- [Articolul 147 - Rezolvarea treburilor publice curente în cazul dizolvării consiliului local](art-147.md)
+- [Articolul 147 - Rezolvarea treburilor publice în cazul dizolvării consiliului local](art-147.md)
 - [Articolul 148 - Primarul și viceprimarul](art-148.md)
 - [Articolul 149 - Validarea alegerii primarului](art-149.md)
 - [Articolul 150 - Depunerea jurământului și intrarea în exercițiul de drept al mandatului](art-150.md)
@@ -414,6 +416,7 @@ OUG nr. 57/2019, consolidated form in force from 2022-12-09. Source: https://leg
 - [Articolul 396 - Competența de gestionare a concursului de selecție și a concursului de promovare pentru funcțiile publice din categoria înalților funcționari publici](art-396.md)
 - [Articolul 397 - Competența de emitere a actelor administrative privind raporturile de serviciu ale înalților funcționari publici](art-397.md)
 - [Articolul 398 - Evaluarea performanțelor individuale ale înalților funcționari publici](art-398.md)
+- [Articolul 398^1 - Evaluarea performanțelor profesionale individuale ale înalților funcționari publici pe bază de competențe](art-398_1.md)
 - [Articolul 399 - Norme de aplicare - procedura de organizare a concursului de selecție și a concursului de promovare pentru ocuparea funcțiilor publice din categoria înalților funcționari publici](art-399.md)
 - [Articolul 400 - Agenția Națională a Funcționarilor Publici](art-400.md)
 - [Articolul 401 - Atribuțiile Agenției Naționale a Funcționarilor Publici](art-401.md)
@@ -501,6 +504,7 @@ OUG nr. 57/2019, consolidated form in force from 2022-12-09. Source: https://leg
 - [Articolul 483 - Condiții pentru concursul sau examenul de promovare în funcția publică de conducere și în funcția publică din categoria înalților funcționari publici](art-483.md)
 - [Articolul 484 - Competența de organizare a concursului de promovare în funcția publică de conducere](art-484.md)
 - [Articolul 485 - Evaluarea performanțelor individuale ale funcționarilor publici](art-485.md)
+- [Articolul 485^1 - Evaluarea performanțelor profesionale individuale ale funcționarilor publici care ocupă funcții publice prevăzute de art. 385 alin. (1) și (2), pe bază de competențe](art-485_1.md)
 - [Articolul 486 - Perioada de stagiu a managerilor publici](art-486.md)
 - [Articolul 487 - Acordurile colective](art-487.md)
 - [Articolul 488 - Comisiile paritare](art-488.md)
@@ -510,6 +514,7 @@ OUG nr. 57/2019, consolidated form in force from 2022-12-09. Source: https://leg
 - [Articolul 492 - Răspunderea administrativ-disciplinară](art-492.md)
 - [Articolul 493 - Aplicarea sancțiunilor disciplinare](art-493.md)
 - [Articolul 494 - Comisia de disciplină](art-494.md)
+- [Articolul 494^1 - Comisia de disciplină la nivelul consorțiilor administrative](art-494_1.md)
 - [Articolul 495 - Căi de atac](art-495.md)
 - [Articolul 496 - Cazierul administrativ](art-496.md)
 - [Articolul 497 - Radierea sancțiunilor disciplinare](art-497.md)
@@ -665,3 +670,5 @@ OUG nr. 57/2019, consolidated form in force from 2022-12-09. Source: https://leg
 - [Anexa nr. 5^1](anexa-nr-5_1.md)
 - [Anexa nr. 6](anexa-nr-6.md)
 - [Anexa nr. 7](anexa-nr-7.md)
+- [Anexa nr. 8](anexa-nr-8.md)
+- [Anexa nr. 9](anexa-nr-9.md)
