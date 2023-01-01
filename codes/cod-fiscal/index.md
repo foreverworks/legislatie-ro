@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2022-12-23"
-document_id: 262587
-source: "https://legislatie.just.ro/Public/DetaliiDocument/262587"
+consolidation: "2023-01-01"
+document_id: 262796
+source: "https://legislatie.just.ro/Public/DetaliiDocument/262796"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2022-12-23. Source: https://legislatie.just.ro/Public/DetaliiDocument/262587
+Legea nr. 227/2015, consolidated form in force from 2023-01-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/262796
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -85,9 +85,9 @@ Legea nr. 227/2015, consolidated form in force from 2022-12-23. Source: https://
 - [Articolul 49 - Aria de cuprindere a impozitului](art-49.md)
 - [Articolul 50 - Anul fiscal](art-50.md)
 - [Articolul 51 - Cotele de impozitare](art-51.md)
-- [Articolul 52 - Reguli de ieșire din sistemul de impunere pe veniturile microîntreprinderii în cursul anului](art-52.md)
+- [Articolul 52 - Reguli de ieșire din sistemul de impunere pe veniturile microîntreprinderilor în cursul anului](art-52.md)
 - [Articolul 53 - Baza impozabilă](art-53.md)
-- [Articolul 54 - Reguli de determinare a condițiilor de aplicare a sistemului de impunere pe veniturile microîntreprinderii](art-54.md)
+- [Articolul 54 - Reguli de determinare a condițiilor de aplicare a sistemului de impunere pe veniturile microîntreprinderilor](art-54.md)
 - [Articolul 54^1 - Reguli tranzitorii](art-54_1.md)
 - [Articolul 55 - Termenele de declarare a mențiunilor](art-55.md)
 - [Articolul 56 - Plata impozitului și depunerea declarațiilor fiscale](art-56.md)
@@ -136,8 +136,10 @@ Legea nr. 227/2015, consolidated form in force from 2022-12-23. Source: https://
 - [Articolul 92 - Definirea veniturilor din România din transferul titlurilor de valoare](art-92.md)
 - [Articolul 93 - Venituri neimpozabile](art-93.md)
 - [Articolul 94 - Determinarea câștigului/pierderii din transferul titlurilor de valoare, altele decât instrumentele financiare derivate, precum și din transferul aurului de investiții](art-94.md)
-- [Articolul 95 - Stabilirea venitului din operațiuni cu instrumentele financiare derivate](art-95.md)
-- [Articolul 96 - Determinarea câștigului net anual/pierderii nete anuale din transferul titlurilor de valoare și orice alte operațiuni cu instrumente financiare, precum și din transferul aurului de investiții](art-96.md)
+- [Articolul 95 - Stabilirea venitului din operațiuni cu instrumentele financiare derivate, efectuate prin intermediari definiți potrivit legislației în materie](art-95.md)
+- [Articolul 95^1 - Stabilirea venitului din operațiuni cu instrumentele financiare derivate, care nu sunt efectuate prin intermediari definiți potrivit legislației în materie](art-95_1.md)
+- [Articolul 96 - Determinarea câștigului net anual/pierderii nete anuale din transferul titlurilor de valoare și orice alte operațiuni cu instrumente financiare, care nu sunt efectuate prin entitățile prevăzute la art. 96^1 alin. (1), precum și din transferul aurului de investiții](art-96.md)
+- [Articolul 96^1 - Stabilirea obligațiilor intermediarilor definiți potrivit legislației în materie, societăților de administrare a investițiilor, societăților de investiții autoadministrate și administratorilor de fonduri de investiții alternative, rezidenți fiscali români sau nerezidenți care au în România un sediu permanent ce are calitatea de intermediar](art-96_1.md)
 - [Articolul 97 - Reținerea impozitului din veniturile din investiții](art-97.md)
 - [Articolul 98 - Impozitarea câștigului net anual impozabil](art-98.md)
 - [Articolul 99 - Definirea veniturilor din pensii](art-99.md)
@@ -159,7 +161,7 @@ Legea nr. 227/2015, consolidated form in force from 2022-12-23. Source: https://
 - [Articolul 115 - Calculul impozitului și termenul de plată](art-115.md)
 - [Articolul 116 - Declararea, stabilirea și plata impozitului pentru unele venituri din alte surse](art-116.md)
 - [Articolul 117 - Definirea și impozitarea veniturilor a căror sursă nu a fost identificată](art-117.md)
-- [Articolul 118 - Stabilirea venitului net anual impozabil](art-118.md)
+- [Articolul 118 - Stabilirea venitului anual impozabil](art-118.md)
 - [Articolul 119 - Stabilirea câștigului net anual impozabil](art-119.md)
 - [Articolul 120 - Declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice - Capitolul II. Date privind impozitul pe veniturile estimate/norma de venit a se realiza în România și contribuțiile sociale datorate](art-120.md)
 - [Articolul 120^1 - Determinarea și plata impozitului pe venitul anual estimat](art-120_1.md)
@@ -198,7 +200,7 @@ Legea nr. 227/2015, consolidated form in force from 2022-12-23. Source: https://
 - [Articolul 146 - Stabilirea și plata contribuțiilor de asigurări sociale](art-146.md)
 - [Articolul 147 - Depunerea Declarației privind obligațiile de plată a contribuțiilor sociale, impozitului pe venit și evidența nominală a persoanelor asigurate](art-147.md)
 - [Articolul 147^1 - Obligații declarative pentru persoanele fizice prevăzute la art. 139^1](art-147_1.md)
-- [Articolul 148 - Baza de calcul al contribuției de asigurări sociale datorată de persoanele fizice care realizează veniturile prevăzute la art. 137 alin. (1)lit. b) și b^1)](art-148.md)
+- [Articolul 148 - Baza de calcul al contribuției de asigurări sociale datorate de persoanele fizice care realizează veniturile prevăzute la art. 137 alin. (1) lit. b) și b^1)](art-148.md)
 - [Articolul 149](art-149.md)
 - [Articolul 150 - Excepții specifice privind veniturile prevăzute laart. 137 alin. (1) lit. b) și b^1)](art-150.md)
 - [Articolul 151 - Stabilirea, declararea și plata contribuției de asigurări sociale în cazul persoanelor care realizează veniturile prevăzute la art. 137 alin. (1) lit. b) și b^1)](art-151.md)

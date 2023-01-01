@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "97"
 path: ["Titlul IV","Capitolul V"]
-since: "2022-07-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/257144"
+since: "2023-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/262796"
 ---
 
 # Articolul 97 - Reținerea impozitului din veniturile din investiții
@@ -15,8 +15,19 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/257144"
 (4) În situația în care se constată elemente care generează modificarea veniturilor din dobânzi și/sau a bazei de impunere aferente veniturilor unei persoane fizice, pentru care plătitorul de venit a efectuat calculul impozitului pe venit, stabilirea diferențelor de impozit se efectuează la data constatării elementelor care generează modificarea. Regularizarea diferențelor de impozit se efectuează de către plătitorul de venit începând cu luna constatării.
 (5) Venitul impozabil obținut din lichidarea unei persoane juridice de către acționari/asociați persoane fizice sau din reducerea capitalului social, potrivit legii, care nu reprezintă distribuții în bani sau în natură ca urmare a restituirii cotei-părți din aporturi se impun cu o cotă de 10%, impozitul fiind final. Obligația calculării, reținerii și plății impozitului revine persoanei juridice. Impozitul calculat și reținut la sursă în cazul lichidării persoanei juridice se plătește până la data depunerii situației financiare finale la oficiul registrului comerțului, întocmită de lichidatori, respectiv până la data de 25 a lunii următoare celei în care a fost distribuit venitul reprezentând reducerea capitalului social.
 (6) În aplicarea prevederilor prezentului capitol se utilizează și norme aprobate prin instrucțiuni comune emise de președintele Autorității de Supraveghere Financiară și ministrul finanțelor publice.
-(7) Veniturile sub formă de dividende, inclusiv câștigul obținut ca urmare a deținerii de titluri de participare definite de legislația în materie la organisme de plasament colectiv se impun cu o cotă de 5% din suma acestora, impozitul fiind final. Obligația calculării și reținerii impozitului pe veniturile sub formă de dividende revine persoanelor juridice, odată cu plata dividendelor/sumelor reprezentând câștigul obținut ca urmare a deținerii de titluri de participare de către acționari/asociați/ investitori. Termenul de virare a impozitului este până la data de 25 inclusiv a lunii următoare celei în care se face plata. În cazul dividendelor/câștigurilor obținute ca urmare a deținerii de titluri de participare, distribuite, dar care nu au fost plătite acționarilor/asociaților/investitorilor până la sfârșitul anului în care s-a aprobat distribuirea acestora, impozitul pe dividende/câștig se plătește până la data de 25 ianuarie inclusiv a anului următor distribuirii. Impozitul datorat se virează integral la bugetul de stat.
+(7) Veniturile sub formă de dividende, inclusiv câștigul obținut ca urmare a deținerii de titluri de participare definite de legislația în materie la organisme de plasament colectiv se impozitează cu o cotă de 8% din suma acestora, impozitul fiind final. Obligația calculării și reținerii impozitului pe veniturile sub formă de dividende revine persoanelor juridice, odată cu plata dividendelor/sumelor reprezentând câștigul obținut ca urmare a deținerii de titluri de participare de către acționari/asociați/ investitori. Termenul de virare a impozitului este până la data de 25 inclusiv a lunii următoare celei în care se face plata. În cazul dividendelor/câștigurilor obținute ca urmare a deținerii de titluri de participare, distribuite, dar care nu au fost plătite acționarilor/asociaților/investitorilor până la sfârșitul anului în care s-a aprobat distribuirea acestora, impozitul pe dividende/câștig se plătește până la data de 25 ianuarie inclusiv a anului următor distribuirii. Impozitul datorat se virează integral la bugetul de stat.
 (8) În cazul dividendelor și/sau dobânzilor plătite de societatea emitentă a valorilor mobiliare împrumutate, pe parcursul perioadei de împrumut înaintea restituirii acestora, calculul și reținerea impozitului se efectuează de plătitorul de venit la data la care acestea sunt plătite. Termenul de virare a impozitului este până la data de 25 inclusiv a lunii următoare celei în care au fost plătite contribuabilului îndreptățit.
+(8^1) Veniturile sub forma câștigurilor din transferul titlurilor de valoare și din operațiuni cu instrumente financiare derivate, determinate conform art. 94 și 95, pentru transferuri/operațiuni efectuate prin entitățile prevăzute la art. 96^1 alin. (1), se impun prin reținere la sursă astfel:
+a) în cazul titlurilor de valoare:
+(i) prin aplicarea unei cote de 1% asupra fiecărui câștig din transferul titlurilor de valoare care au fost dobândite și înstrăinate într-o perioadă mai mare de 365 de zile, inclusiv, de la data dobândirii;
+(ii) prin aplicarea unei cote de 3% asupra fiecărui câștig din transferul titlurilor de valoare care au fost dobândite și înstrăinate într-o perioadă mai mică de 365 de zile de la data dobândirii;
+b) în cazul operațiunilor cu instrumente financiare derivate:
+(i) prin aplicarea unei cote de 1% asupra fiecărui câștig din efectuarea de operațiuni cu instrumente financiare derivate deținute o perioadă mai mare de 365 de zile, inclusiv, de la data dobândirii;
+(ii) prin aplicarea unei cote de 3% asupra fiecărui câștig din efectuarea de operațiuni cu instrumente financiare derivate deținute o perioadă mai mică de 365 de zile de la data dobândirii. Pentru determinarea perioadei în care au fost deținute se consideră că titlurile de valoare și instrumentele financiare sunt înstrăinate/ răscumpărate în aceeași ordine în care au fost dobândite, respectiv primul intrat - primul ieșit, pe fiecare simbol.
+(8^2) Pentru calculul câștigului prevăzut la alin. (8^1), valoarea fiscală se determină prin aplicarea metodei prețului mediu ponderat, cuprinzând și costurile aferente transferului/ operațiunii, pe fiecare simbol, indiferent de perioada de deținere.
+(8^3) Obligația calculării și reținerii la sursă a impozitului pe venit rezultat din alin. (8^1) revine entităților prevăzute la art. 96^1 alin. (1), la fiecare transfer/operațiune.
+(8^4) Impozitul pe venit calculat și reținut la sursă se declară și se virează la bugetul de stat de către entitățile prevăzute la art. 96^1 alin. (1) până la data de 25 inclusiv a lunii următoare celei în care a fost reținut și este impozit final.
+(8^5) Pierderile obținute din transferul titlurilor de valoare și din operațiuni cu instrumente financiare derivate, efectuate prin entitățile prevăzute la art. 96^1 alin. (1), după caz, nu se reportează și nu se compensează, acestea reprezentând pierderi definitive ale contribuabilului.
 (9) Abrogat.
 
 ## Note
@@ -31,22 +42,18 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/257144"
 
 > (la 03-09-2021, Alineatul (7) din Articolul 97 , Capitolul V , Titlul IV a fost modificat de Punctul 17, Articolul I din ORDONANȚA nr. 8 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021 )
 
-> Începând cu data de 01-01-2023, potrivit pct. 44 al art. I, coroborat cu articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, la articolul 97 alineatul (7), prima teză se modifică și va avea următorul cuprins:
-> (7) Veniturile sub formă de dividende, inclusiv câștigul obținut ca urmare a deținerii de titluri de participare definite de legislația în materie la organisme de plasament colectiv se impozitează cu o cotă de 8% din suma acestora, impozitul fiind final. (...)
+> (la 01-01-2023, Prima teză a alineatului (7) al articolului 97 a fost modificată de Punctul 44, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
 > Potrivit literei a) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 44 al art. I se aplică veniturilor din dividende distribuite după data de 1 ianuarie 2023.
 
-> Începând cu data de 01-01-2023, potrivit pct. 8 al art. I din LEGEA nr. 142 din 20 mai 2022, publicată în MONITORUL OFICIAL nr. 502 din 23 mai 2022, la articolul 97, după alineatul (8) se introduc cinci noi alineate, alineatele (8^1)-(8^5), cu următorul cuprins:
-> (8^1) Veniturile sub forma câștigurilor din transferul titlurilor de valoare și din operațiuni cu instrumente financiare derivate, determinate conform art. 94 și 95, pentru transferuri/operațiuni efectuate prin entitățile prevăzute la art. 96^1 alin. (1), se impun prin reținere la sursă astfel:
-> a) în cazul titlurilor de valoare:
-> (i) prin aplicarea unei cote de 1% asupra fiecărui câștig din transferul titlurilor de valoare care au fost dobândite și înstrăinate într-o perioadă mai mare de 365 de zile, inclusiv, de la data dobândirii;
-> (ii) prin aplicarea unei cote de 3% asupra fiecărui câștig din transferul titlurilor de valoare care au fost dobândite și înstrăinate într-o perioadă mai mică de 365 de zile de la data dobândirii;
-> b) în cazul operațiunilor cu instrumente financiare derivate:
-> (i) prin aplicarea unei cote de 1% asupra fiecărui câștig din efectuarea de operațiuni cu instrumente financiare derivate deținute o perioadă mai mare de 365 de zile, inclusiv, de la data dobândirii;
-> (ii) prin aplicarea unei cote de 3% asupra fiecărui câștig din efectuarea de operațiuni cu instrumente financiare derivate deținute o perioadă mai mică de 365 de zile de la data dobândirii. Pentru determinarea perioadei în care au fost deținute se consideră că titlurile de valoare și instrumentele financiare sunt înstrăinate/ răscumpărate în aceeași ordine în care au fost dobândite, respectiv primul intrat - primul ieșit, pe fiecare simbol.
-> (8^2) Pentru calculul câștigului prevăzut la alin. (8^1), valoarea fiscală se determină prin aplicarea metodei prețului mediu ponderat, cuprinzând și costurile aferente transferului/ operațiunii, pe fiecare simbol, indiferent de perioada de deținere.
-> (8^3) Obligația calculării și reținerii la sursă a impozitului pe venit rezultat din alin. (8^1) revine entităților prevăzute la art. 96^1 alin. (1), la fiecare transfer/operațiune.
-> (8^4) Impozitul pe venit calculat și reținut la sursă se declară și se virează la bugetul de stat de către entitățile prevăzute la art. 96^1 alin. (1) până la data de 25 inclusiv a lunii următoare celei în care a fost reținut și este impozit final.
-> (8^5) Pierderile obținute din transferul titlurilor de valoare și din operațiuni cu instrumente financiare derivate, efectuate prin entitățile prevăzute la art. 96^1 alin. (1), după caz, nu se reportează și nu se compensează, acestea reprezentând pierderi definitive ale contribuabilului.
+> (la 01-01-2023, Articolul 97 , Capitolul V , Titlul IV a fost completat de pct. 8 al art. I din LEGEA nr. 142 din 20 mai 2022, publicată în MONITORUL OFICIAL nr. 502 din 23 mai 2022 )
+
+> (la 01-01-2023, Articolul 97 , Capitolul V , Titlul IV a fost completat de pct. 8 al art. I din LEGEA nr. 142 din 20 mai 2022, publicată în MONITORUL OFICIAL nr. 502 din 23 mai 2022 )
+
+> (la 01-01-2023, Articolul 97 , Capitolul V , Titlul IV a fost completat de pct. 8 al art. I din LEGEA nr. 142 din 20 mai 2022, publicată în MONITORUL OFICIAL nr. 502 din 23 mai 2022 )
+
+> (la 01-01-2023, Articolul 97 , Capitolul V , Titlul IV a fost completat de pct. 8 al art. I din LEGEA nr. 142 din 20 mai 2022, publicată în MONITORUL OFICIAL nr. 502 din 23 mai 2022 )
+
+> (la 01-01-2023, Articolul 97 , Capitolul V , Titlul IV a fost completat de pct. 8 al art. I din LEGEA nr. 142 din 20 mai 2022, publicată în MONITORUL OFICIAL nr. 502 din 23 mai 2022 )
 
 > (la 01-01-2016, Alin. (9) al art. 97 a fost abrogat de pct. 13 al art. I din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015. )

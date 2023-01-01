@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "annex"
 article: "Anexa nr. 2"
 path: ["Titlul VIII"]
-since: "2022-08-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/257295"
+since: "2023-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/262796"
 ---
 
 # Anexa nr. 2
@@ -19,10 +19,10 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/257295"
 
 > (la 01-08-2022, Anexa nr. 2 din Titlul VIII a fost modificată de Punctul 105, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
-> Reproducem mai jos prevederile art. IV din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022:
+> Reproducem mai jos prevederile art. IV din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, cu modificările și completările aduse prin LEGEA nr. 370 din 20 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1228 din 20 decembrie 2022:
 > Articolul IV
 > (1) Nivelul accizelor aplicabil în perioada 1 august 2022-31 decembrie 2022 inclusiv, pentru produsele prevăzute la nr. crt. 10-18 din anexa nr. 1 la titlul VIII - Accize și alte taxe speciale din Legea nr. 227/2015, cu modificările și completările ulterioare, este nivelul prevăzut în coloana nr. 3 din această anexă, actualizat cu creșterea prețurilor de consum din ultimele 12 luni, calculată în luna septembrie a anului 2021, față de perioada octombrie 2014-septembrie 2015, respectiv cu 114,27%.
-> (2) Prin derogare de la art. 342 alin. (1) din Legea nr. 227/2015, cu modificările și completările ulterioare, în perioada 1 august 2022-31 decembrie 2022 inclusiv, pentru produsele prevăzute la nr. crt. 1-5 din anexa nr. 1 la titlul VIII - Accize și alte taxe speciale din Legea nr. 227/2015, cu modificările și completările ulterioare, nivelul prevăzut în coloana nr. 3 din această anexă nu se actualizează cu creșterea prețurilor de consum din ultimele 12 luni, calculată în luna septembrie a anului 2021, față de perioada octombrie 2014-septembrie 2015.
+> (2) Prin derogare de la art. 342 alin. (1) din Legea nr. 227/2015, cu modificările și completările ulterioare, în perioada 1 august 2022-31 decembrie 2023 inclusiv, pentru produsele prevăzute la nr. crt. 1-5 din anexa nr. 1 la titlul VIII «Accize și alte taxe speciale» din Legea nr. 227/2015, cu modificările și completările ulterioare, nivelul prevăzut în coloanele nr. 3 și 4 din această anexă nu se actualizează cu creșterea prețurilor de consum.
 > (3) Prin derogare de la art. 342 alin. (1) din Legea nr. 227/2015, cu modificările și completările ulterioare, în perioada 1 ianuarie 2023-31 decembrie 2023 inclusiv, pentru produsele prevăzute la nr. crt. 10-12 din anexa nr. 1 la titlul VIII - Accize și alte taxe speciale din Legea nr. 227/2015, cu modificările și completările ulterioare, nivelul prevăzut în coloana nr. 4 din această anexă nu se actualizează cu creșterea prețurilor de consum din ultimele 12 luni, calculată în luna septembrie a anului 2022, față de perioada octombrie 2014-septembrie 2015.
 > (4) În situația în care, în perioada 1 ianuarie 2023-31 decembrie 2023 inclusiv, nivelul accizelor pentru produsele prevăzute la nr. crt. 10-12, în coloana 4 din anexa nr. 1 la titlul VIII - Accize și alte taxe speciale din Legea nr. 227/2015, cu modificările și completările ulterioare, este mai mic decât nivelul minim prevăzut în tabelul A din anexa I la Directiva 2003/96/CE a Consiliului din 27 octombrie 2003 privind restructurarea cadrului comunitar de impozitare a produselor energetice și a electricității, al cărui echivalent în lei se stabilește utilizând cursul de schimb leu/euro publicat în Jurnalul Oficial al Uniunii Europene în prima zi lucrătoare din luna octombrie a anului 2022, se aplică nivelul minim prevăzut de directivă.
 > (5) Nivelul accizelor aplicabil în perioada 1 august 2022-31 martie 2023 inclusiv, pentru produsele prevăzute la nr. 6-9 din anexa nr. 1 la titlul VIII - Accize și alte taxe speciale din Legea nr. 227/2015, cu modificările și completările ulterioare, este nivelul prevăzut în coloana nr. 3 din această anexă.
