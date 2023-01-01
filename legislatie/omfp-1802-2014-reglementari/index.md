@@ -2,14 +2,14 @@
 code: "omfp-1802-2014-reglementari"
 title: "Reglementările contabile privind situațiile financiare"
 act: "OMFP nr. 1802/2014, reglementări"
-consolidation: "2022-10-20"
-document_id: 258892
-source: "https://legislatie.just.ro/Public/DetaliiDocument/258892"
+consolidation: "2023-01-01"
+document_id: 260056
+source: "https://legislatie.just.ro/Public/DetaliiDocument/260056"
 ---
 
 # Reglementările contabile privind situațiile financiare
 
-OMFP nr. 1802/2014, reglementări, consolidated form in force from 2022-10-20. Source: https://legislatie.just.ro/Public/DetaliiDocument/258892
+OMFP nr. 1802/2014, reglementări, consolidated form in force from 2023-01-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/260056
 
 - [Capitolul 1, punctul 1](pct-capitolul-1-1.md)
 - [Capitolul 1, punctul 2](pct-capitolul-1-2.md)
@@ -318,6 +318,19 @@ OMFP nr. 1802/2014, reglementări, consolidated form in force from 2022-10-20. S
 - [Capitolul 13, Secțiunea 13.5, punctul 591](pct-capitolul-13-sectiunea-13-5-591.md)
 - [Capitolul 13, Secțiunea 13.5, punctul 592](pct-capitolul-13-sectiunea-13-5-592.md)
 - [Capitolul 13, Secțiunea 13.5, punctul 592^1](pct-capitolul-13-sectiunea-13-5-592_1.md)
+- [Capitolul 13^1, Secțiunea 13^1.1, punctul 592^2](pct-capitolul-13_1-sectiunea-13_1-1-592_2.md)
+- [Capitolul 13^1, Secțiunea 13^1.2, punctul 592^3](pct-capitolul-13_1-sectiunea-13_1-2-592_3.md)
+- [Capitolul 13^1, Secțiunea 13^1.2, punctul 592^4](pct-capitolul-13_1-sectiunea-13_1-2-592_4.md)
+- [Capitolul 13^1, Secțiunea 13^1.2, punctul 592^5](pct-capitolul-13_1-sectiunea-13_1-2-592_5.md)
+- [Capitolul 13^1, Secțiunea 13^1.2, punctul 592^6](pct-capitolul-13_1-sectiunea-13_1-2-592_6.md)
+- [Capitolul 13^1, Secțiunea 13^1.2, punctul 592^7](pct-capitolul-13_1-sectiunea-13_1-2-592_7.md)
+- [Capitolul 13^1, Secțiunea 13^1.2, punctul 592^8](pct-capitolul-13_1-sectiunea-13_1-2-592_8.md)
+- [Capitolul 13^1, Secțiunea 13^1.3, punctul 592^9](pct-capitolul-13_1-sectiunea-13_1-3-592_9.md)
+- [Capitolul 13^1, Secțiunea 13^1.3, punctul 592^10](pct-capitolul-13_1-sectiunea-13_1-3-592_10.md)
+- [Capitolul 13^1, Secțiunea 13^1.3, punctul 592^11](pct-capitolul-13_1-sectiunea-13_1-3-592_11.md)
+- [Capitolul 13^1, Secțiunea 13^1.4, punctul 592^12](pct-capitolul-13_1-sectiunea-13_1-4-592_12.md)
+- [Capitolul 13^1, Secțiunea 13^1.5, punctul 592^13](pct-capitolul-13_1-sectiunea-13_1-5-592_13.md)
+- [Capitolul 13^1, Secțiunea 13^1.6, punctul 592^14](pct-capitolul-13_1-sectiunea-13_1-6-592_14.md)
 - [Capitolul 14, punctul 593](pct-capitolul-14-593.md)
 - [Capitolul 14, punctul 594](pct-capitolul-14-594.md)
 - [Capitolul 15, punctul 595](pct-capitolul-15-595.md)
