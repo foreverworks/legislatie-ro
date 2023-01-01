@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "5"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 2-a"]
-since: "2022-09-09"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
+since: "2023-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/264981"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 2-a, punctul 5
@@ -66,9 +66,9 @@ K = nivelul accizei prevăzut la nr. crt. 18 din anexa nr. 1 la titlul VIII din 
 (1^1) Pentru micii producători independenți de vinuri, inclusiv pentru micii producători independenți de vinuri spumoase, la calculul producției realizate se ia în considerare cantitatea de produse realizate în medie pe an vitivinicol, respectiv de la data de 1 august la data de 31 iulie a anului următor, conform art. 6 lit. d) din Regulamentul nr. 1.308/2013 al Parlamentului european și al Consiliului de instituire a unei organizări comune a piețelor produselor agricole și de abrogare a Regulamentelor (CEE) nr. 922/72, (CEE) nr. 234/79, (CE) nr. 1.037/2001 și (CE) nr. 1.234/2007 ale Consiliului, pe baza producției ultimilor trei ani vitivinicoli consecutivi, în conformitate cu art. 2 alin. (3) din Regulamentul delegat (UE) 2018/273 de completare a Regulamentului (UE) nr. 1.308/2013 al Parlamentului European și al Consiliului în ceea ce privește sistemul de autorizații pentru plantările de viță-de-vie, registrul plantațiilor viticole, documentele însoțitoare și certificarea, registrul de intrări și de ieșiri, declarațiile obligatorii, notificările și publicarea informațiilor notificate, de completare a Regulamentului (UE) nr. 1.306/2013 al Parlamentului European și al Consiliului în ceea ce privește controalele și sancțiunile relevante, de modificare a Regulamentelor (CE) nr. 555/2008, (CE) nr. 606/2009 și (CE) nr. 607/2009 ale Comisiei și de abrogare a Regulamentului (CE) nr. 436/2009 al Comisiei și a Regulamentului delegat (UE) 2015/560 al Comisiei.
 (2) Persoana care eliberează pentru consum ori importă țigarete în România are obligația de a depune în format electronic o declarație privind prețurile de vânzare cu amănuntul pe sortimente de țigarete, cu minimum două zile lucrătoare înainte de data practicării acestor prețuri.
 (2^1) Persoana care eliberează pentru consum ori importă țigarete în România are obligația, înainte de a depune declarația prevăzută la alin. (2), de a declara sortimentele de țigarete în vederea atribuirii codului de produs utilizat pentru completarea declarației privind prețurile de vânzare cu amănuntul pe sortimente de țigarete.
-(3) Declarația se întocmește în 3 exemplare, care se înregistrează la autoritatea fiscală centrală - direcția cu atribuții în elaborarea legislației în domeniul accizelor. După înregistrare, un exemplar rămâne la această autoritate, exemplarul al doilea rămâne la persoana care a întocmit declarația, iar exemplarul al treilea se transmite autorității vamale teritoriale care aprobă notele de comandă pentru timbre.
-(4) Declarația cuprinde în mod expres data de la care se vor practica prețurile de vânzare cu amănuntul și se depune la autoritatea fiscală centrală cu minimum două zile lucrătoare înainte de data practicării acestor prețuri.
-(5) Cu maximum 7 zile și minimum 24 de ore înainte de data efectivă a intrării în vigoare, lista cuprinzând prețurile de vânzare cu amănuntul, cu numărul de înregistrare atribuit de autoritatea fiscală centrală - direcția cu atribuții în elaborarea legislației în domeniul accizelor, se publică, prin grija persoanei care eliberează pentru consum ori importă țigaretele în România, în două cotidiene de mare tiraj. Câte un exemplar din cele două cotidiene se depune la autoritatea fiscală centrală în ziua publicării.
+(3) Abrogat.
+(4) Abrogat.
+(5) Abrogat.
 (6) Ori de câte ori se intenționează modificări ale prețurilor de vânzare cu amănuntul, persoana care eliberează pentru consum ori importă țigarete în România are obligația să redeclare prețurile pentru toate sortimentele de țigarete, indiferent dacă modificarea intervine la unul sau la mai multe sortimente. Redeclararea se face potrivit alin. (2).
 (7) Declarațiile privind prețurile de vânzare cu amănuntul pe sortimente de țigarete se publică pe site-ul Ministerului Finanțelor.
 (8) Persoana care eliberează pentru consum ori importă țigarete în România și care renunță la comercializarea pe piața internă a unui anumit sortiment de țigarete are obligația de a declara potrivit alin. (2) sortimentele de țigarete ce urmează a fi delistate și de a înscrie în continuare prețurile aferente acestor sortimente în declarația privind prețurile de vânzare cu amănuntul pe sortimente de țigarete, până la epuizarea stocului pe care îl deține, dar nu mai puțin de 3 luni de la data la care a comunicat că renunță la comercializarea pe piața internă a respectivului sortiment de țigarete.
@@ -89,11 +89,11 @@ K = nivelul accizei prevăzut la nr. crt. 18 din anexa nr. 1 la titlul VIII din 
 
 > Potrivit alin. (3) al art. IV din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022, prevederile art. I pct. 7, se aplică de la data de 1 ianuarie 2023.
 
-> Începând cu data de 1 ianuarie 2023, potrivit alin. (2) al art. IV, coroborat cu pct. 8 al art. I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022, la punctul 5, alineatul (3) se abrogă.
+> (la 01-01-2023, Alineatul (3) din Subsectiunea a 2-a , Sectiunea a 2-a , Capitolul I , Titlul VIII a fost abrogat de Punctul 8, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
-> Începând cu data de 1 ianuarie 2023, potrivit alin. (2) al art. IV, coroborat cu pct. 8 al art. I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022, la punctul 5, alineatul (4) se abrogă.
+> (la 01-01-2023, Alineatul (4) din Subsectiunea a 2-a , Sectiunea a 2-a , Capitolul I , Titlul VIII a fost abrogat de Punctul 8, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
-> Începând cu data de 1 ianuarie 2023, potrivit alin. (2) al art. IV, coroborat cu pct. 8 al art. I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022, la punctul 5, alineatul (5) se abrogă.
+> (la 01-01-2023, Alineatul (5) din Subsectiunea a 2-a , Sectiunea a 2-a , Capitolul I , Titlul VIII a fost abrogat de Punctul 8, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
 > (la 09-09-2022, Alineatul (6), punctul 5 din Subsectiunea a 2-a , Sectiunea a 2-a , Capitolul I , Titlul VIII a fost modificat de Punctul 9, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
