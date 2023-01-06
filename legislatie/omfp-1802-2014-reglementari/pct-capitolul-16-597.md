@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "597"
 path: ["Capitolul 16"]
-since: "2021-01-21"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/236280"
+since: "2023-01-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/263471"
 ---
 
 # Capitolul 16, punctul 597
@@ -1584,6 +1584,12 @@ Contul 466 «Decontări din operațiuni de fiducie»
 Cu ajutorul acestui cont se ține evidența datoriilor, respectiv a creanțelor rezultate din operațiuni de fiducie.
 Contul 466 «Decontări din operațiuni de fiducie» este un cont bifuncțional.
 Soldul creditor al contului reprezintă sume datorate din operațiuni de fiducie, iar soldul debitor, sume reprezentând creanțe din operațiuni de fiducie.
+Contul 467 «Datorii aferente distribuirilor interimare de dividende»
+Cu ajutorul contului 467 «Datorii aferente distribuirilor interimare de dividende» se ține evidența dividendelor primite în urma repartizărilor efectuate, conform legii, în cursul exercițiului financiar și care urmează să se regularizeze ulterior comunicării dividendelor stabilite în baza situațiilor financiare anuale.
+Contul 467 «Datorii aferente distribuirilor interimare de dividende» este un cont de pasiv.
+În creditul contului 467 «Datorii aferente distribuirilor interimare de dividende» se înregistrează suma dividendelor primite în urma repartizărilor interimare de dividende (461).
+În debitul contului 467 «Datorii aferente distribuirilor interimare de dividende» se înregistrează suma dividendelor primite ca urmare a repartizărilor interimare de dividende și regularizate pe seama dividendelor cuvenite în baza situațiilor financiare anuale (461).
+Soldul contului reprezintă sumele primite ca dividende, în urma repartizărilor interimare de dividende efectuate, conform legii, în cursul exercițiului financiar.
 GRUPA 47 "CONTURI DE SUBVENȚII, REGULARIZARE ȘI ASIMILATE"
 Din grupa 47 "Conturi de subvenții, regularizare și asimilate" fac parte:
 Contul 471 "Cheltuieli înregistrate în avans"
@@ -1971,12 +1977,12 @@ Conturile din această grupă sunt conturi de pasiv.
 - sumele reprezentând diminuarea sau anularea ajustărilor pentru pierderea de valoare a conturilor de trezorerie (786).
 Soldul conturilor reprezintă valoarea ajustărilor constituite pentru pierderile de valoare, existente la sfârșitul perioadei.
 CLASA 6 "CONTURI DE CHELTUIELI"
-Din clasa 6 "Conturi de cheltuieli" fac parte următoarele grupe de conturi: 60 "Cheltuieli privind stocurile", 61 "Cheltuieli cu serviciile executate de terți", 62 "Cheltuieli cu alte servicii executate de terți", 63 "Cheltuieli cu alte impozite, taxe și vărsăminte asimilate", 64 "Cheltuieli cu personalul", 65 "Alte cheltuieli de exploatare", 66 "Cheltuieli financiare", 68 "Cheltuieli cu amortizările, provizioanele și ajustările pentru depreciere sau pierdere de valoare" și 69 "Cheltuieli cu impozitul pe profit și alte impozite".
+Din clasa 6 "Conturi de cheltuieli" fac parte următoarele grupe de conturi: 60 "Cheltuieli privind stocurile și alte consumuri", 61 "Cheltuieli cu serviciile executate de terți", 62 "Cheltuieli cu alte servicii executate de terți", 63 "Cheltuieli cu alte impozite, taxe și vărsăminte asimilate", 64 "Cheltuieli cu personalul", 65 "Alte cheltuieli de exploatare", 66 "Cheltuieli financiare", 68 "Cheltuieli cu amortizările, provizioanele și ajustările pentru depreciere sau pierdere de valoare" și 69 "Cheltuieli cu impozitul pe profit și alte impozite".
 Conturile din clasa 6 "Conturi de cheltuieli" sunt conturi cu funcție de activ, cu excepția contului 609 "Reduceri comerciale primite", care are funcție de pasiv.
 Conturile din clasa 6 "Conturi de cheltuieli" pot fi creditate în cursul perioadei, pentru operațiunile în participație, cu sumele transmise pe bază de decont.
 La sfârșitul perioadei, soldul acestor conturi se transferă asupra contului de profit și pierdere (121).
-GRUPA 60 "CHELTUIELI PRIVIND STOCURILE"
-Din grupa 60 "Cheltuieli privind stocurile" fac parte:
+GRUPA 60 "CHELTUIELI PRIVIND STOCURILE ȘI ALTE CONSUMURI"
+Din grupa 60 "Cheltuieli privind stocurile și alte consumuri" fac parte:
 Contul 601 "Cheltuieli cu materiile prime"
 Cu ajutorul acestui cont se ține evidența cheltuielilor cu materiile prime.
 În debitul contului 601 "Cheltuieli cu materiile prime" se înregistrează:
@@ -2002,10 +2008,10 @@ Cu ajutorul acestui cont se ține evidența cheltuielilor privind materialele ne
 - valoarea materialelor nestocate aprovizionate de la furnizori (401, 408);
 - sume în curs de clarificare (473);
 - valoarea materialelor nestocate achitate din avansuri de trezorerie (542).
-Contul 605 "Cheltuieli privind energia și apa"
-Cu ajutorul acestui cont se ține evidența cheltuielilor privind consumurile de energie și apă.
-În debitul contului 605 "Cheltuieli privind energia și apa" se înregistrează:
-- valoarea consumurilor de energie și apă (401, 408, 471, 542);
+Contul 605 «Cheltuieli privind utilitățile»
+Cu ajutorul acestui cont se ține evidența cheltuielilor privind consumurile de energie, apă, gaze naturale și alte utilități.
+În debitul contului 605 «Cheltuieli privind utilitățile» se înregistrează:
+- valoarea consumurilor de energie, apă, gaze naturale și alte utilități (401, 408, 471, 542);
 - sume clarificate trecute pe cheltuieli (473).
 Contul 606 "Cheltuieli privind activele biologice de natura stocurilor"
 Cu ajutorul acestui cont se ține evidența cheltuielilor cu animalele și păsările ieșite din unitate.
@@ -2242,12 +2248,16 @@ Contul 691 "Cheltuieli cu impozitul pe profit"
 Cu ajutorul acestui cont se ține evidența cheltuielilor cu impozitul pe profit.
 În debitul contului 691 "Cheltuieli cu impozitul pe profit" se înregistrează:
 - valoarea impozitului pe profit (441).
+Contul 694 «Cheltuieli cu impozitul pe profit rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit»
+Cu ajutorul acestui cont se ține evidența cheltuielilor cu impozitul pe profit rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit, definit potrivit Codului fiscal.
+În debitul contului 694 «Cheltuieli cu impozitul pe profit rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit» se înregistrează:
+- valoarea impozitului pe profit datorat ca urmare a decontărilor între membrii grupului fiscal în domeniul impozitului pe profit (451 și alte conturi în care urmează să se evidențieze datoriile respective).
 Contul 698 "Cheltuieli cu impozitul pe venit și cu alte impozite care nu apar în elementele de mai sus"
 Cu ajutorul acestui cont se ține evidența cheltuielilor cu impozitul pe venit plătit de microîntreprinderi și a altor impozite, conform reglementărilor emise în acest scop.
 În debitul contului 698 "Cheltuieli cu impozitul pe venit și cu alte impozite care nu apar în elementele de mai sus" se înregistrează:
 - valoarea impozitului pe venitul microîntreprinderilor (441).
 CLASA 7 "CONTURI DE VENITURI"
-Din clasa 7 "Conturi de venituri" fac parte următoarele grupe: 70 "Cifra de afaceri netă", 71 "Venituri aferente costului producției în curs de execuție", 72 "Venituri din producția de imobilizări", 74 "Venituri din subvenții de exploatare", 75 "Alte venituri din exploatare", 76 "Venituri financiare" și 78 "Venituri din provizioane și ajustări pentru depreciere sau pierdere de valoare".
+Din clasa 7 «Conturi de venituri» fac parte următoarele grupe: 70 «Cifra de afaceri netă», 71 «Venituri aferente costului producției în curs de execuție», 72 «Venituri din producția de imobilizări», 74 «Venituri din subvenții de exploatare», 75 «Alte venituri din exploatare», 76 «Venituri financiare», 78 «Venituri din provizioane, amortizări și ajustări pentru depreciere sau pierdere de valoare» și 79 «Venituri din impozitul pe profit
 Conturile din clasa 7 "Conturi de venituri" sunt conturi cu funcție de pasiv. Fac excepție conturile 709 "Reduceri comerciale acordate", care are funcție de activ, și cele din grupa 71 "Venituri aferente costului producției în curs de execuție", care sunt bifuncționale.
 Conturile din clasa 7 "Conturi de venituri" pot fi debitate, în cursul perioadei, cu veniturile realizate din operațiuni de participație transferate coparticipanților.
 La sfârșitul perioadei, soldul acestor conturi se transferă asupra contului de profit și pierdere (121).
@@ -2465,6 +2475,10 @@ Cu ajutorul acestui cont se ține evidența veniturilor financiare din amortizar
 - sumele reprezentând diminuarea sau anularea ajustărilor pentru deprecierea creanțelor - decontări în cadrul grupului și cu acționarii/asociații (495);
 - sumele reprezentând diminuarea sau anularea ajustărilor pentru pierderea de valoare a conturilor de trezorerie (591, 595, 596, 598);
 - valoarea diferențelor favorabile aferente titlurilor de stat achiziționate, amortizate (472).
+Contul 794 «Venituri din impozitul pe profit rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit»
+Cu ajutorul acestui cont se ține evidența veniturilor din impozitul pe profit rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit, definit potrivit Codului fiscal.
+În creditul contului 794 «Venituri din impozitul pe profit rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit» se înregistrează:
+- valoarea impozitului pe profit de recuperat în urma decontărilor între membrii grupului fiscal în domeniul impozitului pe profit (451 și alte conturi în care urmează să se evidențieze creanțele respective).
 CLASA 8 "CONTURI SPECIALE"
 Din clasa 8 "Conturi speciale" fac parte două grupe de conturi: grupa 80 "Conturi în afara bilanțului" și grupa 89 "Bilanț".
 Pentru grupa 80 "Conturi în afara bilanțului" se folosește metoda de înregistrare în partidă simplă, conform căreia înregistrările se fac în debitul și creditul unui singur cont, fără folosirea de conturi corespondente.
@@ -2582,9 +2596,19 @@ Cu ajutorul acestui cont se asigură închiderea tuturor conturilor.
 
 > (la 12-01-2016, Funcțiunea contului 466 de la cap. 16 a fost introdusă de pct. 36 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
 
+> (la 06-01-2023, Funcțiunea contului 467 din Capitolul 16 a fost introdusă de Punctul 13, Articolul I din ORDINUL nr. 4.291 din 20 decembrie 2022, publicat în MONITORUL OFICIAL nr. 18 din 06 ianuarie 2023 )
+
 > (la 19-07-2019, Capitolul 16 a fost completat de Alineatul (2) al art. 8 din ORDINUL nr. 2.493 din 8 iulie 2019, publicat în MONITORUL OFICIAL nr. 596 din 19 iulie 2019 )
 
 > Potrivit art. 13 din ORDINUL nr. 2.493 din 8 iulie 2019, publicat în Monitorul Oficial nr. 596 din 19 iulie 2019, prevederile se aplică începând cu situațiile financiare ale exercițiului financiar al anului 2019.
+
+> (la 06-01-2023, Denumirea grupei 60 a fost modificată de Punctul 10, Articolul I din ORDINUL nr. 4.291 din 20 decembrie 2022, publicat în MONITORUL OFICIAL nr. 18 din 06 ianuarie 2023 )
+
+> (la 06-01-2023, Denumirea grupei 60 a fost modificată de Punctul 10, Articolul I din ORDINUL nr. 4.291 din 20 decembrie 2022, publicat în MONITORUL OFICIAL nr. 18 din 06 ianuarie 2023 )
+
+> (la 06-01-2023, Denumirea grupei 60 a fost modificată de Punctul 10, Articolul I din ORDINUL nr. 4.291 din 20 decembrie 2022, publicat în MONITORUL OFICIAL nr. 18 din 06 ianuarie 2023 )
+
+> (la 06-01-2023, Funcțiunea contului 605 din Capitolul 16 a fost modificată de Punctul 11, Articolul I din ORDINUL nr. 4.291 din 20 decembrie 2022, publicat în MONITORUL OFICIAL nr. 18 din 06 ianuarie 2023 )
 
 > (la 12-01-2016, Funcțiunea contului 651 de la cap. 16 a fost introdusă de pct. 36 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
 
@@ -2595,6 +2619,10 @@ Cu ajutorul acestui cont se asigură închiderea tuturor conturilor.
 > Potrivit art. 13 din ORDINUL nr. 2.493 din 8 iulie 2019, publicat în Monitorul Oficial nr. 596 din 19 iulie 2019, prevederile se aplică începând cu situațiile financiare ale exercițiului financiar al anului 2019.
 
 > (la 12-01-2016, Funcțiunea contului 686 din cap. 16 a fost modificată de pct. 37 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
+
+> (la 06-01-2023, Funcțiunea contului 694 din Capitolul 16 a fost introdusă de Punctul 13, Articolul I din ORDINUL nr. 4.291 din 20 decembrie 2022, publicat în MONITORUL OFICIAL nr. 18 din 06 ianuarie 2023 )
+
+> (la 06-01-2023, Preambulul funcțiunii clasei 7 a fost modificat de Punctul 12, Articolul I din ORDINUL nr. 4.291 din 20 decembrie 2022, publicat în MONITORUL OFICIAL nr. 18 din 06 ianuarie 2023 )
 
 > (la 09-07-2015, Funcțiunea contului 711 din Cap. 16 a fost modificată de art. 9 din ORDINUL nr. 773 din 1 iulie 2015, publicat în MONITORUL OFICIAL nr. 509 din 9 iulie 2015. )
 
@@ -2611,6 +2639,8 @@ Cu ajutorul acestui cont se asigură închiderea tuturor conturilor.
 > Potrivit art. 13 din ORDINUL nr. 2.493 din 8 iulie 2019, publicat în Monitorul Oficial nr. 596 din 19 iulie 2019, prevederile se aplică începând cu situațiile financiare ale exercițiului financiar al anului 2019.
 
 > (la 12-01-2016, Funcțiunea contului 786 din cap. 16 a fost introdusă de pct. 36 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
+
+> (la 06-01-2023, Funcțiunea contului 794 din Capitolul 16 a fost introdusă de Punctul 13, Articolul I din ORDINUL nr. 4.291 din 20 decembrie 2022, publicat în MONITORUL OFICIAL nr. 18 din 06 ianuarie 2023 )
 
 > (la 01-02-2017, Contul 8031 Imobilizări corporale luate cu chirie a fost eliminat de Punctul 15, Articolul 12 ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
 

@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "4.4.3"
 path: ["Capitolul 4","Secțiunea 4.4"]
-since: "2019-07-19"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/215879"
+since: "2023-01-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/263471"
 ---
 
 # Capitolul 4, Secțiunea 4.4, punctul 4.4.3
@@ -118,7 +118,7 @@ b) cheltuieli materiale;
 c) costurile de amenajare a amplasamentului;
 d) costurile inițiale de livrare și manipulare;
 e) costurile de instalare și asamblare;
-f) cheltuieli de proiectare și pentru obținerea autorizațiilor;
+f) cheltuieli de proiectare și pentru obținerea autorizațiilor, în baza documentelor justificative care atestă efectuarea lor în legătură cu activul în cauză;
 g) costurile de testare a funcționării corecte a activului, după deducerea încasărilor nete provenite din vânzarea elementelor produse în timpul aducerii activului la amplasamentul și condiția de funcționare (cum ar fi eșantioanele produse la testarea echipamentului). Din punct de vedere contabil, cheltuielile reprezentând costuri de testare și veniturile menționate mai sus se înregistrează distinct, în funcție de natura acestora, diferența dintre cheltuielile și veniturile respective urmând a fi înregistrată apoi pe seama activului în curs de construcție (articol contabil 231 «Imobilizări corporale în curs de execuție» = 722 «Venituri din producția de imobilizări corporale»);
 h) onorariile profesionale plătite avocaților și experților, precum și comisioanele achitate în legătură cu activul etc.
 (3) Exemple de costuri care nu sunt costuri ale unui element de imobilizări corporale sunt:
@@ -206,6 +206,8 @@ b) sume acordate de Guvern, în schimbul unor imobilizări corporale, de exemplu
 > (la 12-01-2016, Pct. 205 a fost modificat de pct. 12 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
 
 > (la 01-02-2017, Punctul 224 din Sectiunea 4.4 , Capitolul 4 a fost modificat de Punctul 3, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
+
+> (la 06-01-2023, Litera f) din Alineatul (2) , Punctul 226. , Punctul 4.4.3. , Sectiunea 4.4 , Capitolul 4 a fost modificată de Punctul 3, Articolul I din ORDINUL nr. 4.291 din 20 decembrie 2022, publicat în MONITORUL OFICIAL nr. 18 din 06 ianuarie 2023 )
 
 > (la 01-02-2017, Litera g) din Sectiunea 4.4 , Capitolul 4 a fost modificată de Punctul 4, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
 

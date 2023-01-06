@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "314"
 path: ["Capitolul 4","Secțiunea 4.6"]
-since: "2021-10-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/247088"
+since: "2023-01-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/263471"
 ---
 
 # Capitolul 4, Secțiunea 4.6, punctul 314
@@ -110,6 +110,9 @@ Dacă la sfârșitul lunii sau perioadei de raportare, conturile de datorii faț
 (3) În contul 471 "Cheltuieli înregistrate în avans" se înregistrează, de asemenea, achizițiile de certificate de emisii de gaze cu efect de seră și certificate verzi, efectuate în cursul perioadei curente, dar care sunt aferente unei perioade ulterioare, urmând a se recunoaște drept cheltuieli ale perioadelor viitoare în care urmează a se utiliza.
 (4) Onorariile și comisioanele bancare achitate în vederea obținerii de împrumuturi pe termen lung se recunosc pe seama cheltuielilor înregistrate în avans. Cheltuielile în avans urmează să se recunoască la cheltuieli curente eșalonat, pe perioada de rambursare a împrumuturilor respective.
 (5) Prevederile alin. (4) nu se aplică pentru operațiunile în derulare la data trecerii la aplicarea prezentelor reglementări.
+351^1.
+(1) O entitate poate percepe uneori un avans nerambursabil de la client, la începutul contractului sau aproape de această dată (de exemplu, comisioanele de activare din contractele de telecomunicații, comisioanele de constituire din anumite contracte de servicii și onorariile inițiale din unele contracte de furnizare). În această situație entitatea trebuie să stabilească dacă avansul încasat se referă la prestarea unui serviciu într-o perioadă viitoare.
+(2) Dacă avansul încasat reprezintă o plată în avans efectuată de un client pentru servicii care urmează să fie prestate într-o perioadă viitoare, suma corespunzătoare se evidențiază în contul 472 «Venituri înregistrate în avans», urmând a fi recunoscută la venituri atunci când vor fi prestate serviciile respective. În cazul în care avansul nu se referă la servicii viitoare, suma încasată de la client se recunoaște pe seama veniturilor perioadei.
 352. - (1) Operațiunile care nu pot fi înregistrate direct în conturile corespunzătoare, pentru care sunt necesare clarificări ulterioare, se înregistrează, provizoriu, în contul 473 "Decontări din operațiuni în curs de clarificare". Sumele înregistrate în acest cont trebuie clarificate de către entitate într-un termen de cel mult trei luni de la data constatării.
 (2) Entitățile care înregistrează sold la contul 473 "Decontări din operațiuni în curs de clarificare" la sfârșitul exercițiului financiar prezintă în notele explicative informații privind natura operațiunilor în curs de clarificare.
 353. - Pentru deprecierea creanțelor din conturile de clienți, decontări în cadrul grupului și debitori, cu ocazia inventarierii la sfârșitul exercițiului financiar, se reflectă ajustări pentru pierdere de valoare.
@@ -127,3 +130,5 @@ Dacă la sfârșitul lunii sau perioadei de raportare, conturile de datorii faț
 > Potrivit art. III din ORDINUL nr. 1.239 din 4 octombrie 2021, publicat în Monitorul Oficial nr. 1012 din 22 octombrie 2021, prevederile se aplică începând cu situațiile financiare aferente exercițiului financiar al anului 2021.
 
 > (la 01-02-2017, Sectiunea 4.6 din Capitolul 4 a fost completata de Punctul 8, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
+
+> (la 06-01-2023, Sectiunea 4.6 din Capitolul 4 a fost completată de Punctul 5, Articolul I din ORDINUL nr. 4.291 din 20 decembrie 2022, publicat în MONITORUL OFICIAL nr. 18 din 06 ianuarie 2023 )

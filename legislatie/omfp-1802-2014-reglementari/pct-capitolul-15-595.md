@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "595"
 path: ["Capitolul 15"]
-since: "2018-07-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/202487"
+since: "2023-01-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/263471"
 ---
 
 # Capitolul 15, punctul 595
@@ -418,7 +418,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/202487"
 | 596 | Ajustări pentru pierderea de valoare a obligațiunilor | 596 | Ajustări pentru pierderea de valoare a obligațiunilor |
 | 598 | Ajustări pentru pierderea de valoare a altor investiții pe termen scurt și creanțe asimilate | 598 | Ajustări pentru pierderea de valoare a altor investiții pe termen scurt și creanțe asimilate |
 | CLASA 6 - CONTURI DE CHELTUIELI |  |  |  |
-| GRUPA 60 - CHELTUIELI PRIVIND STOCURILE |  |  |  |
+| GRUPA 60 - CHELTUIELI PRIVIND STOCURILE ȘI ALTE CONSUMURI |  |  |  |
 | 601 | Cheltuieli cu materiile prime | 601 | Cheltuieli cu materiile prime |
 | 602 | Cheltuieli cu materialele consumabile | 602 | Cheltuieli cu materialele consumabile |
 | 6021 | Cheltuieli cu materialele auxiliare | 6021 | Cheltuieli cu materialele auxiliare |
@@ -430,7 +430,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/202487"
 | 6028 | Cheltuieli privind alte materiale consumabile | 6028 | Cheltuieli privind alte materiale consumabile |
 | 603 | Cheltuieli privind materialele de natura obiectelor de inventar | 603 | Cheltuieli privind materialele de natura obiectelor de inventar |
 | 604 | Cheltuieli privind materialele nestocate | 604 | Cheltuieli privind materialele nestocate |
-| 605 | Cheltuieli privind energia și apa | 605 | Cheltuieli privind energia și apa |
+| 605 | Cheltuieli privind utilitățile | 605 | Cheltuieli privind utilitățile |
 | 606 | Cheltuieli privind activele biologice de natura stocurilor | 606 | Cheltuieli privind animalele și păsările |
 | 607 | Cheltuieli privind mărfurile | 607 | Cheltuieli privind mărfurile |
 | 608 | Cheltuieli privind ambalajele | 608 | Cheltuieli privind ambalajele |
@@ -627,4 +627,4 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/202487"
 
 ## Note
 
-> (la 18-07-2018, Denumirea contului 441 din Tabelul de la capitolul 15 a fost modificată de Punctul 1, Articolul 8 din ORDINUL nr. 2.531 din 11 iulie 2018, publicat în MONITORUL OFICIAL nr. 623 din 18 iulie 2018 )
+> (la 06-01-2023, Tabelul din Capitolul 15 a fost modificat de Punctul 10, Articolul I din ORDINUL nr. 4.291 din 20 decembrie 2022, publicat în MONITORUL OFICIAL nr. 18 din 06 ianuarie 2023 )

@@ -2,14 +2,14 @@
 code: "omfp-1802-2014-reglementari"
 title: "Reglementările contabile privind situațiile financiare"
 act: "OMFP nr. 1802/2014, reglementări"
-consolidation: "2023-01-01"
-document_id: 260056
-source: "https://legislatie.just.ro/Public/DetaliiDocument/260056"
+consolidation: "2023-01-06"
+document_id: 263471
+source: "https://legislatie.just.ro/Public/DetaliiDocument/263471"
 ---
 
 # Reglementările contabile privind situațiile financiare
 
-OMFP nr. 1802/2014, reglementări, consolidated form in force from 2023-01-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/260056
+OMFP nr. 1802/2014, reglementări, consolidated form in force from 2023-01-06. Source: https://legislatie.just.ro/Public/DetaliiDocument/263471
 
 - [Capitolul 1, punctul 1](pct-capitolul-1-1.md)
 - [Capitolul 1, punctul 2](pct-capitolul-1-2.md)
@@ -67,6 +67,7 @@ OMFP nr. 1802/2014, reglementări, consolidated form in force from 2023-01-01. S
 - [Capitolul 3, Secțiunea 3.1, punctul 79](pct-capitolul-3-sectiunea-3-1-79.md)
 - [Capitolul 3, Secțiunea 3.1, punctul 80](pct-capitolul-3-sectiunea-3-1-80.md)
 - [Capitolul 3, Secțiunea 3.1, punctul 80^1](pct-capitolul-3-sectiunea-3-1-80_1.md)
+- [Capitolul 3, Secțiunea 3.1, punctul 80^2](pct-capitolul-3-sectiunea-3-1-80_2.md)
 - [Capitolul 3, Secțiunea 3.2, punctul 82](pct-capitolul-3-sectiunea-3-2-82.md)
 - [Capitolul 3, Secțiunea 3.2, punctul 83](pct-capitolul-3-sectiunea-3-2-83.md)
 - [Capitolul 3, Secțiunea 3.2, punctul 84](pct-capitolul-3-sectiunea-3-2-84.md)
@@ -116,6 +117,7 @@ OMFP nr. 1802/2014, reglementări, consolidated form in force from 2023-01-01. S
 - [Capitolul 4, Secțiunea 4.6, punctul 309](pct-capitolul-4-sectiunea-4-6-309.md)
 - [Capitolul 4, Secțiunea 4.6, punctul 310](pct-capitolul-4-sectiunea-4-6-310.md)
 - [Capitolul 4, Secțiunea 4.6, punctul 311](pct-capitolul-4-sectiunea-4-6-311.md)
+- [Capitolul 4, Secțiunea 4.6, punctul 311^1](pct-capitolul-4-sectiunea-4-6-311_1.md)
 - [Capitolul 4, Secțiunea 4.6, punctul 312](pct-capitolul-4-sectiunea-4-6-312.md)
 - [Capitolul 4, Secțiunea 4.6, punctul 313](pct-capitolul-4-sectiunea-4-6-313.md)
 - [Capitolul 4, Secțiunea 4.6, punctul 314](pct-capitolul-4-sectiunea-4-6-314.md)
@@ -178,6 +180,7 @@ OMFP nr. 1802/2014, reglementări, consolidated form in force from 2023-01-01. S
 - [Capitolul 4, Secțiunea 4.17, punctul 429](pct-capitolul-4-sectiunea-4-17-429.md)
 - [Capitolul 4, Secțiunea 4.17, punctul 430](pct-capitolul-4-sectiunea-4-17-430.md)
 - [Capitolul 4, Secțiunea 4.17, punctul 4.17.1](pct-capitolul-4-sectiunea-4-17-4-17-1.md)
+- [Capitolul 4, Secțiunea 4.17, punctul 4.17.1^1](pct-capitolul-4-sectiunea-4-17-4-17-1_1.md)
 - [Capitolul 4, Secțiunea 4.17, punctul 4.17.2](pct-capitolul-4-sectiunea-4-17-4-17-2.md)
 - [Capitolul 4, Secțiunea 4.17, punctul 449](pct-capitolul-4-sectiunea-4-17-449.md)
 - [Capitolul 4, Secțiunea 4.17, punctul 450](pct-capitolul-4-sectiunea-4-17-450.md)

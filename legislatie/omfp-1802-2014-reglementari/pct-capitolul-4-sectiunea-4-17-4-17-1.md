@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "4.17.1"
 path: ["Capitolul 4","Secțiunea 4.17"]
-since: "2022-01-10"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/249623"
+since: "2023-01-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/263471"
 ---
 
 # Capitolul 4, Secțiunea 4.17, punctul 4.17.1
@@ -19,6 +19,12 @@ Venituri
 432^2.
 (1) O entitate care acționează în nume propriu își poate îndeplini obligația de executare pentru a furniza chiar ea un bun sau un serviciu specificat sau poate angaja o altă parte (de exemplu, un subcontractant) pentru a îndeplini o obligație de executare parțial sau în întregime în numele său.
 (2) O entitate care acționează în nume propriu recunoaște venituri la valoarea corespunzătoare bunurilor sau serviciilor transferate.
+432^3.
+(1) Exemple de indicatori ai faptului că o entitate acționează în nume propriu, fără ca aceștia să fie limitativi, sunt următorii:
+a) entitatea este responsabilul principal pentru îndeplinirea contractului, aspect care include responsabilitatea pentru acceptabilitatea bunului sau serviciului specificat (de exemplu, responsabilitatea principală pentru ca bunul sau serviciul să îndeplinească specificațiile clientului);
+b) entitatea are un risc legat de stocuri înainte sau după ce bunurile specificate au fost transferate către un client (de exemplu, dacă clientul are un drept de retur). Astfel, dacă entitatea obține sau se angajează să obțină bunul sau serviciul specificat contractual, aceasta poate indica că entitatea are capacitatea de a direcționa utilizarea bunului sau serviciului și de a obține, în esență, toate beneficiile rămase din acesta, înainte ca bunul sau serviciul să fie transferat clientului;
+c) entitatea are libertatea de a stabili prețul pentru bunul sau serviciul specificat. Stabilirea prețului pe care îl plătește clientul pentru bunul sau serviciul specificat poate indica că entitatea are capacitatea de a direcționa utilizarea acelui bun sau serviciu și de a obține, în esență, toate beneficiile rămase din acesta. Totuși, în unele cazuri, un intermediar poate avea o anumită flexibilitate în stabilirea prețurilor, pentru a genera venituri suplimentare din serviciul său de a aranja ca bunuri sau servicii să fie furnizate clienților de către alte părți.
+(2) Dacă o altă entitate își asumă obligațiile de executare și drepturile prevăzute în contract, astfel încât entitatea nu mai este obligată să transfere clientului bunul sau serviciul contractat (adică entitatea nu mai acționează în nume propriu), entitatea nu trebuie să recunoască venituri. În acest caz, entitatea trebuie să analizeze dacă o altă entitate își asumă drepturile și obligațiile prevăzute în contract, astfel încât entitatea nu mai este obligată să transfere clientului bunurile sau serviciile pentru care s-a angajat. În acest caz, entitatea nu mai acționează în nume propriu și, ca urmare, nu trebuie să recunoască venituri pentru acele bunuri sau servicii. În schimb, ea trebuie să stabilească dacă acționează în calitate de intermediar și să recunoască în mod corespunzător veniturile aferente.
 433. - Suma veniturilor rezultate dintr-o tranzacție este determinată, de obicei, printr-un acord între vânzătorul și cumpărătorul/utilizatorul activului, ținând cont de suma oricăror reduceri comerciale.
 434. - Contabilitatea veniturilor se ține pe feluri de venituri, după natura lor, astfel:
 a) venituri din exploatare; și
@@ -85,5 +91,7 @@ c) dividendele se recunosc atunci când este stabilit dreptul acționarului de a
 > (la 10-01-2022, Punctul 4.17.1. din Sectiunea 4.17 , Capitolul 4 a fost completat de Punctul 5, Articolul I din ORDINUL nr. 1.592 din 29 decembrie 2021, publicat în MONITORUL OFICIAL nr. 28 din 10 ianuarie 2022 )
 
 > (la 10-01-2022, Punctul 4.17.1. din Sectiunea 4.17 , Capitolul 4 a fost completat de Punctul 5, Articolul I din ORDINUL nr. 1.592 din 29 decembrie 2021, publicat în MONITORUL OFICIAL nr. 28 din 10 ianuarie 2022 )
+
+> (la 06-01-2023, Punctul 4.17.1. din Sectiunea 4.17 , Capitolul 4 a fost completat de Punctul 7, Articolul I din ORDINUL nr. 4.291 din 20 decembrie 2022, publicat în MONITORUL OFICIAL nr. 18 din 06 ianuarie 2023 )
 
 > (la 12-01-2016, Alin. (4) al pct. 438 a fost modificat de pct. 24 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
