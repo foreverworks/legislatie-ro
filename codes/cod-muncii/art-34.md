@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "34"
 path: ["Titlul II","Capitolul I"]
-since: "2022-05-26"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/255199"
+since: "2023-01-14"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/263512"
 ---
 
 # Articolul 34
@@ -17,7 +17,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/255199"
 (5^1) Registrul general de evidență a salariaților este accesibil online pentru salariați/foști salariați, în privința datelor care îi privesc. Dreptul de acces se limitează la vizualizarea, descărcarea și tipărirea acestor date, precum și la generarea online și descărcarea unui extras din registru.
 (5^2) Vechimea în muncă și/sau în specialitate poate fi dovedită și cu extrasul prevăzut la alin. (5^1), în condițiile stabilite prin hotărâre a Guvernului.
 (6) În cazul încetării activității angajatorului, registrul general de evidență a salariaților se depune la autoritatea publică competentă, potrivit legii, în a cărei rază teritorială se află sediul sau domiciliul angajatorului, după caz.
-(6^1) În cazul în care angajatorul se află în procedură de insolvență, faliment sau lichidare conform prevederilor legale în vigoare, administratorul judiciar sau, după caz, lichidatorul judiciar este obligat să elibereze salariaților un document care să ateste activitatea desfășurată de aceștia, conform prevederilor alin. (5), să înceteze și să transmită în registrul general de evidență a salariaților încetarea contractelor individuale de muncă.
+(6^1) În cazul în care angajatorul se află în procedură de insolvență, faliment sau lichidare conform prevederilor legale în vigoare, administratorul judiciar sau, după caz, lichidatorul judiciar este obligat să elibereze salariaților, în termen de maximum 60 de zile calendaristice, un document care să ateste activitatea desfășurată de aceștia, conform prevederilor alin. (5), să înceteze și să transmită în registrul general de evidență a salariaților încetarea contractelor individuale de muncă.
 (7) Metodologia de întocmire a registrului general de evidență a salariaților, înregistrările care se efectuează, condițiile privind accesul online al salariaților sau al foștilor salariați la datele din registru, inclusiv condițiile privind dovada vechimii în muncă și/sau în specialitate potrivit alin. (5^2), precum și orice alte elemente în legătură cu întocmirea acestora se stabilesc prin hotărâre a Guvernului.
 
 ## Note
@@ -28,7 +28,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/255199"
 
 > (la 26-05-2022, Articolul 34 din Capitolul I , Titlul II a fost completat de Punctul 2, Articolul I din LEGEA nr. 144 din 20 mai 2022, publicată în MONITORUL OFICIAL nr. 502 din 23 mai 2022 )
 
-> (la 16-05-2021, Articolul 34 , Capitolul I , Titlul II a fost completat de ARTICOLUL UNIC din LEGEA nr. 138 din 13 mai 2021, publicată în MONITORUL OFICIAL nr. 501 din 13 mai 2021 )
+> (la 14-01-2023, Alineatul (6^1) din Articolul 34 , Capitolul I , Titlul II a fost modificat de Punctul 1, Articolul II din LEGEA nr. 26 din 10 ianuarie 2023, publicată în MONITORUL OFICIAL nr. 30 din 11 ianuarie 2023 )
 
 > (la 26-05-2022, Alineatul (7) din Articolul 34 , Capitolul I , Titlul II a fost modificat de Punctul 3, Articolul I din LEGEA nr. 144 din 20 mai 2022, publicată în MONITORUL OFICIAL nr. 502 din 23 mai 2022 )
 
