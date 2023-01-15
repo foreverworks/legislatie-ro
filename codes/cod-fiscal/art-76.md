@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "76"
 path: ["Titlul IV","Capitolul III"]
-since: "2023-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/262796"
+since: "2023-01-15"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/263527"
 ---
 
 # Articolul 76 - Definirea veniturilor din salarii și asimilate salariilor
@@ -98,6 +98,7 @@ d) contravaloarea serviciilor turistice și/sau de tratament, inclusiv transport
 e) contribuțiile la un fond de pensii facultative potrivit Legii nr. 204/2006, cu modificările și completările ulterioare, și cele reprezentând contribuții la scheme de pensii facultative, calificate astfel în conformitate cu legislația privind pensiile facultative de către Autoritatea de Supraveghere Financiară, administrate de către entități autorizate stabilite în state membre ale Uniunii Europene sau aparținând Spațiului Economic European, suportate de angajator pentru angajații proprii, în limita a 400 euro anual pentru fiecare persoană;
 f) primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament, suportate de angajator pentru angajații proprii, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro, pentru fiecare persoană;
 g) sumele acordate angajaților care desfășoară activități în regim de telemuncă pentru susținerea cheltuielilor cu utilitățile la locul în care angajații își desfășoară activitatea, precum electricitate, încălzire, apă și abonamentul de date, și achiziția mobilierului și a echipamentelor de birou, în limitele stabilite de angajator prin contractul de muncă sau regulamentul intern, în limita unui plafon lunar de 400 lei corespunzător numărului de zile din luna în care persoana fizică desfășoară activitate în regim de telemuncă. Sumele sunt acordate fără necesitatea de prezentare a documentelor justificative.
+h) contravaloarea abonamentelor pentru utilizarea facilităților sportive în vederea practicării sportului și educației fizice cu scop de întreținere, profilactic sau terapeutic oferite de furnizori ale căror activități sunt încadrate la codurile CAEN 9311, 9312 sau 9313, precum și contravaloarea abonamentelor, oferite de același furnizor care acționează în nume propriu sau în calitate de intermediar, ce includ atât servicii medicale, cât și dreptul de a utiliza facilitățile sportive, în vederea practicării sportului și educației fizice cu scop de întreținere, profilactic sau terapeutic, suportate de angajator pentru angajații proprii, în limita echivalentului în lei a 400 euro anual pentru fiecare persoană.
 (4^2) Ordinea în care veniturile prevăzute la alin. (4^1) se includ în plafonul lunar de cel mult 33% din salariul de bază corespunzător locului de muncă ocupat sau din solda lunară/salariul lunar acordată/acordat potrivit legii se stabilește de angajator.
 (5) Avantajele primite în bani și în natură și imputate salariatului în cauză nu se impozitează.
 (6) Indemnizațiile și orice alte sume de aceeași natură, impozabile, primite pe perioada delegării în altă localitate, în România și în străinătate, se consideră venituri aferente lunii în care se aprobă decontul. Impozitul se calculează și se reține prin cumularea cu veniturile din salarii și asimilate salariilor aferente lunii respective, iar plata impozitului la bugetul de stat se efectuează lunar sau trimestrial, potrivit prevederilor art. 80 și 82, după caz.
@@ -186,6 +187,10 @@ g) sumele acordate angajaților care desfășoară activități în regim de tel
 > (la 18-07-2022, Litera y) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 38, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
 > (la 18-11-2020, Litera v) a alin. (4) din Articolul 76 , Capitolul III , Titlul IV a fost înlocuită cu litera x) din același alineat de RECTIFICAREA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1101 din 18 noiembrie 2020 )
+
+> (la 15-01-2023, Alineatul (4^1) din Articolul 76 , Capitolul III , Titlul IV a fost completat de Punctul 2, Articolul I din LEGEA nr. 34 din 11 ianuarie 2023, publicată în MONITORUL OFICIAL nr. 36 din 12 ianuarie 2023 )
+
+> Potrivit literei b) a articolului II din LEGEA nr. 34 din 11 ianuarie 2023, publicată în MONITORUL OFICIAL nr. 36 din 12 ianuarie 2023, prevederile pct. 2 se aplică începând cu veniturile aferente lunii următoare publicării prezentei legi în Monitorul Oficial al României, Partea I.
 
 > (la 01-01-2023, Articolul 76 , Capitolul III , Titlul IV a fost completat de Punctul 39, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, cu modificările aduse de pct. 1 al art. LIV, Cap. II din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 9 decembrie 2022 )
 

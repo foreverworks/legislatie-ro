@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "78"
 path: ["Titlul IV","Capitolul III"]
-since: "2023-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/262796"
+since: "2023-01-15"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/263527"
 ---
 
 # Articolul 78 - Determinarea impozitului pe veniturile din salarii și asimilate salariilor
@@ -16,6 +16,7 @@ a) la locul unde se află funcția de bază, prin aplicarea cotei de 10% asupra 
 (ii) cotizația sindicală plătită în luna respectivă, potrivit legii;
 (iii) contribuțiile la fondurile de pensii facultative potrivit Legii nr. 204/2006, cu modificările și completările ulterioare, și cele la scheme de pensii facultative, calificate astfel în conformitate cu legislația privind pensiile facultative de către Autoritatea de Supraveghere Financiară, administrate de către entități autorizate stabilite în state membre ale Uniunii Europene sau aparținând Spațiului Economic European, suportate de angajați, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro;
 (iv) primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament, suportate de angajați, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro. Contractul de asigurare, respectiv abonamentul vizează servicii medicale furnizate angajatului și/sau oricărei persoane aflate în întreținerea sa, așa cum este definită la art. 77 alin. (5);
+(v) contravaloarea abonamentelor pentru utilizarea facilităților sportive în vederea practicării sportului și educației fizice cu scop de întreținere, profilactic sau terapeutic oferite de furnizori ale căror activități sunt încadrate la codurile CAEN 9311, 9312 sau 9313, precum și contravaloarea abonamentelor, oferite de același furnizor care acționează în nume propriu sau în calitate de intermediar, ce includ atât servicii medicale, cât și dreptul de a utiliza facilitățile sportive, în vederea practicării sportului și educației fizice cu scop de întreținere, profilactic sau terapeutic, suportate de angajați, în limita echivalentului în lei a 400 euro anual. Abonamentul vizează servicii furnizate angajatului și/sau oricărei persoane aflate în întreținerea sa, așa cum este definită la art. 77 alin. (3), în limita aceluiași plafon, indiferent de numărul de persoane.
 b) pentru veniturile obținute în celelalte cazuri, prin aplicarea cotei de 10% asupra bazei de calcul determinate ca diferență între venitul brut și contribuțiile sociale obligatorii aferente unei luni, datorate potrivit legii în România sau în conformitate cu instrumentele juridice internaționale la care România este parte, precum și, după caz, a contribuției individuale la bugetul de stat datorate potrivit legii, pe fiecare loc de realizare a acestora.
 (2^1) În cazul avantajelor în bani și/sau în natură primite de la terți ca urmare a prevederilor contractului individual de muncă, a unui raport de serviciu, act de detașare sau a unui statut special prevăzut de lege ori a unei relații contractuale între părți, după caz, obligația de calcul, reținere, plată și declarare a impozitului revine, după cum urmează:
 a) angajatorului rezident fiscal român, când avantajele în bani și/sau în natură sunt acordate de alte entități decât acesta și plata se efectuează prin intermediul angajatorului;
@@ -33,9 +34,13 @@ b) plătitorilor de venituri rezidenți fiscali români, când avantajele în ba
 
 > (la 24-12-2020, Litera (ii) din Alineatul (2) , Articolul 78 , Capitolul III , Titlul IV a fost modificată de Punctul 42, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
-> (la 01-01-2023, Punctul (iv) din Alineatul (2) , Articolul 78 , Capitolul III , Titlul IV a fost modificat de Punctul 41, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
+> (la 01-01-2023, Punctul (iv) din Litera a), Alineatul (2), Articolul 78, Capitolul III , Titlul IV a fost modificat de Punctul 41, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
 > Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 41 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
+
+> (la 15-01-2023, Litera a) a alineatului (2) din Articolul 78 , Capitolul III , Titlul IV a fost completată de Punctul 3, Articolul I din LEGEA nr. 34 din 11 ianuarie 2023, publicată în MONITORUL OFICIAL nr. 36 din 12 ianuarie 2023 )
+
+> Potrivit literei b) a articolului II din LEGEA nr. 34 din 11 ianuarie 2023, publicată în MONITORUL OFICIAL nr. 36 din 12 ianuarie 2023, prevederile pct. 3 se aplică începând cu veniturile aferente lunii următoare publicării prezentei legi în Monitorul Oficial al României, Partea I.
 
 > (la 01-01-2018, Litera b) din Alineatul (2) , Articolul 78 , Capitolul III , Titlul IV a fost modificată de Punctul 23, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
 

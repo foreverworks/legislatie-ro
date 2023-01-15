@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "68"
 path: ["Titlul IV","Capitolul II"]
-since: "2021-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
+since: "2023-01-15"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/263527"
 ---
 
 # Articolul 68 - Reguli generale de stabilire a venitului net anual din activități independente, determinat în sistem real, pe baza datelor din contabilitate
@@ -58,6 +58,7 @@ n) dobânzi aferente împrumuturilor de la persoane fizice și juridice, altele 
 o) cheltuielile efectuate de utilizator, reprezentând chiria - rata de leasing - în cazul contractelor de leasing operațional, respectiv cheltuielile cu amortizarea și dobânzile pentru contractele de leasing financiar, stabilite în conformitate cu prevederile privind operațiunile de leasing și societățile de leasing;
 p) cotizații plătite la asociațiile profesionale în limita a 4.000 euro anual;
 q) cheltuielile reprezentând contribuțiile profesionale obligatorii datorate, potrivit legii, organizațiilor profesionale din care fac parte contribuabilii, în limita a 5% din venitul brut realizat.
+r) contravaloarea abonamentelor pentru utilizarea facilităților sportive în vederea practicării sportului și educației fizice cu scop de întreținere, profilactic sau terapeutic oferite de furnizori ale căror activități sunt încadrate la codurile CAEN 9311, 9312 sau 9313, plătite în scopul personal al contribuabilului, indiferent dacă activitatea se desfășoară individual sau într-o formă de asociere, precum și contravaloarea abonamentelor, oferite de același furnizor care acționează în nume propriu sau în calitate de intermediar, ce includ atât servicii medicale, cât și dreptul de a utiliza facilitățile sportive, în vederea practicării sportului și educației fizice cu scop de întreținere, profilactic sau terapeutic, plătite în scopul personal al contribuabilului, indiferent dacă activitatea se desfășoară individual sau într-o formă de asociere, în limita echivalentului în lei a 400 euro anual pentru fiecare persoană.
 (6) Baza de calcul se determină ca diferență între venitul brut și cheltuielile deductibile, altele decât cheltuielile de sponsorizare, mecenat, pentru acordarea de burse private, cheltuielile de protocol.
 (7) Nu sunt cheltuieli deductibile:
 a) sumele sau bunurile utilizate de contribuabil pentru uzul personal sau al familiei sale;
@@ -108,6 +109,10 @@ c) în venitul brut al activității care urmează să se transforme/schimbe se 
 > (la 01-01-2018, Litera k) din Alineatul (5) , Articolul 68 , Capitolul II , Titlul IV a fost modificată de Punctul 17, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
 
 > (la 23-03-2018, Litera l) din Alineatul (5) , Articolul 68 , Capitolul II , Titlul IV a fost abrogată de Punctul 8, Articolul I din ORDONANȚA DE URGENȚĂ nr. 18 din 15 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
+
+> (la 15-01-2023, Alineatul (5) din Articolul 68 , Capitolul II , Titlul IV a fost completat de Punctul 1, Articolul I din LEGEA nr. 34 din 11 ianuarie 2023, publicată în MONITORUL OFICIAL nr. 36 din 12 ianuarie 2023 )
+
+> Potrivit literei a) a articolului II din LEGEA nr. 34 din 11 ianuarie 2023, publicată în MONITORUL OFICIAL nr. 36 din 12 ianuarie 2023, prevederile pct. 1 se aplică sumelor plătite începând cu data intrării în vigoare a prezentei legi.
 
 > (la 26-03-2018, Litera d) din Alineatul (7) , Articolul 68 , Capitolul II , Titlul IV a fost modificată de Punctul 3, Articolul I din LEGEA nr. 72 din 22 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
 
