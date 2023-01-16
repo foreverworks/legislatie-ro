@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2023-01-15"
-document_id: 263527
-source: "https://legislatie.just.ro/Public/DetaliiDocument/263527"
+consolidation: "2023-01-16"
+document_id: 263547
+source: "https://legislatie.just.ro/Public/DetaliiDocument/263547"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2023-01-15. Source: https://legislatie.just.ro/Public/DetaliiDocument/263527
+Legea nr. 227/2015, consolidated form in force from 2023-01-16. Source: https://legislatie.just.ro/Public/DetaliiDocument/263547
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -486,7 +486,7 @@ Legea nr. 227/2015, consolidated form in force from 2023-01-15. Source: https://
 - [Articolul 408 - Încheierea deplasării produselor accizabile în regim suspensiv de accize](art-408.md)
 - [Articolul 409 - Structura și conținutul informațiilor](art-409.md)
 - [Articolul 410 - Proceduri simplificate](art-410.md)
-- [Articolul 411](art-411.md)
+- [Articolul 411 - Deplasarea unui produs accizabil în regim suspensiv după ce a fost pus în liberă circulație în procedură vamală simplificată](art-411.md)
 - [Articolul 412 - Nereguli și abateri](art-412.md)
 - [Articolul 413 - Persoane fizice](art-413.md)
 - [Articolul 414 - Produse accizabile eliberate pentru consum într-un stat membru, deținute în scopuri comerciale în România](art-414.md)
