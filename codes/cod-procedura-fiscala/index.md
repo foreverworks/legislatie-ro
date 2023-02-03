@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2022-12-29"
-document_id: 262777
-source: "https://legislatie.just.ro/Public/DetaliiDocument/262777"
+consolidation: "2023-02-03"
+document_id: 264153
+source: "https://legislatie.just.ro/Public/DetaliiDocument/264153"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2022-12-29. Source: https://legislatie.just.ro/Public/DetaliiDocument/262777
+Legea nr. 207/2015, consolidated form in force from 2023-02-03. Source: https://legislatie.just.ro/Public/DetaliiDocument/264153
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
@@ -353,6 +353,7 @@ Legea nr. 207/2015, consolidated form in force from 2022-12-29. Source: https://
 - [Articolul 286 - Definiții](art-286.md)
 - [Articolul 287 - Autoritatea competentă din România](art-287.md)
 - [Articolul 288 - Procedura aplicabilă schimbului de informații la cerere](art-288.md)
+- [Articolul 288^1 - Relevanța previzibilă](art-288_1.md)
 - [Articolul 289 - Anchete administrative](art-289.md)
 - [Articolul 290 - Termene pentru schimbul de informații la cerere](art-290.md)
 - [Articolul 291 - Sfera de aplicare și condițiile schimbului automat obligatoriu de informații](art-291.md)
@@ -360,10 +361,12 @@ Legea nr. 207/2015, consolidated form in force from 2022-12-29. Source: https://
 - [Articolul 291^2 - Statistici privind schimburile automate](art-291_2.md)
 - [Articolul 291^3 - Domeniul de aplicare și condițiile schimbului automat obligatoriu de informații cu privire la raportul pentru fiecare țară în parte](art-291_3.md)
 - [Articolul 291^4 - Domeniul de aplicare și condițiile schimbului automat obligatoriu de informații cu privire la aranjamentele transfrontaliere care fac obiectul raportării](art-291_4.md)
+- [Articolul 291^5 - Domeniul de aplicare și condițiile schimbului automat obligatoriu de informații raportate de Operatorii de platforme](art-291_5.md)
 - [Articolul 292 - Sfera de aplicare și condițiile schimbului spontan de informații](art-292.md)
 - [Articolul 293 - Termene pentru schimbul spontan de informații](art-293.md)
 - [Articolul 294 - Sfera de aplicare și condiții](art-294.md)
 - [Articolul 295 - Controale simultane](art-295.md)
+- [Articolul 295^1 - Controale comune](art-295_1.md)
 - [Articolul 296 - Cereri de notificare](art-296.md)
 - [Articolul 297 - Condiții](art-297.md)
 - [Articolul 298 - Sfera de aplicare și condiții](art-298.md)
@@ -432,3 +435,4 @@ Legea nr. 207/2015, consolidated form in force from 2022-12-29. Source: https://
 - [Anexa nr. 2](anexa-nr-2.md)
 - [Anexa nr. 3](anexa-nr-3.md)
 - [Anexa nr. 4](anexa-nr-4.md)
+- [Anexa nr. 5](anexa-nr-5.md)
