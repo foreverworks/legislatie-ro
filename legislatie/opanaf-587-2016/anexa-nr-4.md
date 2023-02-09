@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 4"
 path: []
-since: "2023-01-20"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/264075"
+since: "2023-02-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/264237"
 ---
 
 # Anexa nr. 4
@@ -65,6 +65,7 @@ i) anual, cel mai târziu până la data de 31 martie a fiecărui an pentru obli
 j) până la data de 25 a lunii următoare celei în care titularii care desfășoară operațiuni petroliere offshore au primit raportul de evaluare, pentru obligațiile de plată reprezentând despăgubiri acordate pentru toate pagubele cauzate prin exercitarea dreptului de trecere.
 k) abrogată;
 l) până la data de 25 inclusiv a lunii următoare celei în care organizatorul de jocuri de noroc sau, după caz, prestatorul serviciilor de publicitate a încheiat un contract de publicitate. În cazul contractelor care prevăd plăți periodice către prestator, declarația se depune până în ultima zi a lunii în care este scadentă rata contractuală periodică.
+m) anual, până la data de 25 iunie inclusiv a anului următor sau până la data de 25 a celei de-a șasea luni inclusiv, de la închiderea anului fiscal modificat/exercițiului financiar diferit, pentru contribuția de solidaritate datorată potrivit Ordonanței de urgență a Guvernului nr. 186/2022 privind unele măsuri de punere în aplicare a Regulamentului (UE) 2022/1.854 al Consiliului din 6 octombrie 2022 privind o intervenție de urgență pentru abordarea problemei prețurilor ridicate la energie.
 1.4. Semestrial, pentru obligațiile de plată reprezentând:
 a) impozitul specific unor activități, respectiv până la data de 25 inclusiv a lunii următoare semestrului, conform prevederilor Legii nr. 170/2016, cu modificările și completările ulterioare. Pe perioada aplicării prevederilor art. I din Ordonanța de urgență a Guvernului nr. 153/2020, pentru plătitorii de impozit specific unor activități, prin derogare de la prevederile art. 8 din Legea nr. 170/2016, cu modificările și completările ulterioare, termenul pentru depunerea declarației aferente semestrului II este până la data de 25 iunie inclusiv a anului următor;
 b) redevența obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase, datorată potrivit Legii minelor nr. 85/2003, cu modificările și completările ulterioare, și redevența obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului, reprezentând terenuri cu destinație agricolă, datorată potrivit Ordonanței de urgență a Guvernului nr. 57/2019 privind Codul administrativ, cu modificările și completările ulterioare.
@@ -129,7 +130,7 @@ Rândul 2 "Suma de plată" - se înscrie suma de la rândul 1.
 3.1.9. Abrogat.
 3.1.10. Prin excepție de la subpct. 3.1.1 și 3.1.2, pentru pozițiile 1-3 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, contribuabilii pot completa rândul 1 «Suma datorată» în conformitate cu prevederile art. VIII din Ordonanța de urgență a Guvernului nr. 29/2020 privind unele măsuri economice și fiscal-bugetare.
 3.1.11. Abrogat.
-3.2. Tabelul de la pct. II «Impozite, taxe și alte obligații care nu se plătesc în contul unic» din anexa nr. 1 la ordin se completează pentru declararea obligațiilor de plată prevăzute la pozițiile 11, 25-27, 29-51, 57-63, 65-71, 74-77, 80-87 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin;
+3.2. Tabelul de la pct. II «Impozite, taxe și alte obligații care nu se plătesc în contul unic» din anexa nr. 1 la ordin se completează pentru declararea obligațiilor de plată prevăzute la pozițiile 11, 25-27, 29-51, 57-63, 65-71, 74-77, 80-88 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin.
 Rândul 1 "Suma datorată" - se înscrie suma reprezentând impozitul/taxa/contribuția datorat/datorată în perioada de raportare, conform legii.
 Rândul 2 "Suma deductibilă/datorată anterior" - se înscrie suma reprezentând suma deductibilă sau suma datorată anterior potrivit legii.
 Rândul 3 "Suma de plată" - se înscrie suma de la rândul 1 sau diferența dintre suma înscrisă la rândul 1 și suma înscrisă la rândul 2, după caz.
@@ -228,6 +229,8 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 
 > (la 12-09-2022, Litera l) din Punctul 1.3. , Capitolul I. , Anexa nr. 4 a fost modificată de Litera a), Punctul 3, Articolul I din ORDINUL nr. 1.635 din 12 septembrie 2022, publicat în MONITORUL OFICIAL nr. 897 din 12 septembrie 2022 )
 
+> (la 09-02-2023, Punctul 1.3. din Capitolul I. , Anexa nr. 4 a fost completat de Litera a), Punctul 2, Articolul I din ORDINUL nr. 172 din 8 februarie 2023, publicat în MONITORUL OFICIAL nr. 113 din 09 februarie 2023 )
+
 > (la 23-02-2022, Punctul 1.4. din Capitolul I. , Anexa nr. 4 a fost modificat de Litera g), Punctul 4, Articolul I din ORDINUL nr. 237 din 18 februarie 2022, publicat în MONITORUL OFICIAL nr. 178 din 23 februarie 2022 )
 
 > (la 10-03-2017, Anexa nr. 4 a fost completată de Punctul 7, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )
@@ -260,7 +263,7 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 
 > (la 19-01-2021, Subpunctul 3.1.11. din Punctul 3. , Capitolul II. , Anexa nr. 4 a fost abrogat de Litera b), Punctul 4, Articolul I din ORDINUL nr. 51 din 18 ianuarie 2021, publicat în MONITORUL OFICIAL nr. 59 din 19 ianuarie 2021 )
 
-> (la 12-09-2022, Primul paragraf din Punctul 3.2., Punctul 3., Capitolul II., Anexa nr. 4 a fost modificat de Litera b), Punctul 3, Articolul I din ORDINUL nr. 1.635 din 12 septembrie 2022, publicat în MONITORUL OFICIAL nr. 897 din 12 septembrie 2022 )
+> (la 09-02-2023, Primul paragraf din Punctul 3.2., Punctul 3., Capitolul II., Anexa nr. 4 a fost modificat de Litera b), Punctul 2, Articolul I din ORDINUL nr. 172 din 8 februarie 2023, publicat în MONITORUL OFICIAL nr. 113 din 09 februarie 2023 )
 
 > (la 21-02-2019, Litera a) din Subpunctul 3.2.2. , Secțiunea B , Punctul 3. , Capitolul II. , Anexa nr. 4 a fost eliminată de Litera d), Punctul 3, Articolul I din ORDINUL nr. 426 din 20 februarie 2019, publicat în MONITORUL OFICIAL nr. 140 din 21 februarie 2019 )
 

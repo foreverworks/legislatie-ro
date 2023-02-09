@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 3"
 path: []
-since: "2022-09-12"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/258938"
+since: "2023-02-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/264237"
 ---
 
 # Anexa nr. 3
@@ -99,7 +99,8 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 | 85. | Taxă datorată Comitetului Național Paralimpic | Legea nr. 30/2022 pentru modificarea și completarea art. 13 din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc și pentru completarea art. 20^2 alin. (3) din Legea educației fizice și sportului nr. 69/2000 |
 | 86. | Taxa de promovare a activităților de jocuri de noroc | Art. 1^2 din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare |
 | 87. | Contribuție la Fondul de Tranziție Energetică | Ordonanța de urgență a Guvernului nr. 27/2022 privind măsurile aplicabile clienților finali din piața de energie electrică și gaze naturale în perioada 1 aprilie 2022-31 martie 2023, precum și pentru modificarea și completarea unor acte normative din domeniul energiei, aprobată cu modificări și completări prin Legea nr. 206/2022, cu modificările și completările ulterioare |
+| 88. | Contribuție de solidaritate | Ordonanța de urgență a Guvernului nr. 186/2022 privind unele măsuri de punere în aplicare a Regulamentului (UE) 2022/1.854 al Consiliului din 6 octombrie 2022 privind o intervenție de urgență pentru abordarea problemei prețurilor ridicate la energie |
 
 ## Note
 
-> (la 12-09-2022, Anexa nr. 3 a fost completată de Punctul 2, Articolul I din ORDINUL nr. 1.635 din 12 septembrie 2022, publicat în MONITORUL OFICIAL nr. 897 din 12 septembrie 2022 )
+> (la 09-02-2023, Anexa nr. 3 a fost completată de Punctul 1, Articolul I din ORDINUL nr. 172 din 8 februarie 2023, publicat în MONITORUL OFICIAL nr. 113 din 09 februarie 2023 )
