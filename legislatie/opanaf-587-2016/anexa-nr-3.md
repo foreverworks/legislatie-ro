@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 3"
 path: []
-since: "2023-02-09"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/264237"
+since: "2023-02-13"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/264281"
 ---
 
 # Anexa nr. 3
@@ -91,7 +91,7 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 | 77. | Taxa lunară calculată la totalul taxelor de participare încasate lunar, datorată de organizatorii de jocuri de noroc online prevăzuți în Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare | Art. 53 din Ordonanța de urgență a Guvernului nr. 114/2018 privind instituirea unor măsuri în domeniul investițiilor publice și a unor măsuri fiscal-bugetare, modificarea și completarea unor acte normative și prorogarea unor termene |
 | 78. | Abrogată | Abrogată |
 | 79. | Plăți anticipate ale impozitului pentru unele venituri din activități independente, precum și pentru venituri din alte surse prevăzute la art. 114 alin. (2) lit. k^1) din Legea nr. 227/2015, cu modificările și completările ulterioare | art. 68^2, art. 115 alin. (1^2) și art. 132 din Legea nr. 227/2015, cu modificările și completările ulterioare |
-| 80. | Impozit pe venitul suplimentar realizat de producătorii de energie electrică | Ordonanța de urgență a Guvernului nr. 27/2022 privind măsurile aplicabile clienților finali din piața de energie electrică și gaze naturale în perioada 1 aprilie 2022-31 martie 2023, precum și pentru modificarea și completarea unor acte normative din domeniul energiei, cu modificările și completările ulterioare |
+| 80. | Abrogată | Abrogată |
 | 81. | Redevență obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase | Legea minelor nr. 85/2003, cu modificările și completările ulterioare Hotărârea Guvernului nr. 70/2022 pentru aprobarea Procedurii privind încasarea redevenței obținute prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase |
 | 82. | Redevență obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului, reprezentând terenuri cu destinație agricolă | Ordonanța de urgență a Guvernului nr. 57/2019 privind Codul administrativ, cu modificările și completările ulterioare Hotărârea Guvernului nr. 70/2022 pentru aprobarea Procedurii privind încasarea redevenței obținute prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase |
 | 83. | Impozit pe profit datorat în conformitate cu prevederile art. 40^3 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare | Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
@@ -100,7 +100,9 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 | 86. | Taxa de promovare a activităților de jocuri de noroc | Art. 1^2 din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare |
 | 87. | Contribuție la Fondul de Tranziție Energetică | Ordonanța de urgență a Guvernului nr. 27/2022 privind măsurile aplicabile clienților finali din piața de energie electrică și gaze naturale în perioada 1 aprilie 2022-31 martie 2023, precum și pentru modificarea și completarea unor acte normative din domeniul energiei, aprobată cu modificări și completări prin Legea nr. 206/2022, cu modificările și completările ulterioare |
 | 88. | Contribuție de solidaritate | Ordonanța de urgență a Guvernului nr. 186/2022 privind unele măsuri de punere în aplicare a Regulamentului (UE) 2022/1.854 al Consiliului din 6 octombrie 2022 privind o intervenție de urgență pentru abordarea problemei prețurilor ridicate la energie |
+| 89 | Impozit pe veniturile din înstrăinarea prin vânzare a terenurilor agricole situate în extravilan | art. 4^2 alin. (1) și (7) din Legea nr. 17/2014 privind unele măsuri de reglementare a vânzării terenurilor agricole situate în extravilan și de modificare a Legii nr. 268/2001 privind privatizarea societăților ce dețin în administrare terenuri proprietate publică și privată a statului cu destinație agricolă și înființarea Agenției Domeniilor Statului, cu modificările și completările ulterioare |
+| 90 | Impozit pe veniturile din transferul titlurilor de valoare și din operațiuni cu instrumente financiare derivate | art. 97 alin. (8^4) și art. 132 alin. (1) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
 
 ## Note
 
-> (la 09-02-2023, Anexa nr. 3 a fost completată de Punctul 1, Articolul I din ORDINUL nr. 172 din 8 februarie 2023, publicat în MONITORUL OFICIAL nr. 113 din 09 februarie 2023 )
+> (la 13-02-2023, Anexa nr. 3 a fost modificată de Literele a și b), Punctul 1, Articolul I din ORDINUL nr. 188 din 10 februarie 2023, publicat în MONITORUL OFICIAL nr. 120 din 13 februarie 2023 )
