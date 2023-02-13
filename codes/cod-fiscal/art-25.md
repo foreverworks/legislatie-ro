@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "25"
 path: ["Titlul II","Capitolul II"]
-since: "2022-12-09"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/262008"
+since: "2023-02-13"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/264969"
 ---
 
 # Articolul 25 - Cheltuieli
@@ -66,10 +66,6 @@ i) cheltuielile de sponsorizare și/sau mecenat, cheltuielile privind bursele pr
 1. valoarea calculată prin aplicarea a 0,75% la cifra de afaceri; pentru situațiile în care reglementările contabile aplicabile nu definesc indicatorul cifra de afaceri, această limită se determină potrivit normelor;
 2. valoarea reprezentând 20% din impozitul pe profit datorat.
 În cazul sponsorizărilor efectuate către entități persoane juridice fără scop lucrativ, inclusiv unități de cult, sumele aferente acestora se scad din impozitul pe profit datorat, în limitele prevăzute de prezenta literă, doar dacă beneficiarul sponsorizării este înscris, la data încheierii contractului, în Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale, potrivit alin. (4^1).
-1. valoarea calculată prin aplicarea a 0,75% la cifra de afaceri; pentru situațiile în care reglementările contabile aplicabile nu definesc indicatorul cifra de afaceri, această limită se determină potrivit normelor;
-2. valoarea reprezentând 20% din impozitul pe profit datorat.
-În cazul sponsorizărilor efectuate către entități persoane juridice fără scop lucrativ, inclusiv unități de cult, sumele aferente acestora se scad din impozitul pe profit datorat, în limitele prevăzute de prezenta literă, doar dacă beneficiarul sponsorizării este înscris, la data încheierii contractului, în Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale, potrivit alin. (4^1).
-Sumele care nu sunt scăzute din impozitul pe profit, potrivit prevederilor prezentei litere, se reportează în următorii 7 ani consecutivi. Recuperarea acestor sume se va efectua în ordinea înregistrării acestora, în aceleași condiții, la fiecare termen de plată a impozitului pe profit.
 i^1) cheltuielile privind funcționarea unităților de educație timpurie aflate în administrarea contribuabilului sau sumele achitate de contribuabil pentru plasarea copiilor angajaților în unități de educație timpurie aflate în unități care oferă servicii de educație timpurie, conform legislației în vigoare;
 i^2) contribuabilii care efectuează cheltuieli cu educația timpurie scad din impozitul pe profit datorat cheltuielile cu educația timpurie conform lit. i^1), dar nu mai mult de 1.500 lei/lună pentru fiecare copil. În cazul în care suma depășește impozitul pe profit datorat, diferența va fi scăzută, în ordine, din impozitul pe salarii reținut de contribuabil pentru angajați, din taxa pe valoarea adăugată datorată sau din accizele datorate;
 j) cheltuielile înregistrate în evidența contabilă, care au la bază un document emis de un contribuabil declarat inactiv conform prevederilor Codului de procedură fiscală, cu excepția celor reprezentând achiziții de bunuri efectuate în cadrul procedurii de executare silită și/sau a achizițiilor de bunuri/servicii de la persoane impozabile aflate în procedura falimentului potrivit Legii nr. 85/2014;
@@ -128,10 +124,6 @@ c) abrogată.
 > (la 26-02-2021, Litera f^1) din Alineatul (4) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Punctul 1, Articolul I din ORDONANȚA DE URGENȚĂ nr. 13 din 24 februarie 2021, publicată în MONITORUL OFICIAL nr. 197 din 26 februarie 2021 )
 
 > (la 03-02-2022, Litera i) din Alineatul (4) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Punctul 1, Articolul II din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022 )
-
-> (la 29-07-2019, Punctul 1. din Litera i) , Alineatul (4) , Articolul 25 , Capitolul II , Titlul II a fost modificat de ARTICOLUL UNIC din LEGEA nr. 156 din 25 iulie 2019, publicată în MONITORUL OFICIAL nr. 625 din 26 iulie 2019 )
-
-> (la 01-04-2019, Litera i) din Alineatul (4) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Punctul 1^2, Punctul 1, Articolul I din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019 )
 
 > (la 09-11-2020, Alineatul (4) din Articolul 25 , Capitolul II , Titlul II a fost completat de Punctul 3, ARTICOLUL UNIC din LEGEA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1041 din 06 noiembrie 2020 )
 

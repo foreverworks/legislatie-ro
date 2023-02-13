@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2023-01-16"
-document_id: 263547
-source: "https://legislatie.just.ro/Public/DetaliiDocument/263547"
+consolidation: "2023-02-13"
+document_id: 264969
+source: "https://legislatie.just.ro/Public/DetaliiDocument/264969"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2023-01-16. Source: https://legislatie.just.ro/Public/DetaliiDocument/263547
+Legea nr. 227/2015, consolidated form in force from 2023-02-13. Source: https://legislatie.just.ro/Public/DetaliiDocument/264969
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -410,6 +410,7 @@ Legea nr. 227/2015, consolidated form in force from 2023-01-16. Source: https://
 - [Articolul 333 - Operațiuni efectuate înainte și de la data aderării](art-333.md)
 - [Articolul 334 - Directive transpuse](art-334.md)
 - [Articolul 335 - Sfera de aplicare](art-335.md)
+- [Articolul 335^1 - Aplicarea Codului vamal al Uniunii Europene în cazul produselor accizabile](art-335_1.md)
 - [Articolul 336 - Definiții](art-336.md)
 - [Articolul 337 - Teritorii terțe](art-337.md)
 - [Articolul 338 - Faptul generator](art-338.md)
@@ -471,28 +472,53 @@ Legea nr. 227/2015, consolidated form in force from 2023-01-16. Source: https://
 - [Articolul 393^1 - Activitate de monitorizare și control](art-393_1.md)
 - [Articolul 394 - Excepții](art-394.md)
 - [Articolul 395 - Scutiri generale](art-395.md)
-- [Articolul 396 - Scutiri speciale](art-396.md)
+- [Articolul 396 - Scutiri de la plata accizelor pentru călătorii care se deplasează către țări terțe sau teritorii terțe](art-396.md)
 - [Articolul 397 - Scutiri pentru alcool etilic și alte produse alcoolice](art-397.md)
 - [Articolul 398 - Scutiri pentru tutun prelucrat](art-398.md)
 - [Articolul 399 - Scutiri pentru produse energetice și energie electrică](art-399.md)
-- [Articolul 400 - Restituiri de accize](art-400.md)
-- [Articolul 401 - Deplasarea produselor accizabile aflate în regim suspensiv de accize](art-401.md)
+- [Articolul 400 - Restituirea și remiterea](art-400.md)
+- [Articolul 401 - Dispoziții generale pentru locul de expediție și de destinație a deplasării](art-401.md)
 - [Articolul 402 - Documentul administrativ electronic](art-402.md)
+- [Articolul 402^1 - Prelucrarea documentului administrativ electronic în cazul produselor accizabile exportate](art-402_1.md)
 - [Articolul 403 - Divizarea deplasării produselor energetice în regim suspensiv de accize](art-403.md)
 - [Articolul 404 - Primirea produselor accizabile în regim suspensiv de accize](art-404.md)
-- [Articolul 405 - Raportul de export](art-405.md)
+- [Articolul 405 - Formalități la încheierea deplasării mărfurilor exportate](art-405.md)
 - [Articolul 406 - Proceduri în cazul în care sistemul informatizat este indisponibil la expediție](art-406.md)
-- [Articolul 407 - Proceduri în cazul în care sistemul informatizat este indisponibil la destinație](art-407.md)
-- [Articolul 408 - Încheierea deplasării produselor accizabile în regim suspensiv de accize](art-408.md)
+- [Articolul 407 - Documente de rezervă la destinație sau în cazuri de export](art-407.md)
+- [Articolul 408 - Dovezi alternative ale primirii și ale ieșirii](art-408.md)
 - [Articolul 409 - Structura și conținutul informațiilor](art-409.md)
 - [Articolul 410 - Proceduri simplificate](art-410.md)
 - [Articolul 411 - Deplasarea unui produs accizabil în regim suspensiv după ce a fost pus în liberă circulație în procedură vamală simplificată](art-411.md)
-- [Articolul 412 - Nereguli și abateri](art-412.md)
+- [Articolul 412 - Nereguli apărute în cursul deplasării produselor accizabile în regim suspensiv de accize](art-412.md)
 - [Articolul 413 - Persoane fizice](art-413.md)
-- [Articolul 414 - Produse accizabile eliberate pentru consum într-un stat membru, deținute în scopuri comerciale în România](art-414.md)
-- [Articolul 415 - Deplasarea intracomunitară a produselor eliberate pentru consum](art-415.md)
-- [Articolul 416 - Documentul de însoțire](art-416.md)
-- [Articolul 417 - Vânzarea la distanță și reprezentantul fiscal](art-417.md)
+- [Articolul 414 - Dispoziții generale în cazul deplasărilor de produse accizabile care au fost eliberate pentru consum](art-414.md)
+- [Articolul 414^1 - Faptul generator în cazul deplasărilor de produse accizabile care au fost eliberate pentru consum](art-414_1.md)
+- [Articolul 414^2 - Înregistrarea persoanelor care desfășoară activități cu produse accizabile eliberate pentru consum pe teritoriul altui stat membru și deplasate către teritoriul României](art-414_2.md)
+- [Articolul 414^3 - Destinatarul certificat - reguli generale](art-414_3.md)
+- [Articolul 414^4 - Cererea de înregistrare ca destinatar certificat](art-414_4.md)
+- [Articolul 414^5 - Condiții de înregistrare ca destinatar certificat](art-414_5.md)
+- [Articolul 414^6 - Înregistrarea ca destinatar certificat](art-414_6.md)
+- [Articolul 414^7 - Respingerea cererii de înregistrare ca destinatar certificat](art-414_7.md)
+- [Articolul 414^8 - Obligațiile destinatarului certificat](art-414_8.md)
+- [Articolul 414^9 - Netransferabilitatea atestatului de destinatar certificat](art-414_9.md)
+- [Articolul 414^10 - Revocarea atestatului de destinatar certificat](art-414_10.md)
+- [Articolul 414^11 - Expeditorul certificat - reguli generale](art-414_11.md)
+- [Articolul 414^12 - Cererea de înregistrare ca expeditor certificat](art-414_12.md)
+- [Articolul 414^13 - Condiții de înregistrare ca expeditor certificat](art-414_13.md)
+- [Articolul 414^14 - Înregistrarea ca expeditor certificat](art-414_14.md)
+- [Articolul 414^15 - Respingerea cererii de înregistrare ca expeditor certificat](art-414_15.md)
+- [Articolul 414^16 - Obligațiile expeditorului certificat](art-414_16.md)
+- [Articolul 414^17 - Netransferabilitatea atestatului de expeditor certificat](art-414_17.md)
+- [Articolul 414^18 - Revocarea atestatului de expeditor certificat](art-414_18.md)
+- [Articolul 415 - Condiții aplicabile unei deplasări de produse accizabile în temeiul prezentei subsecțiuni](art-415.md)
+- [Articolul 416 - Documentul administrativ simplificat electronic](art-416.md)
+- [Articolul 416^1 - Raportul de primire](art-416_1.md)
+- [Articolul 416^2 - Procedura de rezervă și recuperare la expediere](art-416_2.md)
+- [Articolul 416^3 - Documente de rezervă și recuperarea datelor - raportul de primire](art-416_3.md)
+- [Articolul 416^4 - Dovezi alternative ale primirii](art-416_4.md)
+- [Articolul 416^5 - Derogare de la obligația de a utiliza sistemul informatizat - proceduri simplificate în două sau mai multe state membre](art-416_5.md)
+- [Articolul 416^6 - Deplasarea mărfurilor eliberate pentru consum între două locuri de pe teritoriul României traversând teritoriul unui alt stat membru](art-416_6.md)
+- [Articolul 417 - Vânzarea la distanță](art-417.md)
 - [Articolul 418 - Distrugeri și pierderi](art-418.md)
 - [Articolul 419 - Nereguli apărute pe parcursul deplasării produselor accizabile](art-419.md)
 - [Articolul 420 - Deplasarea produselor accizabile în regim de exceptare sau de scutire directă](art-420.md)
