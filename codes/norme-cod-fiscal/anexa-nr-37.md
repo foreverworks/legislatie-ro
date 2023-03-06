@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "annex"
 article: "Anexa nr. 37"
 path: ["Titlul VIII"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2023-03-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/265014"
 ---
 
 # Anexa nr. 37 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal
@@ -127,3 +127,7 @@ produselor accizabile deja eliberate pentru consum
 | CERTIFICAREA RECEPȚIEI Produse recepționate de primitor Data ................ Locul ..................... Numărul de referință ........................... Accizele au fost plătite (*)/declarate pentru plată autorității competente Data ..................... Numărul de referință ........................................... Alte observații ale primitorului: Locul/Data .......................... Numele semnatarului ................. Semnătura ........................... (*) Tăiați mențiunea inutilă. |
 | --- |
 | A. Mențiuni privind verificarea (continuare) |
+
+## Note
+
+> Începând cu data de 01-01-2024, potrivit art. II coroborat cu pct. 53 al art. I din HOTĂRÂREA nr. 181 din 1 martie 2023, publicată în MONITORUL OFICIAL nr. 187 din 6 martie 2023, anexa nr. 37 se abrogă.

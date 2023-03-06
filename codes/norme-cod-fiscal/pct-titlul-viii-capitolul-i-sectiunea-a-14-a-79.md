@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "79"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 14-a"]
-since: "2020-04-16"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/224169"
+since: "2023-03-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/265014"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 14-a, punctul 79
@@ -22,7 +22,7 @@ b) fie prin adăugarea în cantitatea de alcool ce urmează a fi denaturată a u
 a) în baza autorizației de utilizator final, în cazul operatorilor economici care achiziționează produsul în regim de scutire directă, sau
 b) în baza declarației pe propria răspundere întocmită potrivit modelului prevăzut în anexa nr. 22 care face parte integrantă din prezentele norme metodologice, în cazul operatorilor economici care achiziționează produsul în regim de scutire indirectă de la plata accizelor potrivit pct. 90 alin. (1).
 Prin livrare în vrac a alcoolului etilic denaturat se înțelege transportul produsului în stare vărsată, potrivit pct. 12 alin. (1).
-(9) Deplasarea intracomunitară a alcoolului complet denaturat este însoțită de documentul de însoțire prevăzut la art. 416 din Codul fiscal.
+(9) Deplasarea intracomunitară a alcoolului complet denaturat este însoțită de documentul administrativ simplificat electronic prevăzut la art. 416 din Codul fiscal.
 
 ## Note
 
@@ -31,3 +31,5 @@ Prin livrare în vrac a alcoolului etilic denaturat se înțelege transportul pr
 > (la 16-04-2020, Alineatul (5) din Punctul 79. , Subsectiunea a 2-a , Sectiunea a 14-a , Capitolul I , Titlul VIII a fost abrogat de Punctul 2, ARTICOLUL UNIC din HOTĂRÂREA nr. 284 din 9 aprilie 2020, publicată în MONITORUL OFICIAL nr. 320 din 16 aprilie 2020 )
 
 > (la 21-03-2016, Alin. (8) al pct. 79 din titlul VIII din Codul fiscal a fost modificat de pct. 18 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
+
+> (la 06-03-2023, Alineatul (9) din Punctul 79. , Subsectiunea a 2-a , Sectiunea a 14-a , Capitolul I , Titlul VIII a fost modificat de Punctul 13, Articolul I din HOTĂRÂREA nr. 181 din 1 martie 2023, publicată în MONITORUL OFICIAL nr. 187 din 06 martie 2023 )

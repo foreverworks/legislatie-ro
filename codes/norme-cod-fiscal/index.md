@@ -2,14 +2,14 @@
 code: "norme-cod-fiscal"
 title: "Normele metodologice de aplicare a Codului fiscal"
 act: "HG nr. 1/2016"
-consolidation: "2023-01-01"
-document_id: 264981
-source: "https://legislatie.just.ro/Public/DetaliiDocument/264981"
+consolidation: "2023-03-06"
+document_id: 265014
+source: "https://legislatie.just.ro/Public/DetaliiDocument/265014"
 ---
 
 # Normele metodologice de aplicare a Codului fiscal
 
-HG nr. 1/2016, consolidated form in force from 2023-01-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/264981
+HG nr. 1/2016, consolidated form in force from 2023-03-06. Source: https://legislatie.just.ro/Public/DetaliiDocument/265014
 
 - [Titlul I, Capitolul I, Secțiunea 1, punctul 1](pct-titlul-i-capitolul-i-sectiunea-1-1.md)
 - [Titlul I, Capitolul I, Secțiunea a 2-a, punctul 2](pct-titlul-i-capitolul-i-sectiunea-a-2-a-2.md)
@@ -424,6 +424,7 @@ HG nr. 1/2016, consolidated form in force from 2023-01-01. Source: https://legis
 - [Titlul VIII, Capitolul I, Secțiunea a 16-a, punctul 124](pct-titlul-viii-capitolul-i-sectiunea-a-16-a-124.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 16-a, punctul 125](pct-titlul-viii-capitolul-i-sectiunea-a-16-a-125.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 16-a, punctul 126](pct-titlul-viii-capitolul-i-sectiunea-a-16-a-126.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 16-a, punctul 126^1](pct-titlul-viii-capitolul-i-sectiunea-a-16-a-126_1.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 16-a, punctul 127](pct-titlul-viii-capitolul-i-sectiunea-a-16-a-127.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 16-a, punctul 128](pct-titlul-viii-capitolul-i-sectiunea-a-16-a-128.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 16-a, punctul 129](pct-titlul-viii-capitolul-i-sectiunea-a-16-a-129.md)
@@ -434,8 +435,22 @@ HG nr. 1/2016, consolidated form in force from 2023-01-01. Source: https://legis
 - [Titlul VIII, Capitolul I, Secțiunea a 16-a, punctul 134](pct-titlul-viii-capitolul-i-sectiunea-a-16-a-134.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 135](pct-titlul-viii-capitolul-i-sectiunea-a-17-a-135.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 136](pct-titlul-viii-capitolul-i-sectiunea-a-17-a-136.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 136^1](pct-titlul-viii-capitolul-i-sectiunea-a-17-a-136_1.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 136^2](pct-titlul-viii-capitolul-i-sectiunea-a-17-a-136_2.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 136^3](pct-titlul-viii-capitolul-i-sectiunea-a-17-a-136_3.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 136^4](pct-titlul-viii-capitolul-i-sectiunea-a-17-a-136_4.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 136^5](pct-titlul-viii-capitolul-i-sectiunea-a-17-a-136_5.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 136^6](pct-titlul-viii-capitolul-i-sectiunea-a-17-a-136_6.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 136^7](pct-titlul-viii-capitolul-i-sectiunea-a-17-a-136_7.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 136^8](pct-titlul-viii-capitolul-i-sectiunea-a-17-a-136_8.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 136^9](pct-titlul-viii-capitolul-i-sectiunea-a-17-a-136_9.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 136^10](pct-titlul-viii-capitolul-i-sectiunea-a-17-a-136_10.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 137](pct-titlul-viii-capitolul-i-sectiunea-a-17-a-137.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 138](pct-titlul-viii-capitolul-i-sectiunea-a-17-a-138.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 138^1](pct-titlul-viii-capitolul-i-sectiunea-a-17-a-138_1.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 138^2](pct-titlul-viii-capitolul-i-sectiunea-a-17-a-138_2.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 138^3](pct-titlul-viii-capitolul-i-sectiunea-a-17-a-138_3.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 138^4](pct-titlul-viii-capitolul-i-sectiunea-a-17-a-138_4.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 139](pct-titlul-viii-capitolul-i-sectiunea-a-17-a-139.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 140](pct-titlul-viii-capitolul-i-sectiunea-a-17-a-140.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 141](pct-titlul-viii-capitolul-i-sectiunea-a-17-a-141.md)
@@ -700,10 +715,14 @@ HG nr. 1/2016, consolidated form in force from 2023-01-01. Source: https://legis
 - [Anexa nr. 35 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-35.md)
 - [Anexa nr. 36 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-36.md)
 - [Anexa nr. 37 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-37.md)
+- [Anexa nr. 37^1 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-37_1.md)
+- [Anexa nr. 37^2 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-37_2.md)
+- [Anexa nr. 37^3 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-37_3.md)
+- [Anexa nr. 37^4 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-37_4.md)
 - [Anexa nr. 38 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-38.md)
 - [Anexa nr. 39 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-39.md)
 - [Anexa nr. 40 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-40.md)
-- [Anexa nr. 41](anexa-nr-41.md)
+- [Anexa nr. 41 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-41.md)
 - [Anexa nr. 42 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-42.md)
 - [Anexa nr. 43 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-43.md)
 - [Anexa nr. 44 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-44.md)

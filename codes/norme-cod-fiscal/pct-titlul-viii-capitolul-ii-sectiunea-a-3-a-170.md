@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "170"
 path: ["Titlul VIII","Capitolul II","Secțiunea a 3-a"]
-since: "2018-11-12"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
+since: "2023-03-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/265014"
 ---
 
 # Titlul VIII, Capitolul II, Secțiunea a 3-a, punctul 170
@@ -16,7 +16,7 @@ a) identitatea operatorului economic;
 b) amplasarea locurilor unde se recepționează produsele accizabile;
 c) tipurile de produse accizabile ce urmează a fi recepționate în fiecare locație;
 d) capacitatea operatorului economic de a asigura garanția financiară.
-(4) Operatorii economici prevăzuți la alin. (1) au obligația de a depune o garanție corespunzătoare unei cote de 3% din suma totală a accizelor aferente produselor achiziționate/importate/ produse în anul anterior. În cazul unui nou operator economic, garanția reprezintă 3% din accizele estimate, aferente produselor ce urmează a se achiziționa/importa/produce la nivelul unui an. Garanția poate fi sub formă de depozit în numerar și/sau de garanții personale, modul de constituire fiind cel prevăzut la pct. 8.
+(4) Operatorii economici prevăzuți la alin. (1) au obligația de a depune o garanție corespunzătoare unei cote de 3% din suma totală a accizelor aferente produselor achiziționate/importate/ produse în anul anterior. În cazul unui nou operator economic, garanția reprezintă 3% din accizele estimate, aferente produselor ce urmează a se achiziționa/importa/produce la nivelul unui an. Garanția se constituie sub forma prevăzută la art. 348 alin. (1) din Codul fiscal, modul de constituire fiind cel prevăzut la pct. 8.
 (5) Autorizația prevăzută la art. 444 alin. (3) din Codul fiscal are valabilitate 3 ani, cu începere de la data de 1 a lunii următoare celei în care operatorul economic face dovada constituirii garanției în cuantumul și în forma aprobate de autoritatea vamală teritorială.
 (6) În situația în care intervin modificări față de datele inițiale menționate în autorizație, operatorul economic are obligația de a solicita autorității vamale teritoriale emitente a autorizației modificarea acesteia, după cum urmează:
 a) pentru fiecare nouă locație în care urmează a se realiza recepția de produse supuse accizelor, cu cel puțin 15 zile înainte de recepția produselor;
@@ -36,7 +36,7 @@ c) dacă modificările intervenite se referă la tipul produselor supuse accizel
 
 > (la 21-03-2016, Alin. (1) al pct. 170 din titlul VIII din Codul fiscal a fost modificat de pct. 29 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
 
-> (la 21-03-2016, Alin. (4) al pct. 170 din titlul VIII din Codul fiscal a fost modificat de pct. 29 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
+> (la 06-03-2023, Alineatul (4) din Punctul 170. , Sectiunea a 3-a , Capitolul II , Titlul VIII a fost modificat de Punctul 51, Articolul I din HOTĂRÂREA nr. 181 din 1 martie 2023, publicată în MONITORUL OFICIAL nr. 187 din 06 martie 2023 )
 
 > (la 21-03-2016, Alin. (5) al pct. 170 din titlul VIII din Codul fiscal a fost modificat de pct. 29 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
 

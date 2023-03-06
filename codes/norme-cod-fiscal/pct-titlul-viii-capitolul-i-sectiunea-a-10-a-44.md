@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "44"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 10-a"]
-since: "2022-09-09"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
+since: "2023-03-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/265014"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 10-a, punctul 44
@@ -21,7 +21,7 @@ b) în cazul modificării datelor de identificare ale destinatarului înregistra
 c) dacă modificările care intervin se referă la tipul produselor accizabile, cererea se depune cu cel puțin 60 de zile calendaristice înainte de recepția produselor și este însoțită de lista produselor accizabile, indicându-se codul NC, codul de încadrare în nomenclatorul codurilor de produse accizabile, precum și cantitatea de produse accizabile primite în regim suspensiv de accize, estimată la nivelul unui an.
 (8) Autoritatea vamală teritorială efectuează verificări și în situația în care autoritatea vamală teritorială diferă de autoritatea vamală teritorială competentă pentru autorizare, transmite documentația autorității vamale teritoriale competente pentru autorizare, împreună cu un referat care cuprinde fie propunerea de aprobare, fie propunerea de respingere a cererii de modificare a autorizației de destinatar înregistrat.
 (9) Autorizația de destinatar înregistrat modificată ca urmare a prevederilor alin. (7) este valabilă de la data emiterii acesteia.
-(10) Produsele accizabile primite în regim suspensiv de accize de către destinatarul înregistrat sunt însoțite de exemplarul pe suport hârtie al documentului administrativ electronic, conform pct. 126 alin. (7).
+(10) Produsele accizabile primite în regim suspensiv de accize de către destinatarul înregistrat sunt însoțite de codul de referință administrativ unic, conform pct. 126 alin. (7).
 (11) În cazul pierderii autorizației de destinatar înregistrat, titularul autorizației anunță pierderea în Monitorul Oficial al României, Partea a III-a. În baza documentului care atestă că anunțul referitor la pierdere a fost înaintat spre publicare în Monitorul Oficial al României, Partea a III-a, autoritatea vamală teritorială competentă pentru autorizare eliberează, la cerere, un duplicat al acesteia.
 
 ## Note
@@ -39,6 +39,8 @@ c) dacă modificările care intervin se referă la tipul produselor accizabile, 
 > (la 09-09-2022, Partea introductivă a alineatului (7) din Punctul 44. , Subsectiunea a 4-a , Sectiunea a 10-a , Capitolul I , Titlul VIII a fost modificată de Punctul 46, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
 > (la 09-09-2022, Alineatul (8) din Punctul 44. , Subsectiunea a 4-a , Sectiunea a 10-a , Capitolul I , Titlul VIII a fost modificat de Punctul 47, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
+
+> (la 06-03-2023, Alineatul (10) din Punctul 44. , Subsectiunea a 4-a , Sectiunea a 10-a , Capitolul I , Titlul VIII a fost modificat de Punctul 6, Articolul I din HOTĂRÂREA nr. 181 din 1 martie 2023, publicată în MONITORUL OFICIAL nr. 187 din 06 martie 2023 )
 
 > (la 09-09-2022, Alineatul (11) din Punctul 44. , Subsectiunea a 4-a , Sectiunea a 10-a , Capitolul I , Titlul VIII a fost modificat de Punctul 47, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 

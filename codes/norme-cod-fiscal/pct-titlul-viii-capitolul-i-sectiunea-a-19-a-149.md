@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "149"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 19-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2023-03-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/265014"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 19-a, punctul 149
@@ -26,5 +26,9 @@ e) concentrația alcoolică în volum.
 (7) Potrivit pct. 12 alin. (1) comercializarea alcoolului etilic și a băuturilor alcoolice de natura celor supuse marcării, în recipiente ce depășesc capacitatea de 3 litri, se consideră comercializare în vrac. Sunt interzise eliberarea în consum în vrac și deținerea în vrac în afara unui regim suspensiv de accize a produselor intermediare prevăzute la art. 352 din Codul fiscal și alcoolului etilic prevăzut la art. 353 din Codul fiscal, cu excepția situațiilor prevăzute la art. 397 din Codul fiscal.
 (8) În cazul produselor din tutun prelucrat timbrele se aplică pe ambalajele individuale, pachete din carton sau celofanate ori cutii din diferite materiale în care sunt prezentate pentru vânzare aceste produse.
 (9) În situația în care dimensiunile marcajelor nu permit includerea în întregime a denumirii operatorilor economici cu drept de marcare, se inscripționează prescurtările sau inițialele stabilite de fiecare operator economic, de comun acord cu Compania Națională "Imprimeria Națională" - S.A.
-(10) Fiecărui operator economic cu drept de marcare i se atribuie un cod de marcare de 13 caractere. În cazul antrepozitarilor autorizați și al destinatarilor înregistrați, codul de marcare este codul de acciză. În cazul importatorilor autorizați, codul de marcare este format din două caractere alfanumerice aferente codului de țară, conform standardului ISO 3166, din care se face importul, urmate de codul de identificare fiscală format din 11 caractere alfanumerice. Atunci când codul de identificare fiscală nu conține 11 caractere alfanumerice, acesta este precedat de cifra "0", astfel încât numărul total de caractere să fie de 11.
+(10) Fiecărui operator economic cu drept de marcare i se atribuie un cod de marcare de 13 caractere. În cazul antrepozitarilor autorizați, al destinatarilor înregistrați și al destinatarilor certificați, codul de marcare este codul de acciză. În cazul importatorilor autorizați, codul de marcare este format din două caractere alfanumerice aferente codului de țară, conform standardului ISO 3166, din care se face importul, urmate de codul de identificare fiscală format din 11 caractere alfanumerice. Atunci când codul de identificare fiscală nu conține 11 caractere alfanumerice, acesta este precedat de cifra «0», astfel încât numărul total de caractere să fie de 11.
 (11) În cazul importatorilor autorizați care nu au contracte încheiate direct cu producătorul extern, ci cu un reprezentant al acestuia, codul de marcare atribuit conține indicativul țării din care se face efectiv importul.
+
+## Note
+
+> (la 06-03-2023, Alineatul (10), Punctul 149 din Subsectiunea a 3-a , Sectiunea a 19-a , Capitolul I , Titlul VIII a fost modificat de Punctul 48, Articolul I din HOTĂRÂREA nr. 181 din 1 martie 2023, publicată în MONITORUL OFICIAL nr. 187 din 06 martie 2023 )

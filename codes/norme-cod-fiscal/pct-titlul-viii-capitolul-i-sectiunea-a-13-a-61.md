@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "61"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 13-a"]
-since: "2022-09-09"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
+since: "2023-03-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/265014"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 13-a, punctul 61
@@ -30,7 +30,7 @@ a) cu 50%, în cazul în care operatorul economic și-a desfășurat activitatea
 b) cu 75%, în cazul în care operatorul economic și-a desfășurat activitatea în calitate de utilizator final de produse energetice în ultimii 3 ani consecutivi, fără încălcarea legislației fiscale în domeniul accizelor;
 c) cu 100%, în cazul în care operatorul economic și-a desfășurat activitatea în calitate de utilizator final de produse energetice în ultimii 4 ani consecutivi, fără încălcarea legislației fiscale în domeniul accizelor;
 (11^1) În sensul alin. (11), prin 2 ani, 3 ani, respectiv 4 ani consecutivi, fără încălcarea legislației fiscale în domeniul accizelor, se înțelege ultimele 24 de luni, 36 de luni, respectiv 48 de luni consecutive, după caz, anterioare momentului depunerii cererii de reducere a garanției.
-(12) Garanția se constituie sub formă de depozit în numerar și/sau de garanții personale, cu respectarea prevederilor pct. 8.
+(12) Garanția se constituie sub forma prevăzută la art. 348 alin. (1) din Codul fiscal, cu respectarea prevederilor pct. 8.
 (13) Garanția poate fi deblocată, total sau parțial, la solicitarea operatorului economic, cu viza autorității fiscale teritoriale, pe măsură ce operatorul economic face dovada utilizării produselor energetice în scopul pentru care acestea au fost achiziționate.
 (14) Garanția se execută atunci când se constată că produsele energetice achiziționate în regim de exceptare de la regimul de accizare au fost folosite în alt scop decât cel exceptat, și contravaloarea accizelor aferente acestor produse nu a fost plătită potrivit art. 345 alin. (2) lit. c) din Codul fiscal.
 (15) În situația prevăzută la alin. (4) garanția prevăzută la alin. (10) acoperă și garanția aferentă calității de destinatar înregistrat.
@@ -46,5 +46,7 @@ c) cu 100%, în cazul în care operatorul economic și-a desfășurat activitate
 > (la 09-09-2022, Partea introductivă a alineatului (11), punctul 61 din Sectiunea a 13-a , Capitolul I , Titlul VIII a fost modificată de Punctul 57, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
 > (la 09-09-2022, Punctul 61, Sectiunea a 13-a din Capitolul I , Titlul VIII a fost completat de Punctul 58, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
+
+> (la 06-03-2023, Alineatul (12), punctul 61 din Sectiunea a 13-a , Capitolul I , Titlul VIII a fost modificat de Punctul 7, Articolul I din HOTĂRÂREA nr. 181 din 1 martie 2023, publicată în MONITORUL OFICIAL nr. 187 din 06 martie 2023 )
 
 > (la 21-03-2016, Alin. (17) al pct. 61 din titlul VIII din Codul fiscal a fost introdus de pct. 14 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "6"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 3-a"]
-since: "2020-10-16"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/230788"
+since: "2023-03-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/265014"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 3-a, punctul 6
@@ -26,14 +26,14 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/230788"
 
 ## Note
 
-> (la 16-10-2020, Alineatul (1) din Subsectiunea 1 , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost abrogat de Punctul 22, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
+> (la 16-10-2020, Alineatul (1), pct. 6 din Subsectiunea 1 , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost abrogat de Punctul 22, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
 
-> (la 16-10-2020, Alineatul (2) din Subsectiunea 1 , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost abrogat de Punctul 22, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
+> (la 16-10-2020, Alineatul (2), pct. 6 din Subsectiunea 1 , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost abrogat de Punctul 22, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
 
-> (la 16-10-2020, Alineatul (3) din Subsectiunea 1 , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost abrogat de Punctul 22, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
+> (la 16-10-2020, Alineatul (3), pct. 6 din Subsectiunea 1 , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost abrogat de Punctul 22, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
 
-> (la 16-10-2020, Alineatul (4) din Subsectiunea 1 , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost abrogat de Punctul 22, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
+> (la 16-10-2020, Alineatul (4), pct. 6 din Subsectiunea 1 , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost abrogat de Punctul 22, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
 
-> (la 16-10-2020, Alineatul (5) din Subsectiunea 1 , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost abrogat de Punctul 22, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
+> (la 16-10-2020, Alineatul (5), pct. 6 din Subsectiunea 1 , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost abrogat de Punctul 22, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
 
-> (la 16-10-2020, Alineatul (6) din Subsectiunea 1 , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost modificat de Punctul 23, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
+> (la 16-10-2020, Alineatul (6), pct. 6 din Subsectiunea 1 , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost modificat de Punctul 23, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )

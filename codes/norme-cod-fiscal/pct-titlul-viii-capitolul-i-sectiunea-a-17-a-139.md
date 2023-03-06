@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "139"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 17-a"]
-since: "2018-11-12"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/206558"
+since: "2023-03-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/265014"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 17-a, punctul 139
@@ -28,7 +28,7 @@ b) contractul de reprezentare încheiat cu vânzătorul.
 (15) În aplicarea art. 417 alin. (4) din Codul fiscal, vânzătorul sau reprezentantul fiscal înregistrează lunar în evidențele proprii toate operațiunile efectuate cu produse accizabile.
 (16) Vânzătorii sau reprezentanții fiscali, după caz, depun în format letric, la autoritatea vamală teritorială în raza căreia își au sediul social, o situație centralizatoare, până la data de 15 inclusiv a lunii următoare celei la care se referă situația.
 (17) Modelul situației centralizatoare prevăzute la alin. (16) este prevăzut în anexa nr. 19.
-(18) Reprezintă o vânzare la distanță din România în alt stat membru livrarea de produsele accizabile deja eliberate pentru consum în România destinate vânzării unei persoane din alt stat membru care nu este antrepozitar autorizat sau destinatar înregistrat și nu desfășoară o activitate economică independentă. Vânzătorul din România sau reprezentantul său fiscal stabilit în acel alt stat membru trebuie să respecte legislația din statul membru respectiv.
+(18) Reprezintă o vânzare la distanță din România în alt stat membru al Uniunii Europene livrarea de produse accizabile deja eliberate pentru consum în România destinate vânzării unei persoane din alt stat membru al Uniunii Europene care nu este antrepozitar autorizat, destinatar înregistrat sau destinatar certificat și nu desfășoară o activitate economică independentă. Vânzătorul din România sau reprezentantul său fiscal stabilit în acel alt stat membru trebuie să respecte legislația din statul membru respectiv.
 (19) Persoanele menționate la alin. (16) trebuie să țină o evidență strictă a tuturor livrărilor de produse în cazul vânzării la distanță din România în alt stat membru, în care trebuie să înregistreze pentru fiecare livrare:
 a) numărul de ordine corespunzător livrării;
 b) data livrării;
@@ -53,5 +53,7 @@ Nedepunerea în termen a cererii nu conduce la pierderea dreptului de restituire
 ## Note
 
 > (la 21-03-2016, Alin. (16) al pct. 139 din titlul VIII din Codul fiscal a fost modificat de pct. 24 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
+
+> (la 06-03-2023, Alineatul (18), Punctul 139 din Subsectiunea a 5-a , Sectiunea a 17-a , Capitolul I , Titlul VIII a fost modificat de Punctul 43, Articolul I din HOTĂRÂREA nr. 181 din 1 martie 2023, publicată în MONITORUL OFICIAL nr. 187 din 06 martie 2023 )
 
 > (la 21-03-2016, Alin. (21) al pct. 139 din titlul VIII din Codul fiscal a fost modificat de pct. 24 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

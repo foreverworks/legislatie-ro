@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "1"
 path: ["Titlul VIII","Capitolul I","Secțiunea 1"]
-since: "2020-10-16"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/230788"
+since: "2023-03-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/265014"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea 1, punctul 1
@@ -18,6 +18,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/230788"
 (7) În înțelesul prezentelor norme, nu se consideră a fi operator economic structurile fără personalitate juridică ale unui operator economic sau ale unei instituții publice.
 (8) Operatorii prevăzuți la art. 336 pct. 2, 8, 9, 13 și 28 din Codul fiscal, alții decât cei înființați în temeiul Legii societăților nr. 31/1990, republicată, cu modificările și completările ulterioare, vor anexa cererilor privind acordarea autorizațiilor prevăzute pentru fiecare categorie în parte, în locul certificatului constatator eliberat de Oficiul Național al Registrului Comerțului din care să rezulte valoarea capitalului social, documentele prevăzute de legislația specifică prin care acestea au fost înființate din care să rezulte valoarea patrimoniului de afectațiune și/sau altele asemenea, astfel cum sunt prevăzute în legislația specifică respectivă.
 (9) În înțelesul prezentelor norme, pentru operatorii prevăzuți la art. 336 pct. 2, alții decât cei înființați în temeiul Legii societăților nr. 31/1990, republicată, cu modificările și completările ulterioare, prin valoarea capitalului social minim subscris și vărsat se înțelege valoarea patrimoniului de afectațiune și/sau altele asemenea prevăzute în legislația specifică prin care acestea au fost înființate.
+(10) Operatorii prevăzuți la art. 336 pct. 7^1 și 8^1 din Codul fiscal, alții decât cei înființați în temeiul Legii nr. 31/1990, republicată, cu modificările și completările ulterioare, vor anexa cererilor privind acordarea atestatelor prevăzute pentru fiecare categorie în parte, în locul certificatului constatator eliberat de Oficiul Național al Registrului Comerțului din care să rezulte valoarea capitalului social, documentele prevăzute de legislația specifică prin care aceștia au fost înființați din care să rezulte valoarea patrimoniului de afectațiune și/sau altele asemenea, astfel cum sunt prevăzute în legislația specifică respectivă.
 
 ## Note
 
@@ -26,3 +27,5 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/230788"
 > (la 16-10-2020, Punctul 1. din Subsectiunea 1 , Sectiunea 1 , Capitolul I , Titlul VIII a fost completat de Punctul 20, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
 
 > (la 16-10-2020, Punctul 1. din Subsectiunea 1 , Sectiunea 1 , Capitolul I , Titlul VIII a fost completat de Punctul 20, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
+
+> (la 06-03-2023, Punctul 1. din Subsectiunea 1 , Sectiunea 1 , Capitolul I , Titlul VIII a fost completat de Punctul 1, Articolul I din HOTĂRÂREA nr. 181 din 1 martie 2023, publicată în MONITORUL OFICIAL nr. 187 din 06 martie 2023 )

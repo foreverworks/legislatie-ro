@@ -3,18 +3,18 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "21"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 9-a"]
-since: "2022-09-09"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
+since: "2023-03-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/265014"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 9-a, punctul 21
 
-(1) În sensul art. 362 alin. (1) din Codul fiscal, într-un antrepozit fiscal pot fi produse, transformate, deținute în regim suspensiv de accize numai produsele accizabile aparținând uneia dintre următoarele grupe de produse:
+(1) În sensul art. 362 alin. (1) din Codul fiscal, într-un antrepozit fiscal pot fi produse, transformate, deținute și depozitate în regim suspensiv de accize numai produsele accizabile aparținând uneia dintre următoarele grupe de produse:
 a) alcool și băuturi alcoolice;
 b) tutun prelucrat;
 c) produse energetice.
-(2) În antrepozitul fiscal de producție sunt permise primirea și depozitarea în regim suspensiv de accize a produselor accizabile utilizate ca materie primă în procesul de producție de produse accizabile și a produselor accizabile rezultate din activitatea de producție pentru care a fost autorizat antrepozitul fiscal.
-(3) În antrepozitul fiscal de depozitare produse energetice este permisă deținerea în regim suspensiv de accize și a biocombustibililor și biocarburanților prevăzuți la pct. 113 alin. (2), precum și a aditivilor utilizați exclusiv pentru amestecul cu combustibilii pentru încălzire și combustibilii pentru motor tradiționali.
+(2) În antrepozitul fiscal de producție sunt permise primirea, deținerea și depozitarea în regim suspensiv de accize a produselor accizabile utilizate ca materie primă în procesul de producție de produse accizabile și a produselor accizabile rezultate din activitatea de producție pentru care a fost autorizat antrepozitul fiscal.
+(3) În antrepozitul fiscal de depozitare produse energetice sunt permise deținerea și depozitarea în regim suspensiv de accize și biocombustibililor și biocarburanților prevăzuți la pct. 113 alin. (2), precum și a aditivilor utilizați exclusiv pentru amestecul cu combustibilii pentru încălzire și combustibilii pentru motor tradiționali.
 (4) În sensul art. 362 alin. (1) din Codul fiscal, produsele accizabile pentru care accizele au fost plătite pot fi amestecate în afara antrepozitului fiscal, între ele sau cu produse neaccizabile, cu condiția ca accizele aferente produselor accizabile care fac obiectul amestecului să fi fost plătite anterior și suma plătită să nu fie mai mică decât contravaloarea accizei care ar putea fi aplicată asupra amestecului.
 (5) Abrogat.
 (6) Abrogat.
@@ -50,6 +50,12 @@ b) pentru producția de produse energetice, cu:
 (32) Producția de arome alimentare, extracte și concentrate alcoolice care au o concentrație alcoolică ce depășește 1,2% în volum și care utilizează ca materie primă alcool etilic pentru care accizele nu au fost percepute, intră sub incidența regimului de antrepozitare. În acest caz, sistemul informatizat se aplică numai pentru deplasările de astfel de produse pe teritoriul național. În cazul deplasării intracomunitare din România în alt stat membru de astfel de produse se aplică prevederile legislației statului membru de destinație.
 
 ## Note
+
+> (la 06-03-2023, Alineatul (1) al punctului 21. din Subsectiunea 1 , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 5, Articolul I din HOTĂRÂREA nr. 181 din 1 martie 2023, publicată în MONITORUL OFICIAL nr. 187 din 06 martie 2023 )
+
+> (la 06-03-2023, Alineatul (2) al punctului 21. din Subsectiunea 1 , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 5, Articolul I din HOTĂRÂREA nr. 181 din 1 martie 2023, publicată în MONITORUL OFICIAL nr. 187 din 06 martie 2023 )
+
+> (la 06-03-2023, Alineatul (3) al punctului 21. din Subsectiunea 1 , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 5, Articolul I din HOTĂRÂREA nr. 181 din 1 martie 2023, publicată în MONITORUL OFICIAL nr. 187 din 06 martie 2023 )
 
 > (la 09-09-2022, Alineatul (5) din Punctul 21. , Subsectiunea 1 , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost abrogat de Punctul 27, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 

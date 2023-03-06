@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "8"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 3-a"]
-since: "2022-09-09"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
+since: "2023-03-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/265014"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 3-a, punctul 8
@@ -73,7 +73,7 @@ c) pentru produse energetice - 71.070.206 lei.
 a) înregistrează întârzieri de la plata accizelor peste termenul prevăzut la art. 433 din Codul fiscal, autoritatea fiscală teritorială dispune executarea garanției și comunică acest fapt autorității vamale teritoriale, în termen de cel mult două zile lucrătoare de la data executării garanției;
 b) înregistrează întârzieri de la plata altor obligații fiscale de natura celor administrate de Agenția Națională de Administrare Fiscală, în sensul art. 157 din Codul de procedură fiscală, cu mai mult de 30 de zile față de termenul legal de plată, autoritatea fiscală teritorială dispune executarea garanției și comunică acest fapt autorității vamale teritoriale în termen de cel mult două zile lucrătoare de la data executării garanției.
 (34^1) În cazul garanțiilor prevăzute la art. 348 alin. (1) din Codul fiscal, autoritatea fiscală teritorială dispune instituției de credit/societății de asigurare emitente a scrisorii de garanție/poliței de asigurare de garanție ori unității de Trezorerie a Statului, după caz, virarea sumei de bani în conturile de venituri bugetare corespunzătoare, în situațiile prevăzute la alin. (34).
-(35) Garanțiile constituite de antrepozitarii autorizați se depun la autoritatea fiscală teritorială în termen de maximum 30 de zile lucrătoare de la data când devine valabilă autorizația. Diferențele rezultate din actualizarea sau executarea garanției constituite de antrepozitarii autorizați, destinatarii înregistrați, expeditorii înregistrați, importatorii autorizați și reprezentanții fiscali se regularizează prin depunerea la autoritatea fiscală teritorială, în termen de maximum 30 de zile lucrătoare de la data actualizării sau executării garanției, după caz, a unui depozit în numerar sau a unei garanții personale. În termen de 5 zile lucrătoare de la data constituirii/reîntregirii garanției, autoritatea fiscală teritorială transmite la autoritatea vamală teritorială o copie a documentului care atestă constituirea/ reîntregirea garanției.
+(35) Garanțiile constituite de antrepozitarii autorizați se depun la autoritatea fiscală teritorială în termen de maximum 30 de zile lucrătoare de la data când devine valabilă autorizația. Pentru diferențele rezultate din actualizarea sau executarea garanției constituite, antrepozitarii autorizați, destinatarii înregistrați, expeditorii înregistrați, importatorii autorizați și reprezentanții fiscali sunt obligați ca, în termen de maximum 30 de zile lucrătoare de la data actualizării sau executării garanției, după caz, să transmită autorității fiscale teritoriale documentul prin care se face dovada constituirii/reîntregirii garanției conform art. 348 alin. (1) din Codul fiscal. În termen de 5 zile lucrătoare de la primirea acestui document, autoritatea fiscală teritorială transmite la autoritatea vamală teritorială o copie a documentului.
 (36) În toate situațiile, valoarea accizelor care constituie baza de calcul pentru stabilirea/actualizarea garanției se determină prin aplicarea nivelurilor accizelor în vigoare la momentul constituirii garanției, prevăzute în anexa nr. 1 la titlul VIII - Accize și alte taxe speciale din Codul fiscal, actualizate potrivit art. 342 din Codul fiscal.
 (37) Orice antrepozitar autorizat poate să asigure, la cerere, o singură garanție care să acopere riscul de neplată a accizelor pentru toate antrepozitele fiscale ale acelui antrepozitar autorizat. Valoarea garanției totale va fi egală cu suma garanțiilor aferente fiecărui antrepozit fiscal deținut de către antrepozitarul autorizat.
 (38) În cazul antrepozitarului autorizat pentru producție de alcool etilic și băuturi alcoolice în sistem integrat, garanția va fi stabilită în funcție de producția realizată cea mai mare, respectiv a alcoolului etilic ca materie primă sau a băuturilor alcoolice.
@@ -106,7 +106,7 @@ b) cu 75%, în situația în care în ultimii 3 ani consecutivi de activitate pe
 
 > (la 16-10-2020, Punctul 8. din Subsectiunea a 3-a , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost completat de Punctul 28, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
 
-> (la 25-05-2018, Alineatul (35) din Punctul 8., Subsectiunea a 3-a, Sectiunea a 3-a , Capitolul I , Titlul VIII a fost modificat de Punctul 93, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
+> (la 06-03-2023, Alineatul (35) din Punctul 8. , Subsectiunea a 3-a , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost modificat de Punctul 4, Articolul I din HOTĂRÂREA nr. 181 din 1 martie 2023, publicată în MONITORUL OFICIAL nr. 187 din 06 martie 2023 )
 
 > (la 09-09-2022, Partea introductivă a alineatului (39) din Punctul 8. , Subsectiunea a 3-a , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost modificată de Punctul 11, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
