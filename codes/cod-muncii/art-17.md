@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "17"
 path: ["Titlul II","Capitolul I"]
-since: "2022-10-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/260027"
+since: "2023-03-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/265012"
 ---
 
 # Articolul 17
@@ -69,5 +69,6 @@ q) suportarea de către angajator a asigurării medicale private, a contribuții
 > Articolul IV
 > (1) În termen de 30 de zile de la data publicării prezentei legi în Monitorul Oficial al României, Partea I, se stabilește prin ordin al ministrului muncii și solidarității sociale, la inițiativa Inspecției Muncii, modelul-cadru al contractului individual de muncă prevăzut la art. 17 alin. (8) din Legea nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare, precum și cu cele aduse prin prezenta lege.
 > (2) La data intrării în vigoare a ordinului prevăzut la alin. (1), Ordinul ministrului muncii și solidarității sociale nr. 64/2003 pentru aprobarea modelului-cadru al contractului individual de muncă, publicat în Monitorul Oficial al României, Partea I, nr. 139 din 4 martie 2003, cu modificările și completările ulterioare, se abrogă.
+> Ordinul ministrului muncii și solidarității sociale nr. 64/2003 pentru aprobarea modelului-cadru al contractului individual de muncă, publicat în Monitorul Oficial al României, Partea I, nr. 139 din 4 martie 2003, a fost abrogat de Ordinul nr. 2.171 din 25 noiembrie 2022 pentru aprobarea modelului-cadru al contractului individual de muncă, publicat în Monitorul Oficial al României, Partea I, nr. 1.180 din 9 decembrie 2022.
 
 > (la 22-10-2022, Articolul 17 din Capitolul I , Titlul II a fost completat de Punctul 9, Articolul I din LEGEA nr. 283 din 17 octombrie 2022, publicată în MONITORUL OFICIAL nr. 1013 din 19 octombrie 2022 )
