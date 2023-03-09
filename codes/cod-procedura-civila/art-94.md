@@ -3,8 +3,8 @@ code: "cod-procedura-civila"
 kind: "article"
 article: "94"
 path: ["Cartea I","Titlul III","Capitolul I","Secțiunea 1"]
-since: "2020-12-06"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/236282"
+since: "2023-03-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/265005"
 ---
 
 # Articolul 94 - Judecătoria
@@ -35,8 +35,14 @@ k) orice alte cereri evaluabile în bani în valoare de până la 200.000 lei in
 > Decizie de admitere: RIL nr. 28/2021, publicată în Monitorul Oficial nr. 95 din 31 ianuarie 2022:
 > În interpretarea și aplicarea unitară a dispozițiilor art. 58 alin. (5) din Legea nr. 119/1996 cu privire la actele de stare civilă, republicată, cu modificările și completările ulterioare, art. 94 pct. 1 lit. b) din Legea nr. 134/2010 privind Codul de procedură civilă, republicată, cu modificările și completările ulterioare (atât în redactarea anterioară Legii nr. 310/2018, cât și în redactarea ulterioară acestei legi), art. 100 alin. (2) și (4) din Legea nr. 287/2009 privind Codul civil, art. 2 alin. (1) lit. c), f) și i) și alin. (2) și art. 5 alin. (2) din Legea contenciosului administrativ nr. 554/2004, cu modificările și completările ulterioare, revine judecătoriilor competența materială procesuală de soluționare în primă instanță a cererilor în anulare/contestațiilor formulate împotriva dispozițiilor emise de primari în soluționarea cererilor de rectificare a actelor de stare civilă.
 
-> (la 21-12-2018, Punctul 1. din Articolul 94 , Sectiunea 1 , Capitolul I , Titlul III , Cartea I a fost completat de Punctul 9, Articolul I din LEGEA nr. 310 din 17 decembrie 2018, publicată în MONITORUL OFICIAL nr. 1074 din 18 decembrie 2018 )
+> Decizie de admitere: RIL nr. 1/2023, publicată în Monitorul Oficial nr. 337 din 21 aprilie 2023:
+> În interpretarea și aplicarea unitară a dispozițiilor art. 253 alin. (1) lit. c) din Codul civil și ale art. 94 pct. 1 lit. h) și k) și art. 95 pct. 1 din Codul de procedură civilă, tribunalul este instanța competentă material în ce privește soluționarea cauzelor având ca obiect cereri de constatare a caracterului ilicit al faptei care aduce atingere unor drepturi nepatrimoniale, cereri întemeiate pe prevederile art. 253 alin. (1) lit. c) din Codul civil, atunci când acestea sunt formulate simultan cu cereri întemeiate pe dispozițiile art. 253 alin. (4) din Codul civil de a se acorda despăgubiri pentru prejudiciul nepatrimonial cauzat care nu depășesc valoarea de 200.000 lei inclusiv.
 
 > (la 21-12-2018, Punctul 1. din Articolul 94 , Sectiunea 1 , Capitolul I , Titlul III , Cartea I a fost completat de Punctul 9, Articolul I din LEGEA nr. 310 din 17 decembrie 2018, publicată în MONITORUL OFICIAL nr. 1074 din 18 decembrie 2018 )
 
 > (la 21-12-2018, Punctul 1. din Articolul 94 , Sectiunea 1 , Capitolul I , Titlul III , Cartea I a fost completat de Punctul 9, Articolul I din LEGEA nr. 310 din 17 decembrie 2018, publicată în MONITORUL OFICIAL nr. 1074 din 18 decembrie 2018 )
+
+> (la 21-12-2018, Punctul 1. din Articolul 94 , Sectiunea 1 , Capitolul I , Titlul III , Cartea I a fost completat de Punctul 9, Articolul I din LEGEA nr. 310 din 17 decembrie 2018, publicată în MONITORUL OFICIAL nr. 1074 din 18 decembrie 2018 )
+
+> Decizie de admitere: RIL nr. 1/2023, publicată în Monitorul Oficial nr. 337 din 21 aprilie 2023:
+> În interpretarea și aplicarea unitară a dispozițiilor art. 253 alin. (1) lit. c) din Codul civil și ale art. 94 pct. 1 lit. h) și k) și art. 95 pct. 1 din Codul de procedură civilă, tribunalul este instanța competentă material în ce privește soluționarea cauzelor având ca obiect cereri de constatare a caracterului ilicit al faptei care aduce atingere unor drepturi nepatrimoniale, cereri întemeiate pe prevederile art. 253 alin. (1) lit. c) din Codul civil, atunci când acestea sunt formulate simultan cu cereri întemeiate pe dispozițiile art. 253 alin. (4) din Codul civil de a se acorda despăgubiri pentru prejudiciul nepatrimonial cauzat care nu depășesc valoarea de 200.000 lei inclusiv.
