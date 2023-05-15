@@ -2,14 +2,14 @@
 code: "cod-administrativ"
 title: "Codul administrativ"
 act: "OUG nr. 57/2019"
-consolidation: "2023-04-06"
-document_id: 265910
-source: "https://legislatie.just.ro/Public/DetaliiDocument/265910"
+consolidation: "2023-05-15"
+document_id: 267075
+source: "https://legislatie.just.ro/Public/DetaliiDocument/267075"
 ---
 
 # Codul administrativ
 
-OUG nr. 57/2019, consolidated form in force from 2023-04-06. Source: https://legislatie.just.ro/Public/DetaliiDocument/265910
+OUG nr. 57/2019, consolidated form in force from 2023-05-15. Source: https://legislatie.just.ro/Public/DetaliiDocument/267075
 
 - [Articolul 1 - Obiectul de reglementare](art-1.md)
 - [Articolul 2 - Autoritățile administrației publice centrale](art-2.md)
@@ -530,7 +530,7 @@ OUG nr. 57/2019, consolidated form in force from 2023-04-06. Source: https://leg
 - [Articolul 507 - Mutarea](art-507.md)
 - [Articolul 508 - Drepturi ale funcționarului public în situația mutării](art-508.md)
 - [Articolul 509 - Exercitarea cu caracter temporar a unei funcții publice de conducere sau din categoria înalților funcționari publici](art-509.md)
-- [Articolul 510](art-510.md)
+- [Articolul 510 - Dispunerea exercitării cu caracter temporar a unei funcții publice de conducere](art-510.md)
 - [Articolul 511 - Exercitarea cu caracter temporar a unei funcții publice de conducere sau din categoria înalților funcționari publici temporar vacante](art-511.md)
 - [Articolul 512 - Suspendarea raporturilor de serviciu. Tipuri de suspendare](art-512.md)
 - [Articolul 513 - Suspendarea de drept a raporturilor de serviciu](art-513.md)
