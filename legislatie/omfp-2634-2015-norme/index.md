@@ -1,0 +1,70 @@
+---
+code: "omfp-2634-2015-norme"
+title: "Normele generale privind documentele financiar-contabile"
+act: "OMFP nr. 2634/2015, norme generale"
+consolidation: "2023-05-24"
+document_id: 267711
+source: "https://legislatie.just.ro/Public/DetaliiDocument/267711"
+---
+
+# Normele generale privind documentele financiar-contabile
+
+OMFP nr. 2634/2015, norme generale, consolidated form in force from 2023-05-24. Source: https://legislatie.just.ro/Public/DetaliiDocument/267711
+
+- [A., punctul 1](pct-a-1.md)
+- [A., punctul 2](pct-a-2.md)
+- [A., punctul 3](pct-a-3.md)
+- [A., punctul 4](pct-a-4.md)
+- [A., punctul 5](pct-a-5.md)
+- [A., punctul 6](pct-a-6.md)
+- [A., punctul 7](pct-a-7.md)
+- [A., punctul 8](pct-a-8.md)
+- [A., punctul 9](pct-a-9.md)
+- [A., punctul 10](pct-a-10.md)
+- [A., punctul 11](pct-a-11.md)
+- [A., punctul 12](pct-a-12.md)
+- [A., punctul 13](pct-a-13.md)
+- [A., punctul 14](pct-a-14.md)
+- [A., punctul 15](pct-a-15.md)
+- [A., punctul 16](pct-a-16.md)
+- [A., punctul 17](pct-a-17.md)
+- [A., punctul 18](pct-a-18.md)
+- [A., punctul 19](pct-a-19.md)
+- [A., punctul 20](pct-a-20.md)
+- [A., punctul 21](pct-a-21.md)
+- [A., punctul 22](pct-a-22.md)
+- [A., punctul 23](pct-a-23.md)
+- [A., punctul 24](pct-a-24.md)
+- [A., punctul 25](pct-a-25.md)
+- [A., punctul 26](pct-a-26.md)
+- [B., punctul 27](pct-b-27.md)
+- [B., punctul 28](pct-b-28.md)
+- [B., punctul 29](pct-b-29.md)
+- [B., punctul 30](pct-b-30.md)
+- [B., punctul 31](pct-b-31.md)
+- [B., punctul 32](pct-b-32.md)
+- [B., punctul 33](pct-b-33.md)
+- [B., punctul 34](pct-b-34.md)
+- [B., punctul 35](pct-b-35.md)
+- [B., punctul 35^1](pct-b-35_1.md)
+- [C., punctul 36](pct-c-36.md)
+- [C., punctul 37](pct-c-37.md)
+- [C., punctul 37^1](pct-c-37_1.md)
+- [C., punctul 38](pct-c-38.md)
+- [C., punctul 39](pct-c-39.md)
+- [C., punctul 40](pct-c-40.md)
+- [C., punctul 41](pct-c-41.md)
+- [C., punctul 42](pct-c-42.md)
+- [C., punctul 43](pct-c-43.md)
+- [E., punctul 50](pct-e-50.md)
+- [E., punctul 51](pct-e-51.md)
+- [E., punctul 52](pct-e-52.md)
+- [E., punctul 53](pct-e-53.md)
+- [E., punctul 54](pct-e-54.md)
+- [F., punctul 55](pct-f-55.md)
+- [F., punctul 56](pct-f-56.md)
+- [F., punctul 57](pct-f-57.md)
+- [F., punctul 58](pct-f-58.md)
+- [F., punctul 59](pct-f-59.md)
+- [F., punctul 60](pct-f-60.md)
+- [F., punctul 61](pct-f-61.md)
