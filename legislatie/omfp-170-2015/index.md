@@ -2,14 +2,14 @@
 code: "omfp-170-2015"
 title: "Ordinul privind contabilitatea în partidă simplă"
 act: "OMFP nr. 170/2015"
-consolidation: "2019-07-19"
-document_id: 215875
-source: "https://legislatie.just.ro/Public/DetaliiDocument/215875"
+consolidation: "2023-05-24"
+document_id: 165937
+source: "https://legislatie.just.ro/Public/DetaliiDocument/165937"
 ---
 
 # Ordinul privind contabilitatea în partidă simplă
 
-OMFP nr. 170/2015, consolidated form in force from 2019-07-19. Source: https://legislatie.just.ro/Public/DetaliiDocument/215875
+OMFP nr. 170/2015, consolidated form in force from 2023-05-24. Source: https://legislatie.just.ro/Public/DetaliiDocument/165937
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
