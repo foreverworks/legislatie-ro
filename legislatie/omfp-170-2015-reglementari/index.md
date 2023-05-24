@@ -2,14 +2,14 @@
 code: "omfp-170-2015-reglementari"
 title: "Reglementările contabile privind partida simplă"
 act: "OMFP nr. 170/2015, reglementări"
-consolidation: "2019-07-19"
-document_id: 215876
-source: "https://legislatie.just.ro/Public/DetaliiDocument/215876"
+consolidation: "2023-05-24"
+document_id: 267715
+source: "https://legislatie.just.ro/Public/DetaliiDocument/267715"
 ---
 
 # Reglementările contabile privind partida simplă
 
-OMFP nr. 170/2015, reglementări, consolidated form in force from 2019-07-19. Source: https://legislatie.just.ro/Public/DetaliiDocument/215876
+OMFP nr. 170/2015, reglementări, consolidated form in force from 2023-05-24. Source: https://legislatie.just.ro/Public/DetaliiDocument/267715
 
 - [Capitolul I, punctul 1](pct-capitolul-i-1.md)
 - [Capitolul I, punctul 2](pct-capitolul-i-2.md)
@@ -45,6 +45,7 @@ OMFP nr. 170/2015, reglementări, consolidated form in force from 2019-07-19. So
 - [Capitolul III, punctul 19](pct-capitolul-iii-19.md)
 - [Capitolul III, punctul 20](pct-capitolul-iii-20.md)
 - [Capitolul IV, punctul 1](pct-capitolul-iv-1.md)
+- [Capitolul IV, punctul 1^1](pct-capitolul-iv-1_1.md)
 - [Capitolul IV, punctul 2](pct-capitolul-iv-2.md)
 - [Capitolul IV, punctul 3](pct-capitolul-iv-3.md)
 - [Capitolul IV, punctul 4](pct-capitolul-iv-4.md)
