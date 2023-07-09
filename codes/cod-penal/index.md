@@ -2,14 +2,14 @@
 code: "cod-penal"
 title: "Codul penal"
 act: "Legea nr. 286/2009"
-consolidation: "2023-06-18"
-document_id: 267958
-source: "https://legislatie.just.ro/Public/DetaliiDocument/267958"
+consolidation: "2023-07-09"
+document_id: 268148
+source: "https://legislatie.just.ro/Public/DetaliiDocument/268148"
 ---
 
 # Codul penal
 
-Legea nr. 286/2009, consolidated form in force from 2023-06-18. Source: https://legislatie.just.ro/Public/DetaliiDocument/267958
+Legea nr. 286/2009, consolidated form in force from 2023-07-09. Source: https://legislatie.just.ro/Public/DetaliiDocument/268148
 
 - [Articolul 1 - Legalitatea incriminării](art-1.md)
 - [Articolul 2 - Legalitatea sancțiunilor de drept penal](art-2.md)
@@ -352,6 +352,7 @@ Legea nr. 286/2009, consolidated form in force from 2023-06-18. Source: https://
 - [Articolul 334 - Punerea în circulație sau conducerea unui vehicul neînmatriculat](art-334.md)
 - [Articolul 335 - Conducerea unui vehicul fără permis de conducere](art-335.md)
 - [Articolul 336 - Conducerea unui vehicul sub influența alcoolului sau a altor substanțe](art-336.md)
+- [Articolul 336^1 - Consumul de alcool sau de alte substanțe psihoactive ulterior producerii unui accident de circulație](art-336_1.md)
 - [Articolul 337 - Refuzul sau sustragerea de la prelevarea de mostre biologice](art-337.md)
 - [Articolul 338 - Părăsirea locului accidentului ori modificarea sau ștergerea urmelor acestuia](art-338.md)
 - [Articolul 339 - Împiedicarea sau îngreunarea circulației pe drumurile publice](art-339.md)
