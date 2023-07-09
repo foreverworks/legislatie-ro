@@ -2,14 +2,14 @@
 code: "cod-procedura-penala"
 title: "Codul de procedură penală"
 act: "Legea nr. 135/2010"
-consolidation: "2023-06-08"
-document_id: 267886
-source: "https://legislatie.just.ro/Public/DetaliiDocument/267886"
+consolidation: "2023-07-09"
+document_id: 268153
+source: "https://legislatie.just.ro/Public/DetaliiDocument/268153"
 ---
 
 # Codul de procedură penală
 
-Legea nr. 135/2010, consolidated form in force from 2023-06-08. Source: https://legislatie.just.ro/Public/DetaliiDocument/267886
+Legea nr. 135/2010, consolidated form in force from 2023-07-09. Source: https://legislatie.just.ro/Public/DetaliiDocument/268153
 
 - [Articolul 1 - Normele de procedură penală și scopul acestora](art-1.md)
 - [Articolul 2 - Legalitatea procesului penal](art-2.md)
@@ -80,7 +80,7 @@ Legea nr. 135/2010, consolidated form in force from 2023-06-08. Source: https://
 - [Articolul 67 - Recuzarea](art-67.md)
 - [Articolul 68 - Procedura de soluționare a abținerii sau recuzării](art-68.md)
 - [Articolul 69 - Procedura de soluționare a abținerii sau recuzării persoanei care efectuează urmărirea penală](art-69.md)
-- [Articolul 70 - Procedura de soluționare a abținerii sau recuzării procurorului](art-70.md)
+- [Articolul 70 - Procedura de soluționare a abținerii sau a recuzării procurorului](art-70.md)
 - [Articolul 71 - Temeiul strămutării](art-71.md)
 - [Articolul 72 - Cererea de strămutare și efectele acesteia](art-72.md)
 - [Articolul 73 - Procedura de soluționare a cererii de strămutare](art-73.md)
@@ -128,7 +128,7 @@ Legea nr. 135/2010, consolidated form in force from 2023-06-08. Source: https://
 - [Articolul 115 - Capacitatea de a fi martor](art-115.md)
 - [Articolul 116 - Obiectul și limitele declarației martorului](art-116.md)
 - [Articolul 117 - Persoanele care au dreptul de a refuza să dea declarații în calitate de martor](art-117.md)
-- [Articolul 118 - Dreptul martorului de a nu se acuza](art-118.md)
+- [Articolul 118 - Dreptul martorului la tăcere și neautoincriminare](art-118.md)
 - [Articolul 119 - Întrebările privind persoana martorului](art-119.md)
 - [Articolul 120 - Comunicarea drepturilor și obligațiilor](art-120.md)
 - [Articolul 121 - Jurământul și declarația solemnă a martorului](art-121.md)
@@ -150,6 +150,8 @@ Legea nr. 135/2010, consolidated form in force from 2023-06-08. Source: https://
 - [Articolul 137 - Pluralitatea de identificări](art-137.md)
 - [Articolul 138 - Dispoziții generale](art-138.md)
 - [Articolul 139 - Supravegherea tehnică](art-139.md)
+- [Articolul 139^1 - Înregistrările obținute din activități specifice culegerii de informații](art-139_1.md)
+- [Articolul 139^2 - Plângerea împotriva unei activități specifice culegerii de informații](art-139_2.md)
 - [Articolul 140 - Procedura de emitere a mandatului de supraveghere tehnică](art-140.md)
 - [Articolul 141 - Autorizarea unor măsuri de supraveghere tehnică de către procuror](art-141.md)
 - [Articolul 142 - Punerea în executare a mandatului de supraveghere tehnică](art-142.md)
@@ -157,6 +159,7 @@ Legea nr. 135/2010, consolidated form in force from 2023-06-08. Source: https://
 - [Articolul 143 - Consemnarea activităților de supraveghere tehnică](art-143.md)
 - [Articolul 144 - Prelungirea măsurii supravegherii tehnice](art-144.md)
 - [Articolul 145 - Informarea persoanei supravegheate](art-145.md)
+- [Articolul 145^1 - Plângerea împotriva măsurilor de supraveghere tehnică](art-145_1.md)
 - [Articolul 146 - Conservarea materialelor rezultate din supravegherea tehnică](art-146.md)
 - [Articolul 146^1 - Obținerea datelor privind tranzacțiile financiare ale unei persoane](art-146_1.md)
 - [Articolul 147 - Reținerea, predarea și percheziționarea trimiterilor poștale](art-147.md)
@@ -187,7 +190,7 @@ Legea nr. 135/2010, consolidated form in force from 2023-06-08. Source: https://
 - [Articolul 171 - Ridicarea silită de obiecte și înscrisuri](art-171.md)
 - [Articolul 172 - Dispunerea efectuării expertizei sau a constatării](art-172.md)
 - [Articolul 173 - Numirea expertului](art-173.md)
-- [Articolul 174 - Incompatibilitatea expertului](art-174.md)
+- [Articolul 174 - Incompatibilitatea expertului și a specialistului](art-174.md)
 - [Articolul 175 - Drepturile și obligațiile expertului](art-175.md)
 - [Articolul 176 - Înlocuirea expertului](art-176.md)
 - [Articolul 177 - Procedura efectuării expertizei](art-177.md)
@@ -412,6 +415,7 @@ Legea nr. 135/2010, consolidated form in force from 2023-06-08. Source: https://
 - [Articolul 384 - Prezentarea mijloacelor materiale de probă](art-384.md)
 - [Articolul 385 - Amânarea pentru probe noi](art-385.md)
 - [Articolul 386 - Schimbarea încadrării juridice](art-386.md)
+- [Articolul 386^1 - Reluarea procedurii de cameră preliminară](art-386_1.md)
 - [Articolul 387 - Terminarea cercetării judecătorești](art-387.md)
 - [Articolul 388 - Dezbaterile și ordinea în care se dă cuvântul](art-388.md)
 - [Articolul 389 - Ultimul cuvânt al inculpatului](art-389.md)
@@ -576,7 +580,8 @@ Legea nr. 135/2010, consolidated form in force from 2023-06-08. Source: https://
 - [Articolul 536 - Anularea reabilitării](art-536.md)
 - [Articolul 537 - Mențiunile despre reabilitare](art-537.md)
 - [Articolul 538 - Dreptul la repararea pagubei în caz de eroare judiciară](art-538.md)
-- [Articolul 539 - Dreptul la repararea pagubei în cazul privării nelegale de libertate](art-539.md)
+- [Articolul 539 - Dreptul la repararea pagubei în cazul privării nelegale sau injuste de libertate](art-539.md)
+- [Articolul 539^1 - Dreptul la repararea pagubei în cazul măsurilor de supraveghere tehnică ori al activităților specifice culegerii de informații dispuse în mod nelegal](art-539_1.md)
 - [Articolul 540 - Felul și întinderea reparației](art-540.md)
 - [Articolul 541 - Acțiunea pentru repararea pagubei](art-541.md)
 - [Articolul 542 - Acțiunea în regres](art-542.md)
@@ -634,7 +639,7 @@ Legea nr. 135/2010, consolidated form in force from 2023-06-08. Source: https://
 - [Articolul 592 - Cazurile de întrerupere](art-592.md)
 - [Articolul 593 - Instanța competentă](art-593.md)
 - [Articolul 594 - Evidența întreruperii executării pedepsei](art-594.md)
-- [Articolul 595 - Intervenirea unei legi penale noi](art-595.md)
+- [Articolul 595 - Intervenirea unei legi penale noi sau a unei decizii a Curții Constituționale](art-595.md)
 - [Articolul 596 - Amnistia și grațierea](art-596.md)
 - [Articolul 597 - Procedura la instanța de executare](art-597.md)
 - [Articolul 598 - Contestația la executare](art-598.md)

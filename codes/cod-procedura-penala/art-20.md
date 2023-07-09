@@ -3,13 +3,14 @@ code: "cod-procedura-penala"
 kind: "article"
 article: "20"
 path: ["Partea GENERALĂ","Titlul II","Capitolul II"]
-since: "2021-04-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/240494"
+since: "2023-07-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/268153"
 ---
 
 # Articolul 20 - Constituirea ca parte civilă
 
 (1) Constituirea ca parte civilă se poate face până la începerea cercetării judecătorești. Organele judiciare au obligația de a aduce la cunoștința persoanei vătămate acest drept.
+(1^1) Anterior rezolvării cauzei, organul de urmărire penală are obligația de a întreba persoana vătămată dacă se constituie parte civilă și dacă cere introducerea în cauză a părții responsabile civilmente, încheind un proces-verbal în acest sens.
 (2) Constituirea ca parte civilă se face în scris sau oral, cu indicarea naturii și a întinderii pretențiilor, a motivelor și a probelor pe care acestea se întemeiază.
 (3) În cazul în care constituirea ca parte civilă se face oral, organele judiciare au obligația de a consemna aceasta într-un proces-verbal sau, după caz, în încheiere.
 (4) În cazul nerespectării vreuneia dintre condițiile prevăzute la alin. (1) și (2), persoana vătămată sau succesorii acesteia nu se mai pot constitui parte civilă în cadrul procesului penal, putând introduce acțiunea la instanța civilă.
@@ -24,6 +25,8 @@ c) solicita repararea prejudiciului material prin plata unei despăgubiri băne�
 ## Note
 
 > Decizie de respingere: HP nr. 10/2021, publicată în Monitorul Oficial nr. 381 din 13 aprilie 2021.
+
+> (la 09-07-2023, Articolul 20, Capitolul II, Titlul II, Partea GENERALĂ a fost completat de Punctul 2., Articolul I din LEGEA nr. 201 din 5 iulie 2023, publicată în MONITORUL OFICIAL nr. 618 din 6 iulie 2023 )
 
 > (la 01-02-2014, Alin. (6) al art. 20 a fost modificat de pct. 7 al art. 102, Titlul III din LEGEA nr. 255 din 19 iulie 2013, publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013. )
 
