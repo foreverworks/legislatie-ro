@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 3"
 path: []
-since: "2023-02-13"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/264281"
+since: "2023-07-13"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/268210"
 ---
 
 # Anexa nr. 3
@@ -102,7 +102,9 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 | 88. | Contribuție de solidaritate | Ordonanța de urgență a Guvernului nr. 186/2022 privind unele măsuri de punere în aplicare a Regulamentului (UE) 2022/1.854 al Consiliului din 6 octombrie 2022 privind o intervenție de urgență pentru abordarea problemei prețurilor ridicate la energie |
 | 89 | Impozit pe veniturile din înstrăinarea prin vânzare a terenurilor agricole situate în extravilan | art. 4^2 alin. (1) și (7) din Legea nr. 17/2014 privind unele măsuri de reglementare a vânzării terenurilor agricole situate în extravilan și de modificare a Legii nr. 268/2001 privind privatizarea societăților ce dețin în administrare terenuri proprietate publică și privată a statului cu destinație agricolă și înființarea Agenției Domeniilor Statului, cu modificările și completările ulterioare |
 | 90 | Impozit pe veniturile din transferul titlurilor de valoare și din operațiuni cu instrumente financiare derivate | art. 97 alin. (8^4) și art. 132 alin. (1) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
+| 91 | Diferența de impozit pe profit care a fost redirecționată în plus | art. 42 alin. (4^1) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
+| 92 | Diferența de impozit pe veniturile microîntreprinderilor care a fost redirecționată în plus | art. 56 alin. (2^3) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
 
 ## Note
 
-> (la 13-02-2023, Anexa nr. 3 a fost modificată de Literele a și b), Punctul 1, Articolul I din ORDINUL nr. 188 din 10 februarie 2023, publicat în MONITORUL OFICIAL nr. 120 din 13 februarie 2023 )
+> (la 13-07-2023, Tabelul din Anexa nr. 3 a fost completat de Punctul 1., Articolul II din ORDINUL nr. 1.090 din 7 iulie 2023, publicat în MONITORUL OFICIAL nr. 643 din 13 iulie 2023 )
