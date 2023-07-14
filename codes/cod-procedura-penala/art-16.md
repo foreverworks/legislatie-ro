@@ -3,8 +3,8 @@ code: "cod-procedura-penala"
 kind: "article"
 article: "16"
 path: ["Partea GENERALĂ","Titlul II","Capitolul I"]
-since: "2022-12-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/262649"
+since: "2023-07-14"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/268195"
 ---
 
 # Articolul 16 - Cazurile care împiedică punerea în mișcare și exercitarea acțiunii penale
@@ -25,5 +25,7 @@ j) a intervenit un transfer de proceduri cu un alt stat, potrivit legii.
 ## Note
 
 > A se vedea Decizia de admitere: HP nr. 1/2023, publicată în Monitorul Oficial nr. 142 din 20 februarie 2023.
+
+> Decizie de respingere - HP nr. 47/2023, publicată în Monitorul Oficial nr. 68 din 27 septembrie 2023.
 
 > Decizie de respingere - HP nr. 19/2019, publicată în Monitorul Oficial nr. 108 din 12 februarie 2020

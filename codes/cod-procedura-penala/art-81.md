@@ -3,8 +3,8 @@ code: "cod-procedura-penala"
 kind: "article"
 article: "81"
 path: ["Partea GENERALĂ","Titlul III","Capitolul III"]
-since: "2018-11-13"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/206583"
+since: "2023-07-14"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/268195"
 ---
 
 # Articolul 81 - Drepturile persoanei vătămate
@@ -25,6 +25,9 @@ j) alte drepturi prevăzute de lege.
 (2) Persoana care a suferit o vătămare fizică, materială sau morală printr-o faptă penală pentru care acțiunea penală se pune în mișcare din oficiu și care nu dorește să participe la procesul penal trebuie să înștiințeze despre aceasta organul judiciar, care, dacă apreciază necesar, o va putea audia în calitate de martor.
 
 ## Note
+
+> Începând cu data de 01-01-2024, conform dispozițiilor Punctului 1, Articolul II din LEGEA nr. 217 din 10 iulie 2023, publicată în MONITORUL OFICIAL nr. 634 din 11 iulie 2023 coroborate cu prevederile Articolului IV din același act normativ, Alineatul (1) al Articolului 81, Capitolul III, Titlul III, Partea Generală se completează cu litera a^1), care va avea următorul cuprins:
+> a^1) dreptul de a fi informată cu celeritate despre împrejurarea că persoana aflată în arest, urmărită penal sau condamnată pentru infracțiunea care o afectează este eliberată sau a evadat din detenție, precum și cu privire la orice măsuri relevante adoptate pentru protecția sa în caz de eliberare sau evadare a autorului infracțiunii;
 
 > (la 23-05-2016, Lit. g^1) a alin. (1) al art. 81 a fost modificată de pct. 12 al art. II din ORDONANȚA DE URGENȚĂ nr. 18 din 18 mai 2016, publicată în MONITORUL OFICIAL nr. 389 din 23 mai 2016. )
 

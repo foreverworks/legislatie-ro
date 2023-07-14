@@ -2,14 +2,14 @@
 code: "cod-procedura-penala"
 title: "Codul de procedură penală"
 act: "Legea nr. 135/2010"
-consolidation: "2023-07-09"
-document_id: 268153
-source: "https://legislatie.just.ro/Public/DetaliiDocument/268153"
+consolidation: "2023-07-14"
+document_id: 268195
+source: "https://legislatie.just.ro/Public/DetaliiDocument/268195"
 ---
 
 # Codul de procedură penală
 
-Legea nr. 135/2010, consolidated form in force from 2023-07-09. Source: https://legislatie.just.ro/Public/DetaliiDocument/268153
+Legea nr. 135/2010, consolidated form in force from 2023-07-14. Source: https://legislatie.just.ro/Public/DetaliiDocument/268195
 
 - [Articolul 1 - Normele de procedură penală și scopul acestora](art-1.md)
 - [Articolul 2 - Legalitatea procesului penal](art-2.md)
@@ -269,6 +269,7 @@ Legea nr. 135/2010, consolidated form in force from 2023-07-09. Source: https://
 - [Articolul 246 - Procedura de aplicare și de ridicare a măsurii](art-246.md)
 - [Articolul 247 - Condițiile de aplicare și conținutul măsurii](art-247.md)
 - [Articolul 248 - Procedura de aplicare și de ridicare a măsurii](art-248.md)
+- [Articolul 248^1 - Efectuarea expertizelor medico-legale psihiatrice](art-248_1.md)
 - [Articolul 249 - Condițiile generale de luare a măsurilor asigurătorii](art-249.md)
 - [Articolul 250 - Contestarea măsurilor asigurătorii](art-250.md)
 - [Articolul 250^1 - Contestarea măsurilor asigurătorii dispuse în cursul judecății](art-250_1.md)
@@ -277,7 +278,7 @@ Legea nr. 135/2010, consolidated form in force from 2023-07-09. Source: https://
 - [Articolul 252 - Procedura sechestrului](art-252.md)
 - [Articolul 252^1 - Cazuri speciale de valorificare a bunurilor mobile și imobile sechestrate](art-252_1.md)
 - [Articolul 252^2 - Valorificarea bunurilor mobile sechestrate în cursul urmăririi penale](art-252_2.md)
-- [Articolul 252^3 - Valorificarea bunurilor mobile sechestrate în cursul judecății](art-252_3.md)
+- [Articolul 252^3 - Valorificarea bunurilor mobile sechestrate în cursul procedurii de cameră preliminară și al judecății](art-252_3.md)
 - [Articolul 252^4 - Contestarea modului de valorificare a bunurilor mobile sechestrate](art-252_4.md)
 - [Articolul 253 - Procesul-verbal de sechestru și notarea sau înscrierea ipotecară](art-253.md)
 - [Articolul 254 - Poprirea](art-254.md)
