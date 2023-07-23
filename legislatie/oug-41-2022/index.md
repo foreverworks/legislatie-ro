@@ -2,14 +2,14 @@
 code: "oug-41-2022"
 title: "OUG privind sistemul național RO e-Transport"
 act: "OUG nr. 41/2022"
-consolidation: "2022-09-30"
-document_id: 259048
-source: "https://legislatie.just.ro/Public/DetaliiDocument/259048"
+consolidation: "2023-07-23"
+document_id: 268274
+source: "https://legislatie.just.ro/Public/DetaliiDocument/268274"
 ---
 
 # OUG privind sistemul național RO e-Transport
 
-OUG nr. 41/2022, consolidated form in force from 2022-09-30. Source: https://legislatie.just.ro/Public/DetaliiDocument/259048
+OUG nr. 41/2022, consolidated form in force from 2023-07-23. Source: https://legislatie.just.ro/Public/DetaliiDocument/268274
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)

@@ -3,8 +3,8 @@ code: "oug-41-2022"
 kind: "article"
 article: "2"
 path: []
-since: "2022-09-30"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/259048"
+since: "2023-07-23"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/268274"
 ---
 
 # Articolul 2
@@ -31,7 +31,7 @@ i) transportul pe teritoriul național al bunurilor returnate, care nu au făcut
 j) transportul pe teritoriul național al bunurilor în cadrul unor operațiuni comerciale reprezentând un nontransfer și transportul bunurilor reprezentând stocuri la dispoziția clientului conform art. 270 alin. (12) lit. f) și art. 270^1 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare;
 10. data declarată pentru începerea transportului - data la care vehiculul de transport încărcat urmează să intre pe teritoriul României printr-un punct rutier de trecere a frontierei sau de la locul de import sau data la care vehiculul de transport încărcat urmează să fie pus în mișcare de pe teritoriul național;
 11. cod UIT - codul unic generat de Sistemul RO eTransport prin intermediul căruia se identifică datele aferente unei partide de bunuri;
-12. identificarea prin cod UIT - deținerea și prezentarea codului UIT pe timpul transportului de către operatorul de transport rutier, în format fizic sau electronic, împreună cu documentul care însoțește transportul bunurilor cu risc fiscal ridicat.
+12. identificarea prin cod UIT - deținerea și prezentarea codului UIT pe timpul transportului de către operatorul de transport rutier sau operatorul economic care transportă cu vehicule care îi aparțin bunuri în nume propriu, în format fizic sau electronic, împreună cu documentul care însoțește transportul bunurilor cu risc fiscal ridicat.
 
 ## Note
 
@@ -61,4 +61,4 @@ j) transportul pe teritoriul național al bunurilor în cadrul unor operațiuni 
 
 > (la 30-09-2022, Punctul 11. din Articolul 2 a fost modificat de Punctul 4, Articolul I din ORDONANȚA DE URGENȚĂ nr. 132 din 29 septembrie 2022, publicată în MONITORUL OFICIAL nr. 957 din 30 septembrie 2022 )
 
-> (la 30-09-2022, Punctul 12. din Articolul 2 a fost modificat de Punctul 4, Articolul I din ORDONANȚA DE URGENȚĂ nr. 132 din 29 septembrie 2022, publicată în MONITORUL OFICIAL nr. 957 din 30 septembrie 2022 )
+> (la 23-07-2023, Punctul 12., Articolul 2 a fost modificat de Punctul 1., ARTICOLUL UNIC din LEGEA nr. 233 din 19 iulie 2023, publicată în MONITORUL OFICIAL nr. 668 din 20 iulie 2023 )
