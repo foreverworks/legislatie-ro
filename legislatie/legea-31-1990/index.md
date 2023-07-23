@@ -2,14 +2,14 @@
 code: "legea-31-1990"
 title: "Legea societăților"
 act: "Legea nr. 31/1990"
-consolidation: "2022-11-26"
-document_id: 261157
-source: "https://legislatie.just.ro/Public/DetaliiDocument/261157"
+consolidation: "2023-07-23"
+document_id: 268265
+source: "https://legislatie.just.ro/Public/DetaliiDocument/268265"
 ---
 
 # Legea societăților
 
-Legea nr. 31/1990, consolidated form in force from 2022-11-26. Source: https://legislatie.just.ro/Public/DetaliiDocument/261157
+Legea nr. 31/1990, consolidated form in force from 2023-07-23. Source: https://legislatie.just.ro/Public/DetaliiDocument/268265
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
@@ -353,6 +353,67 @@ Legea nr. 31/1990, consolidated form in force from 2022-11-26. Source: https://l
 - [Articolul 251^17](art-251_17.md)
 - [Articolul 251^18](art-251_18.md)
 - [Articolul 251^19](art-251_19.md)
+- [Articolul 251^20](art-251_20.md)
+- [Articolul 251^21](art-251_21.md)
+- [Articolul 251^22](art-251_22.md)
+- [Articolul 251^23](art-251_23.md)
+- [Articolul 251^24](art-251_24.md)
+- [Articolul 251^25](art-251_25.md)
+- [Articolul 251^26](art-251_26.md)
+- [Articolul 251^27](art-251_27.md)
+- [Articolul 251^28](art-251_28.md)
+- [Articolul 251^29](art-251_29.md)
+- [Articolul 251^30](art-251_30.md)
+- [Articolul 251^31](art-251_31.md)
+- [Articolul 251^32](art-251_32.md)
+- [Articolul 251^33](art-251_33.md)
+- [Articolul 251^34](art-251_34.md)
+- [Articolul 251^35](art-251_35.md)
+- [Articolul 251^36](art-251_36.md)
+- [Articolul 251^37](art-251_37.md)
+- [Articolul 251^38](art-251_38.md)
+- [Articolul 251^39](art-251_39.md)
+- [Articolul 251^40](art-251_40.md)
+- [Articolul 251^41](art-251_41.md)
+- [Articolul 251^42](art-251_42.md)
+- [Articolul 251^43](art-251_43.md)
+- [Articolul 251^44](art-251_44.md)
+- [Articolul 251^45](art-251_45.md)
+- [Articolul 251^46](art-251_46.md)
+- [Articolul 251^47](art-251_47.md)
+- [Articolul 251^48](art-251_48.md)
+- [Articolul 251^49](art-251_49.md)
+- [Articolul 251^50](art-251_50.md)
+- [Articolul 251^51](art-251_51.md)
+- [Articolul 251^52](art-251_52.md)
+- [Articolul 251^53](art-251_53.md)
+- [Articolul 251^54](art-251_54.md)
+- [Articolul 251^55](art-251_55.md)
+- [Articolul 251^56](art-251_56.md)
+- [Articolul 251^57](art-251_57.md)
+- [Articolul 251^58](art-251_58.md)
+- [Articolul 251^59](art-251_59.md)
+- [Articolul 251^60](art-251_60.md)
+- [Articolul 251^61](art-251_61.md)
+- [Articolul 251^62](art-251_62.md)
+- [Articolul 251^63](art-251_63.md)
+- [Articolul 251^64](art-251_64.md)
+- [Articolul 251^65](art-251_65.md)
+- [Articolul 251^66](art-251_66.md)
+- [Articolul 251^67](art-251_67.md)
+- [Articolul 251^68](art-251_68.md)
+- [Articolul 251^69](art-251_69.md)
+- [Articolul 251^70](art-251_70.md)
+- [Articolul 251^71](art-251_71.md)
+- [Articolul 251^72](art-251_72.md)
+- [Articolul 251^73](art-251_73.md)
+- [Articolul 251^74](art-251_74.md)
+- [Articolul 251^75](art-251_75.md)
+- [Articolul 251^76](art-251_76.md)
+- [Articolul 251^77](art-251_77.md)
+- [Articolul 251^78](art-251_78.md)
+- [Articolul 251^79](art-251_79.md)
+- [Articolul 251^80](art-251_80.md)
 - [Articolul 252](art-252.md)
 - [Articolul 252^1](art-252_1.md)
 - [Articolul 253](art-253.md)
