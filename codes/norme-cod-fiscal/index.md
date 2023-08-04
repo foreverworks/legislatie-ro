@@ -2,14 +2,14 @@
 code: "norme-cod-fiscal"
 title: "Normele metodologice de aplicare a Codului fiscal"
 act: "HG nr. 1/2016"
-consolidation: "2023-03-06"
-document_id: 265014
-source: "https://legislatie.just.ro/Public/DetaliiDocument/265014"
+consolidation: "2023-08-04"
+document_id: 268420
+source: "https://legislatie.just.ro/Public/DetaliiDocument/268420"
 ---
 
 # Normele metodologice de aplicare a Codului fiscal
 
-HG nr. 1/2016, consolidated form in force from 2023-03-06. Source: https://legislatie.just.ro/Public/DetaliiDocument/265014
+HG nr. 1/2016, consolidated form in force from 2023-08-04. Source: https://legislatie.just.ro/Public/DetaliiDocument/268420
 
 - [Titlul I, Capitolul I, Secțiunea 1, punctul 1](pct-titlul-i-capitolul-i-sectiunea-1-1.md)
 - [Titlul I, Capitolul I, Secțiunea a 2-a, punctul 2](pct-titlul-i-capitolul-i-sectiunea-a-2-a-2.md)
@@ -250,6 +250,7 @@ HG nr. 1/2016, consolidated form in force from 2023-03-06. Source: https://legis
 - [Titlul VII, Capitolul IX, Secțiunea a 2-a, punctul 63](pct-titlul-vii-capitolul-ix-sectiunea-a-2-a-63.md)
 - [Titlul VII, Capitolul IX, Secțiunea a 2-a, punctul 64](pct-titlul-vii-capitolul-ix-sectiunea-a-2-a-64.md)
 - [Titlul VII, Capitolul IX, Secțiunea a 3-a, punctul 65](pct-titlul-vii-capitolul-ix-sectiunea-a-3-a-65.md)
+- [Titlul VII, Capitolul IX, Secțiunea a 3-a, punctul 65^1](pct-titlul-vii-capitolul-ix-sectiunea-a-3-a-65_1.md)
 - [Titlul VII, Capitolul IX, Secțiunea a 3-a, punctul 66](pct-titlul-vii-capitolul-ix-sectiunea-a-3-a-66.md)
 - [Titlul VII, Capitolul X, Secțiunea 1, punctul 67](pct-titlul-vii-capitolul-x-sectiunea-1-67.md)
 - [Titlul VII, Capitolul X, Secțiunea a 2-a, punctul 68](pct-titlul-vii-capitolul-x-sectiunea-a-2-a-68.md)

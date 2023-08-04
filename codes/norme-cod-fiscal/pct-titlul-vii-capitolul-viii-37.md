@@ -3,14 +3,14 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "37"
 path: ["Titlul VII","Capitolul VIII"]
-since: "2020-10-16"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/230788"
+since: "2023-08-04"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/268420"
 ---
 
 # Titlul VII, Capitolul VIII, punctul 37
 
-(1) Cota redusă de taxă de 9% prevăzută la art. 291 alin. (2) lit. a) din Codul fiscal se aplică pentru protezele medicale și accesoriile acestora, exclusiv protezele dentare care sunt scutite de taxa pe valoarea adăugată, în condițiile prevăzute la art. 292 alin. (1) lit. b) din Codul fiscal. Proteza medicală este un dispozitiv medical destinat utilizării personale exclusive care amplifică, restabilește sau înlocuiește zone din țesuturile moi ori dure, precum și funcții ale organismului uman; acest dispozitiv poate fi intern, extern sau atât intern, cât și extern. Accesoriul unei proteze este un articol care este prevăzut în mod special de către producător pentru a fi utilizat împreună cu proteza medicală.
-(2) Cota redusă de taxă de 9% prevăzută la art. 291 alin. (2) lit. b) din Codul fiscal se aplică pentru produsele ortopedice. Sunt produse ortopedice protezele utilizate pentru amplificarea, restabilirea sau înlocuirea țesuturilor moi ori dure, precum și a unor funcții ale sistemului osteoarticular, ortezele utilizate pentru modificarea caracteristicilor structurale și funcționale ale sistemului neuromuscular și scheletic, precum și încălțămintea ortopedică realizată la recomandarea medicului de specialitate, mijloacele și dispozitivele de mers ortopedice, precum fotolii rulante și/sau alte vehicule similare pentru invalizi, părți și/sau accesorii de fotolii rulante ori de vehicule similare pentru invalizi.
+(1) Abrogat.
+(2) Abrogat.
 (3) Abrogat.
 (4) Cota redusă de taxă de 9% prevăzută la art. 291 alin. (2) lit. e) din Codul fiscal se aplică pe tot lanțul economic de la producție până la vânzarea către consumatorul final de către toți furnizorii, indiferent de calitatea acestora, respectiv producători sau comercianți, pentru livrarea bunurilor care se încadrează la următoarele coduri NC, indiferent de destinația acestora:
 a) animale vii și păsări vii, din specii domestice, care se încadrează la codurile NC 0101-0105, 0106 14 10, 0106 19 00, 0106 33 00, 0106 39 10, 0106 39 80, 0106 41 00 și 0106 90 00 destinate consumului alimentar uman sau animal sau destinate producerii de alimente pentru consumul uman sau animal, de materii prime sau ingrediente pentru prepararea alimentelor pentru consumul uman sau animal, inclusiv în cazul în care acestea sunt utilizate pentru reproducție;
@@ -34,7 +34,7 @@ r) cacao și preparate din cacao, care se încadrează la codurile NC 1801 00 00
 s) preparate pe bază de cereale, de făină, de amidon, de fecule sau de lapte, produse de patiserie, care se încadrează la codurile NC 1901-1905;
 ș) preparate din legume, din fructe sau din alte părți de plante, care se încadrează la codurile NC 2001-2009;
 t) preparate alimentare diverse care se încadrează la codurile NC 2101-2106, cu excepția preparatelor ce conțin alcool de la codul 2106 90 20;
-ț) băuturi, oțet comestibil și înlocuitori de oțet comestibil obținuți din acid acetic, care se încadrează la codurile NC 2201, 2202 și 2209 00;
+ț) băuturi, oțet comestibil și înlocuitori de oțet comestibil obținuți din acid acetic, care se încadrează la codurile NC 2201, 2202 și 2209 00, cu excepția celor care se încadrează la codurile NC 2202 10 00 și 2202 99;
 u) reziduuri și deșeuri ale industriei alimentare, alimente preparate pentru animale, care se încadrează la codurile NC 2301, 2302, 2304 00 00-2306, 2308 00 și 2309;
 Exemplul nr. 1: Un producător agricol vinde caise care se încadrează la codul NC 0809 10 00 către un comerciant. Pentru livrarea efectuată producătorul agricol aplică cota de TVA de 9%. La rândul său, comerciantul vinde caisele cu cota de 9% indiferent ce destinație ulterioară vor avea fructele livrate: alimente, materie primă pentru dulceață, compoturi sau producția de alcool.
 Exemplul nr. 2: Un producător de miere livrează mierea, care se încadrează la codul NC NC 04090000, atât către magazine de vânzare cu amănuntul, cât și către fabrici de produse cosmetice sau către producători de hidromel. În toate situațiile va aplica cota redusă de 9% la livrarea mierii.
@@ -63,10 +63,18 @@ Exemplul 1: La vânzarea unui coș care are un preț total, care cuprinde atât 
 Exemplul 2: La vânzarea unui aragaz, dacă comerciantul oferă gratuit un pachet de spaghete, se consideră că acesta este acordat gratuit, în scopul stimulării vânzărilor, iar cota aplicabilă pentru vânzarea aragazului este de 19%.
 (12) Abrogat.
 (13) În aplicarea art. 291 alin. (2) lit. g) din Codul fiscal, se aplică cota redusă de TVA de 9% de orice persoană care livrează apă de irigații care este transportată prin infrastructura principală și/sau secundară de irigații. În categoria persoanelor care livrează apă destinată irigațiilor se cuprind inclusiv furnizorii de apă din Dunăre, din râuri interioare, izvoare, lacuri de acumulare sau alte surse de apă, care alimentează sistemele de irigații.
+(14) În sensul art. 291 alin. (2) lit. j) din Codul fiscal, prin cazare în cadrul sectorului hotelier sau al sectoarelor cu funcție similară se înțelege cazarea în structurile de primire turistică cu funcțiuni de cazare turistică prevăzute la art. 2 lit. d) din Ordonanța Guvernului nr. 58/1998 privind organizarea și desfășurarea activității de turism în România, aprobată cu modificări și completări prin Legea nr. 755/2001, cu modificările și completările ulterioare. Cota redusă de taxă de 9% prevăzută la art. 291 alin. (2) lit. j) din Codul fiscal se aplică pentru tipurile de cazare în structurile de primire turistică cu funcțiune de cazare, prevăzute la art. 2^1 din Ordonanța Guvernului nr. 58/1998, aprobată cu modificări și completări prin Legea nr. 755/2001, cu modificările și completările ulterioare. În cazul cazării cu mic dejun, cu demipensiune, cu pensiune completă sau cu «all inclusive», astfel cum sunt definite la art. 2^1 din Ordonanța Guvernului nr. 58/1998, aprobată cu modificări și completări prin Legea nr. 755/2001, cu modificările și completările ulterioare, cota redusă de TVA se aplică asupra prețului total al cazării, care poate include și băuturi alcoolice, precum și băuturi nealcoolice care se încadrează la codurile NC 2202 10 00 și 2202 99. Orice persoană care acționează în condițiile prevăzute la pct. 8 alin. (2) sau care intermediază astfel de operațiuni în nume propriu, dar în contul altei persoane, potrivit art. 271 alin. (2) din Codul fiscal, aplică cota de 9% a taxei, cu excepția situațiilor în care este obligatorie aplicarea regimului special de taxă pentru agenții de turism, prevăzut la art. 311 din Codul fiscal.
+(15) În aplicarea art. 291 alin. (2) lit. k) din Codul fiscal, prin servicii de restaurant și de catering se înțelege serviciile prevăzute la pct. 18. Orice combinație de băuturi alcoolice și nealcoolice, indiferent de concentrația alcoolică, este considerată băutură alcoolică. Pentru băuturile alcoolice, precum și pentru băuturile nealcoolice care se încadrează la codurile NC 2202 10 00 și 2202 99, servite la restaurant sau oferite în cazul serviciilor de catering, se aplică cota standard de TVA, fără a se considera că are loc o livrare separată de bunuri, oferirea de băuturi făcând parte din serviciile de restaurant sau de catering.
 
 ## Note
 
+> (la 04-08-2023, Alineatul (1), Punctul 37., Capitolul VIII, Titlul VII a fost abrogat de Punctul 1., Articolul I din HOTĂRÂREA nr. 653 din 3 august 2023, publicată în MONITORUL OFICIAL nr. 722 din 4 august 2023 )
+
+> (la 04-08-2023, Alineatul (2), Punctul 37., Capitolul VIII, Titlul VII a fost abrogat de Punctul 1., Articolul I din HOTĂRÂREA nr. 653 din 3 august 2023, publicată în MONITORUL OFICIAL nr. 722 din 4 august 2023 )
+
 > (la 16-10-2020, Alineatul (3) din Punctul 37. , Capitolul VIII , Titlul VII a fost abrogat de Punctul 8, Litera B, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
+
+> (la 04-08-2023, Litera ț), Alineatul (4), Punctul 37., Capitolul VIII, Titlul VII a fost modificată de Punctul 2., Articolul I din HOTĂRÂREA nr. 653 din 3 august 2023, publicată în MONITORUL OFICIAL nr. 722 din 4 august 2023 )
 
 > (la 04-05-2017, Litera a) din Alineatul (5) , Punctul 37. , Capitolul VIII , Titlul VII a fost modificată de Punctul 5, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 284 din 27 aprilie 2017, publicată în MONITORUL OFICIAL nr. 319 din 04 mai 2017 )
 
@@ -75,3 +83,7 @@ Exemplul 2: La vânzarea unui aragaz, dacă comerciantul oferă gratuit un pache
 > (la 16-10-2020, Alineatul (12) din Punctul 37. , Capitolul VIII , Titlul VII a fost abrogat de Punctul 8, Litera B, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
 
 > (la 16-10-2020, Alineatul (13) din Punctul 37. , Capitolul VIII , Titlul VII a fost modificat de Punctul 9, Litera B, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
+
+> (la 04-08-2023, Punctul 37., Capitolul VIII, Titlul VII a fost completat de Punctul 3., Articolul I din HOTĂRÂREA nr. 653 din 3 august 2023, publicată în MONITORUL OFICIAL nr. 722 din 4 august 2023 )
+
+> (la 04-08-2023, Punctul 37., Capitolul VIII, Titlul VII a fost completat de Punctul 3., Articolul I din HOTĂRÂREA nr. 653 din 3 august 2023, publicată în MONITORUL OFICIAL nr. 722 din 4 august 2023 )
