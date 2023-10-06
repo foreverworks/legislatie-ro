@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "597"
 path: ["Capitolul 16"]
-since: "2023-01-06"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/263471"
+since: "2023-10-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/268848"
 ---
 
 # Capitolul 16, punctul 597
@@ -169,17 +169,18 @@ Contul 141 "Câștiguri legate de vânzarea sau anularea instrumentelor de capit
 - câștigurile legate de vânzarea sau anularea instrumentelor de capitaluri proprii, transferate la rezerve (106);
 - câștigurile legate de vânzarea instrumentelor de capitaluri proprii, folosite, potrivit legii, pentru acoperirea pierderilor legate de emiterea acestora (149).
 Soldul contului reprezintă câștigurile legate de vânzarea sau anularea instrumentelor de capitaluri proprii.
-Contul 149 "Pierderi legate de emiterea, răscumpărarea, vânzarea, cedarea cu titlu gratuit sau anularea instrumentelor de capitaluri proprii"
+Contul 149 «Pierderi legate de emiterea, răscumpărarea, vânzarea, cedarea cu titlu gratuit sau anularea instrumentelor de capitaluri proprii»
 Cu ajutorul acestui cont se ține evidența pierderilor legate de emiterea, răscumpărarea, vânzarea, cedarea cu titlu gratuit sau anularea instrumentelor de capitaluri proprii, inclusiv a pierderilor rezultate din reorganizări și care sunt determinate de anularea titlurilor deținute.
-Contul 149 "Pierderi legate de emiterea, răscumpărarea, vânzarea, cedarea cu titlu gratuit sau anularea instrumentelor de capitaluri proprii" este un cont de activ.
-În debitul contului 149 "Pierderi legate de emiterea, răscumpărarea, vânzarea, cedarea cu titlu gratuit sau anularea instrumentelor de capitaluri proprii" se înregistrează:
+Contul 149 «Pierderi legate de emiterea, răscumpărarea, vânzarea, cedarea cu titlu gratuit sau anularea instrumentelor de capitaluri proprii» este un cont de activ.
+În debitul contului 149 «Pierderi legate de emiterea, răscumpărarea, vânzarea, cedarea cu titlu gratuit sau anularea instrumentelor de capitaluri proprii» se înregistrează:
 - diferența dintre valoarea de răscumpărare a instrumentelor de capitaluri proprii anulate și prețul lor de vânzare (109);
 - diferența dintre valoarea de răscumpărare a instrumentelor de capitaluri proprii anulate și valoarea lor nominală (109);
 - valoarea instrumentelor de capitaluri proprii cedate cu titlu gratuit (109);
 - valoarea acțiunilor deținute de societatea absorbită la societatea absorbantă, preluate de societatea absorbantă ca urmare a fuziunii prin absorbție și anulate de aceasta (109);
 - cheltuieli legate de emiterea instrumentelor de capitaluri proprii, atunci când nu sunt îndeplinite condițiile pentru recunoașterea lor ca imobilizări necorporale (512, 531, 462);
+- pierderea rezultată din fuziune, corespunzătoare activului net negativ al societății absorbite, preluat, conform legii, de societatea absorbantă (456);
 - alte cheltuieli legate de răscumpărarea instrumentelor de capitaluri proprii (512, 531, 462).
-În creditul contului 149 "Pierderi legate de emiterea, răscumpărarea, vânzarea, cedarea cu titlu gratuit sau anularea instrumentelor de capitaluri proprii" se înregistrează:
+În creditul contului 149 «Pierderi legate de emiterea, răscumpărarea, vânzarea, cedarea cu titlu gratuit sau anularea instrumentelor de capitaluri proprii» se înregistrează:
 - pierderile legate de emiterea, răscumpărarea, vânzarea, cedarea cu titlu gratuit sau anularea instrumentelor de capitaluri proprii, acoperite din rezerve sau rezultatul reportat (106, 117);
 - pierderile legate de emiterea instrumentelor de capitaluri proprii, acoperite, potrivit legii, din câștigurile legate de vânzarea acestora (141).
 Soldul contului reprezintă pierderile legate de emiterea, răscumpărarea, vânzarea, cedarea cu titlu gratuit sau anularea instrumentelor de capitaluri proprii.
@@ -585,14 +586,7 @@ Contul 265 "Alte titluri imobilizate" este un cont de activ.
 În creditul contului 265 "Alte titluri imobilizate" se înregistrează:
 - cheltuielile privind valoarea altor titluri imobilizate deținute în capitalul social al altor entități la care se dețin participații, cedate (664).
 Soldul contului reprezintă alte titluri imobilizate existente.
-Contul 266 "Certificate verzi amânate"
-Cu ajutorul acestui cont se ține evidența certificatelor verzi a căror tranzacționare este amânată, potrivit legii.
-Contul 266 "Certificate verzi amânate" este un cont de activ.
-În debitul contului 266 "Certificate verzi amânate" se înregistrează:
-- valoarea certificatelor verzi pentru care se constată dreptul de a le primi, dar a căror tranzacționare este amânată, potrivit legii (472).
-În creditul contului 266 "Certificate verzi amânate" se înregistrează:
-- valoarea certificatelor verzi primite admise la tranzacționare (507).
-Soldul contului reprezintă valoarea certificatelor verzi a căror tranzacționare este amânată, potrivit legii.
+Contul 266 - funcțiune eliminată.
 Contul 267 "Creanțe imobilizate"
 Cu ajutorul acestui cont se ține evidența creanțelor imobilizate sub forma împrumuturilor acordate pe termen lung altor entități, a altor creanțe imobilizate, cum sunt depozite, garanții și cauțiuni depuse de entitate la terți, precum și a obligațiunilor achiziționate cu ocazia emisiunilor de obligațiuni efectuate de terți, care urmează a fi deținute pe o perioadă mai mare de un an.
 Contul 267 "Creanțe imobilizate" este un cont de activ.
@@ -2063,6 +2057,18 @@ Contul 615 "Cheltuieli cu pregătirea personalului"
 Cu ajutorul acestui cont se ține evidența cheltuielilor cu pregătirea personalului.
 În debitul contului 615 "Cheltuieli cu pregătirea personalului" se înregistrează:
 - sumele reprezentând cheltuielile cu pregătirea personalului (401).
+Contul 616 «Cheltuieli aferente drepturilor de proprietate intelectuală»
+Cu ajutorul acestui cont se ține evidența cheltuielilor aferente drepturilor de proprietate intelectuală care nu îndeplinesc condițiile de recunoaștere ca activ.
+În debitul contului 616 «Cheltuieli aferente drepturilor de proprietate intelectuală» se înregistrează:
+- sumele reprezentând cheltuielile aferente drepturilor de proprietate intelectuală (401, 408).
+Contul 617 «Cheltuieli de management»
+Cu ajutorul acestui cont se ține evidența cheltuielilor de management.
+În debitul contului 617 «Cheltuieli de management» se înregistrează:
+- sumele reprezentând cheltuielile de management (401, 408).
+Contul 618 «Cheltuieli de consultanță»
+Cu ajutorul acestui cont se ține evidența cheltuielilor de consultanță, aferente perioadei curente.
+În debitul contului 618 «Cheltuieli de consultanță» se înregistrează:
+- sumele reprezentând cheltuielile de consultanță (401, 408).
 GRUPA 62 "CHELTUIELI CU ALTE SERVICII EXECUTATE DE TERȚI"
 Din grupa 62 "Cheltuieli cu alte servicii executate de terți" fac parte:
 Contul 621 "Cheltuieli cu colaboratorii"
@@ -2244,10 +2250,11 @@ Cu ajutorul acestui cont se ține evidența cheltuielilor financiare cu amortiz�
 - valoarea primelor de rambursare a obligațiunilor și a altor datorii, amortizate (169).
 GRUPA 69 "CHELTUIELI CU IMPOZITUL PE PROFIT ȘI ALTE IMPOZITE"
 Din grupa 69 "Cheltuieli cu impozitul pe profit și alte impozite" fac parte:
-Contul 691 "Cheltuieli cu impozitul pe profit"
-Cu ajutorul acestui cont se ține evidența cheltuielilor cu impozitul pe profit.
-În debitul contului 691 "Cheltuieli cu impozitul pe profit" se înregistrează:
+Contul 691 «Cheltuieli cu impozitul pe profit»
+Cu ajutorul acestui cont se ține evidența cheltuielilor cu impozitul pe profit determinat în conformitate cu legislația fiscală.
+În debitul contului 691 «Cheltuieli cu impozitul pe profit» se înregistrează:
 - valoarea impozitului pe profit (441).
+În cazul grupului fiscal în domeniul impozitului pe profit, definit potrivit Codului fiscal, persoana juridică responsabilă înregistrează în debitul contului 691 «Cheltuieli cu impozitul pe profit» cheltuiala totală cu impozitul pe profit datorat de grupul fiscal.
 Contul 694 «Cheltuieli cu impozitul pe profit rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit»
 Cu ajutorul acestui cont se ține evidența cheltuielilor cu impozitul pe profit rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit, definit potrivit Codului fiscal.
 În debitul contului 694 «Cheltuieli cu impozitul pe profit rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit» se înregistrează:
@@ -2572,6 +2579,8 @@ Cu ajutorul acestui cont se asigură închiderea tuturor conturilor.
 
 > (la 21-01-2021, Preambulul funcțiunii contului 106 din Capitolul 16 a fost modificat de Punctul 2, Articolul 13 din ORDINUL nr. 58 din 14 ianuarie 2021, publicat în MONITORUL OFICIAL nr. 66 din 21 ianuarie 2021 )
 
+> (la 06-10-2023, Funcțiunea contului 149 din Capitolul 16 a fost modificată de Punctul 5., Articolul I din ORDINUL nr. 2.649 din 28 septembrie 2023, publicat în MONITORUL OFICIAL nr. 903 din 6 octombrie 2023 )
+
 > (la 09-07-2015, Funcțiunea contului 345 din Cap. 16 a fost modificată de art. 9 din ORDINUL nr. 773 din 1 iulie 2015, publicat în MONITORUL OFICIAL nr. 509 din 9 iulie 2015. )
 
 > (la 09-07-2015, Funcțiunea contului 347 din Cap. 16 a fost modificată de art. 9 din ORDINUL nr. 773 din 1 iulie 2015, publicat în MONITORUL OFICIAL nr. 509 din 9 iulie 2015. )
@@ -2610,6 +2619,12 @@ Cu ajutorul acestui cont se asigură închiderea tuturor conturilor.
 
 > (la 06-01-2023, Funcțiunea contului 605 din Capitolul 16 a fost modificată de Punctul 11, Articolul I din ORDINUL nr. 4.291 din 20 decembrie 2022, publicat în MONITORUL OFICIAL nr. 18 din 06 ianuarie 2023 )
 
+> (la 06-10-2023, Capitolul 16 a fost completat de Punctul 7., Articolul I din ORDINUL nr. 2.649 din 28 septembrie 2023, publicat în MONITORUL OFICIAL nr. 903 din 6 octombrie 2023 )
+
+> (la 06-10-2023, Capitolul 16 a fost completat de Punctul 7., Articolul I din ORDINUL nr. 2.649 din 28 septembrie 2023, publicat în MONITORUL OFICIAL nr. 903 din 6 octombrie 2023 )
+
+> (la 06-10-2023, Capitolul 16 a fost completat de Punctul 7., Articolul I din ORDINUL nr. 2.649 din 28 septembrie 2023, publicat în MONITORUL OFICIAL nr. 903 din 6 octombrie 2023 )
+
 > (la 12-01-2016, Funcțiunea contului 651 de la cap. 16 a fost introdusă de pct. 36 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
 
 > (la 23-01-2018, Elementul „valoarea dobânzilor repartizate pe cheltuieli pentru operațiunile de cumpărare cu plata în rate (471)“ din funcțiunea contului 666 din cadrul Capitolului 16 a fost eliminat de Punctul 7, Articolul 13 din ORDINUL nr. 470 din 11 ianuarie 2018, publicat în MONITORUL OFICIAL nr. 66 din 23 ianuarie 2018 )
@@ -2619,6 +2634,8 @@ Cu ajutorul acestui cont se asigură închiderea tuturor conturilor.
 > Potrivit art. 13 din ORDINUL nr. 2.493 din 8 iulie 2019, publicat în Monitorul Oficial nr. 596 din 19 iulie 2019, prevederile se aplică începând cu situațiile financiare ale exercițiului financiar al anului 2019.
 
 > (la 12-01-2016, Funcțiunea contului 686 din cap. 16 a fost modificată de pct. 37 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
+
+> (la 06-10-2023, Funcțiunea contului 691 din Capitolul 16 a fost modificată de Punctul 8., Articolul I din ORDINUL nr. 2.649 din 28 septembrie 2023, publicat în MONITORUL OFICIAL nr. 903 din 6 octombrie 2023 )
 
 > (la 06-01-2023, Funcțiunea contului 694 din Capitolul 16 a fost introdusă de Punctul 13, Articolul I din ORDINUL nr. 4.291 din 20 decembrie 2022, publicat în MONITORUL OFICIAL nr. 18 din 06 ianuarie 2023 )
 
