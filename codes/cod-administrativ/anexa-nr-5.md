@@ -3,8 +3,8 @@ code: "cod-administrativ"
 kind: "annex"
 article: "Anexa nr. 5"
 path: []
-since: "2022-05-28"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/255242"
+since: "2023-10-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269107"
 ---
 
 # Anexa nr. 5
@@ -27,7 +27,7 @@ B. Funcții publice de conducere
 5. director executiv;
 6. director executiv adjunct;
 7. șef serviciu;
-8. șef birou.
+8. Abrogat.
 C. Funcții publice de execuție
 1. consilier, consilier juridic, auditor, expert, inspector, consilier achiziții publice;
 2. referent de specialitate;
@@ -104,6 +104,10 @@ Funcțiile publice specifice, altele decât cele prevăzute la pct. II, se pot s
 > (la 03-02-2021, Punctul 4. din Litera A. , Punctul I. , Anexa nr. 5 a fost abrogat de Punctul 11, Articolul I din ORDONANȚA DE URGENȚĂ nr. 4 din 27 ianuarie 2021, publicată în MONITORUL OFICIAL nr. 117 din 03 februarie 2021 )
 
 > (la 03-02-2021, Litera A. din Punctul I. , Anexa nr. 5 a fost completată de Punctul 12, Articolul I din ORDONANȚA DE URGENȚĂ nr. 4 din 27 ianuarie 2021, publicată în MONITORUL OFICIAL nr. 117 din 03 februarie 2021 )
+
+> (la 01-11-2023, Punctul 8., Litera B., Punctul I., Anexa nr. 5 a fost abrogat de Alineatul (1), Articolul XVIII, Sectiunea 1, Capitolul III din LEGEA nr. 296 din 26 octombrie 2023, publicată în MONITORUL OFICIAL nr. 977 din 27 octombrie 2023 )
+
+> A se vedea Nota de la articolul 63 și articolul 390, alineatul (1) din prezentul act normativ.
 
 > (la 29-12-2021, Punctul 15. din Litera A. , Punctul II. , Anexa nr. 5 a fost abrogat de Punctul 5, Articolul I din ORDONANȚA DE URGENȚĂ nr. 138 din 28 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1243 din 29 decembrie 2021 )
 
