@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "76"
 path: ["Titlul IV","Capitolul III"]
-since: "2023-01-15"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/263527"
+since: "2023-11-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269129"
 ---
 
 # Articolul 76 - Definirea veniturilor din salarii și asimilate salariilor
@@ -187,6 +187,11 @@ h) contravaloarea abonamentelor pentru utilizarea facilităților sportive în v
 > (la 18-07-2022, Litera y) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 38, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
 > (la 18-11-2020, Litera v) a alin. (4) din Articolul 76 , Capitolul III , Titlul IV a fost înlocuită cu litera x) din același alineat de RECTIFICAREA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1101 din 18 noiembrie 2020 )
+
+> Începând cu data de 01-01-2024, potrivit pct. 12 al art. III din LEGEA nr. 296 din 26 octombrie 2023, publicată în MONITORUL OFICIAL nr. 977 din 27 octombrie 2023, la articolul 76 alineatul (4^1), litera d) se modifică și va avea următorul cuprins:
+> d) contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului, pentru angajații proprii și membrii de familie ai acestora, acordate de angajator, astfel cum este prevăzut în contractul individual de muncă, regulamentul intern, sau primite în baza unor legi speciale și/sau finanțate din buget, în limita unui plafon anual, pentru fiecare angajat, reprezentând nivelul unui câștig salarial mediu brut utilizat la fundamentarea bugetului asigurărilor sociale de stat pe anul în care au fost acordate. Prevederile nu sunt aplicabile angajaților care beneficiază de vouchere de vacanță, în conformitate cu legislația în vigoare.
+
+> Conform alineatului (2) al art. VII din LEGEA nr. 296 din 26 octombrie 2023, publicată în MONITORUL OFICIAL nr. 977 din 27 octombrie 2023, prevederile pct. 12 ale art. III se aplică începând cu veniturile aferente lunii ianuarie 2024.
 
 > (la 15-01-2023, Alineatul (4^1) din Articolul 76 , Capitolul III , Titlul IV a fost completat de Punctul 2, Articolul I din LEGEA nr. 34 din 11 ianuarie 2023, publicată în MONITORUL OFICIAL nr. 36 din 12 ianuarie 2023 )
 

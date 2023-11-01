@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2023-09-20"
-document_id: 268681
-source: "https://legislatie.just.ro/Public/DetaliiDocument/268681"
+consolidation: "2023-11-01"
+document_id: 269129
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269129"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2023-09-20. Source: https://legislatie.just.ro/Public/DetaliiDocument/268681
+Legea nr. 227/2015, consolidated form in force from 2023-11-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/269129
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -189,6 +189,7 @@ Legea nr. 227/2015, consolidated form in force from 2023-09-20. Source: https://
 - [Articolul 138^1 - Prevederi speciale pentru domeniul construcțiilor](art-138_1.md)
 - [Articolul 138^2 - Prevederi speciale pentru sectorul agricol](art-138_2.md)
 - [Articolul 138^3 - Prevederi specifice sectorului agricol](art-138_3.md)
+- [Articolul 138^4 - Prevederi speciale pentru activitatea de creare de programe pentru calculator](art-138_4.md)
 - [Articolul 139 - Baza de calcul al contribuției de asigurări sociale în cazul persoanelor fizice care realizează venituri din salarii sau asimilate salariilor](art-139.md)
 - [Articolul 139^1 - Baza anuală de calcul al contribuției de asigurări sociale datorate pentru venituri asimilate salariilor pentru activitatea desfășurată în străinătate](art-139_1.md)
 - [Articolul 140 - Baza de calcul al contribuției de asigurări sociale datorate de angajatori sau persoane asimilate acestora](art-140.md)
