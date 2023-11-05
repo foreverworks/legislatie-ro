@@ -3,13 +3,13 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "171"
 path: ["Titlul VIII","Capitolul III","Secțiunea 1"]
-since: "2022-10-08"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/264979"
+since: "2023-11-05"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/268865"
 ---
 
 # Titlul VIII, Capitolul III, Secțiunea 1, punctul 171
 
-(1) Constituie contravenții, dacă nu au fost săvârșite în astfel de condiții încât să fie considerate potrivit legii infracțiuni, și se sancționează cu amendă de la 2.000 lei la 5.000 lei următoarele fapte:
+(1) Constituie contravenții, dacă nu au fost săvârșite în astfel de condiții încât să fie considerate potrivit legii infracțiuni, și se sancționează cu amendă de la 2.000 lei la 10.000 lei următoarele fapte:
 a) neînscrierea distinctă în facturi și/sau în avize de însoțire a valorii accizelor, a mențiunii accize percepute ori a mențiunii exceptat/scutit de accize, după caz, potrivit pct. 6 alin. (13), pct. 7 alin. (2), alin. (4)-(6), pct. 12 alin. (12), pct. 81 alin. (2);
 b) nerespectarea de către persoana fizică a obligațiilor prevăzute la pct. 12 alin. (5)-(7);
 c) depunerea cu date incomplete sau incorecte a situațiilor lunare centralizatoare prevăzute la pct. 39 alin. (2) și (2^1), pct. 46 alin. (2), pct. 52 alin. (3), pct. 58 alin. (3);
@@ -29,6 +29,8 @@ b) suspendarea activității de producție a produselor accizabile prin sigilare
 (4) La propunerea organului de control, pentru situațiile prevăzute la alin. (2) lit. b), d), e) și f), autorizațiile de antrepozit fiscal, destinatar înregistrat, expeditor înregistrat sau importator autorizat, după caz, pot fi suspendate de către autoritatea care le-a emis.
 
 ## Note
+
+> (la 05-11-2023, Partea introductivă a alineatului (1) din Punctul 171., Sectiunea 1, Capitolul III, Titlul VIII a fost modificată de Articolul II din HOTĂRÂREA nr. 937 din 5 octombrie 2023, publicată în MONITORUL OFICIAL nr. 904 din 6 octombrie 2023 )
 
 > (la 08-10-2022, Litera a) din Punctul 171. , Sectiunea 1 , Capitolul III , Titlul VIII a fost modificată de Punctul 84, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
