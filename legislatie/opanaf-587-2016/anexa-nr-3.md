@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 3"
 path: []
-since: "2023-07-13"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/268210"
+since: "2023-11-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269234"
 ---
 
 # Anexa nr. 3
@@ -76,14 +76,14 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 | 62. | Impozit pe veniturile din activitățile de exploatare a resurselor naturale, altele decât gazele naturale | Ordonanța Guvernului nr. 6/2013 privind instituirea unor măsuri speciale pentru impozitarea exploatării resurselor naturale, altele decât gazele naturale, aprobată cu modificări și completări prin Legea nr. 261/2013,cu modificările ulterioare |
 | 63. | Impozit asupra veniturilor suplimentare obținute ca urmare a dereglementării prețurilor din sectorul gazelor naturale | Ordonanța Guvernului nr. 7/2013 privind instituirea impozitului asupra veniturilor suplimentare obținute ca urmare a dereglementării prețurilor din sectorul gazelor naturale, cu modificările și completările ulterioare |
 | 64. | Abrogată | Abrogată |
-| 65. | Taxa anuală de autorizare a jocurilor de noroc, regularizată periodic, în funcție de realizări | art. 14 alin. (2) din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare |
+| 65. | Taxa anuală de autorizare a jocurilor de noroc, regularizată periodic, în funcție de realizări | art. 14 alin. (2) lit. b) pct. (iii) și lit. c) teza a doua din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare |
 | 66. | Taxa pentru obținerea licenței de organizare a jocurilor de noroc | art. 14 alin. (2) și (4) din Ordonanța de urgență a Guvernului nr. 77/2009, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare; art. 13 alin. (1) lit. b) și c) din Normele metodologice de punere în aplicare a Ordonanței de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobate prin Hotărârea Guvernului nr. 111/2016 |
-| 67. | Taxa anuală pentru obținerea autorizației de exploatare a jocurilor de noroc | art. 14 alin. (2) și (4) din Ordonanța de urgență a Guvernului nr. 77/2009, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare; art. 13 alin. (1) lit. b) și c) din Normele metodologice de punere în aplicare a Ordonanței de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobate prin Hotărârea Guvernului nr. 111/2016 |
+| 67. | Taxa aferentă autorizației de exploatare a jocurilor de noroc pentru care obligația declarării și plății este lunară | art. 14 alin. (2) lit. b) pct. (i), (iv) și (v) din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare |
 | 68. | Taxa de acces pentru jocurile de noroc | art. 13 alin. (4) și art. 14 alin. (2) lit. d) din Ordonanța de urgență a Guvernului nr. 77/2009 aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare; art. 13 alin. (1) lit. a) din Normele metodologice de punere în aplicare a Ordonanței de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobate prin Hotărârea Guvernului nr. 111/2016 |
 | 69. | Contribuție individuală la bugetul de stat | art. 31 din Legea nr. 223/2015 privind pensiile militare de stat, cu modificările și completările ulterioare |
 | 70. | Taxa de viciu | pct. 3 lit. C din anexa la Ordonanța de urgență a Guvernului nr. 77/2009, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare; art. 13 alin. (1) lit. d) din Normele metodologice de punere în aplicare a Ordonanței de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobate prin Hotărârea Guvernului nr. 111/2016 |
 | 71. | Taxa pentru videoloterie | pct. 3 lit. A din anexa la Ordonanța de urgență a Guvernului nr. 77/2009, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare; art. 13 alin. (3) din Normele metodologice de punere în aplicare a Ordonanței de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobate prin Hotărârea Guvernului nr. 111/2016 |
-| 72. | Impozit specific unor activități | art. 1 și 8 din Legea nr. 170/2016 privind impozitul specific unor activități |
+| 72. | Abrogată. |  |
 | 73. | Abrogată. |  |
 | 74. | Impozit asupra veniturilor suplimentare datorate de titularii de acorduri petroliere referitoare la perimetrele offshore și onshore de adâncime | Legea nr. 256/2018 privind unele măsuri necesare pentru implementarea operațiunilor petroliere de către titularii de acorduri petroliere referitoare la perimetre petroliere offshore și onshore de adâncime, republicată |
 | 75. | Compensații aferente dreptului de trecere în schimbul limitărilor aduse dreptului de folosință | Legea nr. 256/2018 privind unele măsuri necesare pentru implementarea operațiunilor petroliere de către titularii de acorduri petroliere referitoare la perimetre petroliere offshore și onshore de adâncime, republicată |
@@ -104,7 +104,8 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 | 90 | Impozit pe veniturile din transferul titlurilor de valoare și din operațiuni cu instrumente financiare derivate | art. 97 alin. (8^4) și art. 132 alin. (1) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
 | 91 | Diferența de impozit pe profit care a fost redirecționată în plus | art. 42 alin. (4^1) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
 | 92 | Diferența de impozit pe veniturile microîntreprinderilor care a fost redirecționată în plus | art. 56 alin. (2^3) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
+| 93 | Taxa aferentă autorizației de exploatare a jocurilor de noroc pentru care obligația declarării și plății este anuală/integrală | art. 14 alin. (2) lit. b) pct. (ii) și (vi), art. 14 alin. (2) lit. c) teza întâi, precum și art. 14 alin. (4) din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare |
 
 ## Note
 
-> (la 13-07-2023, Tabelul din Anexa nr. 3 a fost completat de Punctul 1., Articolul II din ORDINUL nr. 1.090 din 7 iulie 2023, publicat în MONITORUL OFICIAL nr. 643 din 13 iulie 2023 )
+> (la 09-11-2023, Anexa nr. 3 a fost modificată de Punctul 1., Articolul I din ORDINUL nr. 1.857 din 6 noiembrie 2023, publicat în MONITORUL OFICIAL nr. 1021 din 9 noiembrie 2023 )
