@@ -2,14 +2,14 @@
 code: "cod-penal"
 title: "Codul penal"
 act: "Legea nr. 286/2009"
-consolidation: "2023-10-28"
-document_id: 269081
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269081"
+consolidation: "2023-11-10"
+document_id: 269210
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269210"
 ---
 
 # Codul penal
 
-Legea nr. 286/2009, consolidated form in force from 2023-10-28. Source: https://legislatie.just.ro/Public/DetaliiDocument/269081
+Legea nr. 286/2009, consolidated form in force from 2023-11-10. Source: https://legislatie.just.ro/Public/DetaliiDocument/269210
 
 - [Articolul 1 - Legalitatea incriminării](art-1.md)
 - [Articolul 2 - Legalitatea sancțiunilor de drept penal](art-2.md)
@@ -346,7 +346,7 @@ Legea nr. 286/2009, consolidated form in force from 2023-10-28. Source: https://
 - [Articolul 328 - Infracțiuni de fals comise în legătură cu autoritatea unui stat străin](art-328.md)
 - [Articolul 329 - Neîndeplinirea îndatoririlor de serviciu sau îndeplinirea lor defectuoasă](art-329.md)
 - [Articolul 330 - Neîndeplinirea îndatoririlor de serviciu sau îndeplinirea lor defectuoasă din culpă](art-330.md)
-- [Articolul 331 - Părăsirea postului și prezența la serviciu sub influența alcoolului sau a altor substanțe](art-331.md)
+- [Articolul 331 - Părăsirea postului și prezența la serviciu sub influența alcoolului ori a altor substanțe sau refuzul ori sustragerea de la prelevarea de mostre biologice](art-331.md)
 - [Articolul 332 - Distrugerea sau semnalizarea falsă](art-332.md)
 - [Articolul 333 - Accidentul de cale ferată](art-333.md)
 - [Articolul 334 - Punerea în circulație sau conducerea unui vehicul neînmatriculat](art-334.md)
