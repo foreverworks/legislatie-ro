@@ -3,8 +3,8 @@ code: "oug-41-2022"
 kind: "article"
 article: "13"
 path: []
-since: "2022-09-30"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/259048"
+since: "2023-12-15"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269532"
 ---
 
 # Articolul 13
@@ -21,3 +21,5 @@ d) nerespectarea de către conducătorul vehiculului de transport a prevederilor
 ## Note
 
 > (la 30-09-2022, Litera c) din Alineatul (1) , Articolul 13 a fost modificată de Punctul 13, Articolul I din ORDONANȚA DE URGENȚĂ nr. 132 din 29 septembrie 2022, publicată în MONITORUL OFICIAL nr. 957 din 30 septembrie 2022 )
+
+> Conform alineatului (2), Articolul LXXV, Capitolul III din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în Monitorul Oficial nr. 1139 din 15 decembrie 2023, începând cu data de 1 iulie 2024, se abrogă prevederile art. 13 din Ordonanța de urgență a Guvernului nr. 41/2022 pentru instituirea Sistemului național privind monitorizarea transporturilor rutiere de bunuri cu risc fiscal ridicat RO e-Transport și de abrogare a art. XXVIII din Ordonanța de urgență a Guvernului nr. 130/2021 privind unele măsuri fiscal-bugetare, prorogarea unor termene, precum și pentru modificarea și completarea unor acte normative, cu modificările și completările ulterioare.
