@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "42"
 path: ["Titlul II","Capitolul IV"]
-since: "2022-12-09"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/262008"
+since: "2023-12-15"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269535"
 ---
 
 # Articolul 42 - Depunerea declarației de impozit pe profit
@@ -20,7 +20,13 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/262008"
 
 > (la 11-03-2022, Alineatul (3) din Articolul 42 , Capitolul IV , Titlul II a fost modificat de Punctul 2, Articolul XV din ORDONANȚA DE URGENȚĂ nr. 20 din 7 martie 2022, publicată în MONITORUL OFICIAL nr. 231 din 08 martie 2022 )
 
+> Începând cu data de 01-01-2024, potrivit pct. 20 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 42, alineatul (3) se modifică și va avea următorul cuprins:
+> (3) Contribuabilii care efectuează cheltuieli potrivit art. 25 alin. (4) lit. ț), sponsorizări și/sau acte de mecenat au obligația de a depune declarația informativă privind beneficiarii bunurilor/serviciilor/sponsorizărilor/mecenatului aferentă anului în care au înregistrat cheltuielile respective, precum și, după caz, aferentă anului în care se aplică prevederile art. 25 alin. (4) lit. i), până la termenele prevăzute la alin. (1) și (2). Modelul și conținutul declarației informative se aprobă prin ordin al președintelui A.N.A.F.
+
 > (la 02-01-2022, Articolul 42 din Capitolul IV , Titlul II a fost completat de Punctul 1 al articolului I din LEGEA nr. 322 din 29 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1245 din 30 decembrie 2021 )
+
+> Începând cu data de 01-01-2024, potrivit pct. 21 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 42, alineatul (4) se modifică și va avea următorul cuprins:
+> (4) În cazul în care valoarea stabilită potrivit art. 25 alin. (4) lit. i), diminuată cu sumele reportate, după caz, nu a fost utilizată integral, contribuabilii pot dispune redirecționarea impozitului pe profit, în limita valorii astfel calculate, pentru efectuarea de sponsorizări și/sau acte de mecenat până la termenele de depunere a declarației anuale de impozit pe profit, prin depunerea unui/unor formular/formulare de redirecționare. În cazul contribuabililor membri ai unui grup fiscal, redirecționarea poate fi dispusă numai de persoana juridică responsabilă. Obligația plății sumei redirecționate din impozitul pe profit revine organului fiscal competent. Redirecționarea impozitului pe profit pentru sponsorizarea entităților persoane juridice fără scop lucrativ, inclusiv a unităților de cult, poate fi efectuată doar dacă beneficiarul sponsorizării este înscris, la data plății sumei respective de către organul fiscal, în Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale, potrivit art. 25 alin. (4^1). Procedura, modelul și conținutul formularului de redirecționare se stabilesc prin ordin al președintelui A.N.A.F.
 
 > (la 09-12-2022, Articolul 42 din Capitolul IV , Titlul II a fost completat de Punctul 1, Articolul LII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 09 decembrie 2022 )
 

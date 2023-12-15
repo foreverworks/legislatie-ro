@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "78"
 path: ["Titlul IV","Capitolul III"]
-since: "2023-01-15"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/263527"
+since: "2023-12-15"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269535"
 ---
 
 # Articolul 78 - Determinarea impozitului pe veniturile din salarii și asimilate salariilor
@@ -41,6 +41,12 @@ b) plătitorilor de venituri rezidenți fiscali români, când avantajele în ba
 > (la 15-01-2023, Litera a) a alineatului (2) din Articolul 78 , Capitolul III , Titlul IV a fost completată de Punctul 3, Articolul I din LEGEA nr. 34 din 11 ianuarie 2023, publicată în MONITORUL OFICIAL nr. 36 din 12 ianuarie 2023 )
 
 > Potrivit literei b) a articolului II din LEGEA nr. 34 din 11 ianuarie 2023, publicată în MONITORUL OFICIAL nr. 36 din 12 ianuarie 2023, prevederile pct. 3 se aplică începând cu veniturile aferente lunii următoare publicării prezentei legi în Monitorul Oficial al României, Partea I.
+
+> Începând cu data de 01-01-2024, potrivit pct. 60 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 78 alineatul (2) litera a), punctul (v) se modifică și va avea următorul cuprins:
+> (v) contravaloarea abonamentelor suportate de angajați, în limita echivalentului în lei a 100 euro anual, oferite de furnizori ale căror activități sunt încadrate la codurile CAEN 9311, 9312 sau 9313, care acționează în nume propriu în cazul abonamentelor care includ dreptul de a utiliza facilitățile sportive, în vederea practicării sportului și educației fizice cu scop de întreținere, profilactic sau terapeutic, ori în calitate de intermediari pentru serviciile medicale, în cazul în care abonamentele respective includ și servicii medicale.
+> Abonamentul vizează servicii furnizate angajatului și/sau oricărei persoane aflate în întreținerea sa, așa cum este definită la art. 77 alin. (5), în limita aceluiași plafon, indiferent de numărul de persoane.
+
+> Potrivit alin. (2) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 60 al art. LIII se aplică începând cu veniturile aferente lunii ianuarie 2024.
 
 > (la 01-01-2018, Litera b) din Alineatul (2) , Articolul 78 , Capitolul III , Titlul IV a fost modificată de Punctul 23, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
 

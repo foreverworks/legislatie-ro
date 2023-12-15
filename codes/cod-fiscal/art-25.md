@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "25"
 path: ["Titlul II","Capitolul II"]
-since: "2023-02-13"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/264969"
+since: "2023-12-15"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269535"
 ---
 
 # Articolul 25 - Cheltuieli
@@ -107,13 +107,26 @@ c) abrogată.
 
 > (la 09-11-2020, Punctul 2. din Litera b) , Alineatul (3) , Articolul 25 , Capitolul II , Titlul II a fost modificat de Punctul 1, ARTICOLUL UNIC din LEGEA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1041 din 06 noiembrie 2020 )
 
+> Începând cu data de 01-01-2024, potrivit pct. 2 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 25 alineatul (3) litera b), punctul 2 se modifică și va avea următorul cuprins:
+> 2. cheltuielile pentru funcționarea corespunzătoare a unor unități aflate în administrarea contribuabililor, precum: creșe, grădinițe, școli, muzee, biblioteci, cantine, baze sportive, cluburi, cămine de nefamiliști și altele asemenea;
+
 > (la 24-12-2020, Punctul 2^1. din Litera b) , Alineatul (3) , Articolul 25 , Capitolul II , Titlul II a fost abrogat de Punctul 9, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
 > (la 20-01-2019, Punctul 3. din Litera b) , Alineatul (3) , Articolul 25 , Capitolul II , Titlul II a fost modificat de Punctul 1^1, Punctul 1, Articolul I din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019 )
 
-> Potrivit literei a) a art. VI din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019, articolul I punctul 1 din lege cu referire la articolul I punctul 1^1 [din ORDONANȚA DE URGENȚĂ nr. 25 din 29 martie 2018, publicată în MONITORUL OFICIAL nr. 291 din 30 martie 2018], se aplică începând cu 1 ianuarie 2019.
+> Începând cu data de 01-01-2024, potrivit pct. 3 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 25 alineatul (3) litera b), după punctul 3 se introduce un nou punct, pct. 3^1, cu următorul cuprins:
+> 3^1. sumele achitate de contribuabil pentru plasarea copiilor angajaților în unități de educație timpurie, potrivit reglementărilor legale din domeniul educației naționale, dar nu mai mult de 1.500 lei/lună pentru fiecare copil; în sensul prevederilor prezentului punct, condițiile acordării sumelor pentru plasarea copiilor angajaților în unități de educație timpurie, supuse limitării fiscale, sunt cele prevăzute la art. 76 alin. (4^1) lit. i);
 
 > (la 01-01-2018, Litera h) din Alineatul (3) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Punctul 2, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
+
+> Începând cu data de 01-01-2024, potrivit pct. 4 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 25 alineatul (3), litera j) se modifică și va avea următorul cuprins:
+> j) cheltuielile pentru funcționarea, întreținerea și repararea locuințelor de serviciu, deductibile în limita corespunzătoare suprafețelor construite prevăzute de Legea locuinței nr. 114/1996, republicată, cu modificările și completările ulterioare;
+
+> Începând cu data de 01-01-2024, potrivit pct. 4 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 25 alineatul (3), litera k) se modifică și va avea următorul cuprins:
+> k) 50% din valoarea cheltuielilor de funcționare, întreținere și reparații aferente unui sediu aflat în locuința proprietate personală a unei persoane fizice, folosită și în scop personal, corespunzătoare suprafețelor puse la dispoziția contribuabilului în baza contractelor încheiate între părți, în acest scop;
+
+> Începând cu data de 01-01-2024, potrivit pct. 5 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 25 alineatul (3), după litera k) se introduce o nouă literă, lit. k^1), cu următorul cuprins:
+> k^1) 50% din valoarea cheltuielilor de funcționare, întreținere și reparații aferente unui sediu social achiziționat de către contribuabil în clădiri de locuințe sau în clădiri individuale de locuit, din ansambluri rezidențiale definite potrivit prevederilor legale, care nu este utilizat exclusiv în scopul activității economice. În cazul în care sediul social, aflat în patrimoniul contribuabilului, este utilizat în scop personal de către acționari sau asociați, cheltuielile respective sunt considerate ca fiind efectuate în favoarea acestora, potrivit prevederilor alin. (4) lit. d), fiind nedeductibile la calculul rezultatului fiscal;
 
 > (la 26-03-2018, litera n) din Alineatul (3), Articolul 25 , Capitolul II , Titlul II a fost eliminată ca urmare a abrogării pct. 1 al art. I din Ordonanța nr. 25 din 30 august 2017, publicată în Monitorul Oficial nr. 706 din 31 august 2017, de către pct. 1 al art. I din LEGEA nr. 72 din 22 martie 2018, publicată în Monitorul Oficial nr. 260 din 23 martie 2018).
 
@@ -123,33 +136,25 @@ c) abrogată.
 
 > (la 26-02-2021, Litera f^1) din Alineatul (4) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Punctul 1, Articolul I din ORDONANȚA DE URGENȚĂ nr. 13 din 24 februarie 2021, publicată în MONITORUL OFICIAL nr. 197 din 26 februarie 2021 )
 
+> Începând cu data de 01-01-2024, potrivit pct. 6 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 25 alineatul (4), partea introductivă a literei i) se modifică și va avea următorul cuprins:
+> i) cheltuielile de sponsorizare și/sau mecenat, acordate potrivit legii; contribuabilii care efectuează sponsorizări și/sau acte de mecenat, potrivit prevederilor Legii nr. 32/1994 privind sponsorizarea, cu modificările și completările ulterioare, și ale Legii bibliotecilor nr. 334/2002, republicată, cu modificările și completările ulterioare, scad sumele aferente din impozitul pe profit datorat la nivelul valorii minime dintre următoarele:
+
 > (la 03-02-2022, Litera i) din Alineatul (4) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Punctul 1, Articolul II din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022 )
 
-> (la 09-11-2020, Alineatul (4) din Articolul 25 , Capitolul II , Titlul II a fost completat de Punctul 3, ARTICOLUL UNIC din LEGEA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1041 din 06 noiembrie 2020 )
-
-> Alin. (1) și (2) ale art. II din ORDONANȚA DE URGENȚĂ nr. 19 din 25 martie 2021, publicată în MONITORUL OFICIAL nr. 315 din 29 martie 2021 prevăd:
-> Art. II
-> (1) Aplicarea prevederilor art. 25 alin. (4) lit. i^1) și i^2), art. 76 alin. (4) lit. x) și art. 142 lit. z) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, se suspendă, începând cu data de 1 aprilie 2021 și până la data de 31 decembrie 2021 inclusiv.
-> (2) Pe perioada suspendării prevăzută la alin. (1), cheltuielile pentru funcționarea corespunzătoare a creșelor și grădinițelor aflate în administrarea contribuabililor sunt considerate cheltuieli cu deductibilitate limitată de natura celor prevăzute la art. 25 alin. (3) lit. b) din Legea nr. 227/2015, cu modificările și completările ulterioare, și intră sub incidența limitei stabilite pentru acestea, de 5% aplicată asupra valorii cheltuielilor cu salariile personalului, potrivit Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare.
-> Articolul XXVI din ORDONANȚA DE URGENȚĂ nr. 130 din 17 decembrie 2021, publicată în Monitorul Oficial nr. 1202 din 18 decembrie 2021, prevede:
-> Articolul XXVI
-> (1) Aplicarea prevederilor art. 25 alin. (4) lit. i^1) și i^2), art. 76 alin. (4) lit. x) și art. 142 lit. z) din Legea nr. 227/2015, cu modificările și completările ulterioare, se suspendă începând cu data de 1 ianuarie 2022 și până la data de 31 decembrie 2022 inclusiv.
-> (2) Pe perioada suspendării prevăzută la alin. (1), cheltuielile pentru funcționarea corespunzătoare a creșelor și grădinițelor aflate în administrarea contribuabililor sunt considerate cheltuieli cu deductibilitate limitată de natura celor prevăzute la art. 25 alin. (3) lit. b) din Legea nr. 227/2015, cu modificările și completările ulterioare, și intră sub incidența limitei de 5% stabilite pentru acestea, aplicată asupra valorii cheltuielilor cu salariile personalului, potrivit Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare.
+> Reproducem mai jos prevederile art. LX din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023:
+> Articolul LX
+> (1) Prin derogare de la prevederile art. 25 alin. (4) lit. i) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, în cazul operatorilor economici, așa cum sunt definiți de Ordonanța Guvernului nr. 26/2013 privind întărirea disciplinei financiare la nivelul unor operatori economici la care statul sau unitățile administrativ-teritoriale sunt acționari unici ori majoritari sau dețin direct ori indirect o participație majoritară, aprobată cu completări prin Legea nr. 47/2014, cu modificările și completările ulterioare, cheltuielile de sponsorizare și/sau mecenat sunt cheltuieli nedeductibile pentru determinarea rezultatului fiscal, iar sumele respective se scad din impozitul pe profit datorat la nivelul valorii minime dintre următoarele:
+> a) valoarea calculată prin aplicarea a 0,15% la cifra de afaceri; pentru situațiile în care reglementările contabile aplicabile nu definesc indicatorul cifra de afaceri, această limită se determină potrivit normelor;
+> b) valoarea reprezentând 20% din impozitul pe profit datorat.
+> (2) În cazul sponsorizărilor efectuate către entități persoane juridice fără scop lucrativ, inclusiv unități de cult, sumele aferente acestora se scad din impozitul pe profit datorat, în limitele prevăzute de prezenta literă, doar dacă beneficiarul sponsorizării este înscris, la data încheierii contractului, în Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale, potrivit art. 25 alin. (4^1) din Legea nr. 227/2015, cu modificările și completările ulterioare.
 
 > (la 09-11-2020, Alineatul (4) din Articolul 25 , Capitolul II , Titlul II a fost completat de Punctul 3, ARTICOLUL UNIC din LEGEA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1041 din 06 noiembrie 2020 )
 
-> Alin. (1) și (2) ale art. II din ORDONANȚA DE URGENȚĂ nr. 19 din 25 martie 2021, publicată în MONITORUL OFICIAL nr. 315 din 29 martie 2021 prevăd:
-> Art. II
-> (1) Aplicarea prevederilor art. 25 alin. (4) lit. i^1) și i^2), art. 76 alin. (4) lit. x) și art. 142 lit. z) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, se suspendă, începând cu data de 1 aprilie 2021 și până la data de 31 decembrie 2021 inclusiv.
-> (2) Pe perioada suspendării prevăzută la alin. (1), cheltuielile pentru funcționarea corespunzătoare a creșelor și grădinițelor aflate în administrarea contribuabililor sunt considerate cheltuieli cu deductibilitate limitată de natura celor prevăzute la art. 25 alin. (3) lit. b) din Legea nr. 227/2015, cu modificările și completările ulterioare, și intră sub incidența limitei stabilite pentru acestea, de 5% aplicată asupra valorii cheltuielilor cu salariile personalului, potrivit Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare.
-> Articolul XXVI din ORDONANȚA DE URGENȚĂ nr. 130 din 17 decembrie 2021, publicată în Monitorul Oficial nr. 1202 din 18 decembrie 2021, prevede:
-> Articolul XXVI
-> (1) Aplicarea prevederilor art. 25 alin. (4) lit. i^1) și i^2), art. 76 alin. (4) lit. x) și art. 142 lit. z) din Legea nr. 227/2015, cu modificările și completările ulterioare, se suspendă începând cu data de 1 ianuarie 2022 și până la data de 31 decembrie 2022 inclusiv.
-> (2) Pe perioada suspendării prevăzută la alin. (1), cheltuielile pentru funcționarea corespunzătoare a creșelor și grădinițelor aflate în administrarea contribuabililor sunt considerate cheltuieli cu deductibilitate limitată de natura celor prevăzute la art. 25 alin. (3) lit. b) din Legea nr. 227/2015, cu modificările și completările ulterioare, și intră sub incidența limitei de 5% stabilite pentru acestea, aplicată asupra valorii cheltuielilor cu salariile personalului, potrivit Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare.
-> Articolul XXXVI, Capitolul I din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 9 decembrie 2022 prevede:
-> Articolul XXXVI
-> (1) Aplicarea prevederilor art. 25 alin. (4) lit. i^1) și i^2), art. 76 alin. (4) lit. x) și art. 142 lit. z) din Legea nr. 227/2015, cu modificările și completările ulterioare, se suspendă începând cu data de 1 ianuarie 2023 și până la data de 31 decembrie 2023 inclusiv.
-> (2) Pe perioada suspendării prevăzută la alin. (1), cheltuielile pentru funcționarea corespunzătoare a creșelor și grădinițelor aflate în administrarea contribuabililor sunt considerate cheltuieli cu deductibilitate limitată de natura celor prevăzute la art. 25 alin. (3) lit. b) din Legea nr. 227/2015, cu modificările și completările ulterioare, și intră sub incidența limitei de 5% stabilite pentru acestea, aplicată asupra valorii cheltuielilor cu salariile personalului, potrivit Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare.
+> Începând cu data de 01-01-2024, potrivit pct. 7 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 25, alineatul (4), litera i^1) se abrogă.
+
+> (la 09-11-2020, Alineatul (4) din Articolul 25 , Capitolul II , Titlul II a fost completat de Punctul 3, ARTICOLUL UNIC din LEGEA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1041 din 06 noiembrie 2020 )
+
+> Începând cu data de 01-01-2024, potrivit pct. 7 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 25, alineatul (4), litera i^2) se abrogă.
 
 > (la 01-01-2018, Litera p) din Alineatul (4) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Punctul 3, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
 
@@ -157,15 +162,21 @@ c) abrogată.
 
 > (la 27-07-2020, Alineatul (4) din Articolul 25 , Capitolul II , Titlul II a fost completat de Punctul 1, Articolul I din LEGEA nr. 153 din 24 iulie 2020, publicată în MONITORUL OFICIAL nr. 659 din 24 iulie 2020 )
 
-> Conform art. IV din LEGEA nr. 153 din 24 iulie 2020, publicată în Monitorul Oficial nr. 659 din 24 iulie 2020, prevederile art. I se aplică începând cu luna august.
-> Articolul II din LEGEA nr. 322 din 29 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1245 din 30 decembrie 2021 prevede:
-> Articolul II
-> (1) Începând cu data de 1 ianuarie 2022, respectiv cu data începerii anului fiscal 2022-2023 în cazul persoanelor juridice care au optat pentru un exercițiu financiar diferit de anul calendaristic, potrivit dispozițiilor art. 16 alin. (5) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, contribuabilii pot dispune asupra valorii stabilite potrivit dispozițiilor art. 25 alin. (4) lit. i) sau art. 56 alin. (1^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, după caz, numai dacă aceasta, în urma diminuării cu sumele reportate, este pozitivă.
-> (2) Sumele care nu sunt scăzute din impozitul pe profit, respectiv din impozitul pe veniturile microîntreprinderilor se reportează numai pentru sponsorizări/acte de mecenat/acordarea de burse private efectuate/înregistrate înainte de termenele prevăzute la alin. (1), potrivit reglementărilor în vigoare la data efectuării sponsorizării, fără a depăși anul 2028.
+> Începând cu data de 01-01-2024, potrivit pct. 7 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 25, alineatul (4), litera t) se abrogă.
 
 > (la 11-03-2022, Alineatul (4) din Articolul 25 , Capitolul II , Titlul II a fost completat de Punctul 1, Articolul XV din ORDONANȚA DE URGENȚĂ nr. 20 din 7 martie 2022, publicată în MONITORUL OFICIAL nr. 231 din 08 martie 2022 )
 
+> Începând cu data de 01-01-2024, potrivit pct. 8 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 25 alineatul (4), litera ț) se modifică și va avea următorul cuprins:
+> ț) cheltuielile privind bunurile, mijloacele financiare și serviciile acordate Fondului Națiunilor Unite Pentru Copii - UNICEF, precum și altor organizații internaționale care își desfășoară activitatea potrivit prevederilor unor acorduri speciale la care România este parte; contribuabilii care efectuează aceste cheltuieli le însumează cu cele prevăzute la lit. i) și scad valoarea astfel rezultată din impozitul pe profit datorat, în limita prevăzută la lit. i). În situația în care valoarea stabilită, potrivit art. 25 alin. (4) lit. i) și prezentei litere, diminuată cu sumele reportate, potrivit legii, nu a fost utilizată integral, contribuabilii pot dispune redirecționarea impozitului pe profit în limita valorii astfel calculate și către Fondul Națiunilor Unite Pentru Copii - UNICEF și către alte organizații internaționale care își desfășoară activitatea potrivit prevederilor unor acorduri speciale la care România este parte, până la termenele de depunere a declarației anuale de impozit pe profit, prin depunerea unui/unor formular/formulare de redirecționare. În acest caz, redirecționarea impozitului pe profit se efectuează, potrivit art. 42 alin. (4), fără a exista obligația înscrierii entității beneficiare respective în Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale.
+
 > (la 04-04-2020, Alineatul (4^1) din Articolul 25 , Capitolul II , Titlul II a fost modificat de Punctul 3, Articolul II din LEGEA nr. 32 din 31 martie 2020, publicată în MONITORUL OFICIAL nr. 271 din 01 aprilie 2020 )
+
+> Reproducem mai jos prevederile art. LX din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023:
+> Articolul LX
+> (1) Prin derogare de la prevederile art. 25 alin. (4) lit. i) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, în cazul operatorilor economici, așa cum sunt definiți de Ordonanța Guvernului nr. 26/2013 privind întărirea disciplinei financiare la nivelul unor operatori economici la care statul sau unitățile administrativ-teritoriale sunt acționari unici ori majoritari sau dețin direct ori indirect o participație majoritară, aprobată cu completări prin Legea nr. 47/2014, cu modificările și completările ulterioare, cheltuielile de sponsorizare și/sau mecenat sunt cheltuieli nedeductibile pentru determinarea rezultatului fiscal, iar sumele respective se scad din impozitul pe profit datorat la nivelul valorii minime dintre următoarele:
+> a) valoarea calculată prin aplicarea a 0,15% la cifra de afaceri; pentru situațiile în care reglementările contabile aplicabile nu definesc indicatorul cifra de afaceri, această limită se determină potrivit normelor;
+> b) valoarea reprezentând 20% din impozitul pe profit datorat.
+> (2) În cazul sponsorizărilor efectuate către entități persoane juridice fără scop lucrativ, inclusiv unități de cult, sumele aferente acestora se scad din impozitul pe profit datorat, în limitele prevăzute de prezenta literă, doar dacă beneficiarul sponsorizării este înscris, la data încheierii contractului, în Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale, potrivit art. 25 alin. (4^1) din Legea nr. 227/2015, cu modificările și completările ulterioare.
 
 > (la 28-07-2022, Litera c) a alineatului (6) din Articolul 25 , Capitolul II , Titlul II a fost abrogată de Articolul IV din LEGEA nr. 247 din 20 iulie 2022, publicată în MONITORUL OFICIAL nr. 746 din 25 iulie 2022 )
 
@@ -177,4 +188,10 @@ c) abrogată.
 
 > (la 24-12-2020, Articolul 25 din Capitolul II , Titlul II a fost completat de Punctul 12, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
+> Începând cu data de 01-01-2024, potrivit pct. 9 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 25, după alineatul (12) se introduce un nou alineat, alin. (12^1), cu următorul cuprins:
+> (12^1) În aplicarea prevederilor alin. (4) lit. e), pentru determinarea ponderii veniturilor neimpozabile în totalul veniturilor, contribuabilii care aplică reglementările contabile conforme cu Standardele internaționale de raportare financiară și care înregistrează evaluarea titlurilor de participare la valoare justă prin alte elemente ale rezultatului global, ca urmare a aplicării opțiunii irevocabile de a recunoaște astfel titlurile de participare, iau în calcul și sumele reprezentând diferențe din evaluare/reevaluare care se regăsesc în creditul conturilor de rezerve ca urmare a vânzării/cesionării titlurilor de participare.
+
 > (la 24-12-2020, Articolul 25 din Capitolul II , Titlul II a fost completat de Punctul 12, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> Începând cu data de 01-01-2024, potrivit pct. 10 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 25, alineatul (13) se modifică și va avea următorul cuprins:
+> (13) Pentru determinarea rezultatului fiscal, contribuabilii care efectuează cheltuieli privind bursele private, potrivit Legii nr. 376/2004 privind bursele private, cu modificările ulterioare, însumează aceste cheltuieli în limita a 1.500 lei/fiecare bursă acordată, cu cele prevăzute la art. 25 alin. (3) lit. b), iar suma rezultată se deduce în limita prevăzută la art. 25 alin. (3) lit. b).

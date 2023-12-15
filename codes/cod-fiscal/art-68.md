@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "68"
 path: ["Titlul IV","Capitolul II"]
-since: "2023-01-15"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/263527"
+since: "2023-12-15"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269535"
 ---
 
 # Articolul 68 - Reguli generale de stabilire a venitului net anual din activități independente, determinat în sistem real, pe baza datelor din contabilitate
@@ -52,7 +52,7 @@ h) primele de asigurare voluntară de sănătate, precum și serviciile medicale
 i) cheltuielile efectuate pentru activitatea independentă, cât și în scopul personal al contribuabilului sau asociaților sunt deductibile numai pentru partea de cheltuială care este aferentă activității independente;
 j) cheltuielile de funcționare, întreținere și reparații, aferente autoturismelor folosite de contribuabil sau membru asociat sunt deductibile limitat potrivit alin. (7) lit. k) la cel mult un singur autoturism aferent fiecărei persoane;
 k) cheltuielile reprezentând contribuții sociale obligatorii datorate în calitate de angajatori, potrivit titlului V;
-l) Abrogat.
+l) abrogată;
 m) cheltuieli pentru asigurarea securității și sănătății în muncă, potrivit legii;
 n) dobânzi aferente împrumuturilor de la persoane fizice și juridice, altele decât instituțiile care desfășoară activitatea de creditare cu titlu profesional, utilizate în desfășurarea activității, pe baza contractului încheiat între părți, în limita nivelului dobânzii de referință a Băncii Naționale a României, pentru împrumuturile în lei, în vigoare la data restituirii împrumutului și, respectiv, nivelul ratei dobânzii pentru împrumuturile în valută, prevăzută la art. 27 alin. (7) lit. b);
 o) cheltuielile efectuate de utilizator, reprezentând chiria - rata de leasing - în cazul contractelor de leasing operațional, respectiv cheltuielile cu amortizarea și dobânzile pentru contractele de leasing financiar, stabilite în conformitate cu prevederile privind operațiunile de leasing și societățile de leasing;
@@ -104,6 +104,11 @@ c) în venitul brut al activității care urmează să se transforme/schimbe se 
 
 > (la 26-10-2020, Articolul 68 din Capitolul II , Titlul IV a fost completat de Punctul 1, Articolul 20, Capitolul III din ORDONANȚA DE URGENȚĂ nr. 181 din 22 octombrie 2020, publicată în MONITORUL OFICIAL nr. 988 din 26 octombrie 2020 )
 
+> Începând cu data de 01-01-2024, potrivit pct. 46 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 68 alineatul (5), litera a) se modifică și va avea următorul cuprins:
+> a) cheltuielile pentru acordarea de burse private, efectuate conform legii, în limita unei cote de 5% din baza de calcul determinată conform alin. (6);
+
+> Potrivit alin. (3) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 46 al art. LIII se aplică începând cu veniturile aferente anului 2024.
+
 > (la 26-03-2018, Litera h) din Alineatul (5) , Articolul 68 , Capitolul II , Titlul IV a fost modificată de Punctul 3, Articolul I din LEGEA nr. 72 din 22 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
 
 > (la 01-01-2018, Litera k) din Alineatul (5) , Articolul 68 , Capitolul II , Titlul IV a fost modificată de Punctul 17, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
@@ -114,10 +119,28 @@ c) în venitul brut al activității care urmează să se transforme/schimbe se 
 
 > Potrivit literei a) a articolului II din LEGEA nr. 34 din 11 ianuarie 2023, publicată în MONITORUL OFICIAL nr. 36 din 12 ianuarie 2023, prevederile pct. 1 se aplică sumelor plătite începând cu data intrării în vigoare a prezentei legi.
 
+> Începând cu data de 01-01-2024, potrivit pct. 46 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 68 alineatul (5), litera r) se modifică și va avea următorul cuprins:
+> r) contravaloarea abonamentelor, plătite în scopul personal al contribuabilului, indiferent dacă activitatea se desfășoară individual sau într-o formă de asociere, în limita echivalentului în lei a 100 euro anual pentru fiecare persoană, oferite de furnizori ale căror activități sunt încadrate la codurile CAEN 9311, 9312 sau 9313, care acționează în nume propriu în cazul abonamentelor care includ dreptul de a utiliza facilitățile sportive, în vederea practicării sportului și educației fizice cu scop de întreținere, profilactic sau terapeutic, ori în calitate de intermediari pentru serviciile medicale, în cazul în care abonamentele respective includ și servicii medicale.
+
+> Potrivit alin. (3) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 46 al art. LIII se aplică începând cu veniturile aferente anului 2024.
+
+> Începând cu data de 01-01-2024, potrivit pct. 47 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 68, alineatul (6) se modifică și va avea următorul cuprins:
+> (6) Baza de calcul se determină ca diferență între venitul brut și cheltuielile deductibile, altele decât cheltuielile pentru acordarea de burse private și cheltuielile de protocol.
+
+> Potrivit alin. (3) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 47 al art. LIII se aplică începând cu veniturile aferente anului 2024.
+
 > (la 26-03-2018, Litera d) din Alineatul (7) , Articolul 68 , Capitolul II , Titlul IV a fost modificată de Punctul 3, Articolul I din LEGEA nr. 72 din 22 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
 
 > (la 01-01-2021, Alineatul (7) din Articolul 68 , Capitolul II , Titlul IV a fost completat de Punctul 31, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
 > (la 01-01-2021, Alineatul (7) din Articolul 68 , Capitolul II , Titlul IV a fost completat de Punctul 31, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> Începând cu data de 01-01-2024, potrivit pct. 48 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 68 alineatul (7), litera k^2) se abrogă.
+
+> Începând cu data de 01-01-2024, potrivit pct. 49 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 68 alineatul (7), după litera k^2) se introduc două noi litere, lit. k^3) și k^4) cu următorul cuprins:
+> k^3) cheltuielile de sponsorizare și/sau mecenat, efectuate potrivit legii;
+> k^4) cheltuielile înregistrate în evidența contabilă, indiferent de natura lor, dovedite ulterior ca fiind legate de fapte de corupție, potrivit legii;
+
+> Potrivit alin. (4) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 49 referitoare la dispozițiile art. 68 alin. (7) lit. k^3), al art. LIII, se aplică începând cu cheltuielile aferente anului 2024.
 
 > (la 01-01-2021, Articolul 68 din Capitolul II , Titlul IV a fost completat de Punctul 32, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )

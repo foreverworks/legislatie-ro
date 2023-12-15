@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "83"
 path: ["Titlul IV","Capitolul IV"]
-since: "2021-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
+since: "2023-12-15"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269535"
 ---
 
 # Articolul 83 - Definirea veniturilor impozabile din cedarea folosinței bunurilor
@@ -17,6 +17,8 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
 (5) În cazul depășirii numărului de 5 camere de închiriat în cursul anului fiscal, începând cu anul fiscal următor determinarea venitului net se realizează în sistem real și se supune impunerii potrivit prevederilor cap. II - Venituri din activități independente.
 
 ## Note
+
+> Începând cu data de 01-01-2024, potrivit pct. 61 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 83, alineatul (2) se abrogă.
 
 > (la 01-01-2021, Articolul 83 din Capitolul IV , Titlul IV a fost completat de Punctul 47, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 

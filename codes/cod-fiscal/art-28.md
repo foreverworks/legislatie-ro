@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "28"
 path: ["Titlul II","Capitolul II"]
-since: "2021-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
+since: "2023-12-15"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269535"
 ---
 
 # Articolul 28 - Amortizarea fiscală
@@ -92,3 +92,6 @@ Intră sub incidența acestor prevederi și sondele de explorare abandonate, pot
 > (la 09-11-2020, Litera h) din Alineatul (3) , Articolul 28 , Capitolul II , Titlul II a fost modificată de Punctul 5, ARTICOLUL UNIC din LEGEA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1041 din 06 noiembrie 2020 )
 
 > (la 09-11-2020, Litera i) din Alineatul (3) , Articolul 28 , Capitolul II , Titlul II a fost modificată de Punctul 5, ARTICOLUL UNIC din LEGEA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1041 din 06 noiembrie 2020 )
+
+> Începând cu data de 01-01-2024, potrivit pct. 14 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 28 alineatul (12), după litera i) se introduce o nouă literă, lit. i^1), cu următorul cuprins:
+> i^1) pentru un sediu social care nu este utilizat exclusiv în scopul activității economice, situat în clădiri de locuințe sau în clădiri individuale de locuit, din ansambluri rezidențiale definite potrivit prevederilor legale, înregistrate în patrimoniul contribuabilului, amortizarea este deductibilă la nivelul de 50%. În cazul utilizării sediilor sociale, aflate în patrimoniul contribuabilului, în scop personal de către acționari sau asociați, amortizarea fiscală aferentă sediului social nu se deduce la calculul rezultatului fiscal.

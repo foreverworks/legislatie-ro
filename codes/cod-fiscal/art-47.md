@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "47"
 path: ["Titlul III"]
-since: "2023-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/262796"
+since: "2023-12-15"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269535"
 ---
 
 # Articolul 47 - Definiția microîntreprinderii
@@ -52,11 +52,30 @@ c) veniturile din alte activități au depășit echivalentul în lei a 500.000 
 
 > (la 01-01-2023, Alineatul (1) din Articolul 47 , Titlul III a fost completat de Punctul 5, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
+> Începând cu data de 01-01-2024, potrivit pct. 28 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 47 alineatul (1), litera h) se modifică și va avea următorul cuprins:
+> h) are asociați/acționari care dețin, în mod direct sau indirect, peste 25% din valoarea/numărul titlurilor de participare sau al drepturilor de vot și este singura persoană juridică stabilită de către asociați/acționari să aplice prevederile prezentului titlu;
+
+> Începând cu data de 01-01-2024, potrivit pct. 29 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 47 alineatul (1), după litera h) se introduce o nouă literă, lit. i), cu următorul cuprins:
+> i) a depus în termen situațiile financiare anuale, dacă are această obligație potrivit legii.
+
+> Începând cu data de 01-01-2024, potrivit pct. 30 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 47, după alineatul (1) se introduce un nou alineat, alin. (1^1), cu următorul cuprins:
+> (1^1) În aplicarea prevederilor alin. (1) lit. c) limita privind veniturile realizate se verifică luând în calcul veniturile realizate de persoana juridică română, cumulate cu veniturile întreprinderilor legate cu aceasta, astfel cum sunt definite potrivit prevederilor Legii nr. 346/2004 privind stimularea înființării și dezvoltării întreprinderilor mici și mijlocii, cu modificările și completările ulterioare.
+
+> Reproducem mai jos prevederile alineatului (2) al articolului VI din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022:
+> (2) Începând cu data de 1 ianuarie 2023, contribuabilii care au intrat sub incidența prevederilor Legii nr. 170/2016, cu modificările și completările ulterioare, până la data de 31 decembrie 2022, pot opta, prin excepție de la prevederile art. 47 alin. (1) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, pentru plata impozitului pe veniturilor microîntreprinderilor, potrivit titlului III din Codul fiscal, sau pentru plata impozitului pe profit, potrivit titlului II din Codul fiscal.
+
+> Conform literei a), Articolul LXXVIII, Capitolul IV din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la data de 1 ianuarie 2024 se abrogă prevederile art. VI alin. (2) din Ordonanța Guvernului nr. 16/2022 pentru modificarea și completarea Legii nr. 227/2015 privind Codul fiscal, abrogarea unor acte normative și alte măsuri financiar-fiscale, publicată în Monitorul Oficial al României, Partea I, nr. 716 din 15 iulie 2022, aprobată cu modificări și completări prin Legea nr. 370/2022, cu modificările ulterioare.
+
 > (la 01-01-2023, Alineatul (2) din Articolul 47 , Titlul III a fost modificat de Punctul 6, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
+> Începând cu data de 01-01-2024, potrivit pct. 31 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 47, alineatul (2) se abrogă.
+
 > (la 01-01-2023, Alineatul (3) din Articolul 47 , Titlul III a fost completat de Punctul 7, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
 > (la 01-01-2023, Alineatul (3) din Articolul 47 , Titlul III a fost completat de Punctul 7, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
+
+> Începând cu data de 01-01-2024, potrivit pct. 32 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 47 alineatul (3), litera g) se modifică și va avea următorul cuprins:
+> g) persoana juridică română care desfășoară activități în domeniul asigurărilor și reasigurărilor, al pieței de capital, precum și persoana juridică română care desfășoară activități de intermediere/distribuție în aceste domenii, cu excepția intermediarilor secundari de asigurări și/sau reasigurări, definiți potrivit legii, care au realizat venituri din activitatea de distribuție de asigurări/reasigurări în proporție de până la 15% inclusiv din veniturile totale;
 
 > (la 01-01-2023, Alineatul (3) din Articolul 47 , Titlul III a fost completat de Punctul 7, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
@@ -66,6 +85,13 @@ c) veniturile din alte activități au depășit echivalentul în lei a 500.000 
 
 > (la 01-01-2023, Articolul 47 , Titlul III a fost completat de Punctul 8, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
+> Începând cu data de 01-01-2024, potrivit pct. 33 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 47, alineatul (4) se modifică și va avea următorul cuprins:
+> (4) În aplicarea prevederilor alin. (1) lit. h), asociații/acționarii persoanei juridice române care dețin, în mod direct sau indirect, peste 25% din valoarea/numărul titlurilor de participare sau al drepturilor de vot, atât la persoana juridică română analizată, cât și la alte persoane juridice române care îndeplinesc condițiile pentru sistemul de impunere pe veniturile microîntreprinderilor, trebuie să stabilească, până la data de 31 martie inclusiv a anului fiscal următor, o singură persoană juridică română care aplică prevederile prezentului titlu. Persoanele juridice române care nu au fost stabilite de către asociați/acționari, până la termenul de 31 martie, intră sub incidența prevederilor titlului II.
+
 > (la 01-01-2023, Articolul 47 din Titlul III a fost completat de Punctul 3, Articolul I din LEGEA nr. 370 din 20 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1228 din 20 decembrie 2022, coroborat cu articolul I^1 și articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
+
+> Începând cu data de 01-01-2024, potrivit pct. 34 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 47, alineatul (5) se abrogă.
+
+> Începând cu data de 01-01-2024, potrivit pct. 34 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 47, alineatul (6) se abrogă.
 
 > (la 01-01-2023, Articolul 47 din Titlul III a fost completat de Punctul 3, Articolul I din LEGEA nr. 370 din 20 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1228 din 20 decembrie 2022, coroborat cu articolul I^1 și articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )

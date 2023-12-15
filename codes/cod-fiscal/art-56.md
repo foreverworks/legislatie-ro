@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "56"
 path: ["Titlul III"]
-since: "2023-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/262796"
+since: "2023-12-15"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269535"
 ---
 
 # Articolul 56 - Plata impozitului și depunerea declarațiilor fiscale
@@ -42,34 +42,56 @@ b) costul de achiziție al aparatelor de marcat electronice fiscale, potrivit al
 > (1) Începând cu data de 1 ianuarie 2022, respectiv cu data începerii anului fiscal 2022-2023 în cazul persoanelor juridice care au optat pentru un exercițiu financiar diferit de anul calendaristic, potrivit dispozițiilor art. 16 alin. (5) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, contribuabilii pot dispune asupra valorii stabilite potrivit dispozițiilor art. 25 alin. (4) lit. i) sau art. 56 alin. (1^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, după caz, numai dacă aceasta, în urma diminuării cu sumele reportate, este pozitivă.
 > (2) Sumele care nu sunt scăzute din impozitul pe profit, respectiv din impozitul pe veniturile microîntreprinderilor se reportează numai pentru sponsorizări/acte de mecenat/acordarea de burse private efectuate/înregistrate înainte de termenele prevăzute la alin. (1), potrivit reglementărilor în vigoare la data efectuării sponsorizării, fără a depăși anul 2028.
 
+> Începând cu data de 01-01-2024, potrivit pct. 43 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 56, alineatul (1^1) se abrogă.
+
 > (la 03-02-2022, Alineatul (1^2) din Articolul 56 , Titlul III a fost abrogat de Punctul 5, Articolul II din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022 )
 
 > (la 11-03-2022, Alineatul (1^3) din Articolul 56 , Titlul III a fost modificat de Punctul 3, Articolul XV din ORDONANȚA DE URGENȚĂ nr. 20 din 7 martie 2022, publicată în MONITORUL OFICIAL nr. 231 din 08 martie 2022 )
+
+> Începând cu data de 01-01-2024, potrivit pct. 43 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 56, alineatul (1^3) se abrogă.
 
 > (la 01-01-2023, Litera b) din Alineatul (1^4) , Articolul 56 , Titlul III a fost modificată de Punctul 21, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
 > (la 01-04-2018, Articolul 56 din Titlul III a fost completat de Punctul 5, Articolul I din ORDONANȚA DE URGENȚĂ nr. 25 din 29 martie 2018, publicată în MONITORUL OFICIAL nr. 291 din 30 martie 2018 )
 
+> Începând cu data de 01-01-2024, potrivit pct. 43 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 56, alineatul (1^4) se abrogă.
+
 > (la 16-04-2020, Articolul 56 din Titlul III a fost completat de Punctul 1, Articolul I din ORDONANȚA DE URGENȚĂ nr. 48 din 9 aprilie 2020, publicată în MONITORUL OFICIAL nr. 319 din 16 aprilie 2020 )
 
-> (la 27-07-2020, Articolul 56 din Titlul III a fost completat de Punctul 3, Articolul I din LEGEA nr. 153 din 24 iulie 2020, publicată în MONITORUL OFICIAL nr. 659 din 24 iulie 2020 )
-
-> Conform art. IV din LEGEA nr. 153 din 24 iulie 2020, publicată în Monitorul Oficial nr. 659 din 24 iulie 2020, prevederile art. I se aplică începând cu luna august.
+> Începând cu data de 01-01-2024, potrivit pct. 43 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 56, alineatul (1^5) se abrogă.
 
 > (la 27-07-2020, Articolul 56 din Titlul III a fost completat de Punctul 3, Articolul I din LEGEA nr. 153 din 24 iulie 2020, publicată în MONITORUL OFICIAL nr. 659 din 24 iulie 2020 )
 
-> Conform art. IV din LEGEA nr. 153 din 24 iulie 2020, publicată în Monitorul Oficial nr. 659 din 24 iulie 2020, prevederile art. I se aplică începând cu luna august.
+> Începând cu data de 01-01-2024, potrivit pct. 43 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 56, alineatul (1^6) se abrogă.
+
+> (la 27-07-2020, Articolul 56 din Titlul III a fost completat de Punctul 3, Articolul I din LEGEA nr. 153 din 24 iulie 2020, publicată în MONITORUL OFICIAL nr. 659 din 24 iulie 2020 )
+
+> Începând cu data de 01-01-2024, potrivit pct. 43 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 56, alineatul (1^7) se abrogă.
 
 > (la 01-01-2023, Articolul 56 din Titlul III a fost completat de Punctul 22, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
-> (la 01-01-2023, Articolul 56 din Titlul III a fost completat de Punctul 22, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
+> Începând cu data de 01-01-2024, potrivit pct. 43 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 56, alineatul (1^8) se abrogă.
 
 > (la 01-01-2023, Articolul 56 din Titlul III a fost completat de Punctul 22, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
+
+> Începând cu data de 01-01-2024, potrivit pct. 43 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 56, alineatul (1^9) se abrogă.
+
+> (la 01-01-2023, Articolul 56 din Titlul III a fost completat de Punctul 22, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
+
+> Începând cu data de 01-01-2024, potrivit pct. 43 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 56, alineatul (1^10) se abrogă.
 
 > (la 02-01-2022, Articolul 56 din Titlul III a fost completat de Punctul 2 al articolului I din LEGEA nr. 322 din 29 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1245 din 30 decembrie 2021 )
 
+> Începând cu data de 01-01-2024, potrivit pct. 43 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 56, alineatul (2^1) se abrogă.
+
 > (la 11-03-2022, Articolul 56 din Titlul III a fost completat de Punctul 4, Articolul XV din ORDONANȚA DE URGENȚĂ nr. 20 din 7 martie 2022, publicată în MONITORUL OFICIAL nr. 231 din 08 martie 2022 )
+
+> Începând cu data de 01-01-2024, potrivit pct. 43 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 56, alineatul (2^2) se abrogă.
 
 > (la 09-12-2022, Articolul 56 din Titlul III a fost completat de Punctul 2, Articolul LII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 09 decembrie 2022 )
 
 > Conform articolului LX, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 09 decembrie 2022, în cazul în care impozitul pe profit/impozitul pe veniturile microîntreprinderilor datorat pentru anul 2021 se rectifică în sensul diminuării, prevederile art. LII pct. 1 și 2 se aplică indiferent de data rectificării acestor impozite.
+
+> Începând cu data de 01-01-2024, potrivit pct. 44 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 56, după alineatul (2^3) se introduc două noi alineate, alin. (2^4) și alin. (2^5), cu următorul cuprins:
+> (2^4) Impozitul pe veniturile microîntreprinderilor aferent anului 2023 se redirecționează potrivit prevederilor în vigoare până la data de 31 decembrie 2023.
+> (2^5) Ultimul an fiscal în care sumele reprezentând sponsorizări/burse și sumele reprezentând achiziția de aparate de marcat electronice fiscale, rămase de reportat, potrivit legii, se scad din impozitul pe veniturile microîntreprinderilor este anul fiscal 2023.

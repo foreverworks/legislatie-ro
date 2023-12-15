@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "16"
 path: ["Titlul II","Capitolul I"]
-since: "2021-12-20"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/248227"
+since: "2023-12-15"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269535"
 ---
 
 # Articolul 16 - Anul fiscal
@@ -42,6 +42,8 @@ b) contribuabilii care modifică anul fiscal potrivit lit. b), în termen de 15 
 > Articolul II
 > (1) Începând cu data de 1 ianuarie 2022, respectiv cu data începerii anului fiscal 2022-2023 în cazul persoanelor juridice care au optat pentru un exercițiu financiar diferit de anul calendaristic, potrivit dispozițiilor art. 16 alin. (5) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, contribuabilii pot dispune asupra valorii stabilite potrivit dispozițiilor art. 25 alin. (4) lit. i) sau art. 56 alin. (1^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, după caz, numai dacă aceasta, în urma diminuării cu sumele reportate, este pozitivă.
 > (2) Sumele care nu sunt scăzute din impozitul pe profit, respectiv din impozitul pe veniturile microîntreprinderilor se reportează numai pentru sponsorizări/acte de mecenat/acordarea de burse private efectuate/înregistrate înainte de termenele prevăzute la alin. (1), potrivit reglementărilor în vigoare la data efectuării sponsorizării, fără a depăși anul 2028.
+
+> Conform literei b), Articolul LXXVIII, Capitolul IV din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la data de 1 ianuarie 2024 se abrogă prevederile referitoare la reportarea burselor private din cadrul art. II alin. (2) din Legea nr. 322/2021 pentru completarea Legii nr. 227/2015 privind Codul fiscal, publicată în Monitorul Oficial al României, Partea I, nr. 1245 din 30 decembrie 2021.
 
 > (la 01-01-2017, Articolul 16 din Capitolul I , Titlul II a fost completat de Punctul 3, Articolul I din ORDONANȚA DE URGENȚĂ nr. 84 din 16 noiembrie 2016, publicată în MONITORUL OFICIAL nr. 977 din 06 decembrie 2016 )
 
