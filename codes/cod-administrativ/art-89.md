@@ -3,8 +3,8 @@ code: "cod-administrativ"
 kind: "article"
 article: "89"
 path: ["PARTEA a III-a","Titlul III"]
-since: "2022-12-30"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/262702"
+since: "2023-12-15"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269480"
 ---
 
 # Articolul 89 - Formele de asociere a unităților administrativ-teritoriale
@@ -17,8 +17,22 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/262702"
 (6) Unitățile administrativ-teritoriale au dreptul ca, în limitele competenței autorităților lor deliberative și executive, să coopereze și să se asocieze și cu unități administrativ-teritoriale din străinătate, în condițiile legii, prin hotărâri ale autorităților deliberative de la nivelul acestora. De asemenea, pot adera la organizații internaționale ale autorităților administrației publice locale, în condițiile legii. Cheltuielile ocazionate de participarea la activitățile organizațiilor internaționale se suportă din bugetele locale respective.
 (7) Pentru protecția și promovarea intereselor lor comune, unitățile administrativ-teritoriale au dreptul de a adera la asociații naționale și internaționale, în condițiile legii.
 (8) Unitățile administrativ-teritoriale pot încheia între ele acorduri și pot participa, inclusiv prin alocare de fonduri, la inițierea și la realizarea unor programe de dezvoltare zonală sau regională, în baza hotărârilor adoptate de autoritățile deliberative de la nivelul acestora, în condițiile legii.
-(8^1) Două sau mai multe unități administrativ-teritoriale învecinate au dreptul ca, în limitele competenței autorităților lor deliberative și executive, să coopereze și să se asocieze, în condițiile legii, în consorții administrative, în scopul îmbunătățirii eficienței serviciilor publice, creșterii eficacității implementării investițiilor sau pentru eficientizarea utilizării resurselor umane specializate pentru atingerea intereselor colectivităților locale.
-(8^2) Consorțiile administrative nu au personalitate juridică.
+(8^1) Consorțiile administrative sunt asociații de dezvoltare intercomunitară constituite din două sau mai multe unități administrativ-teritoriale învecinate în scopul integrării furnizării de politici și servicii la nivelul acestora, reducerii diferențelor de dezvoltare și creșterii funcționalității la nivel local, precum și asigurării posibilității persoanelor care locuiesc în zone rurale, inclusiv celor din comunități marginale/periferice, să aibă acces sporit la servicii de calitate, precum mobilitatea, locuințele și alte servicii publice furnizate la nivel local.
+(8^2) Consorțiile administrative au personalitate juridică și sunt de utilitate publică, prin efectul legii.
+(8^3) Consorțiile administrative se constituie din unități administrativ-teritoriale învecinate care acoperă zone geografice rurale care prezintă potențial de integrare din punct de vedere agricol, economic, social, cultural, tradițional, de mediu, de infrastructură, de digitalizare sau de acces la servicii publice și/sau care se confruntă cu provocări și oportunități similare pentru dezvoltarea lor.
+(8^4) Consorțiile administrative se pot constitui pentru următoarele obiective:
+a) îmbunătățirea eficienței serviciilor publice, în special a serviciilor publice sociale, educaționale și de sănătate;
+b) creșterea eficacității implementării investițiilor la nivel local;
+c) eficientizarea utilizării resurselor umane specializate pentru atingerea intereselor colectivităților locale;
+d) furnizarea în comun a unor servicii publice de interes local;
+e) integrarea digitală a serviciilor publice furnizate de unitățile administrativ-teritoriale, membre ale consorțiilor administrative;
+f) dezvoltarea infrastructurilor și a obiectivelor de dezvoltare de interes comun;
+g) dezvoltarea economică integrată și creșterea competitivității economice;
+h) dezvoltarea integrată și durabilă a teritoriului tuturor unităților administrativ-teritoriale, membre ale consorțiului administrativ;
+i) salvgardarea patrimoniului natural și cultural;
+j) sprijinirea persoanelor care desfășoară activități independente în agricultură prin facilitarea accesului la piețe și cooperare sporită;
+k) alte obiective care contribuie la reducerea diferențelor de dezvoltare.
+(8^5) Fiecare unitate administrativ-teritorială, membră a unui consorțiu administrativ, are în componență o localitate rurală.
 (9) Unitățile administrativ-teritoriale limitrofe zonelor de frontieră pot încheia între ele acorduri de cooperare transfrontalieră cu structuri similare din statele vecine, în condițiile legii.
 (10) Inițiativa unităților administrativ-teritoriale de a coopera și de a se asocia cu unități administrativ-teritoriale din străinătate, precum și de a adera la o asociație internațională a unităților administrativ-teritoriale va fi comunicată, prin intermediul primarilor, respectiv al președinților consiliilor județene, ministerului cu atribuții în domeniul afacerilor externe și ministerului cu atribuții în domeniul administrației publice. Proiectele de acord de cooperare pe care unitățile administrativ-teritoriale intenționează să le încheie cu unitățile administrativ-teritoriale din alte țări trebuie transmise spre avizare conformă ministerului cu atribuții în domeniul afacerilor externe și ministerului cu atribuții în domeniul administrației publice înainte de supunerea lor spre adoptare de către autoritățile deliberative.
 (11) Ministerul cu atribuții în domeniul afacerilor externe și ministerul cu atribuții în domeniul administrației publice emit avizele pentru proiectele de acorduri prevăzute la alin. (10) în termen de 30 de zile de la primirea solicitării. În caz contrar, autoritățile administrației publice locale consideră că nu sunt obiecții și proiectul respectiv poate fi supus spre aprobare autorității deliberative interesate.
@@ -32,6 +46,18 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/262702"
 
 > (la 28-07-2022, Alineatul (2) din Articolul 89 , Titlul III , PARTEA a III-a a fost modificat de Punctul 3, Articolul 23, Capitolul VI din LEGEA nr. 246 din 20 iulie 2022, publicată în MONITORUL OFICIAL nr. 745 din 25 iulie 2022 )
 
-> (la 30-12-2022, Articolul 89 din Titlul III , PARTEA a III-a a fost completat de Punctul 1, Articolul I din LEGEA nr. 375 din 23 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1255 din 27 decembrie 2022 )
+> (la 15-12-2023, Alineatul (8^1), Articolul 89, Titlul III, PARTEA a III-a a fost modificat de Punctul 1., Articolul I din LEGEA nr. 387 din 12 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1120 din 12 decembrie 2023 )
 
-> (la 30-12-2022, Articolul 89 din Titlul III , PARTEA a III-a a fost completat de Punctul 1, Articolul I din LEGEA nr. 375 din 23 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1255 din 27 decembrie 2022 )
+> Articolul II din LEGEA nr. 387 din 12 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1120 din 12 decembrie 2023 prevede:
+> Articolul II
+> (1) În aplicarea prevederilor art. 89 alin. (8^1) și ale art. 91^1 din Ordonanța de urgență a Guvernului nr. 57/2019 privind Codul administrativ, cu modificările și completările ulterioare, în termen de 60 de zile de la data intrării în vigoare a prezentei legi, consorțiile administrative constituite până la această dată prin acord de asociere au obligația de a adopta actele constitutive.
+> (2) În termen de 120 de zile de la data intrării în vigoare a prezentei legi, Ministerul Dezvoltării, Lucrărilor Publice și Administrației elaborează Registrul de evidență a consorțiilor administrative la nivel național.
+> (3) Statutul consorțiilor administrative constituite se înaintează Ministerului Dezvoltării, Lucrărilor Publice și Administrației, în termen de 30 de zile de la înființare sau actualizare, pentru a fi preluat în Registrul de evidență a consorțiilor administrative.
+
+> (la 15-12-2023, Alineatul (8^2), Articolul 89, Titlul III, PARTEA a III-a a fost modificat de Punctul 1., Articolul I din LEGEA nr. 387 din 12 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1120 din 12 decembrie 2023 )
+
+> (la 15-12-2023, Articolul 89, Titlul III, PARTEA a III-a a fost completat de Punctul 2., Articolul I din LEGEA nr. 387 din 12 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1120 din 12 decembrie 2023 )
+
+> (la 15-12-2023, Articolul 89, Titlul III, PARTEA a III-a a fost completat de Punctul 2., Articolul I din LEGEA nr. 387 din 12 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1120 din 12 decembrie 2023 )
+
+> (la 15-12-2023, Articolul 89, Titlul III, PARTEA a III-a a fost completat de Punctul 2., Articolul I din LEGEA nr. 387 din 12 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1120 din 12 decembrie 2023 )

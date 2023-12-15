@@ -2,14 +2,14 @@
 code: "cod-administrativ"
 title: "Codul administrativ"
 act: "OUG nr. 57/2019"
-consolidation: "2023-11-16"
-document_id: 269265
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269265"
+consolidation: "2023-12-15"
+document_id: 269480
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269480"
 ---
 
 # Codul administrativ
 
-OUG nr. 57/2019, consolidated form in force from 2023-11-16. Source: https://legislatie.just.ro/Public/DetaliiDocument/269265
+OUG nr. 57/2019, consolidated form in force from 2023-12-15. Source: https://legislatie.just.ro/Public/DetaliiDocument/269480
 
 - [Articolul 1 - Obiectul de reglementare](art-1.md)
 - [Articolul 2 - Autoritățile administrației publice centrale](art-2.md)
@@ -104,6 +104,10 @@ OUG nr. 57/2019, consolidated form in force from 2023-11-16. Source: https://leg
 - [Articolul 91 - Organizarea și funcționarea asociațiilor de dezvoltare intercomunitară](art-91.md)
 - [Articolul 91^1 - Organizarea și funcționarea consorțiilor administrative](art-91_1.md)
 - [Articolul 91^2 - Răspunderea personalului care desfășoară activități în cadrul consorțiilor administrative](art-91_2.md)
+- [Articolul 91^3 - Reguli pentru eficientizarea procesului decizional la nivelul consorțiilor administrative](art-91_3.md)
+- [Articolul 91^4 - Unele reguli specifice pentru investițiile realizate în cadrul consorțiilor administrative](art-91_4.md)
+- [Articolul 91^5 - Unele reguli specifice pentru derularea achizițiilor publice realizate în cadrul consorțiilor administrative](art-91_5.md)
+- [Articolul 91^6 - Unele reguli specifice pentru finanțarea consorțiilor administrative](art-91_6.md)
 - [Articolul 92 - Participarea cu capital sau cu bunuri](art-92.md)
 - [Articolul 93 - Controlul administrativ și financiar](art-93.md)
 - [Articolul 94 - Folosirea limbii minorităților naționale](art-94.md)
