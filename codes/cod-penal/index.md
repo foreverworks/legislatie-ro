@@ -2,14 +2,14 @@
 code: "cod-penal"
 title: "Codul penal"
 act: "Legea nr. 286/2009"
-consolidation: "2023-11-11"
-document_id: 269226
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269226"
+consolidation: "2023-12-17"
+document_id: 269510
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269510"
 ---
 
 # Codul penal
 
-Legea nr. 286/2009, consolidated form in force from 2023-11-11. Source: https://legislatie.just.ro/Public/DetaliiDocument/269226
+Legea nr. 286/2009, consolidated form in force from 2023-12-17. Source: https://legislatie.just.ro/Public/DetaliiDocument/269510
 
 - [Articolul 1 - Legalitatea incriminării](art-1.md)
 - [Articolul 2 - Legalitatea sancțiunilor de drept penal](art-2.md)
@@ -455,7 +455,7 @@ Legea nr. 286/2009, consolidated form in force from 2023-11-11. Source: https://
 - [Articolul 434 - Sustragerea de la luarea în evidența militară](art-434.md)
 - [Articolul 435 - Neprezentarea la încorporare sau concentrare](art-435.md)
 - [Articolul 436 - Jefuirea celor căzuți pe câmpul de luptă](art-436.md)
-- [Articolul 437 - Folosirea emblemei Crucea Roșie în timpul operațiunilor militare](art-437.md)
+- [Articolul 437 - Folosirea emblemei Crucea Roșie](art-437.md)
 - [Articolul 438 - Genocidul](art-438.md)
 - [Articolul 439 - Infracțiuni contra umanității](art-439.md)
 - [Articolul 440 - Infracțiuni de război contra persoanelor](art-440.md)

@@ -3,8 +3,8 @@ code: "cod-penal"
 kind: "article"
 article: "85"
 path: ["Partea GENERALĂ","Titlul III","Capitolul V","Secțiunea a 4-a"]
-since: "2018-12-20"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/208895"
+since: "2023-12-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269510"
 ---
 
 # Articolul 85 - Măsurile de supraveghere și obligațiile
@@ -31,6 +31,9 @@ j) să nu ocupe sau să nu exercite funcția, profesia, meseria ori activitatea 
 (5) Persoana supravegheată trebuie să îndeplinească integral obligațiile civile stabilite prin hotărâre, cel mai târziu cu 3 luni înainte de expirarea termenului de supraveghere.
 
 ## Note
+
+> Decizie de admitere: HP nr. 71/2023, publicată în Monitorul Oficial nr. 1052 din 21 noiembrie 2023:
+> În interpretarea și aplicarea dispozițiilor art. 85 alin. (2) lit. g) din Codul penal, instanța nu poate impune persoanei față de care s-a dispus amânarea aplicării pedepsei să execute obligația de a nu conduce anumite vehicule stabilite de instanță pe o perioadă mai mică decât durata termenului de supraveghere prevăzut de art. 84 din Codul penal.
 
 > (la 01-02-2014, Alin. (3) al art. 85 a fost modificat de pct. 9 al art. 245 din LEGEA nr. 187 din 24 octombrie 2012, publicată în MONITORUL OFICIAL nr. 757 din 12 noiembrie 2012. )
 
