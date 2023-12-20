@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "4.4.2"
 path: ["Capitolul 4","Secțiunea 4.4"]
-since: "2022-10-20"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/258892"
+since: "2023-12-20"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269585"
 ---
 
 # Capitolul 4, Secțiunea 4.4, punctul 4.4.2
@@ -165,6 +165,8 @@ b) la data de 31 decembrie 2022, pentru sumele corespunzătoare perioadei 1 octo
 c) la data de 31 martie 2023, pentru sumele corespunzătoare perioadei 1 ianuarie 2023-31 martie 2023;
 d) la data de 30 iunie 2023, pentru sumele corespunzătoare perioadei 1 aprilie 2023-30 iunie 2023;
 e) la data de 31 august 2023, pentru sumele corespunzătoare perioadei 1 iulie 2023 - 31 august 2023.
+f) la data de 31 decembrie 2023, pentru sumele corespunzătoare perioadei 1 septembrie 2023-31 decembrie 2023;
+g) trimestrial, în ultima zi a fiecărui trimestru, pentru sumele corespunzătoare acestuia, în perioada 1 ianuarie 2024-31 martie 2025.
 (2) Determinarea sumelor prevăzute la alin. (1) se efectuează cu respectarea legislației specifice entităților care fac obiectul Ordonanței de urgență a Guvernului nr. 119/2022, cu completările ulterioare.
 (3) Amortizarea sumelor corespunzătoare activelor recunoscute potrivit alin. (1) se înregistrează în contabilitate începând cu data de 1 a lunii următoare fiecăreia dintre perioadele prevăzute la alin. (1), cu respectarea legislației aplicabile.
 Evaluarea la data bilanțului
@@ -179,5 +181,9 @@ Cedarea
 > (la 12-01-2016, Alin. (3) al pct. 175 a fost introdus de pct. 9 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
 
 > (la 12-01-2016, Alin. (4) al pct. 175 a fost introdus de pct. 9 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
+
+> (la 20-12-2023, Punctul 186^1., Punctul 4.4.2., Sectiunea 4.4, Capitolul 4 a fost completat de Articolul I din ORDINUL nr. 5.378 din 12 decembrie 2023, publicat în MONITORUL OFICIAL nr. 1153 din 20 decembrie 2023 )
+
+> (la 20-12-2023, Punctul 186^1., Punctul 4.4.2., Sectiunea 4.4, Capitolul 4 a fost completat de Articolul I din ORDINUL nr. 5.378 din 12 decembrie 2023, publicat în MONITORUL OFICIAL nr. 1153 din 20 decembrie 2023 )
 
 > (la 20-10-2022, Punctul 4.4.2. din Sectiunea 4.4 , Capitolul 4 a fost completat de Articolul I din ORDINUL nr. 3.900 din 19 octombrie 2022, publicat în MONITORUL OFICIAL nr. 1023 din 20 octombrie 2022 )
