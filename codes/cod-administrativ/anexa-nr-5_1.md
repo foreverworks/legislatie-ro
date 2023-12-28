@@ -3,8 +3,8 @@ code: "cod-administrativ"
 kind: "annex"
 article: "Anexa nr. 5^1"
 path: []
-since: "2023-09-03"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/268566"
+since: "2023-12-28"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269709"
 ---
 
 # Anexa nr. 5^1
@@ -203,6 +203,8 @@ Echivalarea funcțiilor publice specifice cu funcții publice generale din cadru
 |  |  | Cu funcțiile publice de execuție de clasa I, grad profesional asistent, conform art. 392 alin. (1) din prezentul cod | Execuție | Clasa I, studii universitare de licență absolvite cu diplomă de licență sau echivalentă | Conform prevederilor art. 468 alin. (1) lit. a) din prezentul cod | Inspector de integritate, clasa I, grad profesional asistent |
 |  |  | Cu funcțiile publice de execuție de clasa I, grad profesional principal, conform art. 392 alin. (1) din prezentul cod | Execuție | Clasa I, studii universitare de licență absolvite cu diplomă de licență sau echivalentă | Conform prevederilor art. 468 alin. (1) lit. b) din prezentul cod | Inspector de integritate, clasa I, grad profesional principal |
 |  |  | Cu funcțiile publice de execuție de clasa I, grad profesional superior, conform art. 392 alin. (1) din prezentul cod | Execuție | Clasa I, studii universitare de licență absolvite cu diplomă de licență sau echivalentă | Conform prevederilor art. 468 alin. (1) lit. c) din prezentul cod | Inspector de integritate, clasa I, grad profesional superior |
+| 24. | Ministerul Apărării Naționale | Șef serviciu | Conducere | Clasa I, studii universitare de licență absolvite cu diplomă de licență sau echivalentă și studii universitare de master absolvite cu diplomă în domeniul administrației publice, managementului sau în specialitatea studiilor necesare ocupării funcției publice sau cu diplomă echivalentă conform prevederilor art. 57 alin. (2) din Legea învățământului superior nr. 199/2023, cu modificările și completările ulterioare | Conform prevederilor art. 468 alin. (2) lit. a) din prezentul cod | Șef secție |
+| 24. | Ministerul Apărării Naționale | Cu funcțiile publice de execuție de clasa I, grad profesional superior, conform art. 392 alin. (1) din prezentul cod | Execuție | Clasa I, studii universitare de licență absolvite cu diplomă de licență sau echivalentă | Conform prevederilor art. 468 alin. (1) lit. c) din prezentul cod | Specialist |
 NOTĂ 1:
 Funcția publică specifică de inspector social a fost echivalată cu funcția publică generală de inspector, prin Ordonanța de urgență a Guvernului nr. 87/2021 privind completarea art. 3 din Ordonanța de urgență a Guvernului nr. 82/2016 pentru aprobarea Statutului special al funcției publice specifice de inspector social și pentru modificarea și completarea unor acte normative.
 NOTĂ 2:
@@ -212,4 +214,4 @@ Echivalarea funcțiilor publice specifice, prevăzute în prezenta anexă, cu fu
 
 ## Note
 
-> (la 03-09-2023, Anexa nr. 5^1 a fost modificată de Punctul 5., Articolul III din ORDONANȚA DE URGENȚĂ nr. 72 din 31 august 2023, publicată în MONITORUL OFICIAL nr. 792 din 1 septembrie 2023 )
+> (la 28-12-2023, Anexa nr. 5^1 a fost completată de Punctul 69., Articolul I din ORDONANȚA DE URGENȚĂ nr. 121 din 21 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1184 din 28 decembrie 2023 )

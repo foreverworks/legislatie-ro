@@ -2,14 +2,14 @@
 code: "cod-administrativ"
 title: "Codul administrativ"
 act: "OUG nr. 57/2019"
-consolidation: "2023-12-15"
-document_id: 269480
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269480"
+consolidation: "2023-12-28"
+document_id: 269709
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269709"
 ---
 
 # Codul administrativ
 
-OUG nr. 57/2019, consolidated form in force from 2023-12-15. Source: https://legislatie.just.ro/Public/DetaliiDocument/269480
+OUG nr. 57/2019, consolidated form in force from 2023-12-28. Source: https://legislatie.just.ro/Public/DetaliiDocument/269709
 
 - [Articolul 1 - Obiectul de reglementare](art-1.md)
 - [Articolul 2 - Autoritățile administrației publice centrale](art-2.md)
@@ -418,11 +418,11 @@ OUG nr. 57/2019, consolidated form in force from 2023-12-15. Source: https://leg
 - [Articolul 393 - Gradele profesionale ale funcționarilor publici de execuție](art-393.md)
 - [Articolul 394 - Ocuparea funcțiilor publice din categoria înalților funcționari publici](art-394.md)
 - [Articolul 395 - Programele de formare specializată pentru ocuparea unei funcții publice corespunzătoare categoriei înalților funcționari publici](art-395.md)
-- [Articolul 396 - Competența de gestionare a concursului de selecție și a concursului de promovare pentru funcțiile publice din categoria înalților funcționari publici](art-396.md)
+- [Articolul 396 - Competența de gestionare a concursului pe post pentru funcțiile publice din categoria înalților funcționari publici](art-396.md)
 - [Articolul 397 - Competența de emitere a actelor administrative privind raporturile de serviciu ale înalților funcționari publici](art-397.md)
 - [Articolul 398 - Evaluarea performanțelor individuale ale înalților funcționari publici](art-398.md)
 - [Articolul 398^1 - Evaluarea performanțelor profesionale individuale ale înalților funcționari publici pe bază de competențe](art-398_1.md)
-- [Articolul 399 - Norme de aplicare - procedura de organizare a concursului de selecție și a concursului de promovare pentru ocuparea funcțiilor publice din categoria înalților funcționari publici](art-399.md)
+- [Articolul 399](art-399.md)
 - [Articolul 400 - Agenția Națională a Funcționarilor Publici](art-400.md)
 - [Articolul 401 - Atribuțiile Agenției Naționale a Funcționarilor Publici](art-401.md)
 - [Articolul 402 - Procedura de stabilire și revizuire a structurii de funcții publice și de modificare a calității posturilor](art-402.md)
@@ -435,6 +435,7 @@ OUG nr. 57/2019, consolidated form in force from 2023-12-15. Source: https://leg
 - [Articolul 409 - Comunicarea modificărilor intervenite în situația posturilor și a funcționarilor publici](art-409.md)
 - [Articolul 410 - Întocmirea dosarului profesional](art-410.md)
 - [Articolul 411 - Sistemul electronic național de evidență a ocupării în sectorul public](art-411.md)
+- [Articolul 411^1 - Date și informații privind categoriile de personal cuprinse în Sistemul electronic național de evidență a ocupării în sectorul public](art-411_1.md)
 - [Articolul 412 - Dreptul la opinie](art-412.md)
 - [Articolul 413 - Dreptul la tratament egal](art-413.md)
 - [Articolul 414 - Dreptul de a fi informat](art-414.md)
@@ -489,8 +490,10 @@ OUG nr. 57/2019, consolidated form in force from 2023-12-15. Source: https://leg
 - [Articolul 463 - Conflictul de interese privind funcționarii publici](art-463.md)
 - [Articolul 464 - Dobândirea calității de funcționar public](art-464.md)
 - [Articolul 465 - Condiții de ocupare a unei funcții publice](art-465.md)
+- [Articolul 465^1 - Stabilitatea în funcția publică](art-465_1.md)
 - [Articolul 466 - Ocuparea funcțiilor publice](art-466.md)
 - [Articolul 467 - Concursul pentru ocuparea unei funcții publice](art-467.md)
+- [Articolul 467^1 - Platforma informatică de concurs](art-467_1.md)
 - [Articolul 468 - Condiții de vechime în specialitatea studiilor la ocuparea funcțiilor publice de execuție și de conducere](art-468.md)
 - [Articolul 469 - Competența de organizare și desfășurare a concursului național și a concursului pe post](art-469.md)
 - [Articolul 470 - Notificarea prealabilă a Agenției Naționale a Funcționarilor Publici cu privire la organizarea concursurilor pe post](art-470.md)
@@ -505,8 +508,8 @@ OUG nr. 57/2019, consolidated form in force from 2023-12-15. Source: https://leg
 - [Articolul 479 - Condiții pentru concursul sau examenul de promovare în grad profesional](art-479.md)
 - [Articolul 480 - Promovarea în clasă](art-480.md)
 - [Articolul 481 - Condiții pentru examenul de promovare în clasă](art-481.md)
-- [Articolul 482 - Promovarea în funcția publică de conducere și în funcția publică din categoria înalților funcționari publici](art-482.md)
-- [Articolul 483 - Condiții pentru concursul sau examenul de promovare în funcția publică de conducere și în funcția publică din categoria înalților funcționari publici](art-483.md)
+- [Articolul 482 - Promovarea în funcția publică de conducere](art-482.md)
+- [Articolul 483 - Condiții pentru concursul de promovare în funcția publică de conducere](art-483.md)
 - [Articolul 484 - Competența de organizare a concursului de promovare în funcția publică de conducere](art-484.md)
 - [Articolul 485 - Evaluarea performanțelor individuale ale funcționarilor publici](art-485.md)
 - [Articolul 485^1 - Evaluarea performanțelor profesionale individuale ale funcționarilor publici care ocupă funcții publice prevăzute de art. 385 alin. (1) și (2), pe bază de competențe](art-485_1.md)
@@ -535,7 +538,7 @@ OUG nr. 57/2019, consolidated form in force from 2023-12-15. Source: https://leg
 - [Articolul 507 - Mutarea](art-507.md)
 - [Articolul 508 - Drepturi ale funcționarului public în situația mutării](art-508.md)
 - [Articolul 509 - Exercitarea cu caracter temporar a unei funcții publice de conducere sau din categoria înalților funcționari publici](art-509.md)
-- [Articolul 510 - Dispunerea exercitării cu caracter temporar a unei funcții publice de conducere](art-510.md)
+- [Articolul 510 - Dispunerea exercitării cu caracter temporar a unei funcții publice de conducere sau a unei funcții publice din categoria înalților funcționari publici](art-510.md)
 - [Articolul 511 - Exercitarea cu caracter temporar a unei funcții publice de conducere sau din categoria înalților funcționari publici temporar vacante](art-511.md)
 - [Articolul 512 - Suspendarea raporturilor de serviciu. Tipuri de suspendare](art-512.md)
 - [Articolul 513 - Suspendarea de drept a raporturilor de serviciu](art-513.md)
@@ -677,3 +680,4 @@ OUG nr. 57/2019, consolidated form in force from 2023-12-15. Source: https://leg
 - [Anexa nr. 7](anexa-nr-7.md)
 - [Anexa nr. 8](anexa-nr-8.md)
 - [Anexa nr. 9](anexa-nr-9.md)
+- [Anexa nr. 10](anexa-nr-10.md)

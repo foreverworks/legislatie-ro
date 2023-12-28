@@ -3,8 +3,8 @@ code: "cod-administrativ"
 kind: "annex"
 article: "Anexa nr. 5"
 path: []
-since: "2023-10-30"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269107"
+since: "2023-12-28"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269709"
 ---
 
 # Anexa nr. 5
@@ -65,6 +65,7 @@ A. Funcții publice de conducere
 29. trezorier-șef adjunct;
 30. medic-șef;
 31. șef sector.
+32. șef secție.
 B. Funcții publice de execuție
 1. agent ecolog;
 2. agent vamal;
@@ -94,6 +95,7 @@ B. Funcții publice de execuție
 26. ofițer de legătură la SELEC;
 27. inspector de monitorizare.
 28. expert dezvoltare durabilă.
+29. specialist.
 NOTĂ:
 Funcțiile publice specifice, altele decât cele prevăzute la pct. II, se pot stabili de autoritățile și instituțiile publice, în condițiile prevăzute la art. 384 alin. (1) și (2) din prezentul cod.
 
@@ -119,10 +121,14 @@ Funcțiile publice specifice, altele decât cele prevăzute la pct. II, se pot s
 
 > (la 29-12-2021, Punctul 19. din Litera A. , Punctul II. , Anexa nr. 5 a fost abrogat de Punctul 5, Articolul I din ORDONANȚA DE URGENȚĂ nr. 138 din 28 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1243 din 29 decembrie 2021 )
 
+> (la 28-12-2023, Litera A., Punctul II., Anexa nr. 5 a fost completată de Punctul 67., Articolul I din ORDONANȚA DE URGENȚĂ nr. 121 din 21 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1184 din 28 decembrie 2023 )
+
 > (la 29-12-2021, Punctul 20. din Litera B. , Punctul II. , Anexa nr. 5 a fost abrogat de Punctul 5, Articolul I din ORDONANȚA DE URGENȚĂ nr. 138 din 28 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1243 din 29 decembrie 2021 )
 
 > (la 29-12-2021, Punctul 25. din Litera B. , Punctul II. , Anexa nr. 5 a fost abrogat de Punctul 5, Articolul I din ORDONANȚA DE URGENȚĂ nr. 138 din 28 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1243 din 29 decembrie 2021 )
 
 > (la 28-05-2022, Litera B. din Punctul II. , Anexa nr. 5 a fost completată de Punctul 4, Articolul I din LEGEA nr. 156 din 24 mai 2022, publicată în MONITORUL OFICIAL nr. 515 din 25 mai 2022 )
+
+> (la 28-12-2023, Litera B., Punctul II., Anexa nr. 5 a fost completată de Punctul 68., Articolul I din ORDONANȚA DE URGENȚĂ nr. 121 din 21 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1184 din 28 decembrie 2023 )
 
 > (la 29-12-2021, Textul Notei din Anexa nr. 5 a fost modificat de Punctul 6, Articolul I din ORDONANȚA DE URGENȚĂ nr. 138 din 28 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1243 din 29 decembrie 2021 )
