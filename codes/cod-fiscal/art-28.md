@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "28"
 path: ["Titlul II","Capitolul II"]
-since: "2023-12-15"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269535"
+since: "2024-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
 ---
 
 # Articolul 28 - Amortizarea fiscală
@@ -60,6 +60,7 @@ f) amortizarea clădirilor și a construcțiilor minelor, salinelor cu extracți
 g) în cazul contribuabililor care aplică reglementările contabile conforme cu Standardele internaționale de raportare financiară și care stabilesc pentru amortizarea mijloacelor fixe specifice activității de explorare și producție a resurselor de petrol și gaze și alte substanțe minerale politici contabile specifice domeniului de activitate, în concordanță cu cele mai recente norme ale altor organisme de normalizare care utilizează un cadru general conceptual similar pentru a elabora standarde de contabilitate, alte documente contabile și practicile acceptate ale domeniului de activitate, valoarea fiscală rămasă neamortizată a mijloacelor fixe casate se deduce prin utilizarea metodei de amortizare fiscală utilizate înainte de casarea acestora, pe perioada rămasă. Aceste prevederi se aplică și pentru valoarea fiscală rămasă neamortizată la momentul retratării mijloacelor fixe specifice activității de explorare și producție a resurselor de petrol și gaze și alte substanțe minerale;
 h) mijloacele de transport pot fi amortizate și în funcție de numărul de kilometri sau numărul de ore de funcționare prevăzut în cărțile tehnice;
 i) pentru locuințele de serviciu, amortizarea este deductibilă fiscal până la nivelul corespunzător suprafeței construite prevăzute de Legea nr. 114/1996, republicată, cu modificările și completările ulterioare;
+i^1) pentru un sediu social care nu este utilizat exclusiv în scopul activității economice, situat în clădiri de locuințe sau în clădiri individuale de locuit, din ansambluri rezidențiale definite potrivit prevederilor legale, înregistrate în patrimoniul contribuabilului, amortizarea este deductibilă la nivelul de 50%. În cazul utilizării sediilor sociale, aflate în patrimoniul contribuabilului, în scop personal de către acționari sau asociați, amortizarea fiscală aferentă sediului social nu se deduce la calculul rezultatului fiscal;
 j) numai pentru autoturismele folosite în condițiile prevăzute la art. 25 alin. (3) lit. m);
 k) în cazul în care mijloacele fixe amortizabile sunt trecute în regim de conservare, în funcție de politica contabilă adoptată, valoarea fiscală rămasă neamortizată la momentul trecerii în conservare se recuperează pe durata normală de utilizare rămasă, începând cu luna următoare ieșirii din conservare a acestora, prin recalcularea cotei de amortizare fiscală;
 l) prin excepție de la prevederile lit. a), mijloacele fixe amortizabile transferate în cadrul operațiunilor de reorganizare, prevăzute la art. 32 și 33, se amortizează prin continuarea regimului de amortizare aplicat anterior momentului transferului, începând cu luna efectuării transferului, respectiv prin continuarea regimului de conservare potrivit lit. k), după caz;
@@ -93,5 +94,4 @@ Intră sub incidența acestor prevederi și sondele de explorare abandonate, pot
 
 > (la 09-11-2020, Litera i) din Alineatul (3) , Articolul 28 , Capitolul II , Titlul II a fost modificată de Punctul 5, ARTICOLUL UNIC din LEGEA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1041 din 06 noiembrie 2020 )
 
-> Începând cu data de 01-01-2024, potrivit pct. 14 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 28 alineatul (12), după litera i) se introduce o nouă literă, lit. i^1), cu următorul cuprins:
-> i^1) pentru un sediu social care nu este utilizat exclusiv în scopul activității economice, situat în clădiri de locuințe sau în clădiri individuale de locuit, din ansambluri rezidențiale definite potrivit prevederilor legale, înregistrate în patrimoniul contribuabilului, amortizarea este deductibilă la nivelul de 50%. În cazul utilizării sediilor sociale, aflate în patrimoniul contribuabilului, în scop personal de către acționari sau asociați, amortizarea fiscală aferentă sediului social nu se deduce la calculul rezultatului fiscal.
+> (la 01-01-2024, Alineatul (12), Articolul 28, Capitolul II, Titlul II a fost completat de Punctul 14., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )

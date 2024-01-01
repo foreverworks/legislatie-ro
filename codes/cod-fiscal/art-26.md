@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "26"
 path: ["Titlul II","Capitolul II"]
-since: "2023-12-15"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269535"
+since: "2024-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
 ---
 
 # Articolul 26 - Provizioane/ajustări pentru depreciere și rezerve
@@ -12,12 +12,12 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/269535"
 (1) Contribuabilul are dreptul la deducerea rezervelor și provizioanelor/ajustărilor pentru depreciere, numai în conformitate cu prezentul articol, astfel:
 a) rezerva legală este deductibilă în limita unei cote de 5% aplicate asupra profitului contabil, la care se adaugă cheltuielile cu impozitul pe profit, până ce aceasta va atinge a cincea parte din capitalul social subscris și vărsat sau din patrimoniu, după caz;
 b) provizioanele pentru garanții de bună execuție acordate clienților. Provizioanele pentru garanții de bună execuție acordate clienților se deduc trimestrial/anual numai pentru bunurile livrate, lucrările executate și serviciile prestate în cursul trimestrului/anului respectiv pentru care se acordă garanție în perioadele următoare, la nivelul cotelor prevăzute în convențiile încheiate sau la nivelul procentelor de garantare prevăzut în tariful lucrărilor executate ori serviciilor prestate;
-c) ajustările pentru deprecierea creanțelor, înregistrate potrivit reglementărilor contabile aplicabile, în limita unui procent de 50% din valoarea acestora, altele decât cele prevăzute la lit. d)-f), h) și i), dacă creanțele îndeplinesc cumulativ următoarele condiții:
+c) ajustările pentru deprecierea creanțelor, înregistrate potrivit reglementărilor contabile aplicabile, reprezentând sume datorate de clienții interni și externi pentru produse, semifabricate, materiale, mărfuri vândute, lucrări executate și servicii prestate, în limita unui procent de 30% din valoarea acestor ajustări, altele decât cele prevăzute la lit. d)-f), h) și i), dacă creanțele îndeplinesc cumulativ următoarele condiții:
 1. sunt neîncasate într-o perioadă ce depășește 270 de zile de la data scadenței;
 2. nu sunt garantate de altă persoană;
 3. sunt datorate de o persoană care nu este persoană afiliată contribuabilului;
 d) provizioanele specifice, constituite de instituțiile de plată persoane juridice române care acordă credite legate de serviciile de plată, de instituțiile emitente de monedă electronică, persoane juridice române care acordă credite legate de serviciile de plată, precum și provizioanele specifice constituite de alte persoane juridice, potrivit legilor de organizare și funcționare;
-e) ajustările pentru depreciere aferente activelor pentru care, potrivit reglementărilor prudențiale ale Băncii Naționale a României, se determină ajustări prudențiale de valoare sau, după caz, valori ale pierderilor așteptate, înregistrate de către instituțiile de credit persoane juridice române și sucursalele din România ale instituțiilor de credit din state care nu sunt state membre ale Uniunii Europene sau din state care nu aparțin Spațiului Economic European, potrivit reglementărilor contabile conforme cu Standardele internaționale de raportare financiară, și filtrele prudențiale potrivit reglementărilor emise de Banca Națională a României. Sumele reprezentând reducerea sau anularea filtrelor prudențiale sunt elemente similare veniturilor;
+e) ajustările pentru pierderi așteptate aferente activelor financiare din operațiuni cu clientela, din operațiuni interbancare și creanțe din operațiuni de leasing financiar, înregistrate potrivit reglementărilor contabile conforme cu Standardele internaționale de raportare financiară aplicabile, de către instituțiile de credit persoane juridice române și sucursalele din România ale instituțiilor de credit - persoane juridice străine;
 f) ajustările pentru pierderi așteptate, înregistrate potrivit reglementărilor contabile conforme cu Standardele internaționale de raportare financiară aplicabile, de către instituțiile financiare nebancare și sucursalele din România ale instituțiilor financiare nebancare, persoane juridice străine, înscrise în Registrul general, aferente următoarelor categorii de active:
 (i) credite acordate clientelei, alta decât instituțiile de credit, cu excepția operațiunilor fără recurs;
 (ii) valori de recuperat de la clientelă, alta decât instituțiile de credit;
@@ -49,22 +49,18 @@ n) ajustările pentru deprecierea mijloacelor fixe amortizabile constituite pent
 (9) Rezervele reprezentând facilități fiscale nu pot fi utilizate pentru majorarea capitalului social, pentru distribuire sau pentru acoperirea pierderilor. În cazul în care nu sunt respectate prevederile prezentului alineat, aceste sume se impozitează ca elemente similare veniturilor în perioada fiscală în care sunt utilizate. În situația în care sunt menținute până la lichidare, acestea nu sunt luate în calcul la rezultatul fiscal al lichidării. Nu se supun impozitării rezervele de influențe de curs valutar aferente aprecierii disponibilităților în valută, constituite potrivit legii, înregistrate de instituțiile de credit - persoane juridice române și sucursalele băncilor străine, care își desfășoară activitatea în România.
 (10) În înțelesul prezentului articol, prin constituirea unui provizion sau a unei rezerve se înțelege și majorarea unui provizion sau a unei rezerve.
 (11) Prevederile alin. (1) lit. c) și j) se aplică pentru creanțele, altele decât cele asupra clienților reprezentând sumele datorate de clienții interni și externi pentru produse, semifabricate, materiale, mărfuri vândute, lucrări executate și servicii prestate, înregistrate începând cu data de 1 ianuarie 2016.
+(12) Prevederile alin. (1) referitoare la deducerea, în limita procentului de 30%, a ajustărilor pentru deprecierea creanțelor reprezentând sume datorate de clienții interni și externi pentru produse, semifabricate, materiale, mărfuri vândute, lucrări executate și servicii prestate se aplică pentru creanțele înregistrate începând cu 1 ianuarie 2024.
 
 ## Note
 
-> (la 01-01-2022, Partea introductivă a literei c) din Alineatul (1) , Articolul 26 , Capitolul II , Titlul II a fost modificată de Punctul 5, Articolul I din ORDONANȚA nr. 8 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021 )
-
-> Începând cu data de 01-01-2024, potrivit pct. 11 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 26 alineatul (1), partea introductivă a literei c) se modifică și va avea următorul cuprins:
-> c) ajustările pentru deprecierea creanțelor, înregistrate potrivit reglementărilor contabile aplicabile, reprezentând sume datorate de clienții interni și externi pentru produse, semifabricate, materiale, mărfuri vândute, lucrări executate și servicii prestate, în limita unui procent de 30% din valoarea acestor ajustări, altele decât cele prevăzute la lit. d)-f), h) și i), dacă creanțele îndeplinesc cumulativ următoarele condiții:
+> (la 01-01-2024, Partea introductivă a literei c) din Alineatul (1) , Articolul 26 , Capitolul II , Titlul II a fost modificată de Punctul 11., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > (la 15-12-2023, Litera d), Alineatul (1), Articolul 26, Capitolul II, Titlul II a fost modificată de Punctul 12., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
-> Începând cu data de 01-01-2024, potrivit pct. 12 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 26, alineatul (1), litera e) se modifică și va avea următorul cuprins:
-> e) ajustările pentru pierderi așteptate aferente activelor financiare din operațiuni cu clientela, din operațiuni interbancare și creanțe din operațiuni de leasing financiar, înregistrate potrivit reglementărilor contabile conforme cu Standardele internaționale de raportare financiară aplicabile, de către instituțiile de credit persoane juridice române și sucursalele din România ale instituțiilor de credit - persoane juridice străine;
+> (la 01-01-2024, Litera e), Alineatul (1), Articolul 26, Capitolul II, Titlul II a fost modificată de Punctul 12., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > (la 15-12-2023, Litera f), Alineatul (1), Articolul 26, Capitolul II, Titlul II a fost modificată de Punctul 12., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > (la 03-01-2016, Alin. (11) al art. 26 a fost introdus de pct. 2 al art. unic din LEGEA nr. 358 din 31 decembrie 2015, publicată în MONITORUL OFICIAL nr. 988 din 31 decembrie 2015, care completează art. I din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, cu pct. 1^1. )
 
-> Începând cu data de 01-01-2024, potrivit pct. 13 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 26, după alineatul (11) se introduce un nou alineat, alin. (12), cu următorul cuprins:
-> (12) Prevederile alin. (1) referitoare la deducerea, în limita procentului de 30%, a ajustărilor pentru deprecierea creanțelor reprezentând sume datorate de clienții interni și externi pentru produse, semifabricate, materiale, mărfuri vândute, lucrări executate și servicii prestate se aplică pentru creanțele înregistrate începând cu 1 ianuarie 2024.
+> (la 01-01-2024, Articolul 26, Capitolul II, Titlul II a fost completat de Punctul 13., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )

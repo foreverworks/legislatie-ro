@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "45"
 path: ["Titlul II","Capitolul VI"]
-since: "2023-12-15"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269535"
+since: "2024-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
 ---
 
 # Articolul 45 - Reguli specifice
@@ -23,7 +23,13 @@ b) pentru contribuabilii care intră sub incidența art. 16 alin. (5), cu prima 
 (10) Pentru determinarea impozitului pe profit datorat de grupul fiscal, potrivit cap. IV^1 „Reguli privind consolidarea fiscală în domeniul impozitului pe profit“ din titlul II, pe perioada aplicării prevederilor Ordonanței de urgență a Guvernului nr. 153/2020, fiecare membru al grupului fiscal determină și comunică persoanei juridice responsabile suma reprezentând impozitul pe profit redus, potrivit Ordonanței de urgență a Guvernului nr. 153/2020, în funcție de situația individuală.
 (11) Prin excepție de la termenul prevăzut la art. 42^9 alin. (4), în cazul în care cel puțin unul din membrii grupului fiscal intră sub incidența prevederilor art. I din Ordonanța de urgență a Guvernului nr. 153/2020 pentru instituirea unor măsuri fiscale de stimulare a menținerii/creșterii capitalurilor proprii, precum și pentru completarea unor acte normative, pe perioada aplicării prevederilor respective, persoana juridică responsabilă este obligată să depună declarația anuală consolidată până la data de 25 iunie inclusiv a anului următor, respectiv până la data de 25 a celei de-a șasea luni inclusiv de la închiderea anului fiscal modificat, după caz. În această situație, pentru grupul fiscal care aplică sistemul de declarare și plată a impozitului pe profit trimestrial, comunicarea către persoana juridică responsabilă a rezultatului fiscal pentru trimestrul IV de către membrii grupului fiscal se efectuează până la data de 25 iunie inclusiv a anului următor, respectiv până la data de 25 a celei de-a șasea luni inclusiv de la închiderea anului fiscal modificat, după caz.
 (12) Persoanele juridice prevăzute la art. 41 alin. (16) și (17) care intră sub incidența prevederilor art. I din Ordonanța de urgență a Guvernului nr. 153/2020 nu aplică prevederile art. I alin. (13) lit. a) ale acestei ordonanțe și au obligația să depună declarația anuală de impozit pe profit și să plătească impozitul pe profit până la termenele prevăzute în cadrul acestor alineate.
+(13) În cazul burselor private, prevederile art. 25 alin. (12) se aplică pentru cele acordate până la data de 31 decembrie 2023 inclusiv, respectiv până la sfârșitul anului fiscal modificat care se încheie în anul 2024.
 (14) Prevederile art. 26 alin. (1) lit. f) se aplică și pentru determinarea rezultatului fiscal și a impozitului pe profit aferent anului fiscal 2023.
+(15) Depunerea formularului/formularelor de redirecționare a impozitului pe profit aferent anului 2023/anului fiscal modificat care se încheie în anul 2024 se efectuează până la termenele prevăzute la art. 42 alin. (4).
+(16) Ultimul an fiscal în care sumele reprezentând burse/aparate de marcat electronice fiscale, rămase de reportat, potrivit legii, se scad din impozitul pe profit este anul fiscal 2023, respectiv anul fiscal modificat care se încheie în anul 2024.
+(17) Sumele reprezentând aparate de marcat electronice fiscale, rămase de reportat, potrivit legii, după scăderea din impozitul pe profit aferent anului fiscal 2023/anului fiscal modificat care se încheie în anul 2024, reprezintă elemente similare cheltuielilor începând cu anul 2024, respectiv începând cu anul fiscal modificat care începe în anul 2024. În acest caz, cheltuielile reprezentând amortizarea fiscală a aparatelor de marcat electronice fiscale sunt cheltuieli nedeductibile la calculul rezultatului fiscal.
+(18) Începând cu 1 ianuarie 2024/anul fiscal modificat care începe în anul 2024, sumele care se scad din impozitul pe profit anual, prevăzute la art. I alin. (12) lit. a) din Ordonanța de urgență a Guvernului nr. 153/2020, nu mai cuprind bursele private și costul de achiziție a aparatelor de marcat electronice fiscale.
+(19) Costurile excedentare ale îndatorării reportate la 31 decembrie 2023 potrivit prevederilor art. 40^2 se alocă, pentru aplicarea alin. (4) al acestui articol în anii fiscali următori, plafonului deductibil reprezentat de echivalentul în lei al sumei de 1.000.000 euro.
 
 ## Note
 
@@ -43,14 +49,16 @@ b) pentru contribuabilii care intră sub incidența art. 16 alin. (5), cu prima 
 
 > (la 03-02-2022, Articolul 45 din Capitolul VI , Titlul II a fost completat de Punctul 4, Articolul II din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022 )
 
-> Începând cu data de 01-01-2024, potrivit pct. 27 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 45, după alineatul (12) se introduc alin. (13) cu următorul cuprins:
-> (13) În cazul burselor private, prevederile art. 25 alin. (12) se aplică pentru cele acordate până la data de 31 decembrie 2023 inclusiv, respectiv până la sfârșitul anului fiscal modificat care se încheie în anul 2024.
+> (la 01-01-2024, Articolul 45, Capitolul VI, Titlul II a fost completat de Punctul 27., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > (la 15-12-2023, Articolul 45, Capitolul VI, Titlul II a fost completat de Punctul 27., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
-> Începând cu data de 01-01-2024, potrivit pct. 27 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 45, după alineatul (14) se introduc alin. (15)-(19) cu următorul cuprins:
-> (15) Depunerea formularului/formularelor de redirecționare a impozitului pe profit aferent anului 2023/anului fiscal modificat care se încheie în anul 2024 se efectuează până la termenele prevăzute la art. 42 alin. (4).
-> (16) Ultimul an fiscal în care sumele reprezentând burse/aparate de marcat electronice fiscale, rămase de reportat, potrivit legii, se scad din impozitul pe profit este anul fiscal 2023, respectiv anul fiscal modificat care se încheie în anul 2024.
-> (17) Sumele reprezentând aparate de marcat electronice fiscale, rămase de reportat, potrivit legii, după scăderea din impozitul pe profit aferent anului fiscal 2023/anului fiscal modificat care se încheie în anul 2024, reprezintă elemente similare cheltuielilor începând cu anul 2024, respectiv începând cu anul fiscal modificat care începe în anul 2024. În acest caz, cheltuielile reprezentând amortizarea fiscală a aparatelor de marcat electronice fiscale sunt cheltuieli nedeductibile la calculul rezultatului fiscal.
-> (18) Începând cu 1 ianuarie 2024/anul fiscal modificat care începe în anul 2024, sumele care se scad din impozitul pe profit anual, prevăzute la art. I alin. (12) lit. a) din Ordonanța de urgență a Guvernului nr. 153/2020, nu mai cuprind bursele private și costul de achiziție a aparatelor de marcat electronice fiscale.
-> (19) Costurile excedentare ale îndatorării reportate la 31 decembrie 2023 potrivit prevederilor art. 40^2 se alocă, pentru aplicarea alin. (4) al acestui articol în anii fiscali următori, plafonului deductibil reprezentat de echivalentul în lei al sumei de 1.000.000 euro.
+> (la 01-01-2024, Articolul 45, Capitolul VI, Titlul II a fost completat de Punctul 27., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
+
+> (la 01-01-2024, Articolul 45, Capitolul VI, Titlul II a fost completat de Punctul 27., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
+
+> (la 01-01-2024, Articolul 45, Capitolul VI, Titlul II a fost completat de Punctul 27., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
+
+> (la 01-01-2024, Articolul 45, Capitolul VI, Titlul II a fost completat de Punctul 27., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
+
+> (la 01-01-2024, Articolul 45, Capitolul VI, Titlul II a fost completat de Punctul 27., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )

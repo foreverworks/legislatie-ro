@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "76"
 path: ["Titlul IV","Capitolul III"]
-since: "2023-12-15"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269535"
+since: "2024-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
 ---
 
 # Articolul 76 - Definirea veniturilor din salarii și asimilate salariilor
@@ -40,7 +40,7 @@ r^1) veniturile obținute de către persoanele fizice care desfășoară activit
 s) orice alte sume sau avantaje în bani ori în natură.
 (3) Avantajele, în bani sau în natură, primite în legătură cu o activitate menționată la alin. (1) și (2), precum și cele primite de la terți ca urmare a unei relații contractuale între părți, cu excepția celor prevăzute la alin. (4), includ, însă nu sunt limitate la:
 a) utilizarea oricărui bun, inclusiv a unui vehicul de orice tip, din patrimoniul afacerii sau închiriat de la o terță persoană, în scop personal, cu excepția deplasării pe distanță dus-întors de la domiciliu sau reședință la locul de muncă/locul desfășurării activității;
-a^1) veniturile prevăzute la alin. (4^1) lit. d)-g), pentru partea care depășește limitele prevăzute la alin. (4^1);
+a^1) veniturile prevăzute la alin. (4^1) lit. d)-f) și h)-j), pentru partea care depășește limitele prevăzute la alin. (4^1);
 b) cazare, hrană, îmbrăcăminte, personal pentru munci casnice, precum și alte bunuri sau servicii oferite gratuit ori la un preț mai mic decât prețul pieței, altele decât cele care se încadrează în limitele prevăzute la alin. (4^1) lit. b) și c);
 c) împrumuturi nerambursabile;
 d) anularea unei creanțe a angajatorului asupra angajatului;
@@ -74,7 +74,7 @@ o) sumele sau avantajele primite de persoane fizice din activități dependente 
 p) cheltuielile efectuate de angajatori/plătitori pentru pregătirea profesională și perfecționarea angajaților, administratorilor stabiliți potrivit actului constitutiv, contractului de administrare/mandat și directorilor care își desfășoară activitatea în baza contractului de mandat potrivit legii, astfel cum este prevăzut în raporturile juridice respective, pregătire legată de activitatea desfășurată de persoanele respective pentru angajator/plătitor;
 q) costul abonamentelor telefonice și al convorbirilor telefonice, inclusiv cartelele telefonice, efectuate în vederea îndeplinirii sarcinilor de serviciu;
 r) avantajele sub forma dreptului la stock options plan, la momentul acordării și la momentul exercitării acestora;
-s) diferența favorabilă dintre dobânda preferențială stabilită prin negociere și dobânda practicată pe piață, pentru credite și depozite;
+s) abrogată;
 ș) abrogată;
 t) abrogată;
 ț) avantajele sub forma utilizării în scop personal a vehiculelor pentru care cheltuielile sunt deductibile în cota de 50% conform prevederilor art. 25 alin. (3) lit. l) și art. 68 alin. (7) lit. k).
@@ -83,7 +83,7 @@ u) avantajele în natură acordate persoanelor fizice care realizează venituri 
 v) abrogată;
 w) abrogată;
 y) contravaloarea cheltuielilor suportate de angajator/plătitor cu acoperirea costurilor cu testarea epidemiologică și/sau vaccinarea pentru persoanele fizice care realizează venituri din salarii și asimilate salariilor, în scopul împiedicării răspândirii bolilor care pun în pericol sănătatea acestora și cea publică.
-x) sumele plătite de angajator pentru educația timpurie a copiilor angajaților;
+x) abrogată.
 (4^1) Următoarele venituri cumulate lunar nu reprezintă venit impozabil în înțelesul impozitului pe venit, în limita plafonului lunar de cel mult 33% din salariul de bază corespunzător locului de muncă ocupat sau din solda lunară/salariul lunar acordată/acordat potrivit legii:
 a) prestațiile suplimentare primite de salariați în baza clauzei de mobilitate potrivit legii, altele decât cele prevăzute la alin. (2) lit. k), în limita a 2,5 ori nivelul legal stabilit pentru indemnizația de delegare/detașare, prin hotărâre a Guvernului, pentru personalul autorităților și instituțiilor publice;
 b) contravaloarea hranei acordate de către angajator pentru angajații proprii, persoane fizice care realizează venituri din salarii sau asimilate salariilor, în alte situații decât cea prevăzută la alin. (4) lit. c), astfel cum este prevăzut în contractul de muncă sau în regulamentul intern, în limita valorii maxime, potrivit legii, a unui tichet de masă/persoană/zi, prevăzută la data acordării, în conformitate cu legislația în vigoare. La stabilirea plafonului lunar neimpozabil nu se iau în calcul numărul de zile din luna în care persoana fizică desfășoară activitate în regim de telemuncă sau muncă la domiciliu sau se află în concediu de odihnă/medical/delegare. Prin hrană se înțelege hrana preparată în unități proprii sau achiziționată de la unități specializate. Prevederile nu sunt aplicabile angajaților care beneficiază de tichete de masă, în conformitate cu legislația în vigoare;
@@ -94,15 +94,25 @@ c) cazarea și contravaloarea chiriei pentru spațiile de cazare/de locuit puse 
 (iv) plafonul neimpozabil se acordă unuia dintre soți, în cazul în care ambii soți desfășoară activitate în aceeași localitate, la același angajator sau la angajatori diferiți, pe baza declarației pe propria răspundere a acestuia.
 La determinarea plafonului de 20% din salariul de bază minim brut pe țară garantat în plată se ia în calcul valoarea cea mai mică a salariului minim brut pe țară, în vigoare în luna pentru care se acordă avantajele.
 Verificarea îndeplinirii condițiilor se efectuează pe baza documentelor justificative și constituie responsabilitatea angajatorului;
-d) contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului, pentru angajații proprii și membrii de familie ai acestora, acordate de angajator, astfel cum este prevăzut în contractul de muncă, regulamentul intern, sau primite în baza unor legi speciale și/sau finanțate din buget, în limita unui plafon anual, pentru fiecare angajat, reprezentând nivelul unui câștig salarial mediu brut utilizat la fundamentarea bugetului asigurărilor sociale de stat pe anul în care au fost acordate;
+d) contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului, pentru angajații proprii și membrii de familie ai acestora, acordate de angajator, astfel cum este prevăzut în contractul individual de muncă, regulamentul intern, sau primite în baza unor legi speciale și/sau finanțate din buget, în limita unui plafon anual, pentru fiecare angajat, reprezentând nivelul unui câștig salarial mediu brut utilizat la fundamentarea bugetului asigurărilor sociale de stat pe anul în care au fost acordate. Prevederile nu sunt aplicabile angajaților care beneficiază de vouchere de vacanță, în conformitate cu legislația în vigoare;
 e) contribuțiile la un fond de pensii facultative potrivit Legii nr. 204/2006, cu modificările și completările ulterioare, și cele reprezentând contribuții la scheme de pensii facultative, calificate astfel în conformitate cu legislația privind pensiile facultative de către Autoritatea de Supraveghere Financiară, administrate de către entități autorizate stabilite în state membre ale Uniunii Europene sau aparținând Spațiului Economic European, suportate de angajator pentru angajații proprii, în limita a 400 euro anual pentru fiecare persoană;
 f) primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament, suportate de angajator pentru angajații proprii, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro, pentru fiecare persoană;
-g) sumele acordate angajaților care desfășoară activități în regim de telemuncă pentru susținerea cheltuielilor cu utilitățile la locul în care angajații își desfășoară activitatea, precum electricitate, încălzire, apă și abonamentul de date, și achiziția mobilierului și a echipamentelor de birou, în limitele stabilite de angajator prin contractul de muncă sau regulamentul intern, în limita unui plafon lunar de 400 lei corespunzător numărului de zile din luna în care persoana fizică desfășoară activitate în regim de telemuncă. Sumele sunt acordate fără necesitatea de prezentare a documentelor justificative.
-h) contravaloarea abonamentelor pentru utilizarea facilităților sportive în vederea practicării sportului și educației fizice cu scop de întreținere, profilactic sau terapeutic oferite de furnizori ale căror activități sunt încadrate la codurile CAEN 9311, 9312 sau 9313, precum și contravaloarea abonamentelor, oferite de același furnizor care acționează în nume propriu sau în calitate de intermediar, ce includ atât servicii medicale, cât și dreptul de a utiliza facilitățile sportive, în vederea practicării sportului și educației fizice cu scop de întreținere, profilactic sau terapeutic, suportate de angajator pentru angajații proprii, în limita echivalentului în lei a 400 euro anual pentru fiecare persoană.
+g) abrogată;
+h) contravaloarea abonamentelor suportate de angajator pentru angajații proprii, în limita echivalentului în lei a 100 euro anual pentru fiecare persoană, oferite de furnizori ale căror activități sunt încadrate la codurile CAEN 9311, 9312 sau 9313, care acționează în nume propriu în cazul abonamentelor care includ dreptul de a utiliza facilitățile sportive, în vederea practicării sportului și educației fizice cu scop de întreținere, profilactic sau terapeutic, ori în calitate de intermediari pentru serviciile medicale, în cazul în care abonamentele respective includ și servicii medicale;
+i) sumele suportate de către angajator pentru plasarea copiilor angajaților proprii în unități de educație timpurie, potrivit legii, în limita stabilită de acesta, dar nu mai mult de 1.500 lei/lună pentru fiecare copil. În cazul sumelor plătite direct de către angajat, acestea se acordă de către angajator, în limita aceluiași plafon, pe baza documentelor justificative prezentate de angajat.
+Suma se acordă unui singur părinte, astfel cum este definit la art. 77 alin. (11), la un singur angajator, prin prezentarea unei declarații pe propria răspundere din partea părintelui. În situația în care desfășoară activitate la mai mulți angajatori, angajatul are obligația să declare că nu beneficiază de astfel de plăți de la un alt angajator;
+j) diferența favorabilă dintre dobânda preferențială stabilită prin negociere și dobânda practicată pe piață, pentru credite și depozite.
 (4^2) Ordinea în care veniturile prevăzute la alin. (4^1) se includ în plafonul lunar de cel mult 33% din salariul de bază corespunzător locului de muncă ocupat sau din solda lunară/salariul lunar acordată/acordat potrivit legii se stabilește de angajator.
 (5) Avantajele primite în bani și în natură și imputate salariatului în cauză nu se impozitează.
 (6) Indemnizațiile și orice alte sume de aceeași natură, primite pe perioada delegării în altă localitate, în România și în străinătate, se consideră venituri aferente lunii în care se aprobă decontul. Impozitul se calculează și se reține prin cumularea cu veniturile din salarii și asimilate salariilor aferente lunii respective, iar plata impozitului la bugetul de stat se efectuează lunar sau trimestrial, potrivit prevederilor art. 80 și 82, după caz.
 (7) Pentru indemnizații și orice alte sume de aceeași natură, impozabile, primite pe perioada detașării/deplasării, potrivit prevederilor alin. (2) lit. k)-n), impozitul se calculează și se reține la fiecare plată, iar plata impozitului la bugetul de stat se efectuează lunar sau trimestrial, potrivit prevederilor art. 80 și 82, după caz.
+(8) Sumele reprezentând contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului, pentru angajații proprii și membrii de familie ai acestora, în condițiile alin. (4^1) lit. d), se consideră venituri aferente lunii în care se aprobă decontul, respectiv venituri aferente lunii în care sunt acordate, în situația în care nu există obligația prezentării unor documente justificative.
+(9) Sumele reprezentând contribuțiile la un fond de pensii facultative suportate de angajator pentru angajații proprii, în condițiile alin. (4^1) lit. e), se consideră venituri aferente lunilor corespunzătoare celor pentru care s-a efectuat plata, pe baza documentelor justificative.
+(10) Sumele reprezentând primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament suportate de angajator pentru angajații proprii, în condițiile alin. (4^1) lit. f), se consideră venituri aferente lunilor corespunzătoare celor pentru care s-a efectuat plata, pe baza documentelor justificative.
+(11) Sumele reprezentând contravaloarea abonamentelor suportate de angajator pentru angajații proprii, în condițiile alin. (4^1) lit. h) se consideră venituri aferente lunilor corespunzătoare celor pentru care s-a efectuat plata, pe baza documentelor justificative.
+(12) Sumele suportate/acordate de către angajator pentru plasarea copiilor angajaților proprii în unități de educație timpurie, potrivit legii, în condițiile alin. (4^1) lit. i), se consideră venituri aferente lunilor corespunzătoare celor pentru care s-a efectuat plata, pe baza documentelor justificative.
+(13) Sumele reprezentând diferența favorabilă dintre dobânda preferențială stabilită prin negociere și dobânda practicată pe piață, pentru credite și depozite, se consideră venituri aferente fiecăreia dintre lunile în care este scadent creditul, respectiv luna în care se înregistrează în cont dobânda aferentă depozitului.
+(14) Impozitul datorat în cazul sumelor prevăzute la alin. (8)-(13) se calculează și se reține prin cumularea cu veniturile din salarii și asimilate salariilor aferente lunii în care se consideră venit, iar plata impozitului la bugetul de stat se efectuează lunar sau trimestrial, potrivit prevederilor art. 80 și 82, după caz.
 
 ## Note
 
@@ -126,12 +136,7 @@ h) contravaloarea abonamentelor pentru utilizarea facilităților sportive în v
 
 > Conform literei c) a alineatului (1) al articolului VII din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, prin derogare de la prevederile art. 4 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, precum și cu modificările și completările aduse prin prezenta lege, prevederile art. I punctele 34-36, 38-40, 43, 44, 46, 97, 98, 100, 102-107, 109-111, 118 referitor la art. 154 alin. (1) lit. d) și r), precum și punctele 121, 123, 124, 126-129, 138-141 se aplică începând cu veniturile aferente lunii următoare publicării în Monitorul Oficial al României, Partea I, a prezentei legi.
 
-> (la 01-01-2023, Articolul 76 din Capitolul III , Titlul IV a fost completat de Punctul 33, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
-
-> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 33 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
-
-> Începând cu data de 01-01-2024, potrivit pct. 53 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 76 alineatul (3), litera a^1) se modifică și va avea următorul cuprins:
-> a^1) veniturile prevăzute la alin. (4^1) lit. d)-f) și h)-j), pentru partea care depășește limitele prevăzute la alin. (4^1)
+> (la 01-01-2024, Litera a^1), Articolul 76, Capitolul III, Titlul IV a fost modificată de Punctul 53., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > Potrivit alin. (2) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 53 al art. LIII se aplică începând cu veniturile aferente lunii ianuarie 2024.
 
@@ -163,7 +168,7 @@ h) contravaloarea abonamentelor pentru utilizarea facilităților sportive în v
 
 > (la 01-01-2018, Litera o) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 3, Articolul I din ORDONANȚA nr. 25 din 30 august 2017, publicată în MONITORUL OFICIAL nr. 706 din 31 august 2017 )
 
-> Începând cu data de 01-01-2024, potrivit pct. 54 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 76 alineatul (4), litera s) se abrogă.
+> (la 01-01-2024, Litera s), Alineatul (4), Articolul 76, Capitolul III, Titlul IV a fost abrogată de Punctul 54., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > Potrivit alin. (2) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 54 al art. LIII referitoare la dispozițiile art. 76 alin. (4) litera s), se aplică începând cu veniturile aferente lunii ianuarie 2024.
 
@@ -193,32 +198,23 @@ h) contravaloarea abonamentelor pentru utilizarea facilităților sportive în v
 
 > (la 18-07-2022, Litera y) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 38, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
-> (la 18-11-2020, Litera v) a alin. (4) din Articolul 76 , Capitolul III , Titlul IV a fost înlocuită cu litera x) din același alineat de RECTIFICAREA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1101 din 18 noiembrie 2020 )
+> (la 01-01-2024, Litera x), Alineatul (4), Articolul 76, Capitolul III, Titlul IV a fost abrogată de Punctul 54., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
-> Începând cu data de 01-01-2024, potrivit pct. 54 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 76 alineatul (4), litera x) se abrogă.
-
-> Începând cu data de 01-01-2024, potrivit pct. 12 al art. III din LEGEA nr. 296 din 26 octombrie 2023, publicată în MONITORUL OFICIAL nr. 977 din 27 octombrie 2023, la articolul 76 alineatul (4^1), litera d) se modifică și va avea următorul cuprins:
-> d) contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului, pentru angajații proprii și membrii de familie ai acestora, acordate de angajator, astfel cum este prevăzut în contractul individual de muncă, regulamentul intern, sau primite în baza unor legi speciale și/sau finanțate din buget, în limita unui plafon anual, pentru fiecare angajat, reprezentând nivelul unui câștig salarial mediu brut utilizat la fundamentarea bugetului asigurărilor sociale de stat pe anul în care au fost acordate. Prevederile nu sunt aplicabile angajaților care beneficiază de vouchere de vacanță, în conformitate cu legislația în vigoare.
+> (la 01-01-2024, Litera d), Alineatul (4^1), Articolul 76, Capitolul III, Titlul IV a fost modificată de Punctul 12., Articolul III, Capitolul II din LEGEA nr. 296 din 26 octombrie 2023, publicată în MONITORUL OFICIAL nr. 977 din 27 octombrie 2023 )
 
 > Conform alineatului (2) al art. VII din LEGEA nr. 296 din 26 octombrie 2023, publicată în MONITORUL OFICIAL nr. 977 din 27 octombrie 2023, prevederile pct. 12 ale art. III se aplică începând cu veniturile aferente lunii ianuarie 2024.
 
-> Începând cu data de 01-01-2024, potrivit pct. 55 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 76 alineatul (4^1), litera g) se abrogă.
+> (la 01-01-2024, Litera g), Alineatul (4^1), Articolul 76, Capitolul III, Titlul IV a fost abrogată de Punctul 55., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > Potrivit alin. (2) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 55 al art. LIII se aplică începând cu veniturile aferente lunii ianuarie 2024.
 
-> (la 15-01-2023, Alineatul (4^1) din Articolul 76 , Capitolul III , Titlul IV a fost completat de Punctul 2, Articolul I din LEGEA nr. 34 din 11 ianuarie 2023, publicată în MONITORUL OFICIAL nr. 36 din 12 ianuarie 2023 )
-
-> Potrivit literei b) a articolului II din LEGEA nr. 34 din 11 ianuarie 2023, publicată în MONITORUL OFICIAL nr. 36 din 12 ianuarie 2023, prevederile pct. 2 se aplică începând cu veniturile aferente lunii următoare publicării prezentei legi în Monitorul Oficial al României, Partea I.
-
-> Începând cu data de 01-01-2024, potrivit pct. 56 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 76 alineatul (4^1), litera h) se modifică și va avea următorul cuprins:
-> h) contravaloarea abonamentelor suportate de angajator pentru angajații proprii, în limita echivalentului în lei a 100 euro anual pentru fiecare persoană, oferite de furnizori ale căror activități sunt încadrate la codurile CAEN 9311, 9312 sau 9313, care acționează în nume propriu în cazul abonamentelor care includ dreptul de a utiliza facilitățile sportive, în vederea practicării sportului și educației fizice cu scop de întreținere, profilactic sau terapeutic, ori în calitate de intermediari pentru serviciile medicale, în cazul în care abonamentele respective includ și servicii medicale;
+> (la 01-01-2024, Litera h), Alineatul (4^1), Articolul 76, Capitolul III, Titlul IV a fost modificată de Punctul 56., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > Potrivit alin. (2) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 56 al art. LIII se aplică începând cu veniturile aferente lunii ianuarie 2024.
 
-> Începând cu data de 01-01-2024, potrivit pct. 57 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 76 alineatul (4^1), după litera h) se introduc două noi litere, lit. i) și j), cu următorul cuprins:
-> i) sumele suportate de către angajator pentru plasarea copiilor angajaților proprii în unități de educație timpurie, potrivit legii, în limita stabilită de acesta, dar nu mai mult de 1.500 lei/lună pentru fiecare copil. În cazul sumelor plătite direct de către angajat, acestea se acordă de către angajator, în limita aceluiași plafon, pe baza documentelor justificative prezentate de angajat.
-> Suma se acordă unui singur părinte, astfel cum este definit la art. 77 alin. (11), la un singur angajator, prin prezentarea unei declarații pe propria răspundere din partea părintelui. În situația în care desfășoară activitate la mai mulți angajatori, angajatul are obligația să declare că nu beneficiază de astfel de plăți de la un alt angajator;
-> j) diferența favorabilă dintre dobânda preferențială stabilită prin negociere și dobânda practicată pe piață, pentru credite și depozite.
+> (la 01-01-2024, Alineatul (4^1), Articolul 76, Capitolul III, Titlul IV a fost completat de Punctul 57., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
+
+> (la 01-01-2024, Alineatul (4^1), Articolul 76, Capitolul III, Titlul IV a fost completat de Punctul 57., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > Potrivit alin. (2) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 57 al art. LIII se aplică începând cu veniturile aferente lunii ianuarie 2024.
 
@@ -245,13 +241,18 @@ h) contravaloarea abonamentelor pentru utilizarea facilităților sportive în v
 
 > (la 15-12-2023, Alineatul (6), Articolul 76, Capitolul III, Titlul IV a fost modificat de Punctul 58., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
-> Începând cu data de 01-01-2024, potrivit pct. 59 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 76, după alineatul (7) se introduc șapte noi alineate, alin. (8)-(14) cu următorul cuprins:
-> (8) Sumele reprezentând contravaloarea serviciilor turistice și/sau de tratament, inclusiv transportul, pe perioada concediului, pentru angajații proprii și membrii de familie ai acestora, în condițiile alin. (4^1) lit. d), se consideră venituri aferente lunii în care se aprobă decontul, respectiv venituri aferente lunii în care sunt acordate, în situația în care nu există obligația prezentării unor documente justificative.
-> (9) Sumele reprezentând contribuțiile la un fond de pensii facultative suportate de angajator pentru angajații proprii, în condițiile alin. (4^1) lit. e), se consideră venituri aferente lunilor corespunzătoare celor pentru care s-a efectuat plata, pe baza documentelor justificative.
-> (10) Sumele reprezentând primele de asigurare voluntară de sănătate, precum și serviciile medicale furnizate sub formă de abonament suportate de angajator pentru angajații proprii, în condițiile alin. (4^1) lit. f), se consideră venituri aferente lunilor corespunzătoare celor pentru care s-a efectuat plata, pe baza documentelor justificative.
-> (11) Sumele reprezentând contravaloarea abonamentelor suportate de angajator pentru angajații proprii, în condițiile alin. (4^1) lit. h) se consideră venituri aferente lunilor corespunzătoare celor pentru care s-a efectuat plata, pe baza documentelor justificative.
-> (12) Sumele suportate/acordate de către angajator pentru plasarea copiilor angajaților proprii în unități de educație timpurie, potrivit legii, în condițiile alin. (4^1) lit. i), se consideră venituri aferente lunilor corespunzătoare celor pentru care s-a efectuat plata, pe baza documentelor justificative.
-> (13) Sumele reprezentând diferența favorabilă dintre dobânda preferențială stabilită prin negociere și dobânda practicată pe piață, pentru credite și depozite, se consideră venituri aferente fiecăreia dintre lunile în care este scadent creditul, respectiv luna în care se înregistrează în cont dobânda aferentă depozitului.
-> (14) Impozitul datorat în cazul sumelor prevăzute la alin. (8)-(13) se calculează și se reține prin cumularea cu veniturile din salarii și asimilate salariilor aferente lunii în care se consideră venit, iar plata impozitului la bugetul de stat se efectuează lunar sau trimestrial, potrivit prevederilor art. 80 și 82, după caz.
+> (la 01-01-2024, Articolul 76, Capitolul III, Titlul IV a fost completat de Punctul 59., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
+
+> (la 01-01-2024, Articolul 76, Capitolul III, Titlul IV a fost completat de Punctul 59., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
+
+> (la 01-01-2024, Articolul 76, Capitolul III, Titlul IV a fost completat de Punctul 59., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
+
+> (la 01-01-2024, Articolul 76, Capitolul III, Titlul IV a fost completat de Punctul 59., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
+
+> (la 01-01-2024, Articolul 76, Capitolul III, Titlul IV a fost completat de Punctul 59., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
+
+> (la 01-01-2024, Articolul 76, Capitolul III, Titlul IV a fost completat de Punctul 59., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
+
+> (la 01-01-2024, Articolul 76, Capitolul III, Titlul IV a fost completat de Punctul 59., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > Potrivit alin. (2) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 59 al art. LIII se aplică începând cu veniturile aferente lunii ianuarie 2024.

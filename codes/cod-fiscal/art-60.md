@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "60"
 path: ["Titlul IV","Capitolul I"]
-since: "2023-11-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269129"
+since: "2024-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
 ---
 
 # Articolul 60 - Scutiri
@@ -102,12 +102,6 @@ d) scutirea se aplică potrivit procedurii aprobate prin ordin al ministrului fi
 
 > Potrivit lit. b), alin. (1) al art. 67 din ORDONANȚA DE URGENȚĂ nr. 114 din 28 decembrie 2018, publicată în MONITORUL OFICIAL nr. 1116 din 29 decembrie 2018, prevederile modificatoare de la pct. 1, 2, 4, 5, 10, 12-16, 18, 20 și 22 ale art. 66, se aplică începând cu veniturile aferente lunii ianuarie 2019.
 
-> Reproducem mai jos prevederile art. 68 din ORDONANȚA DE URGENȚĂ nr. 114 din 28 decembrie 2018, publicată în MONITORUL OFICIAL nr. 1116 din 29 decembrie 2018:
-> Articolul 68
-> (1) Prin derogare de la prevederile art. 224 alin. (2) din Legea nr. 95/2006 privind reforma în domeniul sănătății, republicată, cu modificările și completările ulterioare, persoanele fizice care își desfășoară activitatea în baza contractelor individuale de muncă încheiate cu angajatori care desfășoară activități în sectorul construcții și care se încadrează în condițiile prevăzute la art. 60 pct. 5 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, sunt asigurate în perioada 1 ianuarie 2019 - 31 decembrie 2028 în sistemul asigurărilor sociale de sănătate fără plata contribuției.
-> (2) Persoanele fizice prevăzute la alin. (1) beneficiază în perioada 1 ianuarie 2019 - 31 decembrie 2028 de drepturile acordate din sistemul asigurărilor pentru accidente de muncă și boli profesionale, sistemul asigurărilor pentru șomaj, conform legislației în vigoare, inclusiv de concedii și indemnizații de asigurări sociale de sănătate, fără plata de către angajatori a contribuției asiguratorii pentru muncă prevăzută de Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare.
-> (3) Perioadele lucrate în sectorul construcțiilor de către persoanele prevăzute la alin. (1) constituie stagiu de cotizare pentru stabilirea dreptului la indemnizație de șomaj și indemnizație pentru incapacitate temporară de muncă acordate în conformitate cu legislația în vigoare.
-
 > Reproducem mai jos prevederile art. II din ORDONANȚA DE URGENȚĂ nr. 48 din 9 aprilie 2020, publicată în MONITORUL OFICIAL nr. 319 din 16 aprilie 2020:
 > Articolul II
 > (1) Prin derogare de la prevederile art. 60, 138^1 și 154 alin. (1) lit. r) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, pe perioada stării de urgență instituite prin decret emis de Președintele României, pentru indemnizațiile prevăzute la art. XI alin. (1) și art. XV din Ordonanța de urgență a Guvernului nr. 30/2020 pentru modificarea și completarea unor acte normative, precum și pentru stabilirea unor măsuri în domeniul protecției sociale în contextul situației epidemiologice determinate de răspândirea coronavirusului SARS-CoV-2, cu modificările și completările ulterioare, și la art. 3 din Legea nr. 19/2020 privind acordarea unor zile libere părinților pentru supravegherea copiilor, în situația închiderii temporare a unităților de învățământ, cu modificările și completările ulterioare, suportate din bugetul asigurărilor pentru șomaj, respectiv din bugetul de stat, nu se acordă facilități fiscale.
@@ -129,11 +123,7 @@ d) scutirea se aplică potrivit procedurii aprobate prin ordin al ministrului fi
 
 > (la 20-05-2022, Articolul 60 din Capitolul I , Titlul IV a fost completat de Punctul 3, Articolul I din LEGEA nr. 135 din 13 mai 2022, publicată în MONITORUL OFICIAL nr. 489 din 17 mai 2022 )
 
-> Reproducem mai jos prevederile art. II, III și V din LEGEA nr. 135 din 13 mai 2022, publicată în MONITORUL OFICIAL nr. 489 din 17 mai 2022:
-> Articolul II
-> (1) Prin derogare de la prevederile art. 224 alin. (2) din Legea nr. 95/2006 privind reforma în domeniul sănătății, republicată, cu modificările și completările ulterioare, persoanele fizice care desfășoară activități în sectorul agricol și în industria alimentară și care se încadrează în condițiile prevăzute la art. 60 pct. 7 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, precum și cu modificările și completările aduse prin prezenta lege, sunt asigurate până la 31 decembrie 2028 inclusiv în sistemul asigurărilor sociale de sănătate fără plata contribuției.
-> (2) Persoanele fizice prevăzute la alin. (1) beneficiază, până la 31 decembrie 2028 inclusiv, de drepturile acordate din sistemul asigurărilor pentru accidente de muncă și boli profesionale, sistemul asigurărilor pentru șomaj, conform legislației în vigoare, inclusiv de concedii și indemnizații de asigurări sociale de sănătate, fără plata de către angajatori a contribuției asiguratorii pentru muncă prevăzute de Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, precum și cu cele aduse prin prezenta lege.
-> (3) Perioadele lucrate în sectorul agricol și în industria alimentară de către persoanele prevăzute la alin. (1) constituie stagiu de cotizare pentru stabilirea dreptului la indemnizație de șomaj și indemnizație pentru incapacitate temporară de muncă acordate în conformitate cu legislația în vigoare.
+> Reproducem mai jos prevederile art. III și V din LEGEA nr. 135 din 13 mai 2022, publicată în MONITORUL OFICIAL nr. 489 din 17 mai 2022:
 > Articolul III
 > (1) Prin derogare de la prevederile art. 164 alin. (1) din Legea nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare, până la sfârșitul anului 2022, pentru sectorul agricol și în industria alimentară, salariul de bază minim brut pe țară garantat în plată va fi de minimum 3.000 lei lunar, fără a include indemnizațiile, sporurile și alte adaosuri, pentru un program normal de lucru în medie de 167,333 ore pe lună, reprezentând în medie 17,928 lei/oră.
 > (2) În perioada 1 ianuarie 2023-31 decembrie 2028, pentru sectorul agricol și în industria alimentară, salariul de bază minim brut pe țară garantat în plată va fi de minimum 3.000 lei lunar, fără a include indemnizațiile, sporurile și alte adaosuri, pentru un program normal de lucru în medie de 167,333 ore pe lună.

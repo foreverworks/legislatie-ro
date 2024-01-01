@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "22"
 path: ["Titlul II","Capitolul II"]
-since: "2023-12-15"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269535"
+since: "2024-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
 ---
 
 # Articolul 22 - Scutirea de impozit a profitului reinvestit
@@ -24,7 +24,7 @@ c) sunt distruse, pierdute, furate sau defecte și înlocuite, în condițiile �
 d) sunt scoase din patrimoniu ca urmare a îndeplinirii unor obligații prevăzute de lege.
 (9) Prin excepție de la prevederile art. 28 alin. (5) lit. b), contribuabilii care beneficiază de prevederile alin. (1) nu pot opta pentru metoda de amortizare accelerată pentru activele respective.
 (10) Contribuabilii care intră sub incidența prevederilor art. 16 alin. (5) aplică prevederile prezentului articol în mod corespunzător pentru anul fiscal modificat.
-(10^1) Contribuabilii care aplică prevederile Legii nr. 153/2020 pentru modificarea și completarea Legii nr. 227/2015 privind Codul fiscal, precum și pentru completarea Legii nr. 170/2016 privind impozitul specific unor activități, pentru achizițiile reprezentând aparate de marcat electronice fiscale, definite potrivit legii, nu aplică prevederile prezentului articol.
+(10^1) Abrogat.
 (11) Abrogat.
 
 ## Note
@@ -43,8 +43,6 @@ d) sunt scoase din patrimoniu ca urmare a îndeplinirii unor obligații prevăzu
 
 > (la 30-03-2018, Alineatul (8) din Articolul 22 , Capitolul II , Titlul II a fost completat de Punctul 1, Articolul I din ORDONANȚA DE URGENȚĂ nr. 25 din 29 martie 2018, publicată în MONITORUL OFICIAL nr. 291 din 30 martie 2018 )
 
-> (la 24-12-2020, Articolul 22 din Capitolul II , Titlul II a fost completat de Punctul 7, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
-
-> Începând cu data de 01-01-2024, potrivit pct. 1 al art. LIII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la articolul 22, alineatul (10^1) se abrogă.
+> (la 01-01-2024, Alineatul (10^1), Articolul 22, Capitolul II, Titlul II a fost abrogat de Punctul 1., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > (la 01-01-2017, Alineatul (11) din Articolul 22 , Capitolul II , Titlul II a fost abrogat de Punctul 5, Articolul I din ORDONANȚA DE URGENȚĂ nr. 84 din 16 noiembrie 2016, publicată în MONITORUL OFICIAL nr. 977 din 06 decembrie 2016 )

@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2023-12-15"
-document_id: 269535
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269535"
+consolidation: "2024-01-01"
+document_id: 269648
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2023-12-15. Source: https://legislatie.just.ro/Public/DetaliiDocument/269535
+Legea nr. 227/2015, consolidated form in force from 2024-01-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/269648
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -30,6 +30,9 @@ Legea nr. 227/2015, consolidated form in force from 2023-12-15. Source: https://
 - [Articolul 16 - Anul fiscal](art-16.md)
 - [Articolul 17 - Cota de impozitare](art-17.md)
 - [Articolul 18 - Regimul special pentru contribuabilii care desfășoară activități de natura barurilor de noapte, cluburilor de noapte, discotecilor, cazinourilor](art-18.md)
+- [Articolul 18^1 - Impozit minim](art-18_1.md)
+- [Articolul 18^2 - Impozit suplimentar pentru instituțiile de credit - persoane juridice române și sucursalele din România ale instituțiilor de credit - persoane juridice străine](art-18_2.md)
+- [Articolul 18^3 - Impozit suplimentar pentru persoanele juridice care desfășoară activități în sectoarele petrol și gaze naturale](art-18_3.md)
 - [Articolul 19 - Reguli generale](art-19.md)
 - [Articolul 20 - Deduceri pentru cheltuielile de cercetare-dezvoltare](art-20.md)
 - [Articolul 21 - Reguli fiscale pentru contribuabilii care aplică reglementările contabile conforme cu Standardele internaționale de raportare financiară](art-21.md)
@@ -95,6 +98,7 @@ Legea nr. 227/2015, consolidated form in force from 2023-12-15. Source: https://
 - [Articolul 58 - Contribuabili](art-58.md)
 - [Articolul 59 - Sfera de cuprindere a impozitului](art-59.md)
 - [Articolul 60 - Scutiri](art-60.md)
+- [Articolul 60^1 - Reguli speciale privind aplicarea scutirii de la plata impozitului pe venit](art-60_1.md)
 - [Articolul 61 - Categorii de venituri supuse impozitului pe venit](art-61.md)
 - [Articolul 62 - Venituri neimpozabile](art-62.md)
 - [Articolul 63 - Reguli generale aplicabile veniturilor realizate din operațiunea de fiducie](art-63.md)
@@ -126,10 +130,11 @@ Legea nr. 227/2015, consolidated form in force from 2023-12-15. Source: https://
 - [Articolul 82 - Plata impozitului pentru anumite venituri salariale și asimilate salariilor](art-82.md)
 - [Articolul 83 - Definirea veniturilor impozabile din cedarea folosinței bunurilor](art-83.md)
 - [Articolul 84 - Stabilirea venitului net anual din cedarea folosinței bunurilor](art-84.md)
+- [Articolul 84^1 - Reguli privind stabilirea impozitului pentru veniturile din cedarea folosinței bunurilor, altele decât cele din arendarea bunurilor agricole și din închirierea în scop turistic a camerelor situate în locuințe proprietate personală, plătite de persoane juridice sau alte entități care au obligația de a conduce evidență contabilă](art-84_1.md)
 - [Articolul 85 - Reguli privind stabilirea impozitului pe venitul determinat pe baza normei anuale de venit](art-85.md)
 - [Articolul 86](art-86.md)
 - [Articolul 87 - Reguli de stabilire a impozitului final pentru veniturile realizate din închirierea în scop turistic în cazul depășirii numărului de 5 camere în cursul anului fiscal](art-87.md)
-- [Articolul 88 - Impozitarea venitului net anual din cedarea folosinței bunurilor determinat în sistem real](art-88.md)
+- [Articolul 88](art-88.md)
 - [Articolul 89 - Impozitarea venitului net din cedarea folosinței bunurilor](art-89.md)
 - [Articolul 90](art-90.md)
 - [Articolul 91 - Definirea veniturilor din investiții](art-91.md)
@@ -144,7 +149,8 @@ Legea nr. 227/2015, consolidated form in force from 2023-12-15. Source: https://
 - [Articolul 98 - Impozitarea câștigului net anual impozabil](art-98.md)
 - [Articolul 99 - Definirea veniturilor din pensii](art-99.md)
 - [Articolul 100 - Stabilirea venitului impozabil lunar din pensii](art-100.md)
-- [Articolul 101 - Reținerea impozitului din venitul din pensii](art-101.md)
+- [Articolul 101 - Calculul impozitului pe venitul din pensii și termenul de plată](art-101.md)
+- [Articolul 101^1 - Prevederi speciale la calculul impozitului pe venitul din pensii](art-101_1.md)
 - [Articolul 102 - Acordarea dreptului contribuabilului de a dispune asupra destinației unei sume din impozit](art-102.md)
 - [Articolul 103 - Definirea veniturilor](art-103.md)
 - [Articolul 104 - Determinarea venitului net anual în sistem real, pe baza datelor din contabilitate](art-104.md)
@@ -188,8 +194,9 @@ Legea nr. 227/2015, consolidated form in force from 2023-12-15. Source: https://
 - [Articolul 138 - Cotele de contribuții de asigurări sociale](art-138.md)
 - [Articolul 138^1 - Prevederi speciale pentru domeniul construcțiilor](art-138_1.md)
 - [Articolul 138^2 - Prevederi speciale pentru sectorul agricol](art-138_2.md)
-- [Articolul 138^3 - Prevederi specifice sectorului agricol](art-138_3.md)
+- [Articolul 138^3](art-138_3.md)
 - [Articolul 138^4 - Prevederi speciale pentru activitatea de creare de programe pentru calculator](art-138_4.md)
+- [Articolul 138^5 - Prevederi specifice activității de creare de programe pentru calculator, sectorului construcții, sectorului agricol și industriei alimentare](art-138_5.md)
 - [Articolul 139 - Baza de calcul al contribuției de asigurări sociale în cazul persoanelor fizice care realizează venituri din salarii sau asimilate salariilor](art-139.md)
 - [Articolul 139^1 - Baza anuală de calcul al contribuției de asigurări sociale datorate pentru venituri asimilate salariilor pentru activitatea desfășurată în străinătate](art-139_1.md)
 - [Articolul 140 - Baza de calcul al contribuției de asigurări sociale datorate de angajatori sau persoane asimilate acestora](art-140.md)
@@ -214,6 +221,7 @@ Legea nr. 227/2015, consolidated form in force from 2023-12-15. Source: https://
 - [Articolul 157^1 - Baza lunară de calcul al contribuției de asigurări sociale de sănătate datorate pentru persoanele fizice prevăzute la art. 153 alin. (1) lit. f^1) pe perioada suspendării din funcție a acestora, în condițiile legii](art-157_1.md)
 - [Articolul 157^2 - Baza anuală de calcul al contribuției de asigurări sociale de sănătate datorată pentru venituri asimilate salariilor pentru activitatea desfășurată în străinătate](art-157_2.md)
 - [Articolul 157^3 - Baza lunară de calcul al contribuției de asigurări sociale de sănătate datorate pentru persoanele fizice care realizează veniturile prevăzute la art. 155 alin. (1) lit. a^1)](art-157_3.md)
+- [Articolul 157^4 - Baza lunară de calcul al contribuției de asigurări sociale de sănătate datorate pentru persoanele fizice prevăzute la art. 153 alin. (1) lit. f^4) și f^5)](art-157_4.md)
 - [Articolul 158](art-158.md)
 - [Articolul 159](art-159.md)
 - [Articolul 160](art-160.md)
@@ -232,7 +240,8 @@ Legea nr. 227/2015, consolidated form in force from 2023-12-15. Source: https://
 - [Articolul 171](art-171.md)
 - [Articolul 172](art-172.md)
 - [Articolul 173](art-173.md)
-- [Articolul 174 - Stabilirea, declararea și plata contribuției de asigurări sociale de sănătate în cazul persoanelor care realizează venituri din cele prevăzute la art. 155 alin. (1) lit. b)-h)](art-174.md)
+- [Articolul 174 - Stabilirea, declararea și plata contribuției de asigurări sociale de sănătate în cazul persoanelor care realizează venituri din cele prevăzute la art. 155 alin. (1) lit. b)](art-174.md)
+- [Articolul 174^1 - Stabilirea, declararea și plata contribuției de asigurări sociale de sănătate în cazul persoanelor care realizează venituri din cele prevăzute la art. 155 alin. (1) lit. c)-h)](art-174_1.md)
 - [Articolul 175](art-175.md)
 - [Articolul 176](art-176.md)
 - [Articolul 177](art-177.md)
@@ -419,6 +428,7 @@ Legea nr. 227/2015, consolidated form in force from 2023-12-15. Source: https://
 - [Articolul 340 - Eliberarea pentru consum](art-340.md)
 - [Articolul 341 - Plătitori de accize](art-341.md)
 - [Articolul 342 - Nivelul accizelor](art-342.md)
+- [Articolul 342^1 - Reguli speciale privind nivelul accizelor în anul 2024](art-342_1.md)
 - [Articolul 343 - Calculul accizelor](art-343.md)
 - [Articolul 344 - Responsabilitățile plătitorilor de accize](art-344.md)
 - [Articolul 345 - Plata accizelor la bugetul de stat](art-345.md)
@@ -541,7 +551,7 @@ Legea nr. 227/2015, consolidated form in force from 2023-12-15. Source: https://
 - [Articolul 436 - Decontările între operatorii economici](art-436.md)
 - [Articolul 437 - Valorificarea produselor accizabile intrate, potrivit legii, în proprietatea privată a statului sau care fac obiectul unei proceduri de executare silită](art-437.md)
 - [Articolul 438 - Valorificarea produselor accizabile aflate în proprietatea operatorilor economici aflați în procedura falimentului](art-438.md)
-- [Articolul 439 - Sfera de aplicare](art-439.md)
+- [Articolul 439](art-439.md)
 - [Articolul 440 - Faptul generator](art-440.md)
 - [Articolul 441 - Exigibilitatea](art-441.md)
 - [Articolul 442 - Nivelul și calculul accizelor](art-442.md)
@@ -608,6 +618,9 @@ Legea nr. 227/2015, consolidated form in force from 2023-12-15. Source: https://
 - [Articolul 498 - Cota de impozitare și baza impozabilă](art-498.md)
 - [Articolul 499 - Plata impozitului și depunerea declarației fiscale](art-499.md)
 - [Articolul 500 - Perioada de aplicare](art-500.md)
+- [Articolul 500^1 - Contribuabili](art-500_1.md)
+- [Articolul 500^2 - Cota de impozitare](art-500_2.md)
+- [Articolul 500^3 - Plata impozitului și depunerea declarației fiscale](art-500_3.md)
 - [Articolul 501 - Data intrării în vigoare a Codului fiscal](art-501.md)
 - [Articolul 502 - Abrogarea actelor normative](art-502.md)
 - [Articolul 503 - Alte prevederi](art-503.md)
@@ -615,6 +628,7 @@ Legea nr. 227/2015, consolidated form in force from 2023-12-15. Source: https://
 - [Anexa nr. 2 - LISTA IMPOZITELOR](anexa-nr-2.md)
 - [Anexa nr. 3 - LISTA SOCIETĂȚILOR](anexa-nr-3.md)
 - [Anexa nr. 4 - LISTA IMPOZITELOR](anexa-nr-4.md)
+- [Anexa](anexa.md)
 - [Anexa nr. 1](anexa-nr-1-2.md)
 - [Anexa nr. 2](anexa-nr-2-2.md)
 - [Anexa nr. 1](anexa-nr-1-3.md)
