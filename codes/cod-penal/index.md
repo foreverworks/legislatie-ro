@@ -2,14 +2,14 @@
 code: "cod-penal"
 title: "Codul penal"
 act: "Legea nr. 286/2009"
-consolidation: "2023-12-17"
-document_id: 269510
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269510"
+consolidation: "2024-01-01"
+document_id: 269772
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269772"
 ---
 
 # Codul penal
 
-Legea nr. 286/2009, consolidated form in force from 2023-12-17. Source: https://legislatie.just.ro/Public/DetaliiDocument/269510
+Legea nr. 286/2009, consolidated form in force from 2024-01-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/269772
 
 - [Articolul 1 - Legalitatea incriminării](art-1.md)
 - [Articolul 2 - Legalitatea sancțiunilor de drept penal](art-2.md)
@@ -231,8 +231,11 @@ Legea nr. 286/2009, consolidated form in force from 2023-12-17. Source: https://
 - [Articolul 216^1 - Folosirea prostituției infantile](art-216_1.md)
 - [Articolul 217 - Sancționarea tentativei](art-217.md)
 - [Articolul 218 - Violul](art-218.md)
+- [Articolul 218^1 - Violul săvârșit asupra unui minor](art-218_1.md)
 - [Articolul 219 - Agresiunea sexuală](art-219.md)
-- [Articolul 220 - Actul sexual cu un minor](art-220.md)
+- [Articolul 219^1 - Agresiunea sexuală săvârșită asupra unui minor](art-219_1.md)
+- [Articolul 219^2 - Determinarea sau înlesnirea întreținerii de acte sexuale sau de natură sexuală între minori](art-219_2.md)
+- [Articolul 220](art-220.md)
 - [Articolul 221 - Coruperea sexuală a minorilor](art-221.md)
 - [Articolul 222 - Racolarea minorilor în scopuri sexuale](art-222.md)
 - [Articolul 222^1 - Fapte comise în circumstanțe agravante](art-222_1.md)
