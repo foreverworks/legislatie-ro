@@ -3,14 +3,15 @@ code: "cod-procedura-penala"
 kind: "article"
 article: "81"
 path: ["Partea GENERALĂ","Titlul III","Capitolul III"]
-since: "2023-07-14"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/268195"
+since: "2024-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269774"
 ---
 
 # Articolul 81 - Drepturile persoanei vătămate
 
 (1) În cadrul procesului penal, persoana vătămată are următoarele drepturi:
 a) dreptul de a fi informată cu privire la drepturile sale;
+a^1) dreptul de a fi informată cu celeritate despre împrejurarea că persoana aflată în arest, urmărită penal sau condamnată pentru infracțiunea care o afectează este eliberată sau a evadat din detenție, precum și cu privire la orice măsuri relevante adoptate pentru protecția sa în caz de eliberare sau evadare a autorului infracțiunii;
 b) dreptul de a propune administrarea de probe de către organele judiciare, de a ridica excepții și de a pune concluzii;
 c) dreptul de a formula orice alte cereri ce țin de soluționarea laturii penale a cauzei;
 d) dreptul de a fi informată, într-un termen rezonabil, cu privire la stadiul urmăririi penale, la cererea sa expresă, cu condiția de a indica o adresă pe teritoriul României, o adresă de poștă electronică sau mesagerie electronică, la care aceste informații să îi fie comunicate;
@@ -26,8 +27,7 @@ j) alte drepturi prevăzute de lege.
 
 ## Note
 
-> Începând cu data de 01-01-2024, conform dispozițiilor Punctului 1, Articolul II din LEGEA nr. 217 din 10 iulie 2023, publicată în MONITORUL OFICIAL nr. 634 din 11 iulie 2023 coroborate cu prevederile Articolului IV din același act normativ, Alineatul (1) al Articolului 81, Capitolul III, Titlul III, Partea Generală se completează cu litera a^1), care va avea următorul cuprins:
-> a^1) dreptul de a fi informată cu celeritate despre împrejurarea că persoana aflată în arest, urmărită penal sau condamnată pentru infracțiunea care o afectează este eliberată sau a evadat din detenție, precum și cu privire la orice măsuri relevante adoptate pentru protecția sa în caz de eliberare sau evadare a autorului infracțiunii;
+> (la 01-01-2024, Alineatul (1), Articolul 81, Capitolul III, Titlul III, Partea GENERALĂ a fost completat de Punctul 1., Articolul II din LEGEA nr. 217 din 10 iulie 2023, publicată în MONITORUL OFICIAL nr. 634 din 11 iulie 2023 )
 
 > (la 23-05-2016, Lit. g^1) a alin. (1) al art. 81 a fost modificată de pct. 12 al art. II din ORDONANȚA DE URGENȚĂ nr. 18 din 18 mai 2016, publicată în MONITORUL OFICIAL nr. 389 din 23 mai 2016. )
 

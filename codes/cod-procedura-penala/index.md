@@ -2,14 +2,14 @@
 code: "cod-procedura-penala"
 title: "Codul de procedură penală"
 act: "Legea nr. 135/2010"
-consolidation: "2023-07-14"
-document_id: 268195
-source: "https://legislatie.just.ro/Public/DetaliiDocument/268195"
+consolidation: "2024-01-01"
+document_id: 269774
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269774"
 ---
 
 # Codul de procedură penală
 
-Legea nr. 135/2010, consolidated form in force from 2023-07-14. Source: https://legislatie.just.ro/Public/DetaliiDocument/268195
+Legea nr. 135/2010, consolidated form in force from 2024-01-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/269774
 
 - [Articolul 1 - Normele de procedură penală și scopul acestora](art-1.md)
 - [Articolul 2 - Legalitatea procesului penal](art-2.md)
@@ -385,6 +385,7 @@ Legea nr. 135/2010, consolidated form in force from 2023-07-14. Source: https://
 - [Articolul 353 - Citarea la judecată](art-353.md)
 - [Articolul 354 - Compunerea instanței](art-354.md)
 - [Articolul 355 - Judecata de urgență în cauzele cu arestați preventiv sau aflați în arest la domiciliu](art-355.md)
+- [Articolul 355^1 - Judecata de urgență în cauzele cu persoane vătămate minore](art-355_1.md)
 - [Articolul 356 - Asigurarea apărării](art-356.md)
 - [Articolul 357 - Atribuțiile președintelui completului](art-357.md)
 - [Articolul 358 - Strigarea cauzei și apelul celor citați](art-358.md)
