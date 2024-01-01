@@ -3,13 +3,13 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "170"
 path: ["Titlul VIII","Capitolul II","Secțiunea a 3-a"]
-since: "2023-03-06"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/265014"
+since: "2024-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269741"
 ---
 
 # Titlul VIII, Capitolul II, Secțiunea a 3-a, punctul 170
 
-(1) În aplicarea art. 444 alin. (3) din Codul fiscal, operatorul economic care produce, achiziționează din alte state membre ale Uniunii Europene sau importă produsele prevăzute la art. 439 alin. (2) din Codul fiscal trebuie să se autorizeze la autoritatea vamală teritorială.
+(1) În aplicarea art. 444 alin. (3) din Codul fiscal, operatorul economic care produce, achiziționează din alte state membre ale Uniunii Europene sau importă produsele prevăzute la art. 439 alin. (2) lit. a)-c) din Codul fiscal trebuie să se autorizeze la autoritatea vamală teritorială.
 (2) Pentru obținerea autorizației prevăzute la alin. (1), operatorul economic depune o cerere, potrivit modelului din anexa nr. 45, care face parte integrantă din prezentele norme metodologice, însoțită de documentele prevăzute în aceasta.
 (3) Autoritatea vamală teritorială poate să solicite operatorului economic solicitant al autorizației orice informație și documente pe care le consideră necesare, după caz, cu privire la:
 a) identitatea operatorului economic;
@@ -30,11 +30,13 @@ c) dacă modificările intervenite se referă la tipul produselor supuse accizel
 (12) Operatorul economic nemulțumit poate contesta decizia de revocare a autorizației, potrivit legislației în vigoare.
 (13) Contestarea deciziei de revocare a autorizației nu suspendă efectele juridice ale acestei decizii pe perioada soluționării contestației în procedură administrativă.
 (14) În cazul în care operatorul economic dorește să renunțe la autorizație, acesta are obligația să anunțe în scris acest fapt autorității vamale emitente cu cel puțin 60 de zile înainte de data de la care renunțarea la autorizație produce efecte.
-(15) Nu intră sub incidența prevederilor alin. (1) antrepozitarii autorizați, destinatarii înregistrați și importatorii autorizați pentru produsele prevăzute la pct. 165 alin. (2).
+(15) Nu intră sub incidența prevederilor alin. (1) antrepozitarii autorizați, destinatarii înregistrați și importatorii autorizați pentru produsele prevăzute la pct. 165 alin. (7).
+(16) În aplicarea art. 444 alin. (3^1) din Codul fiscal, operatorul economic care produce, achiziționează din alte state membre ale Uniunii Europene sau importă produsele prevăzute la art. 439 alin. (2) lit. d) și e) din Codul fiscal trebuie să notifice autoritatea vamală teritorială. Notificarea se întocmește potrivit modelului prevăzut în anexa nr. 45^1 care face parte integrantă din prezentele norme metodologice.
+(17) În termen de 5 zile lucrătoare de la transmiterea notificării, autoritatea vamală teritorială înregistrează notificarea în registrul special creat în acest scop la nivelul autorității vamale competente.
 
 ## Note
 
-> (la 21-03-2016, Alin. (1) al pct. 170 din titlul VIII din Codul fiscal a fost modificat de pct. 29 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
+> (la 01-01-2024, Alineatul (1), Punctul 170., Sectiunea a 3-a, Capitolul II, Titlul VIII a fost modificat de Punctul 6., Litera C., Articolul I din HOTĂRÂREA nr. 1.336 din 29 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1196 din 29 decembrie 2023 )
 
 > (la 06-03-2023, Alineatul (4) din Punctul 170. , Sectiunea a 3-a , Capitolul II , Titlul VIII a fost modificat de Punctul 51, Articolul I din HOTĂRÂREA nr. 181 din 1 martie 2023, publicată în MONITORUL OFICIAL nr. 187 din 06 martie 2023 )
 
@@ -45,3 +47,9 @@ c) dacă modificările intervenite se referă la tipul produselor supuse accizel
 > (la 21-03-2016, Alin. (9) al pct. 170 din titlul VIII din Codul fiscal a fost modificat de pct. 29 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
 
 > (la 21-03-2016, Alin. (13) al pct. 170 din titlul VIII din Codul fiscal a fost modificat de pct. 29 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
+
+> (la 01-01-2024, Alineatul (15), Punctul 170., Sectiunea a 3-a, Capitolul II, Titlul VIII a fost modificat de Punctul 6., Litera C., Articolul I din HOTĂRÂREA nr. 1.336 din 29 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1196 din 29 decembrie 2023 )
+
+> (la 01-01-2024, Punctul 170., Sectiunea a 3-a, Capitolul II, Titlul VIII a fost completat de Punctul 7., Litera C., Articolul I din HOTĂRÂREA nr. 1.336 din 29 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1196 din 29 decembrie 2023 )
+
+> (la 01-01-2024, Punctul 170., Sectiunea a 3-a, Capitolul II, Titlul VIII a fost completat de Punctul 7., Litera C., Articolul I din HOTĂRÂREA nr. 1.336 din 29 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1196 din 29 decembrie 2023 )

@@ -2,14 +2,14 @@
 code: "norme-cod-fiscal"
 title: "Normele metodologice de aplicare a Codului fiscal"
 act: "HG nr. 1/2016"
-consolidation: "2023-12-29"
-document_id: 269736
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269736"
+consolidation: "2024-01-01"
+document_id: 269741
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269741"
 ---
 
 # Normele metodologice de aplicare a Codului fiscal
 
-HG nr. 1/2016, consolidated form in force from 2023-12-29. Source: https://legislatie.just.ro/Public/DetaliiDocument/269736
+HG nr. 1/2016, consolidated form in force from 2024-01-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/269741
 
 - [Titlul I, Capitolul I, Secțiunea 1, punctul 1](pct-titlul-i-capitolul-i-sectiunea-1-1.md)
 - [Titlul I, Capitolul I, Secțiunea a 2-a, punctul 2](pct-titlul-i-capitolul-i-sectiunea-a-2-a-2.md)
@@ -715,7 +715,7 @@ HG nr. 1/2016, consolidated form in force from 2023-12-29. Source: https://legis
 - [Anexa nr. 34 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-34.md)
 - [Anexa nr. 35 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-35.md)
 - [Anexa nr. 36 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-36.md)
-- [Anexa nr. 37 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-37.md)
+- [Anexa nr. 37](anexa-nr-37.md)
 - [Anexa nr. 37^1 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-37_1.md)
 - [Anexa nr. 37^2 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-37_2.md)
 - [Anexa nr. 37^3 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-37_3.md)
@@ -728,4 +728,5 @@ HG nr. 1/2016, consolidated form in force from 2023-12-29. Source: https://legis
 - [Anexa nr. 43 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-43.md)
 - [Anexa nr. 44 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-44.md)
 - [Anexa nr. 45 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-45.md)
+- [Anexa nr. 45^1 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-45_1.md)
 - [Anexa nr. 46 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-46.md)

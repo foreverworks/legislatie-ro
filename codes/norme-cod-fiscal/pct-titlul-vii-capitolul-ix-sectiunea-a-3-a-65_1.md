@@ -3,23 +3,39 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "65^1"
 path: ["Titlul VII","Capitolul IX","Secțiunea a 3-a"]
-since: "2023-08-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/268420"
+since: "2024-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269741"
 ---
 
 # Titlul VII, Capitolul IX, Secțiunea a 3-a, punctul 65^1
 
-(1) Justificarea scutirii de taxă prevăzute la art. 294 alin. (5) lit. a) din Codul fiscal pentru serviciile de construire, reabilitare, modernizare de unități spitalicești din rețeaua publică de stat, pentru care beneficiarul este unitatea spitalicească din rețeaua publică de stat sau, după caz, instituția/autoritatea publică centrală sau locală, care asigură finanțarea acesteia, potrivit legii, se realizează cu documentația în baza căreia sunt prestate aceste servicii, cum ar fi contractele încheiate cu beneficiarul.
-(2) Scutirea de taxă prevăzută la art. 294 alin. (5) lit. b) din Codul fiscal se aplică direct, prin facturare fără TVA, pentru livrările de echipamente medicale, aparate, dispozitive, articole, accesorii și echipamente de protecție, materiale și consumabile de uz sanitar, precum și pentru adaptarea, repararea, închirierea și leasingul unor astfel de bunuri, efectuate către unități spitalicești din rețeaua publică de stat, pe baza declarației pe propria răspundere a reprezentantului legal al unității spitalicești din care să rezulte că bunurile respective sunt destinate în mod normal utilizării în domeniul îngrijirilor de sănătate sau pentru utilizarea de către persoanele cu handicap, bunuri esențiale pentru compensarea și depășirea handicapurilor.
-(3) Pentru livrările de echipamente medicale, aparate, dispozitive, articole, accesorii și echipamente de protecție, materiale și consumabile de uz sanitar, precum și pentru adaptarea, repararea, închirierea și leasingul unor astfel de bunuri, facturate către o instituție/autoritate publică centrală sau locală, scutirea de taxă se aplică direct, prin facturare fără TVA, pe baza unei declarații pe propria răspundere a reprezentantului legal al instituției/autorității publice centrale sau locale respective din care să rezulte că bunurile/serviciile achiziționate sunt destinate unei unități spitalicești din rețeaua publică de stat pentru care aceasta asigură finanțarea și a declarației prevăzute la alin. (2) a reprezentantului legal al unității spitalicești din rețeaua publică de stat beneficiare.
-(4) În cazul importului de bunuri prevăzute la art. 294 alin. (5) lit. b) din Codul fiscal, scutirea de TVA se aplică pentru operațiunile realizate direct de către unitatea spitalicească din rețeaua publică de stat sau de către instituția/autoritatea publică centrală sau locală care asigură finanțarea acesteia, pe baza declarațiilor prevăzute la alin. (2) și (3), după caz, care se depun la organul vamal competent la momentul importului.
-(5) În cazul achiziției intracomunitare de bunuri prevăzute la art. 294 alin. (5) lit. b) din Codul fiscal, scutirea de TVA se aplică pentru operațiunile realizate direct de către unitatea spitalicească din rețeaua publică de stat sau de către instituția/autoritatea publică centrală sau locală care asigură finanțarea acesteia, pe baza declarațiilor prevăzute la alin. (2) și (3), după caz, care se păstrează în evidențele beneficiarului, în vederea justificării scutirii de TVA.
-(6) Prevederile referitoare la declarațiile pe propria răspundere prevăzute la alin. (2) și (3) nu se aplică pentru bunurile prevăzute la art. 294 alin. (5) lit. c) și d) din Codul fiscal, acestea fiind scutite indiferent către cine sunt livrate.
+(1) Abrogat.
+(2) Abrogat.
+(3) Abrogat.
+(4) Abrogat.
+(5) Abrogat.
+(6) Abrogat.
 (7) Scutirea de taxă prevăzută la art. 294 alin. (5) lit. c) din Codul fiscal se aplică pentru protezele medicale și accesoriile acestora, exclusiv protezele dentare care sunt scutite de taxa pe valoarea adăugată, în condițiile prevăzute la art. 292 alin. (1) lit. b) din Codul fiscal. Proteza medicală este un dispozitiv medical destinat utilizării personale exclusive care amplifică, restabilește sau înlocuiește zone din țesuturile moi ori dure, precum și funcții ale organismului uman; acest dispozitiv poate fi intern, extern sau atât intern, cât și extern. Accesoriul unei proteze este un articol care este prevăzut în mod special de către producător pentru a fi utilizat împreună cu proteza medicală.
 (8) Scutirea de taxă prevăzută la art. 294 alin. (5) lit. d) din Codul fiscal se aplică pentru produsele ortopedice. Sunt produse ortopedice protezele utilizate pentru amplificarea, restabilirea sau înlocuirea țesuturilor moi ori dure, precum și a unor funcții ale sistemului osteoarticular, ortezele utilizate pentru modificarea caracteristicilor structurale și funcționale ale sistemului neuromuscular și scheletic, precum și încălțămintea ortopedică realizată la recomandarea medicului de specialitate, mijloacele și dispozitivele de mers ortopedice, precum fotolii rulante și/sau alte vehicule similare pentru invalizi, părți și/sau accesorii de fotolii rulante ori de vehicule similare pentru invalizi.
-(9) În cazul importului de bunuri prevăzute la art. 294 alin. (5) lit. c) și d) din Codul fiscal, scutirea de TVA se aplică de către organele vamale la momentul importului, indiferent de beneficiarul importului.
-(10) În cazul achiziției intracomunitare de bunuri prevăzute la art. 294 alin. (5) lit. c) și d) din Codul fiscal, scutirea de TVA se aplică de orice persoană ce realizează achiziția intracomunitară a bunurilor în România.
+(9) Abrogat.
+(10) Abrogat.
 
 ## Note
+
+> (la 01-01-2024, Alineatul (1), Punctul 65^1., Sectiunea a 3-a, Capitolul IX, Titlul VII a fost abrogat de Punctul 7., Litera B., Articolul I din HOTĂRÂREA nr. 1.336 din 29 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1196 din 29 decembrie 2023 )
+
+> (la 01-01-2024, Alineatul (2), Punctul 65^1., Sectiunea a 3-a, Capitolul IX, Titlul VII a fost abrogat de Punctul 7., Litera B., Articolul I din HOTĂRÂREA nr. 1.336 din 29 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1196 din 29 decembrie 2023 )
+
+> (la 01-01-2024, Alineatul (3), Punctul 65^1., Sectiunea a 3-a, Capitolul IX, Titlul VII a fost abrogat de Punctul 7., Litera B., Articolul I din HOTĂRÂREA nr. 1.336 din 29 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1196 din 29 decembrie 2023 )
+
+> (la 01-01-2024, Alineatul (4), Punctul 65^1., Sectiunea a 3-a, Capitolul IX, Titlul VII a fost abrogat de Punctul 7., Litera B., Articolul I din HOTĂRÂREA nr. 1.336 din 29 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1196 din 29 decembrie 2023 )
+
+> (la 01-01-2024, Alineatul (5), Punctul 65^1., Sectiunea a 3-a, Capitolul IX, Titlul VII a fost abrogat de Punctul 7., Litera B., Articolul I din HOTĂRÂREA nr. 1.336 din 29 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1196 din 29 decembrie 2023 )
+
+> (la 01-01-2024, Alineatul (6), Punctul 65^1., Sectiunea a 3-a, Capitolul IX, Titlul VII a fost abrogat de Punctul 7., Litera B., Articolul I din HOTĂRÂREA nr. 1.336 din 29 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1196 din 29 decembrie 2023 )
+
+> (la 01-01-2024, Alineatul (9), Punctul 65^1., Sectiunea a 3-a, Capitolul IX, Titlul VII a fost abrogat de Punctul 7., Litera B., Articolul I din HOTĂRÂREA nr. 1.336 din 29 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1196 din 29 decembrie 2023 )
+
+> (la 01-01-2024, Alineatul (10), Punctul 65^1., Sectiunea a 3-a, Capitolul IX, Titlul VII a fost abrogat de Punctul 7., Litera B., Articolul I din HOTĂRÂREA nr. 1.336 din 29 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1196 din 29 decembrie 2023 )
 
 > (la 04-08-2023, Sectiunea a 3-a, Capitolul IX, Titlul VII a fost completată de Punctul 6., Articolul I din HOTĂRÂREA nr. 653 din 3 august 2023, publicată în MONITORUL OFICIAL nr. 722 din 4 august 2023 )

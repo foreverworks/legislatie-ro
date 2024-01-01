@@ -3,13 +3,13 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "170^1"
 path: ["Titlul VIII","Capitolul II","Secțiunea a 3-a"]
-since: "2018-05-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/200819"
+since: "2024-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269741"
 ---
 
 # Titlul VIII, Capitolul II, Secțiunea a 3-a, punctul 170^1
 
-(1) În aplicarea art. 448^2 alin. (1) din Codul fiscal, pentru produsele din tutun încălzit, fabricate în antrepozite fiscale de producție din România, pentru care accizele nearmonizate au fost plătite în România și care ulterior sunt livrate intracomunitar, accizele virate la bugetul de stat pot fi restituite dacă livrarea este însoțită de documentul prevăzut în anexa nr. 46, care face parte integrantă din prezentele norme metodologice, și dacă se face dovada că produsele au fost recepționate în statul membru de destinație.
+(1) În aplicarea art. 448^2 alin. (1) din Codul fiscal, pentru produsele prevăzute la art. 439 alin. (2) lit. a) din Codul fiscal, fabricate în antrepozite fiscale de producție din România, pentru care accizele nearmonizate au fost plătite în România și care ulterior sunt livrate intracomunitar, accizele virate la bugetul de stat pot fi restituite dacă livrarea este însoțită de documentul prevăzut în anexa nr. 46, care face parte integrantă din prezentele norme metodologice, și dacă se face dovada că produsele au fost recepționate în statul membru de destinație.
 (2) Antrepozitarul anunță în scris autoritatea vamală teritorială despre intenția de a expedia produsele accizabile într-un alt stat membru, cu cel puțin 2 zile lucrătoare înainte de expediere.
 (3) Documentul prevăzut la alin. (1) se întocmește de către antrepozitar în 3 exemplare și se utilizează după cum urmează:
 a) primul exemplar rămâne la antrepozitar;
@@ -25,5 +25,7 @@ c) documentul emis de autoritatea competentă din statul membru de destinație c
 (7) În cazul în care decizia este de admitere în totalitate sau în parte, autoritatea competentă procedează la restituirea accizelor în condițiile art. 168 din Codul de procedură fiscală.
 
 ## Note
+
+> (la 01-01-2024, Alineatul (1), Punctul 170^1., Sectiunea a 3-a, Capitolul II, Titlul VIII a fost modificat de Punctul 8., Litera C., Articolul I din HOTĂRÂREA nr. 1.336 din 29 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1196 din 29 decembrie 2023 )
 
 > (la 25-05-2018, Sectiunea a 3-a din Capitolul II , Titlul VIII a fost completata de Punctul 126, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
