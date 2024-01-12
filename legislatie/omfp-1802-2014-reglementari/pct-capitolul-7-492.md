@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "492"
 path: ["Capitolul 7"]
-since: "2021-10-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/247088"
+since: "2024-01-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269859"
 ---
 
 # Capitolul 7, punctul 492
@@ -33,6 +33,7 @@ b) să fie pus la dispoziția publicului într-un termen rezonabil care să nu d
 492^5. - Auditorul statutar sau firma de audit statutar verifică dacă s-a furnizat declarația nefinanciară menționată la pct. 492^1 sau raportul separat menționat la pct. 492^4.
 492^6. - La prezentarea informațiilor nefinanciare este avută în vedere Comunicarea Comisiei Europene «Ghid privind raportarea informațiilor nefinanciare (metodologia de raportare a informațiilor nefinanciare) (2017/C 215/01)», publicată în Jurnalul Oficial al Uniunii Europene, seria C, nr. 215 din data de 5 iulie 2017.
 492^7. - Entitățile prevăzute la pct. 492^1 includ, de asemenea, în declarația nefinanciară informațiile prevăzute la art. 8 din Regulamentul (UE) 2020/852 al Parlamentului European și al Consiliului din 18 iunie 2020 privind instituirea unui cadru care să faciliteze investițiile durabile și de modificare a Regulamentului (UE) 2019/2.088, publicat în Jurnalul Oficial al Uniunii Europene, seria L, nr. 198 din data de 22.06.2020.
+492^8. - La prezentarea informațiilor nefinanciare corespunzătoare exercițiului financiar al anului 2023, conform pct. 492^1, pot fi avute în vedere prevederile Metodologiei pentru raportarea durabilității - Codul român al sustenabilității, pentru raportarea voluntară, aprobată prin Hotărârea Guvernului nr. 1.117/2023.
 
 ## Note
 
@@ -51,6 +52,8 @@ b) să fie pus la dispoziția publicului într-un termen rezonabil care să nu d
 > (la 23-01-2018, Capitolul 7 a fost completat de Punctul 3, Articolul 13 din ORDINUL nr. 470 din 11 ianuarie 2018, publicat în MONITORUL OFICIAL nr. 66 din 23 ianuarie 2018 )
 
 > (la 22-10-2021, Capitolul 7 a fost completat de Punctul 3, Articolul I din ORDINUL nr. 1.239 din 4 octombrie 2021, publicat în MONITORUL OFICIAL nr. 1012 din 22 octombrie 2021 )
+
+> (la 12-01-2024, Capitolul 7 a fost completat de Articolul II din ORDINUL nr. 52 din 9 ianuarie 2024, publicat în MONITORUL OFICIAL nr. 29 din 12 ianuarie 2024 )
 
 > Potrivit art. III din ORDINUL nr. 1.239 din 4 octombrie 2021, publicat în Monitorul Oficial nr. 1012 din 22 octombrie 2021, prevederile se aplică astfel:
 > a) de la 1 ianuarie 2022, în ceea ce privește obiectivele de mediu menționate la art. 9 lit. a) și b) din Regulamentul (UE) 2020/852 al Parlamentului European și al Consiliului din 18 iunie 2020 privind instituirea unui cadru care să faciliteze investițiile durabile și de modificare a Regulamentului (UE) 2019/2.088, publicat în Jurnalul Oficial al Uniunii Europene, seria L, nr. 198 din data de 22.06.2020; și
