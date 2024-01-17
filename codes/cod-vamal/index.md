@@ -2,14 +2,14 @@
 code: "cod-vamal"
 title: "Codul vamal"
 act: "Legea nr. 86/2006"
-consolidation: "2022-06-17"
-document_id: 256182
-source: "https://legislatie.just.ro/Public/DetaliiDocument/256182"
+consolidation: "2024-01-17"
+document_id: 269540
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269540"
 ---
 
 # Codul vamal
 
-Legea nr. 86/2006, consolidated form in force from 2022-06-17. Source: https://legislatie.just.ro/Public/DetaliiDocument/256182
+Legea nr. 86/2006, consolidated form in force from 2024-01-17. Source: https://legislatie.just.ro/Public/DetaliiDocument/269540
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
@@ -41,6 +41,17 @@ Legea nr. 86/2006, consolidated form in force from 2022-06-17. Source: https://l
 - [Articolul 28](art-28.md)
 - [Articolul 29](art-29.md)
 - [Articolul 30](art-30.md)
+- [Articolul 30^1](art-30_1.md)
+- [Articolul 30^2](art-30_2.md)
+- [Articolul 30^3](art-30_3.md)
+- [Articolul 30^4](art-30_4.md)
+- [Articolul 30^5](art-30_5.md)
+- [Articolul 30^6](art-30_6.md)
+- [Articolul 30^7](art-30_7.md)
+- [Articolul 30^8](art-30_8.md)
+- [Articolul 30^9](art-30_9.md)
+- [Articolul 30^10](art-30_10.md)
+- [Articolul 30^11](art-30_11.md)
 - [Articolul 31](art-31.md)
 - [Articolul 32](art-32.md)
 - [Articolul 33](art-33.md)
