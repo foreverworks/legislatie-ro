@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "47"
 path: ["Titlul III"]
-since: "2024-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
+since: "2024-01-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269877"
 ---
 
 # Articolul 47 - Definiția microîntreprinderii
@@ -52,9 +52,6 @@ i) persoana juridică română care desfășoară activități de explorare, dez
 > (la 01-01-2024, Litera h), Alineatul (1), Articolul 47, Titlul III a fost modificată de Punctul 28., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > (la 01-01-2024, Alineatul (1), Articolul 47, Titlul III a fost completat de Punctul 29., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
-
-> Reproducem mai jos prevederile alineatului (2) al articolului VI din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022:
-> (2) Începând cu data de 1 ianuarie 2023, contribuabilii care au intrat sub incidența prevederilor Legii nr. 170/2016, cu modificările și completările ulterioare, până la data de 31 decembrie 2022, pot opta, prin excepție de la prevederile art. 47 alin. (1) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, pentru plata impozitului pe veniturilor microîntreprinderilor, potrivit titlului III din Codul fiscal, sau pentru plata impozitului pe profit, potrivit titlului II din Codul fiscal.
 
 > Conform literei a), Articolul LXXVIII, Capitolul IV din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la data de 1 ianuarie 2024 se abrogă prevederile art. VI alin. (2) din Ordonanța Guvernului nr. 16/2022 pentru modificarea și completarea Legii nr. 227/2015 privind Codul fiscal, abrogarea unor acte normative și alte măsuri financiar-fiscale, publicată în Monitorul Oficial al României, Partea I, nr. 716 din 15 iulie 2022, aprobată cu modificări și completări prin Legea nr. 370/2022, cu modificările ulterioare.
 
