@@ -3,8 +3,8 @@ code: "cod-insolventei"
 kind: "article"
 article: "48"
 path: ["Titlul II","Capitolul I","Secțiunea a 2-a","§ 3."]
-since: "2022-07-17"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
+since: "2024-01-19"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269870"
 ---
 
 # Articolul 48
@@ -21,5 +21,8 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
 ## Note
 
 > (la 17-07-2022, Alineatul (3) din Articolul 48 , Paragraful § 3. , Sectiunea a 2-a , Capitolul I , Titlul II a fost modificat de Punctul 61, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
+
+> Începând cu data de 08-10-2024 conform alineatului (13) al articolului 36, Capitolul IX din LEGEA nr. 214 din 5 iulie 2024, publicată în MONITORUL OFICIAL nr. 647 din 8 iulie 2024, coroborat cu prevederile alineatului (1) al articolului 34 din același act normativ, alineatul (4) al articolului 48 se modifică și va avea următorul cuprins:
+> (4) Dacă prin lege nu se interzice în mod expres, creditorii vor putea vota și prin corespondență. Scrisoarea prin care își exprimă votul, semnată de creditor, sau înscrisul în format electronic semnat cu o semnătură electronică calificată sau, după caz, cu o semnătură electronică avansată creată cu un certificat pentru semnătură electronică emis de o autoritate sau o instituție publică din România poate fi comunicat prin orice mijloace, până în ziua și la ora fixată pentru exprimarea votului, administratorului judiciar sau lichidatorului judiciar.
 
 > (la 17-07-2022, Alineatul (6) din Articolul 48 , Paragraful § 3. , Sectiunea a 2-a , Capitolul I , Titlul II a fost modificat de Punctul 61, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )

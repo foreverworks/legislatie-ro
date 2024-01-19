@@ -3,8 +3,8 @@ code: "cod-insolventei"
 kind: "article"
 article: "5"
 path: ["Titlul PRELIMINAR","Capitolul II","Secțiunea a 2-a"]
-since: "2022-07-17"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
+since: "2024-01-19"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269870"
 ---
 
 # Articolul 5
@@ -91,8 +91,9 @@ b) scăderea sub 2% a indicatorului de solvabilitate a instituției de credit;
 c) retragerea autorizației de funcționare a instituției de credit, potrivit prevederilor legale, ca urmare a imposibilității de redresare financiară a unei instituții de credit;
 31. insolvența societății de asigurare/reasigurare este acea stare a societății de asigurare/reasigurare caracterizată prin una dintre următoarele situații:
 a) incapacitatea vădită de plată a datoriilor exigibile cu disponibilitățile bănești;
-b) retragerea autorizației de funcționare ca urmare a constatării nerespectării sau a imposibilității restabilirii nivelului fondurilor proprii eligibile să acopere SCR - cerința de capital de solvabilitate și/sau MCR - cerința de capital minim, conform Legii nr. 237/2015 privind autorizarea și supravegherea activității de asigurare și reasigurare, cu modificările și completările ulterioare, în cazul societăților supravegheate conform părții I «Regimul de supraveghere Solvabilitate II» din Legea nr. 237/2015, cu modificările și completările ulterioare, sau ca urmare a scăderii valorii marjei de solvabilitate disponibile sub jumătate din limita minimă prevăzută de reglementările legale în vigoare pentru fondul de siguranță, în cazul societăților supravegheate conform părții a II-a «Regimul național de supraveghere» din Legea nr. 237/2015, cu modificările și completările ulterioare;
-c) retragerea autorizației în cazul asigurătorului rezidual rezultat din procesul de rezoluție conform prevederilor art. 71 din Legea nr. 246/2015 privind redresarea și rezoluția asigurătorilor;
+b) retragerea autorizației de funcționare ca urmare a constatării nerespectării sau a imposibilității restabilirii nivelului fondurilor proprii eligibile să acopere SCR - cerința de capital de solvabilitate și/sau MCR - cerința de capital minim, conform Legii nr. 237/2015, cu modificările și completările ulterioare, cumulativ cu existența unor capitaluri proprii negative inclusiv în cazul în care această situație se manifestă ulterior retragerii autorizației respective, în cazul societăților supravegheate conform părții I din aceeași lege;
+c) retragerea autorizației de funcționare ca urmare a scăderii valorii marjei de solvabilitate disponibile sub jumătate din limita minimă prevăzută de reglementările legale în vigoare pentru fondul de siguranță, în cazul societăților supravegheate conform părții a II-a «Regimul național de supraveghere» din Legea nr. 237/2015, cu modificările și completările ulterioare, cumulativ cu existența unor capitaluri proprii negative inclusiv în cazul în care această situație se manifestă ulterior retragerii autorizației respective, în cazul societăților supravegheate conform părții a II-a din aceeași lege;
+d) retragerea autorizației în cazul asigurătorului rezidual rezultat din procesul de rezoluție conform prevederilor art. 71 din Legea nr. 246/2015, cu modificările ulterioare.
 32. instanța străină este autoritatea judecătorească sau orice altă autoritate competentă potrivit legii statului de origine, abilitată să deschidă și să controleze sau să supravegheze o procedură străină ori să adopte hotărâri în cursul derulării unei asemenea proceduri;
 33. instrumente financiare sunt valori mobiliare, titluri de participare ale organismelor de plasament colectiv, instrumente ale pieței monetare, contracte futures, inclusiv contracte care implică plata unor diferențe în numerar, contracte forward pe rata dobânzii, swap-uri pe rata dobânzii, cursul de schimb și acțiuni, opțiuni pe orice instrument financiar prevăzut în aceste categorii, inclusiv contracte care implică plata unor diferențe în numerar, precum și opțiuni pe cursul de schimb, rata dobânzii și instrumente financiare derivate pe mărfuri și orice alt instrument admis la tranzacționare pe o piață reglementată într-un stat membru sau pentru care s-a făcut o cerere de admitere la tranzacționare pe o astfel de piață;
 34. înțelegere de garantare este orice contract/instrument de garantare a unui acord de netting sau a unor contracte financiare calificate, incluzând: gajuri, scrisori de garanție, garanții personale și altele asemenea;
@@ -206,9 +207,9 @@ i) înstrăinarea de active imobilizate din patrimoniul societății la care deb
 
 > (la 17-07-2022, Punctul 29. din Alineatul (1) , Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost modificat de Punctul 15, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
 
-> (la 11-07-2020, Litera b) din Punctul 31. , Alineatul (1) , Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost modificată de Punctul 1, ARTICOLUL UNIC din LEGEA nr. 113 din 8 iulie 2020, publicată în MONITORUL OFICIAL nr. 600 din 08 iulie 2020 )
+> Conform alineatului (4) al Articolului V din LEGEA nr. 17 din 12 ianuarie 2024, publicată în MONITORUL OFICIAL nr. 36 din 16 ianuarie 2024, ori de câte ori prin legi și prin alte acte normative se fac referiri la „procedura de redresare financiară“, acestea se consideră a fi făcute la „procedura specială de redresare financiară“ reglementată în partea a II^1-a din Legea nr. 237/2015, cu modificările și completările ulterioare, precum și cu cele aduse prin prezenta lege.
 
-> (la 02-10-2018, Punctul 31. din Alineatul (1) , Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost modificat de Punctul 1, Articolul I din ORDONANȚA DE URGENȚĂ nr. 88 din 27 septembrie 2018, publicată în MONITORUL OFICIAL nr. 840 din 02 octombrie 2018 )
+> (la 19-01-2024, Punctul 31., Alineatul (1), Articolul 5, Sectiunea a 2-a, Capitolul II, Titlul PRELIMINAR a fost modificat de Punctul 1., Articolul III din LEGEA nr. 17 din 12 ianuarie 2024, publicată în MONITORUL OFICIAL nr. 36 din 16 ianuarie 2024 )
 
 > (la 17-07-2022, Punctul 36. din Alineatul (1) , Articolul 5 , Sectiunea a 2-a , Capitolul II , Titlul PRELIMINAR a fost abrogat de Punctul 16, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
 

@@ -3,8 +3,8 @@ code: "cod-insolventei"
 kind: "article"
 article: "43"
 path: ["Titlul II","Capitolul I","Secțiunea a 2-a","§ 1."]
-since: "2022-07-17"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
+since: "2024-01-19"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269870"
 ---
 
 # Articolul 43
@@ -26,6 +26,8 @@ h) sentința prin care s-au soluționat acțiunile în anulare prevăzute la art
 (7) Curtea de apel învestită cu soluționarea apelului declarat împotriva hotărârii judecătorului-sindic prin care s-a respins cererea de deschidere a procedurii insolvenței, admițând apelul, va anula hotărârea și va trimite cauza judecătorului-sindic, pentru deschiderea procedurii insolvenței.
 
 ## Note
+
+> Decizie de respingere: HP nr. 35/2024, publicată în Monitorul Oficial nr. 632 din 4 iulie 2024.
 
 > Decizie de admitere: RIL nr. 4/2021, publicată în Monitorul Oficial nr. 426 din 22 aprilie 2021:
 > În aplicarea dispozițiilor art. 45 alin. (1) lit. a) și art. 43 alin. (7) din Legea nr. 85/2014 coroborate cu prevederile art. 480 alin. (2) și alin. (3) din Codul de procedură civilă, curtea de apel, învestită cu soluționarea apelului declarat împotriva hotărârii judecătorului-sindic prin care s-a respins o cerere de trecere a debitorului la procedura falimentului sau prin care confirmă un plan de reorganizare, admițând apelul, va anula hotărârea și va trimite cauza judecătorului-sindic, cu dispoziție obligatorie de trecere a debitorului în faliment.
