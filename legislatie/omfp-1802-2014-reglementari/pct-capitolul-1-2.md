@@ -3,18 +3,20 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "2"
 path: ["Capitolul 1"]
-since: "2023-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/260056"
+since: "2024-01-26"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269988"
 ---
 
 # Capitolul 1, punctul 2
 
 - Prezentele reglementări transpun parțial prevederile următoarelor directive:
 a) Directiva 2013/34/UE a Parlamentului European și a Consiliului privind situațiile financiare anuale, situațiile financiare consolidate și rapoartele conexe ale anumitor tipuri de întreprinderi, de modificare a Directivei 2006/43/CE a Parlamentului European și a Consiliului și de abrogare a Directivelor 78/660/CEE și 83/349/CEE ale Consiliului, publicată în Jurnalul Oficial al Uniunii Europene seria L, nr. 182 din data de 29 iunie 2013;
-b) Directiva 2014/95/UE a Parlamentului European și a Consiliului din 22 octombrie 2014 de modificare a Directivei 2013/34/UE în ceea ce privește prezentarea de informații nefinanciare și de informații privind diversitatea de către anumite întreprinderi și grupuri mari, publicată în Jurnalul Oficial al Uniunii Europene seria L, nr. 330 din data de 15 noiembrie 2014.
+b) Directiva (UE) 2022/2.464 a Parlamentului European și a Consiliului din 14 decembrie 2022 de modificare a Regulamentului (UE) nr. 537/2014, a Directivei 2004/109/CE, a Directivei 2006/43/CE și a Directivei 2013/34/UE în ceea ce privește raportarea privind durabilitatea de către întreprinderi, publicată în Jurnalul Oficial al Uniunii Europene, seria L, nr. 322 din data de 16 decembrie 2022;
 c) Directiva (UE) 2021/2.101 a Parlamentului European și a Consiliului din 24 noiembrie 2021 de modificare a Directivei 2013/34/UE în ceea ce privește prezentarea, de către anumite întreprinderi și sucursale, de informații privind impozitul pe profit, publicată în Jurnalul Oficial al Uniunii Europene, seria L, nr. 429 din data de 1 decembrie 2021.
 
 ## Note
+
+> (la 26-01-2024, Litera b), Punctul 2., Capitolul 1 a fost modificată de Punctul 1., Articolul I din ORDINUL nr. 85 din 12 ianuarie 2024, publicat în MONITORUL OFICIAL nr. 75 din 26 ianuarie 2024 )
 
 > (la 01-01-2023, Punctul 2. din Capitolul 1 a fost completat de Punctul 1, Articolul I din ORDINUL nr. 2.048 din 1 septembrie 2022, publicat în MONITORUL OFICIAL nr. 878 din 07 septembrie 2022 )
 

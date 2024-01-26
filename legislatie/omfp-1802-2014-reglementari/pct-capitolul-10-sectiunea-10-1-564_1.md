@@ -3,14 +3,14 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "564^1"
 path: ["Capitolul 10","Secțiunea 10.1"]
-since: "2019-07-19"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/215879"
+since: "2024-01-26"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269988"
 ---
 
 # Capitolul 10, Secțiunea 10.1, punctul 564^1
 
-- Prezenta secțiune nu se aplică în cazul declarației nefinanciare menționate la pct. 492^1 și al declarației nefinanciare consolidate menționate la pct. 556^1 sau al rapoartelor separate menționate la pct. 492^4 și la pct. 556^4.
+Abrogat.
 
 ## Note
 
-> (la 01-01-2017, Pct. 564^1 a fost introdus de pct. 5 al art. I din ORDINUL nr. 1.938 din 17 august 2016, publicat în MONITORUL OFICIAL nr. 680 din 2 septembrie 2016. )
+> (la 26-01-2024, Punctul 564^1., Sectiunea 10.1, Capitolul 10 a fost abrogat de Punctul 3., Articolul I din ORDINUL nr. 85 din 12 ianuarie 2024, publicat în MONITORUL OFICIAL nr. 75 din 26 ianuarie 2024 )

@@ -2,14 +2,14 @@
 code: "omfp-1802-2014-reglementari"
 title: "Reglementările contabile privind situațiile financiare"
 act: "OMFP nr. 1802/2014, reglementări"
-consolidation: "2024-01-12"
-document_id: 269859
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269859"
+consolidation: "2024-01-26"
+document_id: 269988
+source: "https://legislatie.just.ro/Public/DetaliiDocument/269988"
 ---
 
 # Reglementările contabile privind situațiile financiare
 
-OMFP nr. 1802/2014, reglementări, consolidated form in force from 2024-01-12. Source: https://legislatie.just.ro/Public/DetaliiDocument/269859
+OMFP nr. 1802/2014, reglementări, consolidated form in force from 2024-01-26. Source: https://legislatie.just.ro/Public/DetaliiDocument/269988
 
 - [Capitolul 1, punctul 1](pct-capitolul-1-1.md)
 - [Capitolul 1, punctul 2](pct-capitolul-1-2.md)
@@ -208,6 +208,39 @@ OMFP nr. 1802/2014, reglementări, consolidated form in force from 2024-01-12. S
 - [Capitolul 7, punctul 490](pct-capitolul-7-490.md)
 - [Capitolul 7, punctul 491](pct-capitolul-7-491.md)
 - [Capitolul 7, punctul 492](pct-capitolul-7-492.md)
+- [Capitolul 7, punctul 492^1](pct-capitolul-7-492_1.md)
+- [Capitolul 7, punctul 492^2](pct-capitolul-7-492_2.md)
+- [Capitolul 7, punctul 492^3](pct-capitolul-7-492_3.md)
+- [Capitolul 7, punctul 492^4](pct-capitolul-7-492_4.md)
+- [Capitolul 7, punctul 492^5](pct-capitolul-7-492_5.md)
+- [Capitolul 7, punctul 492^6](pct-capitolul-7-492_6.md)
+- [Capitolul 7, punctul 492^7](pct-capitolul-7-492_7.md)
+- [Capitolul 7, punctul 492^8](pct-capitolul-7-492_8.md)
+- [Capitolul 7^1, Secțiunea 7^1.1, punctul 492^9](pct-capitolul-7_1-sectiunea-7_1-1-492_9.md)
+- [Capitolul 7^1, Secțiunea 7^1.1, punctul 492^10](pct-capitolul-7_1-sectiunea-7_1-1-492_10.md)
+- [Capitolul 7^1, Secțiunea 7^1.2, punctul 492^11](pct-capitolul-7_1-sectiunea-7_1-2-492_11.md)
+- [Capitolul 7^1, Secțiunea 7^1.2, punctul 492^12](pct-capitolul-7_1-sectiunea-7_1-2-492_12.md)
+- [Capitolul 7^1, Secțiunea 7^1.2, punctul 492^13](pct-capitolul-7_1-sectiunea-7_1-2-492_13.md)
+- [Capitolul 7^1, Secțiunea 7^1.2, punctul 492^14](pct-capitolul-7_1-sectiunea-7_1-2-492_14.md)
+- [Capitolul 7^1, Secțiunea 7^1.2, punctul 492^15](pct-capitolul-7_1-sectiunea-7_1-2-492_15.md)
+- [Capitolul 7^1, Secțiunea 7^1.2, punctul 492^16](pct-capitolul-7_1-sectiunea-7_1-2-492_16.md)
+- [Capitolul 7^1, Secțiunea 7^1.2, punctul 492^17](pct-capitolul-7_1-sectiunea-7_1-2-492_17.md)
+- [Capitolul 7^1, Secțiunea 7^1.2, punctul 492^18](pct-capitolul-7_1-sectiunea-7_1-2-492_18.md)
+- [Capitolul 7^1, Secțiunea 7^1.3, punctul 492^19](pct-capitolul-7_1-sectiunea-7_1-3-492_19.md)
+- [Capitolul 7^1, Secțiunea 7^1.3, punctul 492^20](pct-capitolul-7_1-sectiunea-7_1-3-492_20.md)
+- [Capitolul 7^1, Secțiunea 7^1.3, punctul 492^21](pct-capitolul-7_1-sectiunea-7_1-3-492_21.md)
+- [Capitolul 7^1, Secțiunea 7^1.3, punctul 492^22](pct-capitolul-7_1-sectiunea-7_1-3-492_22.md)
+- [Capitolul 7^1, Secțiunea 7^1.3, punctul 492^23](pct-capitolul-7_1-sectiunea-7_1-3-492_23.md)
+- [Capitolul 7^1, Secțiunea 7^1.3, punctul 492^24](pct-capitolul-7_1-sectiunea-7_1-3-492_24.md)
+- [Capitolul 7^1, Secțiunea 7^1.3, punctul 492^25](pct-capitolul-7_1-sectiunea-7_1-3-492_25.md)
+- [Capitolul 7^1, Secțiunea 7^1.4, punctul 492^26](pct-capitolul-7_1-sectiunea-7_1-4-492_26.md)
+- [Capitolul 7^1, Secțiunea 7^1.4, punctul 492^27](pct-capitolul-7_1-sectiunea-7_1-4-492_27.md)
+- [Capitolul 7^2, Secțiunea 7^2.1, punctul 492^28](pct-capitolul-7_2-sectiunea-7_2-1-492_28.md)
+- [Capitolul 7^2, Secțiunea 7^2.1, punctul 492^29](pct-capitolul-7_2-sectiunea-7_2-1-492_29.md)
+- [Capitolul 7^2, Secțiunea 7^2.1, punctul 492^30](pct-capitolul-7_2-sectiunea-7_2-1-492_30.md)
+- [Capitolul 7^2, Secțiunea 7^2.2, punctul 492^31](pct-capitolul-7_2-sectiunea-7_2-2-492_31.md)
+- [Capitolul 7^2, Secțiunea 7^2.3, punctul 492^32](pct-capitolul-7_2-sectiunea-7_2-3-492_32.md)
+- [Capitolul 7^3, punctul 492^33](pct-capitolul-7_3-492_33.md)
 - [Capitolul 8, Secțiunea 8.1, punctul 493](pct-capitolul-8-sectiunea-8-1-493.md)
 - [Capitolul 8, Secțiunea 8.2, punctul 494](pct-capitolul-8-sectiunea-8-2-494.md)
 - [Capitolul 8, Secțiunea 8.2, punctul 495](pct-capitolul-8-sectiunea-8-2-495.md)
