@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 5"
 path: []
-since: "2023-01-20"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/264075"
+since: "2024-02-02"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/278615"
 ---
 
 # Anexa nr. 5
@@ -33,7 +33,8 @@ Capitolul II. Completarea declarației
 În rubrica "Denumire" se înscriu, după caz, denumirea sau numele și prenumele contribuabilului/plătitorului de impozit și taxe.
 Rubricile privind adresa se completează cu datele privind adresa domiciliului fiscal al contribuabilului/plătitorului de impozite și taxe.
 3. Secțiunea B "Date privind creanța fiscală"
-Denumire ”creanță fiscală” - se completează denumirea impozitului sau taxei care se rectifică. Se va prelua denumirea exactă a obligației de plată din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, sau a obligației scutite de la plată din Nomenclatorul obligațiilor scutite de la plată, potrivit legii, prevăzut în anexa nr. 3^1 la prezentul ordin.
+Denumire creanță fiscală» - se completează denumirea impozitului sau taxei care se rectifică. Se va prelua denumirea exactă a obligației de plată din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, sau a obligației scutite de la plată din Nomenclatorul obligațiilor scutite de la plată, potrivit legii, prevăzut în anexa nr. 3^1 la ordin.
+Rubrica «Impozit pe profit stabilit la nivelul impozitului minim pe cifra de afaceri» se bifează de către contribuabilii plătitori de impozit pe profit care datorează impozitul pe profit la nivelul impozitului minim pe cifra de afaceri, potrivit prevederilor art. 18^1 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare.
 Coloana "Suma inițială":
 Rândurile 1-4 se completează după caz, înscriindu-se suma care s-a completat eronat în declarația care se rectifică, respectiv formularul 100 "Declarație privind obligațiile de plată la bugetul de stat", sau, după caz, formularul 710 "Declarație rectificativă".
 Coloana "Suma corectată":
@@ -47,4 +48,4 @@ Rândurile 1-4 se completează după caz, înscriindu-se suma corectă reprezent
 
 > (la 28-12-2017, Ultimul paragraf din Capitolul I., Anexa nr. 5 a fost modificat de Punctul 10, Articolul I din ORDINUL nr. 3.781 din 22 decembrie 2017, publicat în MONITORUL OFICIAL nr. 1037 din 28 decembrie 2017 )
 
-> (la 18-05-2018, Primul paragraf al Punctului 3, Capitolul II. , Anexa nr. 5 a fost modificat de Punctul 7, Articolul I din ORDINUL nr. 1.203 din 10 mai 2018, publicat în MONITORUL OFICIAL nr. 424 din 18 mai 2018 )
+> (la 02-02-2024, Primul paragraf al Punctului 3, Capitolul II. , Anexa nr. 5 a fost modificat de Punctul 5., Articolul I din ORDINUL nr. 172 din 31 ianuarie 2024, publicat în MONITORUL OFICIAL nr. 100 din 2 februarie 2024 )
