@@ -2,14 +2,14 @@
 code: "opanaf-179-2022"
 title: "Ordinul privind formularele 205 și 207"
 act: "OPANAF nr. 179/2022"
-consolidation: "2023-01-17"
-document_id: 263576
-source: "https://legislatie.just.ro/Public/DetaliiDocument/263576"
+consolidation: "2024-02-02"
+document_id: 278616
+source: "https://legislatie.just.ro/Public/DetaliiDocument/278616"
 ---
 
 # Ordinul privind formularele 205 și 207
 
-OPANAF nr. 179/2022, consolidated form in force from 2023-01-17. Source: https://legislatie.just.ro/Public/DetaliiDocument/263576
+OPANAF nr. 179/2022, consolidated form in force from 2024-02-02. Source: https://legislatie.just.ro/Public/DetaliiDocument/278616
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
