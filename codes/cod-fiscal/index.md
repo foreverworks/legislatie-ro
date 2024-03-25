@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2024-03-08"
-document_id: 279234
-source: "https://legislatie.just.ro/Public/DetaliiDocument/279234"
+consolidation: "2024-03-25"
+document_id: 280223
+source: "https://legislatie.just.ro/Public/DetaliiDocument/280223"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2024-03-08. Source: https://legislatie.just.ro/Public/DetaliiDocument/279234
+Legea nr. 227/2015, consolidated form in force from 2024-03-25. Source: https://legislatie.just.ro/Public/DetaliiDocument/280223
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -222,6 +222,7 @@ Legea nr. 227/2015, consolidated form in force from 2024-03-08. Source: https://
 - [Articolul 157^2 - Baza anuală de calcul al contribuției de asigurări sociale de sănătate datorată pentru venituri asimilate salariilor pentru activitatea desfășurată în străinătate](art-157_2.md)
 - [Articolul 157^3 - Baza lunară de calcul al contribuției de asigurări sociale de sănătate datorate pentru persoanele fizice care realizează veniturile prevăzute la art. 155 alin. (1) lit. a^1)](art-157_3.md)
 - [Articolul 157^4 - Baza lunară de calcul al contribuției de asigurări sociale de sănătate datorate pentru persoanele fizice prevăzute la art. 153 alin. (1) lit. f^4) și f^5)](art-157_4.md)
+- [Articolul 157^5 - Baza lunară de calcul al contribuției de asigurări sociale de sănătate datorate de persoanele fizice prevăzute la art. 153 alin. (1) lit. f^6)](art-157_5.md)
 - [Articolul 158](art-158.md)
 - [Articolul 159](art-159.md)
 - [Articolul 160](art-160.md)
