@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "47"
 path: ["Titlul III"]
-since: "2024-01-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269877"
+since: "2024-03-29"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/280296"
 ---
 
 # Articolul 47 - Definiția microîntreprinderii
@@ -19,7 +19,11 @@ f) a realizat venituri, altele decât cele din consultanță și/sau management,
 g) are cel puțin un salariat, cu excepția situației prevăzute la art. 48 alin. (3);
 h) are asociați/acționari care dețin, în mod direct sau indirect, peste 25% din valoarea/numărul titlurilor de participare sau al drepturilor de vot și este singura persoană juridică stabilită de către asociați/acționari să aplice prevederile prezentului titlu;
 i) a depus în termen situațiile financiare anuale, dacă are această obligație potrivit legii.
-(1^1) În aplicarea prevederilor alin. (1) lit. c) limita privind veniturile realizate se verifică luând în calcul veniturile realizate de persoana juridică română, cumulate cu veniturile întreprinderilor legate cu aceasta, astfel cum sunt definite potrivit prevederilor Legii nr. 346/2004 privind stimularea înființării și dezvoltării întreprinderilor mici și mijlocii, cu modificările și completările ulterioare.
+(1^1) În aplicarea prevederilor alin. (1) lit. c) limita privind veniturile realizate se verifică luând în calcul veniturile realizate de persoana juridică română, cumulate cu veniturile întreprinderilor legate cu aceasta, iar elementele care se iau în calcul sunt cele care constituie baza impozabilă prevăzută la art. 53. În sensul prezentului titlu, persoana juridică română este legată cu o altă persoană dacă există oricare dintre următoarele raporturi:
+a) persoana juridică română care verifică condiția deține la o altă persoană juridică română, direct și/sau indirect, peste 25% din valoarea/numărul titlurilor de participare sau al drepturilor de vot, sau aceasta are dreptul de a numi sau de a revoca administratorul/majoritatea membrilor consiliului de administrație, de conducere ori de supraveghere al acelei alte persoane juridice române;
+b) persoana juridică română care verifică condiția este deținută de o altă persoană juridică română, direct și/sau indirect, cu peste 25% din valoarea/numărul titlurilor de participare sau al drepturilor de vot, sau, la persoana juridică română care verifică condiția, această altă persoană juridică română are dreptul de a numi sau de a revoca administratorul/majoritatea membrilor consiliului de administrație, de conducere ori de supraveghere;
+c) persoana juridică română care verifică condiția este legată cu o altă persoană juridică română dacă o persoană deține, în mod direct și/sau indirect, peste 25% din valoarea/numărul titlurilor de participare sau al drepturilor de vot, sau are dreptul de a numi sau de a revoca administratorul/majoritatea membrilor consiliului de administrație, de conducere ori de supraveghere atât la prima persoană juridică, cât și la cea de-a doua persoană juridică. În situația în care persoana care deține titlurile de participare/drepturile de vot sau de numire/revocare este o persoană juridică română, persoana juridică română care verifică condiția cumulează și veniturile acestei persoane;
+d) persoana juridică română care verifică condiția dacă are unul sau mai mulți acționari/asociați care dețin, direct și/sau indirect, peste 25% din valoarea/numărul titlurilor de participare sau al drepturilor de vot ale acestei persoane juridice române, acționari/asociați care desfășoară și activitate economică prin intermediul unei persoane fizice autorizate/întreprinderi individuale/întreprinderi familiale/altei forme de organizare a unei activități economice, fără personalitate juridică, autorizată potrivit legilor în vigoare. În această situație, veniturile înregistrate potrivit reglementărilor contabile aplicabile sau norma anuală de venit, stabilită/ajustată/redusă, potrivit prevederilor titlului IV, ale/a persoanei fizice autorizate/ întreprinderii individuale/întreprinderii familiale/altei forme de organizare a unei activități economice fără personalitate juridică, autorizată potrivit legilor în vigoare, se cumulează cu cele realizate de persoana juridică română/alte întreprinderi legate.
 (2) Abrogat.
 (3) Nu intră sub incidența prezentului titlu următoarele persoane juridice române:
 a) Fondul de garantare a depozitelor în sistemul bancar, constituit potrivit legii;
@@ -55,7 +59,9 @@ i) persoana juridică română care desfășoară activități de explorare, dez
 
 > Conform literei a), Articolul LXXVIII, Capitolul IV din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la data de 1 ianuarie 2024 se abrogă prevederile art. VI alin. (2) din Ordonanța Guvernului nr. 16/2022 pentru modificarea și completarea Legii nr. 227/2015 privind Codul fiscal, abrogarea unor acte normative și alte măsuri financiar-fiscale, publicată în Monitorul Oficial al României, Partea I, nr. 716 din 15 iulie 2022, aprobată cu modificări și completări prin Legea nr. 370/2022, cu modificările ulterioare.
 
-> (la 01-01-2024, Articolul 47, Titlul III a fost completat de Punctul 30., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
+> (la 29-03-2024, Alineatul (1^1) , Articolul 47 , Titlul III a fost modificat de Punctul 3. , Articolul XXV din ORDONANȚA DE URGENȚĂ nr. 31 din 28 martie 2024, publicată în MONITORUL OFICIAL nr. 274 din 29 martie 2024 )
+
+> Potrivit alin. (3) al art. XXVI din ORDONANȚA DE URGENȚĂ nr. 31 din 28 martie 2024, publicată în MONITORUL OFICIAL nr. 274 din 29 martie 2024, prevederile art. XXV pct. 3 si 4 se aplică pentru verificarea condiției de la art. 47 alin. (1) lit. c) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, inclusiv pentru încadrarea ca microîntreprindere în anul fiscal 2024.
 
 > (la 01-01-2024, Alineatul (2), Articolul 47, Titlul III a fost abrogat de Punctul 31., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
@@ -76,3 +82,6 @@ i) persoana juridică română care desfășoară activități de explorare, dez
 > (la 01-01-2024, Alineatul (6), Alineatul (3), Articolul 47, Titlul III a fost abrogat de Punctul 34., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > (la 01-01-2023, Articolul 47 din Titlul III a fost completat de Punctul 3, Articolul I din LEGEA nr. 370 din 20 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1228 din 20 decembrie 2022, coroborat cu articolul I^1 și articolul IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
+
+> Reproducem mai jos prevederile alin. (2) al art. XLV din ORDONANȚA DE URGENȚĂ nr. 31 din 28 martie 2024, publicată în MONITORUL OFICIAL nr. 274 din 29 martie 2024:
+> (2) Contribuabilii care au comunicat organelor fiscale competente aplicarea sistemului de impunere pe veniturile microîntreprinderilor, respectiv ieșirea din sistemul de impunere pe veniturile microîntreprinderilor, până la data intrării în vigoare a prevederilor prezentei ordonanțe de urgentă, depun, după caz, o nouă declarație de mențiuni pentru încadrarea în condițiile prevăzute la art. 47 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare.

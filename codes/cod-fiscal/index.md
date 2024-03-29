@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2024-03-25"
-document_id: 280223
-source: "https://legislatie.just.ro/Public/DetaliiDocument/280223"
+consolidation: "2024-03-29"
+document_id: 280296
+source: "https://legislatie.just.ro/Public/DetaliiDocument/280296"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2024-03-25. Source: https://legislatie.just.ro/Public/DetaliiDocument/280223
+Legea nr. 227/2015, consolidated form in force from 2024-03-29. Source: https://legislatie.just.ro/Public/DetaliiDocument/280296
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -559,6 +559,7 @@ Legea nr. 227/2015, consolidated form in force from 2024-03-25. Source: https://
 - [Articolul 442 - Nivelul și calculul accizelor](art-442.md)
 - [Articolul 443 - Scutiri](art-443.md)
 - [Articolul 444 - Plătitori de accize](art-444.md)
+- [Articolul 444^1 - Marcarea produselor care conțin tutun, destinate inhalării fără ardere, prevăzute la art. 439 alin. (2) lit. a)](art-444_1.md)
 - [Articolul 445 - Obligațiile plătitorilor](art-445.md)
 - [Articolul 446 - Declarațiile de accize](art-446.md)
 - [Articolul 447 - Termenul de plată a accizelor la bugetul de stat](art-447.md)

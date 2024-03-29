@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "52"
 path: ["Titlul III"]
-since: "2024-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
+since: "2024-03-29"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/280296"
 ---
 
 # Articolul 52 - Reguli de ieșire din sistemul de impunere pe veniturile microîntreprinderilor în cursul anului
@@ -15,6 +15,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
 (4) Microîntreprinderile care în cursul unui trimestru încep să desfășoare activități dintre cele prevăzute de art. 47 alin. (3) lit. f)-i) datorează impozit pe profit începând cu trimestrul respectiv.
 (5) Limitele fiscale prevăzute la art. 51 alin. (1), (4^1) și (4^2), precum și alin. (1) al prezentului articol se verifică pe baza veniturilor înregistrate cumulat de la începutul anului fiscal. Cursul de schimb pentru determinarea echivalentului în euro este cel valabil la închiderea exercițiului financiar precedent.
 (5^1) În cazul microîntreprinderii care, în cursul anului, se găsește în situația prevăzută la art. 47 alin. (1^1), suplimentar față de regulile prevăzute la alin. (5), limita fiscală privitoare la plafonul de 500.000 euro, prevăzută la alin. (1), se verifică luând în calcul veniturile acesteia cumulate cu veniturile întreprinderilor legate.
+(5^2) În aplicarea prevederilor alin. (5^1), împreună cu veniturile întreprinderilor legate cu microîntreprinderea care se găsește în situația prevăzută la art. 47 alin. (1^1) lit. d) se cumulează și o pătrime din norma anuală de venit stabilită/ajustată/redusă pentru anul fiscal curent a persoanelor fizice autorizate/întreprinderilor individuale/întreprinderilor familiale/altor forme de organizare a unei activități economice fără personalitate juridică, autorizate potrivit legilor în vigoare, care datorează impozit pe baza normei anuale de venit, potrivit prevederilor titlului IV.
 (6) Calculul și plata impozitului pe profit de către microîntreprinderile care se încadrează în prevederile alin. (1), (2), (4) și (7) se efectuează luând în considerare veniturile și cheltuielile realizate începând cu trimestrul respectiv.
 (7) În situația în care, în cursul anului fiscal, oricare dintre asociații/acționarii unei microîntreprinderi deține, în mod direct sau indirect, peste 25% din valoarea/numărul titlurilor de participare sau al drepturilor de vot și la alte microîntreprinderi, asociații/acționarii trebuie să stabilească microîntreprinderea/ microîntreprinderile care iese/ies de sub incidența prezentului titlu și care urmează să aplice prevederile titlului II începând cu trimestrul în care se înregistrează situația respectivă, astfel încât condiția de deținere a unei singure microîntreprinderi să fie îndeplinită. Ieșirea din sistemul de impunere pe veniturile microîntreprinderilor se comunică organului fiscal competent, potrivit prevederilor Legii nr. 207/2015, cu modificările și completările ulterioare.
 
@@ -25,6 +26,10 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
 > (la 01-01-2024, Alineatul (5), Articolul 52, Titlul III a fost modificat de Punctul 5., Articolul III, Capitolul II din LEGEA nr. 296 din 26 octombrie 2023, publicată în MONITORUL OFICIAL nr. 977 din 27 octombrie 2023 )
 
 > (la 01-01-2024, Articolul 52, Titlul III a fost completat de Punctul 39., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
+
+> (la 29-03-2024, Articolul 52 , Titlul III a fost completat de Punctul 4. , Articolul XXV din ORDONANȚA DE URGENȚĂ nr. 31 din 28 martie 2024, publicată în MONITORUL OFICIAL nr. 274 din 29 martie 2024 )
+
+> Potrivit alin. (3) al art. XXVI din ORDONANȚA DE URGENȚĂ nr. 31 din 28 martie 2024, publicată în MONITORUL OFICIAL nr. 274 din 29 martie 2024, prevederile art. XXV pct. 3 si 4 se aplică pentru verificarea condiției de la art. 47 alin. (1) lit. c) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, inclusiv pentru încadrarea ca microîntreprindere în anul fiscal 2024.
 
 > (la 01-01-2024, Alineatul (7), Articolul 52, Titlul III a fost modificat de Punctul 40., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
