@@ -2,14 +2,14 @@
 code: "cod-administrativ"
 title: "Codul administrativ"
 act: "OUG nr. 57/2019"
-consolidation: "2024-03-25"
-document_id: 280226
-source: "https://legislatie.just.ro/Public/DetaliiDocument/280226"
+consolidation: "2024-03-29"
+document_id: 280327
+source: "https://legislatie.just.ro/Public/DetaliiDocument/280327"
 ---
 
 # Codul administrativ
 
-OUG nr. 57/2019, consolidated form in force from 2024-03-25. Source: https://legislatie.just.ro/Public/DetaliiDocument/280226
+OUG nr. 57/2019, consolidated form in force from 2024-03-29. Source: https://legislatie.just.ro/Public/DetaliiDocument/280327
 
 - [Articolul 1 - Obiectul de reglementare](art-1.md)
 - [Articolul 2 - Autoritățile administrației publice centrale](art-2.md)
@@ -73,7 +73,7 @@ OUG nr. 57/2019, consolidated form in force from 2024-03-25. Source: https://leg
 - [Articolul 60 - Regimul incompatibilităților și al conflictului de interese aplicabil funcției de secretar de stat și subsecretar de stat](art-60.md)
 - [Articolul 61 - Secretarul general al ministerului și secretarii generali adjuncți](art-61.md)
 - [Articolul 62 - Înființarea și desființarea ministerelor](art-62.md)
-- [Articolul 63 - Organizarea ministerelor](art-63.md)
+- [Articolul 63](art-63.md)
 - [Articolul 64 - Organizarea activității ministerelor în străinătate](art-64.md)
 - [Articolul 65 - Colegiul ministerului](art-65.md)
 - [Articolul 66 - Personalul ministerului](art-66.md)
