@@ -3,13 +3,13 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 1"
 path: []
-since: "2024-02-02"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/278615"
+since: "2024-04-22"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/280984"
 ---
 
 # Anexa nr. 1
 
-*) Anexa nr. 1 este reprodusă în facsimil.
+
 
 ## Note
 

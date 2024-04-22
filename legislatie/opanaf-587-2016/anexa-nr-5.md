@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 5"
 path: []
-since: "2024-02-02"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/278615"
+since: "2024-04-22"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/280984"
 ---
 
 # Anexa nr. 5
@@ -21,6 +21,7 @@ b) situația în care prin hotărâri judecătorești definitive s-au stabilit �
 În situația în care contribuabilul/plătitorul depune declarația după anularea rezervei verificării ulterioare, se bifează rubrica "Declarație depusă după anularea rezervei verificării ulterioare" și se completează temeiul legal pentru corectarea creanței fiscale, în rubrica prevăzută în acest scop.
 În situația îndeplinirii de către succesorii persoanelor/entităților care și-au încetat existența a obligațiilor fiscale aferente perioadei în care persoana/entitatea a avut calitatea de subiect de drept fiscal, se bifează rubrica ”Declarație depusă potrivit art. 90 alin. (4) din Legea nr. 207/2015 privind Codul de procedură fiscală” și se completează codul de identificare fiscală al succesorului. De asemenea, la secțiunea ”Date de identificare a contribuabilului/plătitorului”, la rubrica ”Cod de identificare fiscală” se înscrie codul de identificare fiscală al entității care și-a încetat existența.
 Rubrica «Declarație depusă potrivit art. 9 din anexa nr. 6 la Ordonanța de urgență a Guvernului nr. 27/2022» se bifează în situația în care producătorii de energie electrică/entitățile agregate depun declarația la 15 zile de la publicarea de către OPCOM a prețurilor finale aferente pieței de echilibrare pentru luna de decontare, potrivit art. 9 din anexa nr. 6 la Ordonanța de urgență a Guvernului nr. 27/2022 privind măsurile aplicabile clienților finali din piața de energie electrică și gaze naturale în perioada 1 aprilie 2022-31 martie 2023, precum și pentru modificarea și completarea unor acte normative din domeniul energiei, aprobată cu modificări și completări prin Legea nr. 206/2022, cu modificările și completările ulterioare.
+Căsuța «Declarație rectificativă ca urmare a unei notificări de conformare» se bifează în situația în care rectificarea datelor declarate anterior se efectuează ca urmare a unei notificări de conformare, în condițiile Legii nr. 207/2015 privind Codul de procedură fiscală, cu modificările și completările ulterioare.
 Declarația rectificativă se depune la organul fiscal în a cărui evidență fiscală contribuabilul este înregistrat ca plătitor de impozite și taxe.
 Declarația privind obligațiile de plată la bugetul de stat se completează cu ajutorul programului de asistență.
 Declarația rectificativă se depune prin mijloace electronice de transmitere la distanță, în conformitate cu prevederile legale în vigoare.
@@ -45,6 +46,8 @@ Rândurile 1-4 se completează după caz, înscriindu-se suma corectă reprezent
 > (la 13-10-2017, Capitolul I din Anexa nr. 5 a fost completat de Punctul 4, Articolul I din ORDINUL nr. 2.935 din 11 octombrie 2017, publicat în MONITORUL OFICIAL nr. 812 din 13 octombrie 2017 )
 
 > (la 20-01-2023, Al șaselea paragraf al Capitolului I. din Anexa nr. 5 a fost modificat de Punctul 2, Articolul I din ORDINUL nr. 59 din 20 ianuarie 2023, publicat în MONITORUL OFICIAL nr. 59 din 20 ianuarie 2023 )
+
+> (la 22-04-2024, Capitolul I. , Anexa nr. 5 a fost completat de Punctul 2. , Articolul VII din ORDINUL nr. 779 din 15 aprilie 2024, publicat în MONITORUL OFICIAL nr. 374 din 22 aprilie 2024 )
 
 > (la 28-12-2017, Ultimul paragraf din Capitolul I., Anexa nr. 5 a fost modificat de Punctul 10, Articolul I din ORDINUL nr. 3.781 din 22 decembrie 2017, publicat în MONITORUL OFICIAL nr. 1037 din 28 decembrie 2017 )
 
