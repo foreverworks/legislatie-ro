@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "21"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 9-a"]
-since: "2023-03-06"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/265014"
+since: "2024-04-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/282122"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 9-a, punctul 21
@@ -39,12 +39,13 @@ c) produse energetice.
 (25) Micul producător de vinuri aflat în cazul prevăzut la alin. (23), precum și destinatarul din România prevăzut la alin. (24), au obligația să prezinte autorității vamale teritoriale o declarație centralizatoare, conform modelului prezentat în anexa nr. 9, care face parte integrantă din prezentele norme metodologice, semestrial, până pe data de 15 inclusiv a lunii imediat următoare unui semestru calendaristic.
 (26) Nerespectarea prevederilor alin. (23)-(25) atrage aplicarea de sancțiuni potrivit prevederilor din Codul fiscal.
 (27) Antrepozitele fiscale autorizate pentru producția de produse energetice, inclusiv pentru producția de bio-ETBE (bio etil terț butil eter), bio-TAEE (bio terț amil etil eter) și/sau alte produse de aceeași natură realizate pe bază de bioetanol, pot primi în regim suspensiv de accize bioetanol pentru prelucrare în vederea obținerii de bio-ETBE, bio-TAEE și/sau alte produse de aceeași natură realizate pe bază de bioetanol ori în vederea amestecului cu benzină.
-(28) Bioetanolul reprezintă alcoolul etilic realizat în antrepozitele fiscale de producție a alcoolului etilic și care este destinat utilizării în producția de produse energetice și în alte industrii, cu excepția industriei alimentare.
+(28) Prin excepție de la prevederile alin. (1), bioetanolul reprezintă alcoolul etilic care poate fi realizat atât în antrepozitele fiscale de producție a alcoolului etilic, cât și în antrepozitele fiscale de producție a produselor energetice autorizate să producă bioetanol și care este destinat utilizării în producția de produse energetice și în alte industrii, cu excepția industriei alimentare.
 (29) În aplicarea prevederilor alin. (27) și (28), la solicitarea antrepozitarului autorizat, autorizația de antrepozit fiscal se completează în mod corespunzător, după cum urmează:
 a) pentru producția de alcool etilic, cu producție de bioetanol;
 b) pentru producția de produse energetice, cu:
-(i) producție de bio-ETBE, bio-TAEE și/sau alte produse de aceeași natură realizate pe bază de bioetanol; și/sau
+(i) producție de bio-ETBE, bio-TAEE și/sau alte produse de aceeași natură realizate pe bază de bioetanol;
 (ii) depozitare de bioetanol denaturat potrivit pct. 78 alin. (3) lit. b) și bioetanol nedenaturat, în vederea prelucrării sau a amestecului cu benzină.
+(iii) producție de bioetanol.
 (30) În afara antrepozitului fiscal pot fi deținute numai produsele accizabile pentru care acciza a fost înregistrată ca obligație de plată, iar prin circuitul economic se poate stabili de către autoritățile competente cu atribuții de control că produsele provin de la un antrepozitar autorizat, de la un destinatar înregistrat, de la un importator sau un importator autorizat, după caz.
 (31) Atunci când pentru produsele accizabile deținute în afara antrepozitului fiscal nu se poate stabili că acciza a fost înregistrată ca obligație de plată, intervine exigibilitatea accizei, obligația de plată revenind persoanei care nu poate justifica proveniența legală a produselor.
 (32) Producția de arome alimentare, extracte și concentrate alcoolice care au o concentrație alcoolică ce depășește 1,2% în volum și care utilizează ca materie primă alcool etilic pentru care accizele nu au fost percepute, intră sub incidența regimului de antrepozitare. În acest caz, sistemul informatizat se aplică numai pentru deplasările de astfel de produse pe teritoriul național. În cazul deplasării intracomunitare din România în alt stat membru de astfel de produse se aplică prevederile legislației statului membru de destinație.
@@ -70,3 +71,9 @@ b) pentru producția de produse energetice, cu:
 > (la 09-09-2022, Alineatul (10) din Punctul 21. , Subsectiunea 1 , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 28, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
 > (la 25-05-2018, Alineatul (18) din Punctul 21. , Subsectiunea 1 , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 99, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
+
+> (la 30-04-2024, Alineatul (28), Punctul 21, Subsectiunea 1 , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 6. , Litera B. , ARTICOLUL UNIC din HOTĂRÂREA nr. 451 din 30 aprilie 2024, publicată în MONITORUL OFICIAL nr. 410 din 30 aprilie 2024 )
+
+> (la 30-04-2024, Subpunctul (i) , Litera b) , Alineatul (29), Punctul 21, Subsectiunea 1 , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 7. , Litera B. , ARTICOLUL UNIC din HOTĂRÂREA nr. 451 din 30 aprilie 2024, publicată în MONITORUL OFICIAL nr. 410 din 30 aprilie 2024 )
+
+> (la 30-04-2024, Litera b) , Alineatul (29), Punctul 21, Subsectiunea 1 , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost completată de Punctul 8. , Litera B. , ARTICOLUL UNIC din HOTĂRÂREA nr. 451 din 30 aprilie 2024, publicată în MONITORUL OFICIAL nr. 410 din 30 aprilie 2024 )

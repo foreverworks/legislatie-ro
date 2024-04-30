@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "8"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 3-a"]
-since: "2023-03-06"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/265014"
+since: "2024-04-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/282122"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 3-a, punctul 8
@@ -42,6 +42,7 @@ r) pentru producția de produse energetice, exceptând producția de GPL, între
 s) pentru producția de produse energetice, exceptând producția de GPL, peste 40.000 tone - 9.476.027 lei;
 ș) pentru producția de GPL - 47.380 lei;
 t) pentru producția exclusivă de biocombustibili și biocarburanți - 23.690 lei.
+(9^1) În aplicarea alin. (9), pentru antrepozitarii autorizați care produc bioetanol în cadrul antrepozitului de producție de produse energetice garanția minimă se determină prin însumarea garanției minime prevăzută pentru fiecare grupă de produse în parte.
 (10) În aplicarea alin. (9), antrepozitarii autorizați care produc mai multe tipuri de produse accizabile au obligația de a constitui garanția minimă corespunzătoare acelui tip de produs accizabil pentru care, potrivit alin. (9), este prevăzut, respectiv calculat cuantumul cel mai mare.
 (11) Cuantumul garanției constituite de antrepozitarii autorizați pentru depozitarea produselor accizabile nu poate fi mai mic de 6% din contravaloarea accizelor aferente limitelor trimestriale prevăzute la pct. 30 alin. (8), raportate la nivelul unui an.
 (12) În aplicarea alin. (11), antrepozitarii autorizați care depozitează mai multe tipuri de produse accizabile au obligația de a constitui garanția corespunzătoare acelui tip de produs accizabil pentru care este prevăzut, respectiv calculat cuantumul cel mai mare.
@@ -51,7 +52,7 @@ a) pentru alcool etilic și băuturi alcoolice - 9.476.027 lei;
 b) pentru tutun prelucrat - 47.380.137 lei;
 c) pentru produse energetice - 71.070.206 lei.
 (15) În cazul antrepozitarului autorizat pentru producție de biodiesel, destinat utilizării în producția de produse energetice, valoarea accizelor care constituie baza de calcul pentru stabilirea garanției se determină prin aplicarea nivelului accizelor prevăzut pentru motorină.
-(16) În cazul antrepozitarului autorizat exclusiv pentru producție de bioetanol, destinat utilizării în producția de produse energetice, valoarea accizelor care constituie baza de calcul pentru stabilirea garanției se determină prin aplicarea nivelului accizelor prevăzut pentru benzina fără plumb, cu condiția denaturării acestui produs potrivit pct. 78 alin. (3) lit. b), în caz contrar fiind aplicabil nivelul accizelor prevăzut pentru alcoolul etilic.
+(16) În cazul antrepozitarului autorizat pentru producția de bioetanol destinat utilizării în producția de produse energetice, valoarea accizelor care constituie baza de calcul pentru stabilirea garanției se determină prin aplicarea nivelului accizelor prevăzut pentru benzina fără plumb, cu condiția denaturării acestui produs potrivit pct. 78 alin. (3) lit. b), în caz contrar fiind aplicabil nivelul accizelor prevăzut pentru alcoolul etilic.
 (17) Expeditorul înregistrat are obligația de a constitui o garanție al cărei nivel corespunde unei cote de 6% din contravaloarea accizelor aferente produselor accizabile expediate în regim suspensiv de accize, estimate la nivelul unui an.
 (18) În aplicarea alin. (17), pentru produsele energetice prevăzute la art. 355 alin. (2) din Codul fiscal, altele decât cele prevăzute la art. 355 alin. (3) din Codul fiscal, nivelul garanției se determină pe baza nivelului accizelor aferent motorinei.
 (19) În aplicarea prevederilor art. 348 alin. (7) din Codul fiscal, antrepozitarul autorizat care deține și calitatea de expeditor înregistrat trebuie să constituie garanția atât în calitate de antrepozitar autorizat, cât și în calitate de expeditor înregistrat, numai pentru produsele accizabile pe care le deplasează în regim suspensiv de accize către alte locații decât antrepozitele fiscale proprii.
@@ -97,6 +98,10 @@ b) cu 75%, în situația în care în ultimii 3 ani consecutivi de activitate pe
 > (la 16-10-2020, Alineatul (9) din Punctul 8. , Subsectiunea a 3-a , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost completat de Punctul 26, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
 
 > (la 16-10-2020, Litera g) din Alineatul (9) , Punctul 8. , Subsectiunea a 3-a , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost modificată de Punctul 27, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
+
+> (la 30-04-2024, Punctul 8. , Subsectiunea a 3-a , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost completat de Punctul 4. , Litera B. , ARTICOLUL UNIC din HOTĂRÂREA nr. 451 din 30 aprilie 2024, publicată în MONITORUL OFICIAL nr. 410 din 30 aprilie 2024 )
+
+> (la 30-04-2024, Alineatul (16) , Punctul 8. , Subsectiunea a 3-a , Sectiunea a 3-a , Capitolul I , Titlul VIII a fost modificat de Punctul 5. , Litera B. , ARTICOLUL UNIC din HOTĂRÂREA nr. 451 din 30 aprilie 2024, publicată în MONITORUL OFICIAL nr. 410 din 30 aprilie 2024 )
 
 > (la 21-03-2016, Alin. (30) al pct. 8 din titlul VIII din Codul fiscal a fost modificat de pct. 2 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
 

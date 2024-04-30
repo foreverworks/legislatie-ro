@@ -2,14 +2,14 @@
 code: "norme-cod-fiscal"
 title: "Normele metodologice de aplicare a Codului fiscal"
 act: "HG nr. 1/2016"
-consolidation: "2024-01-01"
-document_id: 269741
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269741"
+consolidation: "2024-04-30"
+document_id: 282122
+source: "https://legislatie.just.ro/Public/DetaliiDocument/282122"
 ---
 
 # Normele metodologice de aplicare a Codului fiscal
 
-HG nr. 1/2016, consolidated form in force from 2024-01-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/269741
+HG nr. 1/2016, consolidated form in force from 2024-04-30. Source: https://legislatie.just.ro/Public/DetaliiDocument/282122
 
 - [Titlul I, Capitolul I, Secțiunea 1, punctul 1](pct-titlul-i-capitolul-i-sectiunea-1-1.md)
 - [Titlul I, Capitolul I, Secțiunea a 2-a, punctul 2](pct-titlul-i-capitolul-i-sectiunea-a-2-a-2.md)
@@ -485,6 +485,7 @@ HG nr. 1/2016, consolidated form in force from 2024-01-01. Source: https://legis
 - [Titlul VIII, Capitolul II, Secțiunea a 3-a, punctul 170](pct-titlul-viii-capitolul-ii-sectiunea-a-3-a-170.md)
 - [Titlul VIII, Capitolul II, Secțiunea a 3-a, punctul 170^1](pct-titlul-viii-capitolul-ii-sectiunea-a-3-a-170_1.md)
 - [Titlul VIII, Capitolul II, Secțiunea a 3-a, punctul 170^2](pct-titlul-viii-capitolul-ii-sectiunea-a-3-a-170_2.md)
+- [Titlul VIII, Capitolul II, Secțiunea a 3-a, punctul 170^3](pct-titlul-viii-capitolul-ii-sectiunea-a-3-a-170_3.md)
 - [Titlul VIII, Capitolul III, Secțiunea 1, punctul 171](pct-titlul-viii-capitolul-iii-sectiunea-1-171.md)
 - [Titlul VIII, Capitolul III, Secțiunea a 2-a, punctul 172](pct-titlul-viii-capitolul-iii-sectiunea-a-2-a-172.md)
 - [Titlul VIII, Capitolul III, Secțiunea a 3-a, punctul 173](pct-titlul-viii-capitolul-iii-sectiunea-a-3-a-173.md)
@@ -711,8 +712,8 @@ HG nr. 1/2016, consolidated form in force from 2024-01-01. Source: https://legis
 - [Anexa nr. 30 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-30.md)
 - [Anexa nr. 31 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-31.md)
 - [Anexa nr. 32 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-32.md)
-- [Anexa nr. 33 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-33.md)
-- [Anexa nr. 34 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-34.md)
+- [Anexa nr. 33](anexa-nr-33.md)
+- [Anexa nr. 34](anexa-nr-34.md)
 - [Anexa nr. 35 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-35.md)
 - [Anexa nr. 36 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-36.md)
 - [Anexa nr. 37](anexa-nr-37.md)

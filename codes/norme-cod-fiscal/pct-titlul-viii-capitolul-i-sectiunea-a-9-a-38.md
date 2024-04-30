@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "38"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 9-a"]
-since: "2022-09-09"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
+since: "2024-04-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/282122"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 9-a, punctul 38
@@ -35,8 +35,11 @@ d) dacă timpul de remediere a contoarelor depășește 24 de ore, se întrerupe
 (15) Reluarea activității în antrepozitul fiscal se face în baza unei declarații de remediere a defecțiunii, întocmită de antrepozitarul autorizat și vizată de reprezentantul autorității vamale teritoriale, însoțită, după caz, de un aviz eliberat de specialistul autorizat de către Biroul Român de Metrologie Legală pentru activități de reparații ale mijloacelor de măsurare care a efectuat remedierea. Reprezentantul autorității vamale teritoriale va proceda la sigilarea întregului flux tehnologic.
 (16) Toți antrepozitarii autorizați trebuie să dețină un sistem computerizat de evidență a produselor accizabile aflate în antrepozite, a celor intrate sau ieșite, a celor pierdute prin deteriorare, spargere, furt, precum și a accizelor aferente acestor categorii de produse.
 (17) În cazul antrepozitelor fiscale autorizate pentru producția de alcool etilic și distilate, sistemul computerizat trebuie să asigure și evidența materiilor prime introduse în fabricație, precum și a semifabricatelor aflate pe linia de fabricație. Cantitățile de alcool și de distilate obținute se evidențiază în hectolitri de alcool pur, conform definiției de la art. 336 pct. 12 din Codul fiscal.
+(17^1) Antrepozitarii autorizați să producă bioetanol trebuie să respecte condițiile prevăzute la alin. (2), (3), (5)-(17).
 (18) Nu intră sub incidența prevederilor alin. (17) antrepozitele fiscale, mici distilerii, care utilizează pentru realizarea producției instalații tip alambic.
 
 ## Note
 
 > (la 09-09-2022, Alineatul (8), punctul 38 din Subsectiunea a 5-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 38, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
+
+> (la 30-04-2024, Punctul 38, Subsectiunea a 5-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost completat de Punctul 10. , Litera B. , ARTICOLUL UNIC din HOTĂRÂREA nr. 451 din 30 aprilie 2024, publicată în MONITORUL OFICIAL nr. 410 din 30 aprilie 2024 )

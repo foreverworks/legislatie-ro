@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "30"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 9-a"]
-since: "2022-09-09"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/258926"
+since: "2024-04-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/282122"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 9-a, punctul 30
@@ -52,6 +52,7 @@ j) antrepozitele fiscale autorizate în exclusivitate pentru a efectua operațiu
 (27) Locurile destinate producerii de produse energetice pentru care nivelul accizelor este exprimat în lei/tonă se dotează cu mijloace de măsurare a masei.
 (28) Media ponderată a nivelurilor accizelor materiilor prime se calculează în funcție de valoarea totală a accizelor aferente materiilor prime achiziționate și utilizate în vederea obținerii produsului finit, în funcție de consumurile specifice, împărțită la cantitatea totală de materii prime folosite. Media ponderată a nivelurilor accizelor materiilor prime achiziționate și utilizate se stabilește de operatorul economic pe baza datelor privind cantitățile de materii prime utilizate pentru obținerea unei cantități de produs finit echivalente unității de măsură în care este exprimat nivelul accizelor.
 (29) Media ponderată prevăzută la alin. (28) nu se calculează atunci când pentru realizarea produsului finit se utilizează numai materii prime care nu sunt supuse reglementărilor privind regimul accizelor armonizate.
+(30) Antrepozitarii autorizați să producă produse energetice și bioetanol în cadrul aceluiași antrepozit de producție trebuie să respecte atât condițiile pentru producția de produse energetice prevăzute la alin. (26) și (27), cât și condițiile pentru producția de alcool etilic prevăzute la alin. (12)-(14), (16), (17) și (20).
 
 ## Note
 
@@ -68,3 +69,5 @@ j) antrepozitele fiscale autorizate în exclusivitate pentru a efectua operațiu
 > (la 09-09-2022, Alineatul (23) din Punctul 30. , Subsectiunea a 3-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 30, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
 > (la 16-10-2020, Alineatul (24) din Punctul 30. , Subsectiunea a 3-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 34, Litera C, ARTICOL UNIC din HOTĂRÂREA nr. 864 din 14 octombrie 2020, publicată în MONITORUL OFICIAL nr. 956 din 16 octombrie 2020 )
+
+> (la 30-04-2024, Punctul 30. , Subsectiunea a 3-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost completat de Punctul 9. , Litera B. , ARTICOLUL UNIC din HOTĂRÂREA nr. 451 din 30 aprilie 2024, publicată în MONITORUL OFICIAL nr. 410 din 30 aprilie 2024 )
