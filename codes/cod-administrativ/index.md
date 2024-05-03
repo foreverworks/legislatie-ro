@@ -2,14 +2,14 @@
 code: "cod-administrativ"
 title: "Codul administrativ"
 act: "OUG nr. 57/2019"
-consolidation: "2024-04-16"
-document_id: 280906
-source: "https://legislatie.just.ro/Public/DetaliiDocument/280906"
+consolidation: "2024-05-03"
+document_id: 282104
+source: "https://legislatie.just.ro/Public/DetaliiDocument/282104"
 ---
 
 # Codul administrativ
 
-OUG nr. 57/2019, consolidated form in force from 2024-04-16. Source: https://legislatie.just.ro/Public/DetaliiDocument/280906
+OUG nr. 57/2019, consolidated form in force from 2024-05-03. Source: https://legislatie.just.ro/Public/DetaliiDocument/282104
 
 - [Articolul 1 - Obiectul de reglementare](art-1.md)
 - [Articolul 2 - Autoritățile administrației publice centrale](art-2.md)
@@ -336,6 +336,7 @@ OUG nr. 57/2019, consolidated form in force from 2024-04-16. Source: https://leg
 - [Articolul 313 - Conținutul documentației de atribuire](art-313.md)
 - [Articolul 314 - Licitația](art-314.md)
 - [Articolul 315 - Atribuirea directă](art-315.md)
+- [Articolul 315^1 - Subconcesionarea](art-315_1.md)
 - [Articolul 316 - Reguli privind oferta](art-316.md)
 - [Articolul 317 - Comisia de evaluare](art-317.md)
 - [Articolul 318 - Criteriile de atribuire a contractelor de concesiune de bunuri proprietate publică](art-318.md)
