@@ -2,14 +2,14 @@
 code: "cod-procedura-penala"
 title: "Codul de procedură penală"
 act: "Legea nr. 135/2010"
-consolidation: "2024-01-01"
-document_id: 269774
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269774"
+consolidation: "2024-05-10"
+document_id: 282151
+source: "https://legislatie.just.ro/Public/DetaliiDocument/282151"
 ---
 
 # Codul de procedură penală
 
-Legea nr. 135/2010, consolidated form in force from 2024-01-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/269774
+Legea nr. 135/2010, consolidated form in force from 2024-05-10. Source: https://legislatie.just.ro/Public/DetaliiDocument/282151
 
 - [Articolul 1 - Normele de procedură penală și scopul acestora](art-1.md)
 - [Articolul 2 - Legalitatea procesului penal](art-2.md)
@@ -613,7 +613,7 @@ Legea nr. 135/2010, consolidated form in force from 2024-01-01. Source: https://
 - [Articolul 565 - Publicarea hotărârii de condamnare](art-565.md)
 - [Articolul 566 - Obligarea la tratament medical](art-566.md)
 - [Articolul 567 - Obligațiile în legătură cu tratamentul medical](art-567.md)
-- [Articolul 568 - Înlocuirea sau încetarea obligării la tratament medical](art-568.md)
+- [Articolul 568 - Menținerea, înlocuirea sau încetarea obligării la tratament medical](art-568.md)
 - [Articolul 569 - Internarea medicală](art-569.md)
 - [Articolul 570 - Obligațiile în legătură cu internarea medicală](art-570.md)
 - [Articolul 571 - Menținerea, înlocuirea sau încetarea măsurii internării medicale](art-571.md)
