@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "annex"
 article: "Anexa nr. 2"
 path: ["Titlul VIII"]
-since: "2024-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
+since: "2024-06-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/282889"
 ---
 
 # Anexa nr. 2
@@ -17,7 +17,8 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
 | 3 | Produse destinate inhalării fără ardere, care conțin înlocuitori de tutun, cu sau fără nicotină | kg | 1.094,93 | 1.146,62 | 1.198,28 |
 | 4 | Băuturi nealcoolice cu zahăr adăugat pentru care nivelul total de zahăr este cuprins între 5 g-8 g/100 ml | hl | 40 | 40 | 40 |
 | 5 | Băuturi nealcoolice cu zahăr adăugat pentru care nivelul total de zahăr este peste 8 g/100 ml | hl | 60 | 60 | 60 |
+| 6 | Produse cu nicotină, care nu conțin tutun, destinate consumului pe cale orală | kg | 115 | 120,5 | 126 |
 
 ## Note
 
-> (la 01-01-2024, Anexa nr. 2, Titlul VIII a fost modificată de Punctul 64., Articolul III, Capitolul II din LEGEA nr. 296 din 26 octombrie 2023, publicată în MONITORUL OFICIAL nr. 977 din 27 octombrie 2023 )
+> (la 01-06-2024, Anexa nr. 2 , Titlul VIII a fost modificată de Punctul 5. , Articolul IV din ORDONANȚA DE URGENȚĂ nr. 43 din 30 aprilie 2024, publicată în MONITORUL OFICIAL nr. 409 din 30 aprilie 2024 )
