@@ -3,13 +3,13 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "170"
 path: ["Titlul VIII","Capitolul II","Secțiunea a 3-a"]
-since: "2024-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269741"
+since: "2024-06-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/282879"
 ---
 
 # Titlul VIII, Capitolul II, Secțiunea a 3-a, punctul 170
 
-(1) În aplicarea art. 444 alin. (3) din Codul fiscal, operatorul economic care produce, achiziționează din alte state membre ale Uniunii Europene sau importă produsele prevăzute la art. 439 alin. (2) lit. a)-c) din Codul fiscal trebuie să se autorizeze la autoritatea vamală teritorială.
+(1) În aplicarea art. 444 alin. (3) din Codul fiscal, operatorul economic care produce, achiziționează din alte state membre ale Uniunii Europene sau importă produsele prevăzute la art. 439 alin. (2) lit. a)-c) și f) din Codul fiscal trebuie să se autorizeze la autoritatea vamală teritorială.
 (2) Pentru obținerea autorizației prevăzute la alin. (1), operatorul economic depune o cerere, potrivit modelului din anexa nr. 45, care face parte integrantă din prezentele norme metodologice, însoțită de documentele prevăzute în aceasta.
 (3) Autoritatea vamală teritorială poate să solicite operatorului economic solicitant al autorizației orice informație și documente pe care le consideră necesare, după caz, cu privire la:
 a) identitatea operatorului economic;
@@ -36,7 +36,7 @@ c) dacă modificările intervenite se referă la tipul produselor supuse accizel
 
 ## Note
 
-> (la 01-01-2024, Alineatul (1), Punctul 170., Sectiunea a 3-a, Capitolul II, Titlul VIII a fost modificat de Punctul 6., Litera C., Articolul I din HOTĂRÂREA nr. 1.336 din 29 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1196 din 29 decembrie 2023 )
+> (la 01-06-2024, Alineatul (1) , Punctul 170. , Sectiunea a 3-a , Capitolul II , Titlul VIII a fost modificat de Punctul 1. , Litera B. , Articolul I din HOTĂRÂREA nr. 571 din 30 mai 2024, publicată în MONITORUL OFICIAL nr. 504 din 30 mai 2024 )
 
 > (la 06-03-2023, Alineatul (4) din Punctul 170. , Sectiunea a 3-a , Capitolul II , Titlul VIII a fost modificat de Punctul 51, Articolul I din HOTĂRÂREA nr. 181 din 1 martie 2023, publicată în MONITORUL OFICIAL nr. 187 din 06 martie 2023 )
 
