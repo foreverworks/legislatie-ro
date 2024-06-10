@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "314"
 path: ["Capitolul 4","Secțiunea 4.6"]
-since: "2023-01-06"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/263471"
+since: "2024-06-10"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/283559"
 ---
 
 # Capitolul 4, Secțiunea 4.6, punctul 314
@@ -83,12 +83,13 @@ b) poate fi făcută o estimare certă a obligației.
 (6) În situația prevăzută la alin. (5), dacă tranzacția din cadrul grupului presupune angajamente de rambursare prin care entitatea plătește pentru instrumentele de capitaluri proprii acordate angajaților, aceasta contabilizează acordarea instrumentelor de capitaluri proprii în mod distinct de angajamentul de rambursare din cadrul grupului.
 340. - (1) Contabilitatea decontărilor privind contribuțiile sociale cuprinde obligațiile pentru contribuția la asigurări sociale, contribuția la asigurări sociale de sănătate și la constituirea fondului pentru ajutorul de șomaj.
 (2) Eventualele sume datorate sau care urmează să fie încasate în perioadele următoare, aferente exercițiului în curs, se înregistrează ca alte datorii și creanțe sociale. Aici se cuprinde și contribuția unității la schemele de pensii facultative și la primele de asigurare voluntară de sănătate.
-341. - În cadrul decontărilor cu bugetul statului și fondurile speciale se cuprind: impozitul pe profit/venit, taxa pe valoarea adăugată, impozitul pe venituri de natura salariilor, subvențiile de primit, alte impozite, taxe și vărsăminte asimilate.
+341. - În cadrul decontărilor cu bugetul statului și fondurile speciale se cuprind: impozitul pe profit/impozitul pe veniturile microîntreprinderilor/impozitul pe profit la nivelul impozitului minim pe cifra de afaceri, taxa pe valoarea adăugată, impozitul pe venituri de natura salariilor, subvențiile de primit, alte impozite, taxe și vărsăminte asimilate.
 341^1.
 (1) Asistența acordată de guvern se reflectă distinct în cadrul decontărilor cu bugetul statului.
 (2) Asistența guvernamentală reprezintă acțiunile întreprinse de guvern cu scopul de a acorda beneficii economice specifice unei entități sau unei categorii de entități care îndeplinesc anumite criterii. În înțelesul prezentelor reglementări, asistența guvernamentală nu include beneficii care sunt oferite doar indirect, prin acțiuni ale guvernului care influențează condițiile generale de activitate economică, cum ar fi punerea la dispoziție de infrastructură în zonele aflate în dezvoltare sau impunerea unor constrângeri comerciale entităților concurente.
 (3) Guvernul are semnificația prevăzută la pct. 478 alin. (2).
-342. - (1) Impozitul pe profit/venit de plată trebuie recunoscut ca datorie în limita sumei neplătite.
+342.
+(1) Impozitul pe profit/Impozitul pe veniturile microîntreprinderilor/Impozitul pe profit la nivelul impozitului minim pe cifra de afaceri de plată trebuie recunoscut ca datorie în limita sumei neplătite.
 (2) Dacă suma plătită depășește suma datorată, surplusul trebuie recunoscut drept creanță.
 (3) Impozitul pe profit, precum și celelalte impozite pentru care legislația fiscală prevede efectuarea de plăți anticipate se reflectă distinct în contabilitate, pe seama cheltuielilor și a conturilor de datorii, cu evidențierea separată a achitării contravalorii acestora.
 343. - Taxa pe valoarea adăugată pentru achizițiile din România și pentru livrările de bunuri sau prestările de servicii efectuate în România se determină și se înregistrează în contabilitate potrivit legii.
@@ -129,6 +130,10 @@ Dacă la sfârșitul lunii sau perioadei de raportare, conturile de datorii faț
 
 > Potrivit art. III din ORDINUL nr. 1.239 din 4 octombrie 2021, publicat în Monitorul Oficial nr. 1012 din 22 octombrie 2021, prevederile se aplică începând cu situațiile financiare aferente exercițiului financiar al anului 2021.
 
+> (la 10-06-2024, Punctul 341. , Sectiunea 4.6 , Capitolul 4 a fost modificat de Punctul 1. , Articolul I din ORDINUL nr. 981 din 3 iunie 2024, publicat în MONITORUL OFICIAL nr. 539 din 10 iunie 2024 )
+
 > (la 01-02-2017, Sectiunea 4.6 din Capitolul 4 a fost completata de Punctul 8, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
+
+> (la 10-06-2024, Alineatul (1) , Punctul 342. , Sectiunea 4.6 , Capitolul 4 a fost modificat de Punctul 2. , Articolul I din ORDINUL nr. 981 din 3 iunie 2024, publicat în MONITORUL OFICIAL nr. 539 din 10 iunie 2024 )
 
 > (la 06-01-2023, Sectiunea 4.6 din Capitolul 4 a fost completată de Punctul 5, Articolul I din ORDINUL nr. 4.291 din 20 decembrie 2022, publicat în MONITORUL OFICIAL nr. 18 din 06 ianuarie 2023 )

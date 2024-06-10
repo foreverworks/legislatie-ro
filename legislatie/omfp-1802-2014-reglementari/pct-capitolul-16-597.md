@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "597"
 path: ["Capitolul 16"]
-since: "2023-10-06"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/268848"
+since: "2024-06-10"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/283559"
 ---
 
 # Capitolul 16, punctul 597
@@ -1275,15 +1275,15 @@ Contul 438 "Alte datorii și creanțe sociale" este un cont bifuncțional.
 Soldul creditor al contului reprezintă sumele ce urmează a fi plătite pentru contribuția unității la fondurile de pensii facultative, primele de asigurare voluntară de sănătate și asigurările de viață, precum și sumele datorate bugetului asigurărilor sociale, iar soldul debitor, sumele ce urmează a se încasa de la bugetul asigurărilor sociale.
 GRUPA 44 "BUGETUL STATULUI, FONDURI SPECIALE ȘI CONTURI ASIMILATE"
 Din grupa 44 "Bugetul statului, fonduri speciale și conturi asimilate" fac parte:
-Contul 441 "Impozitul pe profit și alte impozite"
-Cu ajutorul acestui cont se ține evidența decontărilor cu bugetul statului/bugetele locale privind impozitul pe profit/venit.
-Contul 441 "Impozitul pe profit și alte impozite" este un cont de pasiv.
-În creditul contului 441 "Impozitul pe profit și alte impozite" se înregistrează:
-- sumele datorate de entitate către bugetul statului/bugetele locale, reprezentând impozitul pe profit/impozitul pe venit (691, 698);
-- impozitul pe profit/venit aferent exercițiilor financiare anterioare, în cazul corectării erorilor contabile reflectate pe seama rezultatului reportat (117).
-În debitul contului 441 "Impozitul pe profit și alte impozite" se înregistrează:
-- sumele virate bugetului de stat/bugetelor locale reprezentând impozitul pe profit/venit (512);
-- sume reprezentând impozitul pe profit/venit, prescrise, scutite sau anulate, potrivit legii (758).
+Contul 441 «Impozitul pe profit și alte impozite»
+Cu ajutorul acestui cont se ține evidența decontărilor cu bugetul statului/bugetele locale privind impozitul pe profit/impozitul pe veniturile microîntreprinderilor, precum și impozitul pe profit la nivelul impozitului minim pe cifra de afaceri, reglementat potrivit Codului fiscal.
+Contul 441 «Impozitul pe profit și alte impozite» este un cont de pasiv.
+În creditul contului 441 «Impozitul pe profit și alte impozite» se înregistrează:
+- sumele datorate de entitate către bugetul statului/bugetele locale, reprezentând impozitul pe profit/impozitul pe veniturile microîntreprinderilor, precum și impozitul pe profit la nivelul impozitului minim pe cifra de afaceri, reglementat potrivit Codului fiscal (691, 697, 698);
+- impozitul pe profit/impozitul pe veniturile microîntreprinderilor, precum și impozitul pe profit la nivelul impozitului minim pe cifra de afaceri, reglementat potrivit Codului fiscal, aferente exercițiilor financiare anterioare, în cazul corectării erorilor contabile reflectate pe seama rezultatului reportat (117).
+În debitul contului 441 «Impozitul pe profit și alte impozite» se înregistrează:
+- sumele virate bugetului de stat/bugetelor locale reprezentând impozitul pe profit/impozitul pe veniturile microîntreprinderilor, precum și impozitul pe profit la nivelul impozitului minim pe cifra de afaceri, reglementat potrivit Codului fiscal (512);
+- sume reprezentând impozitul pe profit/impozitul pe veniturile microîntreprinderilor, precum și impozitul pe profit la nivelul impozitului minim pe cifra de afaceri, reglementat potrivit Codului fiscal, prescrise, scutite sau anulate, potrivit legii (758).
 Soldul creditor al contului reprezintă sumele datorate de entitate, iar soldul debitor, sumele vărsate în plus.
 Contul 442 "Taxa pe valoarea adăugată"
 Cu ajutorul acestui cont se ține evidența decontărilor cu bugetul statului privind taxa pe valoarea adăugată pentru operațiunile efectuate pe teritoriul României. Nu se evidențiază în acest cont taxa pe valoarea adăugată aferentă cumpărărilor de bunuri sau servicii efectuate din alte state și taxa pe valoarea adăugată datorată pe teritoriul unui alt stat pentru livrări de bunuri sau prestări de servicii efectuate pe teritoriul acelor state, în conformitate cu prevederile legale.
@@ -1836,7 +1836,7 @@ Contul 512 "Conturi curente la bănci" este un cont bifuncțional.
 - sumele achitate reprezentând contribuția entității și a personalului la constituirea fondului pentru ajutorul de șomaj (437);
 - sumele virate asigurărilor sociale reflectate ca alte datorii sociale (438);
 - sumele virate reprezentând contribuția unității la schemele de pensii facultative, respectiv la primele de asigurare voluntară de sănătate (438);
-- sumele plătite la buget, reprezentând impozitul pe profit/venit (441);
+- sumele plătite la buget, reprezentând impozitul pe profit/impozitul pe veniturile microîntreprinderilor, precum și impozitul pe profit la nivelul impozitului minim pe cifra de afaceri, reglementat potrivit Codului fiscal (441).
 - plata către buget a taxei pe valoarea adăugată datorate și a taxei pe valoarea adăugată plătite în vamă (4423, 4426);
 - plata către buget a impozitului pe venituri de natura salariilor (444);
 - plățile efectuate către organismele publice privind taxele și vărsămintele asimilate datorate (447);
@@ -2259,6 +2259,10 @@ Contul 694 «Cheltuieli cu impozitul pe profit rezultat din decontările în cad
 Cu ajutorul acestui cont se ține evidența cheltuielilor cu impozitul pe profit rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit, definit potrivit Codului fiscal.
 În debitul contului 694 «Cheltuieli cu impozitul pe profit rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit» se înregistrează:
 - valoarea impozitului pe profit datorat ca urmare a decontărilor între membrii grupului fiscal în domeniul impozitului pe profit (451 și alte conturi în care urmează să se evidențieze datoriile respective).
+Contul 697 «Cheltuieli cu impozitul pe profit la nivelul impozitului minim pe cifra de afaceri»
+Cu ajutorul acestui cont se ține evidența cheltuielilor cu impozitul pe profit la nivelul impozitului minim pe cifra de afaceri, reglementat potrivit Codului fiscal.
+În debitul contului 697 «Cheltuieli cu impozitul pe profit la nivelul impozitului minim pe cifra de afaceri» se înregistrează:
+- valoarea impozitului pe profit la nivelul impozitului minim pe cifra de afaceri (441).
 Contul 698 "Cheltuieli cu impozitul pe venit și cu alte impozite care nu apar în elementele de mai sus"
 Cu ajutorul acestui cont se ține evidența cheltuielilor cu impozitul pe venit plătit de microîntreprinderi și a altor impozite, conform reglementărilor emise în acest scop.
 În debitul contului 698 "Cheltuieli cu impozitul pe venit și cu alte impozite care nu apar în elementele de mai sus" se înregistrează:
@@ -2408,7 +2412,7 @@ Cu ajutorul acestui cont se ține evidența veniturilor realizate din alte surse
 - prețul de vânzare al imobilizărilor necorporale și corporale cedate (451, 453, 461);
 - diferența dintre valoarea participațiilor primite ca urmare a participării cu mărfuri la capitalul altor entități și valoarea mărfurilor care fac obiectul participației (261, 262, 263, 265);
 - sume prescrise, scutite sau anulate, potrivit legii, reprezentând datorii față de furnizori, creditori diverși, acționari/asociați (401, 404, 462, 455, 457 și alte conturi în care urmează să se evidențieze sumele respective);
-- sume prescrise, scutite sau anulate, potrivit legii, reprezentând datorii privind asigurările sociale, ajutorul de șomaj, impozitul pe profit/venit, taxa pe valoarea adăugată, alte impozite, taxe și vărsăminte asimilate, fonduri speciale, dividende de plătit și alte datorii cu bugetul statului (431, 437, 441, 4423, 446, 447, 448, 444, 438).
+- sume prescrise, scutite sau anulate, potrivit legii, reprezentând datorii privind asigurările sociale, ajutorul de șomaj, impozitul pe profit/impozitul pe veniturile microîntreprinderilor, precum și impozitul pe profit la nivelul impozitului minim pe cifra de afaceri, taxa pe valoarea adăugată, alte impozite, taxe și vărsăminte asimilate, fonduri speciale, dividende de plătit și alte datorii cu bugetul statului (431, 437, 441, 4423, 446, 447, 448, 444, 438).
 GRUPA 76 "VENITURI FINANCIARE"
 Din grupa 76 "Venituri financiare" fac parte:
 Contul 761 "Venituri din imobilizări financiare"
@@ -2593,13 +2597,7 @@ Cu ajutorul acestui cont se asigură închiderea tuturor conturilor.
 
 > (la 01-02-2017, Capitolul 16 a fost modificat de Punctul 16, Articolul 12 din ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
 
-> (la 18-07-2018, Denumirea contului 441 a fost modificată de Punctul 1, Articolul 8 din ORDINUL nr. 2.531 din 11 iulie 2018, publicat în MONITORUL OFICIAL nr. 623 din 18 iulie 2018 )
-
-> (la 18-07-2018, Denumirea contului 441 a fost modiifcată de Punctul 1, Articolul 8 din ORDINUL nr. 2.531 din 11 iulie 2018, publicat în MONITORUL OFICIAL nr. 623 din 18 iulie 2018 )
-
-> (la 18-07-2018, Denumirea contului 441 a fost modificată de Punctul 1, Articolul 8 din ORDINUL nr. 2.531 din 11 iulie 2018, publicat în MONITORUL OFICIAL nr. 623 din 18 iulie 2018 )
-
-> (la 18-07-2018, Denumirea contului 441 a fost modificată de Punctul 1, Articolul 8 din ORDINUL nr. 2.531 din 11 iulie 2018, publicat în MONITORUL OFICIAL nr. 623 din 18 iulie 2018 )
+> (la 10-06-2024, Funcțiunea contului 441 din Capitolul 16 a fost modificată de Punctul 4. , Articolul I din ORDINUL nr. 981 din 3 iunie 2024, publicat în MONITORUL OFICIAL nr. 539 din 10 iunie 2024 )
 
 > (la 17-09-2018, Funcțiunea contului 463 din Capitolul 16 a fost introdusă de Punctul 3, Articolul I din ORDINUL nr. 3.067 din 10 septembrie 2018, publicat în MONITORUL OFICIAL nr. 792 din 17 septembrie 2018 )
 
@@ -2610,6 +2608,8 @@ Cu ajutorul acestui cont se asigură închiderea tuturor conturilor.
 > (la 19-07-2019, Capitolul 16 a fost completat de Alineatul (2) al art. 8 din ORDINUL nr. 2.493 din 8 iulie 2019, publicat în MONITORUL OFICIAL nr. 596 din 19 iulie 2019 )
 
 > Potrivit art. 13 din ORDINUL nr. 2.493 din 8 iulie 2019, publicat în Monitorul Oficial nr. 596 din 19 iulie 2019, prevederile se aplică începând cu situațiile financiare ale exercițiului financiar al anului 2019.
+
+> (la 10-06-2024, Funcțiunea contului 512 din Capitolul 16 a fost modificată de Punctul 5. , Articolul I din ORDINUL nr. 981 din 3 iunie 2024, publicat în MONITORUL OFICIAL nr. 539 din 10 iunie 2024 )
 
 > (la 06-01-2023, Denumirea grupei 60 a fost modificată de Punctul 10, Articolul I din ORDINUL nr. 4.291 din 20 decembrie 2022, publicat în MONITORUL OFICIAL nr. 18 din 06 ianuarie 2023 )
 
@@ -2639,11 +2639,15 @@ Cu ajutorul acestui cont se asigură închiderea tuturor conturilor.
 
 > (la 06-01-2023, Funcțiunea contului 694 din Capitolul 16 a fost introdusă de Punctul 13, Articolul I din ORDINUL nr. 4.291 din 20 decembrie 2022, publicat în MONITORUL OFICIAL nr. 18 din 06 ianuarie 2023 )
 
+> (la 10-06-2024, Capitolul 16 a fost completat de Punctul 6. , Articolul I din ORDINUL nr. 981 din 3 iunie 2024, publicat în MONITORUL OFICIAL nr. 539 din 10 iunie 2024 )
+
 > (la 06-01-2023, Preambulul funcțiunii clasei 7 a fost modificat de Punctul 12, Articolul I din ORDINUL nr. 4.291 din 20 decembrie 2022, publicat în MONITORUL OFICIAL nr. 18 din 06 ianuarie 2023 )
 
 > (la 09-07-2015, Funcțiunea contului 711 din Cap. 16 a fost modificată de art. 9 din ORDINUL nr. 773 din 1 iulie 2015, publicat în MONITORUL OFICIAL nr. 509 din 9 iulie 2015. )
 
 > (la 12-01-2016, Funcțiunea contului 751 de la cap. 16 a fost introdusă de pct. 36 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
+
+> (la 10-06-2024, Funcțiunea contului 758 din Capitolul 16 a fost modificată de Punctul 7. , Articolul I din ORDINUL nr. 981 din 3 iunie 2024, publicat în MONITORUL OFICIAL nr. 539 din 10 iunie 2024 )
 
 > (la 23-01-2018, Elementul „valoarea dobânzilor înregistrate pe venituri, pentru operațiunile de vânzare cu plata în rate (472)“ din funcțiunea contului 766 din cadrul Capitolului 16 a fost eliminat de Punctul 8, Articolul 13 din ORDINUL nr. 470 din 11 ianuarie 2018, publicat în MONITORUL OFICIAL nr. 66 din 23 ianuarie 2018 )
 
