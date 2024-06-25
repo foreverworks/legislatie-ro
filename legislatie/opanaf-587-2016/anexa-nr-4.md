@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 4"
 path: []
-since: "2024-02-02"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/278615"
+since: "2024-06-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/284252"
 ---
 
 # Anexa nr. 4
@@ -140,14 +140,14 @@ Rândul 2 "Suma de plată" - se înscrie suma de la rândul 1.
 3.1.11. Abrogat.
 3.1.12. Obligația prevăzută la poziția 12 «Impozit pe veniturile din alte surse» din Nomenclatorul obligațiilor de plată la bugetul de stat se declară de către plătitorii de venituri din alte surse pentru care impozitul se reține la sursă, potrivit art. 115 din Legea nr. 227/2015, cu modificările și completările ulterioare, cu excepția plăților anticipate cu titlu de impozit reținute la sursă pentru veniturile prevăzute la art. 114 alin. (2) lit. k^1) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare. La poziția 12 se declară și impozitul reținut la sursă pentru sumele provenite din încasarea bacșișului de către salariați, potrivit Ordonanței de urgență a Guvernului nr. 28/1999 privind obligația operatorilor economici de a utiliza aparate de marcat electronice fiscale, republicată, cu modificările și completările ulterioare.
 3.1.13. Obligația prevăzută la poziția 101 din Nomenclatorul obligațiilor de plată la bugetul de stat se declară de către persoanele juridice sau alte entități care au obligația de a conduce evidență contabilă, pentru impozitul pe veniturile din cedarea folosinței bunurilor, altele decât cele din arendarea bunurilor agricole și din închirierea în scop turistic a camerelor situate în locuințe proprietate personală, reținut la sursă, potrivit art. 84^1 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare.
-3.2. Tabelul de la pct. II «Impozite, taxe și alte obligații care nu se plătesc în contul unic» din anexa nr. 1 la ordin se completează pentru declararea obligațiilor de plată prevăzute la pozițiile 11, 25-27, 29-51, 57-63, 65-71, 74-77, 81-89, 91-93 și 96-100 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin.
+3.2. Tabelul de la pct. II «Impozite, taxe și alte obligații care nu se plătesc în contul unic» din anexa nr. 1 la ordin se completează pentru declararea obligațiilor de plată prevăzute la pozițiile 11, 25-27, 29-51, 57-63, 65-71, 74-77, 81-89, 91-93, 96-100 și 102 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin.
 Rândul 1 "Suma datorată" - se înscrie suma reprezentând impozitul/taxa/contribuția datorat/datorată în perioada de raportare, conform legii.
 Rândul 2 "Suma deductibilă/datorată anterior" - se înscrie suma reprezentând suma deductibilă sau suma datorată anterior potrivit legii.
 Rândul 3 "Suma de plată" - se înscrie suma de la rândul 1 sau diferența dintre suma înscrisă la rândul 1 și suma înscrisă la rândul 2, după caz.
 Rândul 4 "Suma de restituit" - se înscrie suma de restituit sau diferența dintre suma înscrisă la rândul 2 și suma înscrisă la rândul 1, rezultată în perioada de raportare.
 Rândul "Total obligații de plată" - se înscrie suma reprezentând totalul obligațiilor de plată pentru perioada de raportare, reprezentând obligații care nu se plătesc în contul unic, respectiv totalul sumelor declarate, înscrise la rândul 3 "Suma de plată".
 3.2.1. Obligația de la poziția 29 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, datorată la bugetul de stat, se declară de către autoritățile publice centrale, în conformitate cu prevederile art. 1 alin. (44) din Ordonanța Guvernului nr. 64/2001, aprobată cu modificări prin Legea nr. 769/2001, cu modificările și completările ulterioare.
-3.2.2. Obligațiile prevăzute la pozițiile 30-51 și 98-100 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, se declară de către operatorii economici, plătitori de accize, potrivit titlului VIII din Legea nr. 227/2015, cu modificările și completările ulterioare, și prevederilor Normelor metodologice de aplicare a Legii nr. 227/2015 privind Codul fiscal, aprobate prin Hotărârea Guvernului nr. 1/2016, cu modificările și completările ulterioare, după cum urmează:
+3.2.2. Obligațiile prevăzute la pozițiile 30-51, 98-100 și 102 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin, se declară de către operatorii economici, plătitori de accize, potrivit titlului VIII din Legea nr. 227/2015, cu modificările și completările ulterioare, și prevederilor Normelor metodologice de aplicare a Legii nr. 227/2015 privind Codul fiscal, aprobate prin Hotărârea Guvernului nr. 1/2016, cu modificările și completările ulterioare, după cum urmează:
 Rândul 1 "Suma datorată" - se completează cu suma datorată în perioada de raportare.
 Operatorii economici importatori de produse accizabile nu vor cuprinde în declarație accizele aferente produselor provenite din import, care se declară în declarația vamală.
 Rândul 2 "Suma deductibilă" - se completează, dacă este cazul, înscriindu-se, după caz:
@@ -302,9 +302,9 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 
 > (la 02-02-2024, Punctul 3., Capitolul II., Anexa nr. 4 a fost completat de Litera c), Punctul 4.2., Punctul 4., Articolul I din ORDINUL nr. 172 din 31 ianuarie 2024, publicat în MONITORUL OFICIAL nr. 100 din 2 februarie 2024 )
 
-> (la 02-02-2024, Primul paragraf al Subpunctului 3, Subpunctul 3., Capitolul II., Anexa nr. 4 a fost modificat de Litera d), Punctul 4.2., Punctul 4., Articolul I din ORDINUL nr. 172 din 31 ianuarie 2024, publicat în MONITORUL OFICIAL nr. 100 din 2 februarie 2024 )
+> (la 25-06-2024, Primul paragraf al Subpunctului 3.2., Punctul 3., Capitolul II., Anexa nr. 4 a fost modificat de Litera a) , Punctul 2. , Articolul I din ORDINUL nr. 1.332 din 17 iunie 2024, publicat în MONITORUL OFICIAL nr. 585 din 25 iunie 2024 )
 
-> (la 02-02-2024, Primul paragraf din Punctul 3.2.2., Punctul 3., Capitolul II., Anexa nr. 4 a fost modificat de Litera e), Punctul 4.2., Punctul 4., Articolul I din ORDINUL nr. 172 din 31 ianuarie 2024, publicat în MONITORUL OFICIAL nr. 100 din 2 februarie 2024 )
+> (la 25-06-2024, Partea introductivă a primului paragraf din Subpunctul 3.2.2., Punctul 3., Capitolul II., Anexa nr. 4 a fost modificată de Litera b) , Punctul 2. , Articolul I din ORDINUL nr. 1.332 din 17 iunie 2024, publicat în MONITORUL OFICIAL nr. 585 din 25 iunie 2024 )
 
 > (la 21-02-2019, Litera a) din Subpunctul 3.2.2. , Secțiunea B , Punctul 3. , Capitolul II. , Anexa nr. 4 a fost eliminată de Litera d), Punctul 3, Articolul I din ORDINUL nr. 426 din 20 februarie 2019, publicat în MONITORUL OFICIAL nr. 140 din 21 februarie 2019 )
 

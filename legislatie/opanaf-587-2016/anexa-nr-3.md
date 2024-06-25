@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 3"
 path: []
-since: "2024-02-02"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/278615"
+since: "2024-06-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/284252"
 ---
 
 # Anexa nr. 3
@@ -113,7 +113,8 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 | 99 | Accize pentru băuturi nealcoolice cu zahăr adăugat pentru care nivelul total de zahăr este cuprins între 5 g și 8 g/100 ml | art. 439 alin. (2) lit. d) și art. 446 din Legea nr. 227/2015, cu modificările și completările ulterioare |
 | 100 | Accize pentru băuturi nealcoolice cu zahăr adăugat pentru care nivelul total de zahăr este peste 8 g/100 ml | art. 439 alin. (2) lit. e) și art. 446 din Legea nr. 227/2015, cu modificările și completările ulterioare |
 | 101 | Impozit pe veniturile din cedarea folosinței bunurilor, altele decât cele din arendarea bunurilor agricole și din închirierea în scop turistic a camerelor situate în locuințe proprietate personală, reținut la sursă de către persoanele juridice sau alte entități care au obligația de a conduce evidență contabilă | art. 84^1 și art. 132 alin. (1) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
+| 102 | Accize pentru produse cu nicotină, care nu conțin tutun, destinate consumului pe cale orală, prezentate sub formă de pulbere sau particule sau în orice combinație a formelor respective, comercializate în porții ambalate în pliculețe | art. 439 alin. (2) lit. f) și art. 446 din Legea nr. 227/2015, cu modificările și completările ulterioare |
 
 ## Note
 
-> (la 02-02-2024, Anexa nr. 3 a fost modificată și completată de Literele a) și b) ale Punctului 3., Articolul I din ORDINUL nr. 172 din 31 ianuarie 2024, publicat în MONITORUL OFICIAL nr. 100 din 2 februarie 2024 )
+> (la 25-06-2024, Anexa nr. 3 a fost completată de Punctul 1. , Articolul I din ORDINUL nr. 1.332 din 17 iunie 2024, publicat în MONITORUL OFICIAL nr. 585 din 25 iunie 2024 )
