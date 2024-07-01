@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2024-06-20"
-document_id: 283694
-source: "https://legislatie.just.ro/Public/DetaliiDocument/283694"
+consolidation: "2024-07-01"
+document_id: 284327
+source: "https://legislatie.just.ro/Public/DetaliiDocument/284327"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2024-06-20. Source: https://legislatie.just.ro/Public/DetaliiDocument/283694
+Legea nr. 227/2015, consolidated form in force from 2024-07-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/284327
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -400,6 +400,8 @@ Legea nr. 227/2015, consolidated form in force from 2024-06-20. Source: https://
 - [Articolul 315^2 - Regimul special pentru vânzarea la distanță de bunuri importate din teritorii terțe sau țări terțe](art-315_2.md)
 - [Articolul 315^3 - Mecanism special pentru declararea și plata TVA la import](art-315_3.md)
 - [Articolul 315^4 - Cursuri de schimb valutar pentru regimul special prevăzut la art. 315^2 și pentru mecanismul special prevăzut la art. 315^3](art-315_4.md)
+- [Articolul 315^5 - Regimul TVA aplicabil în cazul sistemului de garanție-returnare pentru ambalajele primare nereutilizabile - SGR](art-315_5.md)
+- [Articolul 315^6](art-315_6.md)
 - [Articolul 316 - Înregistrarea persoanelor impozabile în scopuri de TVA](art-316.md)
 - [Articolul 317 - Înregistrarea în scopuri de TVA a altor persoane care efectuează achiziții intracomunitare sau pentru servicii](art-317.md)
 - [Articolul 318 - Prevederi generale referitoare la înregistrare](art-318.md)
