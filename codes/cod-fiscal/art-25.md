@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "25"
 path: ["Titlul II","Capitolul II"]
-since: "2024-07-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/284327"
+since: "2024-07-29"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/286009"
 ---
 
 # Articolul 25 - Cheltuieli
@@ -94,6 +94,7 @@ Unitățile locale de cult prevăzute la art. 13 alin. (2) lit. l) nu au obliga�
 (6) Compania Națională "Imprimeria Națională" - S. A. deduce la calculul rezultatului fiscal:
 a) cheltuielile aferente producerii și emiterii permiselor de ședere temporară/permanentă pentru cetățenii străini, în condițiile reglementărilor legale;
 b) cheltuielile aferente producerii și eliberării cărții electronice de identitate, a cărții de identitate, a cărții de alegător aferente și a cărții de identitate provizorii, în condițiile prevăzute la art. 10 alin. (2) din Ordonanța Guvernului nr. 69/2002 privind unele măsuri pentru operaționalizarea sistemului informatic de emitere și punere în circulație a documentelor electronice de identitate și rezidență, republicată, cu modificările și completările ulterioare;
+b^1) cheltuielile aferente producerii și eliberării cardurilor de cetățenie română, în condițiile reglementărilor legale;
 c) abrogată.
 (7) Sunt cheltuieli deductibile pentru determinarea rezultatului fiscal cheltuielile efectuate de operatorii economici cu evaluarea/reevaluarea activelor fixe corporale care aparțin domeniului public al statului sau al unităților administrativ-teritoriale, primite în administrare/concesiune, după caz, cheltuieli efectuate la solicitarea conducătorului instituției titulare a dreptului de proprietate.
 (8) Sunt cheltuieli deductibile pentru determinarea rezultatului fiscal cheltuielile efectuate de operatorii economici cu înscrierea în cărțile funciare sau cărțile de publicitate imobiliară, după caz, a dreptului de proprietate a statului sau a unităților administrativ-teritoriale asupra bunurilor publice primite în administrare/concesiune, după caz, cheltuieli efectuate la solicitarea conducătorului instituției titulare a dreptului de proprietate.
@@ -170,6 +171,8 @@ c) abrogată.
 > (2) Sunt eligibile pentru restituirea TVA:
 > a) achizițiile de servicii și/sau de bunuri prevăzute la art. 294 alin. (5) lit. a) și a^1) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, în măsura în care se face dovada că sunt aferente unor lucrări în curs de execuție de natura investițiilor la unități spitalicești, la data intrării în vigoare a prezentei legi;
 > b) achizițiile de bunuri prevăzute la art. 294 alin. (5) lit. b) și b^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, efectuate în perioada în care au avut loc lucrările prevăzute la art. 294 alin. (5) lit. a) și a^1) din Legea nr. 227/2015, cu modificările și completările ulterioare.
+
+> (la 29-07-2024, Alineatul (6) , Articolul 25 , Capitolul II , Titlul II a fost completat de Articolul III din ORDONANȚA DE URGENȚĂ nr. 100 din 25 iulie 2024, publicată în MONITORUL OFICIAL nr. 740 din 29 iulie 2024 )
 
 > (la 28-07-2022, Litera c) a alineatului (6) din Articolul 25 , Capitolul II , Titlul II a fost abrogată de Articolul IV din LEGEA nr. 247 din 20 iulie 2022, publicată în MONITORUL OFICIAL nr. 746 din 25 iulie 2022 )
 

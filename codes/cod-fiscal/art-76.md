@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "76"
 path: ["Titlul IV","Capitolul III"]
-since: "2024-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
+since: "2024-07-29"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/286009"
 ---
 
 # Articolul 76 - Definirea veniturilor din salarii și asimilate salariilor
@@ -115,6 +115,8 @@ j) diferența favorabilă dintre dobânda preferențială stabilită prin negoci
 (14) Impozitul datorat în cazul sumelor prevăzute la alin. (8)-(13) se calculează și se reține prin cumularea cu veniturile din salarii și asimilate salariilor aferente lunii în care se consideră venit, iar plata impozitului la bugetul de stat se efectuează lunar sau trimestrial, potrivit prevederilor art. 80 și 82, după caz.
 
 ## Note
+
+> Conform articolului V din ORDONANȚA DE URGENȚĂ nr. 87 din 28 iunie 2024, publicată în MONITORUL OFICIAL nr. 608 din 28 iunie 2024, începând cu veniturile din salarii și asimilate salariilor aferente lunii iulie 2024, în venitul brut astfel cum este definit la art. 76 alin. (1)-(3) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, care se ia în calcul la stabilirea plafonului lunar de 4.000 lei inclusiv, prevăzut la art. LXXIII din Ordonanța de urgență a Guvernului nr. 115/2023, cu modificările și completările ulterioare, nu se include contravaloarea tichetelor de masă, respectiv indemnizația de hrană, după caz, acordate potrivit legii, pentru perioada iulie-decembrie 2024.
 
 > (la 15-12-2023, Litera k), Alineatul (2), Articolul 76, Capitolul III, Titlul IV a fost modificată de Punctul 52., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
