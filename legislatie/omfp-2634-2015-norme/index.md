@@ -2,14 +2,14 @@
 code: "omfp-2634-2015-norme"
 title: "Normele generale privind documentele financiar-contabile"
 act: "OMFP nr. 2634/2015, norme generale"
-consolidation: "2023-05-24"
-document_id: 267711
-source: "https://legislatie.just.ro/Public/DetaliiDocument/267711"
+consolidation: "2024-08-01"
+document_id: 286044
+source: "https://legislatie.just.ro/Public/DetaliiDocument/286044"
 ---
 
 # Normele generale privind documentele financiar-contabile
 
-OMFP nr. 2634/2015, norme generale, consolidated form in force from 2023-05-24. Source: https://legislatie.just.ro/Public/DetaliiDocument/267711
+OMFP nr. 2634/2015, norme generale, consolidated form in force from 2024-08-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/286044
 
 - [A., punctul 1](pct-a-1.md)
 - [A., punctul 2](pct-a-2.md)
