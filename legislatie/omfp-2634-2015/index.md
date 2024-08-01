@@ -2,14 +2,14 @@
 code: "omfp-2634-2015"
 title: "Ordinul privind documentele financiar-contabile"
 act: "OMFP nr. 2634/2015"
-consolidation: "2023-05-24"
-document_id: 267710
-source: "https://legislatie.just.ro/Public/DetaliiDocument/267710"
+consolidation: "2024-08-01"
+document_id: 173682
+source: "https://legislatie.just.ro/Public/DetaliiDocument/173682"
 ---
 
 # Ordinul privind documentele financiar-contabile
 
-OMFP nr. 2634/2015, consolidated form in force from 2023-05-24. Source: https://legislatie.just.ro/Public/DetaliiDocument/267710
+OMFP nr. 2634/2015, consolidated form in force from 2024-08-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/173682
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
