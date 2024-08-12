@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 3"
 path: []
-since: "2024-06-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/284252"
+since: "2024-08-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/286114"
 ---
 
 # Anexa nr. 3
@@ -114,7 +114,13 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 | 100 | Accize pentru băuturi nealcoolice cu zahăr adăugat pentru care nivelul total de zahăr este peste 8 g/100 ml | art. 439 alin. (2) lit. e) și art. 446 din Legea nr. 227/2015, cu modificările și completările ulterioare |
 | 101 | Impozit pe veniturile din cedarea folosinței bunurilor, altele decât cele din arendarea bunurilor agricole și din închirierea în scop turistic a camerelor situate în locuințe proprietate personală, reținut la sursă de către persoanele juridice sau alte entități care au obligația de a conduce evidență contabilă | art. 84^1 și art. 132 alin. (1) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
 | 102 | Accize pentru produse cu nicotină, care nu conțin tutun, destinate consumului pe cale orală, prezentate sub formă de pulbere sau particule sau în orice combinație a formelor respective, comercializate în porții ambalate în pliculețe | art. 439 alin. (2) lit. f) și art. 446 din Legea nr. 227/2015, cu modificările și completările ulterioare |
+| 103 | Redevență stabilită pentru perimetrul eolian offshore concesionat | art. 15 alin. (2), art. 41 și 43 din Legea nr. 121/2024 privind energia eoliană offshore |
+| 104 | Taxă pentru suprafața concesionată a perimetrului eolian offshore construit și pentru suprafața ocupată de cablurile electrice subacvatice de legătură cu punctele de racordare la rețea din afara perimetrului concesionat - pentru perimetrele situate în afara apelor maritime interioare și a mării teritoriale | art. 15 alin. (3), alin. (6), art. 42 alin. (1) și art. 43 din Legea nr. 121/2024 privind energia eoliană offshore |
+| 105 | Taxă pentru suprafața concesionată a perimetrului eolian offshore construit - pentru perimetrele situate pe suprafața bunurilor administrate de Administrația Națională «Apele Române» | art. 15 alin. (4), alin. (6), art. 42 alin. (1) și art. 43 din Legea nr. 121/2024 privind energia eoliană offshore |
+| 106 | Compensații pentru limitările aduse dreptului de proprietate care se cuvin bugetului de stat | art. 35 din Legea nr. 121/2024 privind energia eoliană offshore |
+| 107 | Despăgubiri acordate pentru pagube cauzate prin exercitarea drepturilor prevăzute la art. 32 alin. (3) din Legea nr. 121/2024 privind energia eoliană offshore, care se cuvin bugetului de stat | art. 35 din Legea nr. 121/2024 privind energia eoliană offshore |
+| 108 | Taxă pentru activitatea de exploatare a perimetrului eolian offshore | art. 42 alin. (2) și art. 43 din Legea nr. 121/2024 privind energia eoliană offshore |
 
 ## Note
 
-> (la 25-06-2024, Anexa nr. 3 a fost completată de Punctul 1. , Articolul I din ORDINUL nr. 1.332 din 17 iunie 2024, publicat în MONITORUL OFICIAL nr. 585 din 25 iunie 2024 )
+> (la 12-08-2024, Anexa nr. 3 a fost completată de Punctul 1. , Articolul I din ORDINUL nr. 4.875 din 31 iulie 2024, publicat în MONITORUL OFICIAL nr. 791 din 12 august 2024 )

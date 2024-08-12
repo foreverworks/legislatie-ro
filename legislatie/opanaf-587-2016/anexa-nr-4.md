@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 4"
 path: []
-since: "2024-06-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/284252"
+since: "2024-08-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/286114"
 ---
 
 # Anexa nr. 4
@@ -75,6 +75,8 @@ o) până la data de 25 inclusiv a lunii următoare celei în care a fost rețin
 p) până la data de 25 martie inclusiv a anului următor, pentru trimestrul IV, în cazul impozitului pe cifra de afaceri datorat de instituțiile de credit - persoane juridice române și sucursalele din România ale instituțiilor de credit - persoane juridice străine, potrivit art. 18^2 din Legea nr. 227/2015, cu modificările și completările ulterioare;
 q) până la data depunerii declarației anuale privind impozitul pe profit, pentru trimestrul IV, în cazul impozitului specific pe cifra de afaceri datorat de persoanele juridice care desfășoară activități în sectoarele petrol și gaze naturale, potrivit art. 18^3 din Legea nr. 227/2015, cu modificările și completările ulterioare;
 r) până maximum la data de 30 iunie a anului următor, odată cu depunerea situațiilor financiare prevăzute de lege, în cazul taxei speciale anuale regularizate în conformitate cu prevederile art. XLIV din Legea nr. 296/2023, cu modificările și completările ulterioare
+s) anual, până la data de 30 martie a fiecărui an pentru obligațiile de plată reprezentând: redevența stabilită pentru perimetrul eolian offshore concesionat, taxa pentru suprafața concesionată a perimetrului eolian offshore construit și pentru suprafața ocupată de cablurile electrice subacvatice de legătură cu punctele de racordare la rețea din afara perimetrului concesionat - pentru perimetrele situate în afara apelor maritime interioare și a mării teritoriale, taxa pentru suprafața concesionată a perimetrului eolian offshore construit - pentru perimetrele situate pe suprafața bunurilor administrate de Administrația Națională «Apele Române» și taxa pentru activitatea de exploatare a perimetrului eolian offshore;
+ș) anual, cel mai târziu până la data de 31 martie a fiecărui an pentru obligațiile de plată reprezentând compensații care se cuvin bugetului de stat pentru limitările aduse dreptului de proprietate și despăgubiri care se cuvin bugetului de stat, acordate pentru pagube cauzate prin exercitarea drepturilor prevăzute la art. 32 alin. (3) din Legea nr. 121/2024 privind energia eoliană offshore. Pentru primul an compensația se plătește proporțional cu perioada din an pentru care se exercită dreptul de trecere și se declară până la data de 25 a lunii următoare celei în care titularul a primit raportul de evaluare.
 1.4. Semestrial, pentru obligațiile de plată reprezentând:
 a) abrogată;
 b) redevența obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase, datorată potrivit Legii minelor nr. 85/2003, cu modificările și completările ulterioare, și redevența obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului, reprezentând terenuri cu destinație agricolă, datorată potrivit Ordonanței de urgență a Guvernului nr. 57/2019 privind Codul administrativ, cu modificările și completările ulterioare.
@@ -140,7 +142,7 @@ Rândul 2 "Suma de plată" - se înscrie suma de la rândul 1.
 3.1.11. Abrogat.
 3.1.12. Obligația prevăzută la poziția 12 «Impozit pe veniturile din alte surse» din Nomenclatorul obligațiilor de plată la bugetul de stat se declară de către plătitorii de venituri din alte surse pentru care impozitul se reține la sursă, potrivit art. 115 din Legea nr. 227/2015, cu modificările și completările ulterioare, cu excepția plăților anticipate cu titlu de impozit reținute la sursă pentru veniturile prevăzute la art. 114 alin. (2) lit. k^1) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare. La poziția 12 se declară și impozitul reținut la sursă pentru sumele provenite din încasarea bacșișului de către salariați, potrivit Ordonanței de urgență a Guvernului nr. 28/1999 privind obligația operatorilor economici de a utiliza aparate de marcat electronice fiscale, republicată, cu modificările și completările ulterioare.
 3.1.13. Obligația prevăzută la poziția 101 din Nomenclatorul obligațiilor de plată la bugetul de stat se declară de către persoanele juridice sau alte entități care au obligația de a conduce evidență contabilă, pentru impozitul pe veniturile din cedarea folosinței bunurilor, altele decât cele din arendarea bunurilor agricole și din închirierea în scop turistic a camerelor situate în locuințe proprietate personală, reținut la sursă, potrivit art. 84^1 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare.
-3.2. Tabelul de la pct. II «Impozite, taxe și alte obligații care nu se plătesc în contul unic» din anexa nr. 1 la ordin se completează pentru declararea obligațiilor de plată prevăzute la pozițiile 11, 25-27, 29-51, 57-63, 65-71, 74-77, 81-89, 91-93, 96-100 și 102 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin.
+3.2. Tabelul de la pct. II «Impozite, taxe și alte obligații care nu se plătesc în contul unic» din anexa nr. 1 la ordin se completează pentru declararea obligațiilor de plată prevăzute la pozițiile 11, 25-27, 29-51, 57-63, 65-71, 74-77, 81-89, 91-93, 96-100 și 102-108 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin.
 Rândul 1 "Suma datorată" - se înscrie suma reprezentând impozitul/taxa/contribuția datorat/datorată în perioada de raportare, conform legii.
 Rândul 2 "Suma deductibilă/datorată anterior" - se înscrie suma reprezentând suma deductibilă sau suma datorată anterior potrivit legii.
 Rândul 3 "Suma de plată" - se înscrie suma de la rândul 1 sau diferența dintre suma înscrisă la rândul 1 și suma înscrisă la rândul 2, după caz.
@@ -266,6 +268,10 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 
 > (la 02-02-2024, Punctul 1.3., Capitolul I., Anexa nr. 4 a fost completat de Litera c), Punctul 4.1., Punctul 4., Articolul I din ORDINUL nr. 172 din 31 ianuarie 2024, publicat în MONITORUL OFICIAL nr. 100 din 2 februarie 2024 )
 
+> (la 12-08-2024, Punctul 1.3. , Capitolul I. , Anexa nr. 4 a fost completat de Litera a) , Punctul 2. , Articolul I din ORDINUL nr. 4.875 din 31 iulie 2024, publicat în MONITORUL OFICIAL nr. 791 din 12 august 2024 )
+
+> (la 12-08-2024, Punctul 1.3. , Capitolul I. , Anexa nr. 4 a fost completat de Litera a) , Punctul 2. , Articolul I din ORDINUL nr. 4.875 din 31 iulie 2024, publicat în MONITORUL OFICIAL nr. 791 din 12 august 2024 )
+
 > (la 09-11-2023, Litera a), Punctul 1.4., Capitolul I., Anexa nr. 4 a fost abrogată de Litera c), Punctul 2.1., Punctul 2., Articolul I din ORDINUL nr. 1.857 din 6 noiembrie 2023, publicat în MONITORUL OFICIAL nr. 1021 din 9 noiembrie 2023 )
 
 > (la 23-02-2022, Punctul 1.4. din Capitolul I. , Anexa nr. 4 a fost modificat de Litera g), Punctul 4, Articolul I din ORDINUL nr. 237 din 18 februarie 2022, publicat în MONITORUL OFICIAL nr. 178 din 23 februarie 2022 )
@@ -302,7 +308,7 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 
 > (la 02-02-2024, Punctul 3., Capitolul II., Anexa nr. 4 a fost completat de Litera c), Punctul 4.2., Punctul 4., Articolul I din ORDINUL nr. 172 din 31 ianuarie 2024, publicat în MONITORUL OFICIAL nr. 100 din 2 februarie 2024 )
 
-> (la 25-06-2024, Primul paragraf al Subpunctului 3.2., Punctul 3., Capitolul II., Anexa nr. 4 a fost modificat de Litera a) , Punctul 2. , Articolul I din ORDINUL nr. 1.332 din 17 iunie 2024, publicat în MONITORUL OFICIAL nr. 585 din 25 iunie 2024 )
+> (la 12-08-2024, Primul paragraf al Subpunctului 3.2., Punctul 3., Capitolul II., Anexa nr. 4 a fost modificat de Litera b) , Punctul 2. , Articolul I din ORDINUL nr. 4.875 din 31 iulie 2024, publicat în MONITORUL OFICIAL nr. 791 din 12 august 2024 )
 
 > (la 25-06-2024, Partea introductivă a primului paragraf din Subpunctul 3.2.2., Punctul 3., Capitolul II., Anexa nr. 4 a fost modificată de Litera b) , Punctul 2. , Articolul I din ORDINUL nr. 1.332 din 17 iunie 2024, publicat în MONITORUL OFICIAL nr. 585 din 25 iunie 2024 )
 
