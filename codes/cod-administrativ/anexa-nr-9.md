@@ -3,16 +3,17 @@ code: "cod-administrativ"
 kind: "annex"
 article: "Anexa nr. 9"
 path: []
-since: "2023-10-20"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269011"
+since: "2024-09-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/287321"
 ---
 
 # Anexa nr. 9
 
 NORME
-privind organizarea și desfășurarea proiectului-pilot al concursului de
-ocupare a unor funcții publice vacante și modalitatea de previzionare a
-necesarului de funcții publice pentru organizarea proiectului-pilot
+privind organizarea și desfășurarea proiectului-pilot al
+concursului de ocupare a unor funcții publice vacante
+și modalitatea de previzionare a necesarului de funcții
+publice pentru organizarea proiectului-pilot
 
 ## Note
 
