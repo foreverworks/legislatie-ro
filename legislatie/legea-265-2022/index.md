@@ -2,14 +2,14 @@
 code: "legea-265-2022"
 title: "Legea registrului comerțului"
 act: "Legea nr. 265/2022"
-consolidation: "2023-07-23"
-document_id: 268266
-source: "https://legislatie.just.ro/Public/DetaliiDocument/268266"
+consolidation: "2024-09-12"
+document_id: 257835
+source: "https://legislatie.just.ro/Public/DetaliiDocument/257835"
 ---
 
 # Legea registrului comerțului
 
-Legea nr. 265/2022, consolidated form in force from 2023-07-23. Source: https://legislatie.just.ro/Public/DetaliiDocument/268266
+Legea nr. 265/2022, consolidated form in force from 2024-09-12. Source: https://legislatie.just.ro/Public/DetaliiDocument/257835
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
