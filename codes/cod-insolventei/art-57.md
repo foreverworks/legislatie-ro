@@ -3,8 +3,8 @@ code: "cod-insolventei"
 kind: "article"
 article: "57"
 path: ["Titlul II","Capitolul I","Secțiunea a 2-a","§ 5."]
-since: "2022-07-17"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
+since: "2024-10-08"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/288607"
 ---
 
 # Articolul 57
@@ -27,3 +27,9 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
 ## Note
 
 > (la 11-07-2020, Alineatul (1) din Articolul 57 , Sectiunea a 2-a , Capitolul I , Titlul II a fost modificat de Punctul 5, ARTICOLUL UNIC din LEGEA nr. 113 din 8 iulie 2020, publicată în MONITORUL OFICIAL nr. 600 din 08 iulie 2020 )
+
+> Decizie de admitere: HP nr. 14/2024, publicată în Monitorul Oficial nr. 1036 din 16 octombrie 2024:
+> În interpretarea și aplicarea unitară a dispozițiilor art. 57 alin. (3), coroborate cu dispozițiile art. 57 alin. (2) din Legea nr. 85/2014 privind procedurile de prevenire a insolvenței și de insolvență, prerogativa creditorului majoritar de desemnare a administratorului judiciar ori a lichidatorului judiciar poate fi exercitată cel mai târziu la data primei ședințe a adunării creditorilor, având ca ordine de zi confirmarea/desemnarea administratorului/lichidatorului judiciar.
+
+> Decizie de admitere: HP nr. 14/2024, publicată în Monitorul Oficial nr. 1036 din 16 octombrie 2024:
+> În interpretarea și aplicarea unitară a dispozițiilor art. 57 alin. (3), coroborate cu dispozițiile art. 57 alin. (2) din Legea nr. 85/2014 privind procedurile de prevenire a insolvenței și de insolvență, prerogativa creditorului majoritar de desemnare a administratorului judiciar ori a lichidatorului judiciar poate fi exercitată cel mai târziu la data primei ședințe a adunării creditorilor, având ca ordine de zi confirmarea/desemnarea administratorului/lichidatorului judiciar.

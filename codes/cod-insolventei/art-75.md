@@ -3,8 +3,8 @@ code: "cod-insolventei"
 kind: "article"
 article: "75"
 path: ["Titlul II","Capitolul I","Secțiunea a 3-a","§ 2."]
-since: "2022-07-17"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
+since: "2024-10-08"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/288607"
 ---
 
 # Articolul 75
@@ -25,6 +25,11 @@ c) procedurile extrajudiciare aflate pe rolul comisiilor sportive din cadrul fed
 ## Note
 
 > Decizie de respingere: HP nr. 16/2022, publicată în Monitorul Oficial nr. 460 din 9 mai 2022.
+> Decizie de admitere: RIL nr. 22/2024, publicată în Monitorul Oficial nr. 62 din 23 ianuarie 2025:
+> În interpretarea și aplicarea art. 75 alin. (1) coroborat cu cele stipulate de art. 75 alin. (2) lit. a) teza întâi din Legea nr. 85/2014, dispozițiile Codului insolvenței nu derogă de la prevederile de drept comun ale Codului de procedură civilă, care obligă instanța de control judiciar, învestită cu căi de atac în reformare promovate atât de debitor, cât și de creditor, în condițiile deschiderii procedurii insolvenței față de debitorul pârât ulterior închiderii dezbaterilor sau în cursul soluționării căilor de atac, să judece toate căile de atac.
+
+> Decizie de admitere: RIL nr. 22/2024, publicată în Monitorul Oficial nr. 62 din 23 ianuarie 2025:
+> În interpretarea și aplicarea art. 75 alin. (1) coroborat cu cele stipulate de art. 75 alin. (2) lit. a) teza întâi din Legea nr. 85/2014, dispozițiile Codului insolvenței nu derogă de la prevederile de drept comun ale Codului de procedură civilă, care obligă instanța de control judiciar, învestită cu căi de atac în reformare promovate atât de debitor, cât și de creditor, în condițiile deschiderii procedurii insolvenței față de debitorul pârât ulterior închiderii dezbaterilor sau în cursul soluționării căilor de atac, să judece toate căile de atac.
 
 > (la 22-04-2016, Lit. c) a alin. (2) al art. 75 a fost introdusă de art. unic din LEGEA nr. 62 din 12 aprilie 2016 publicată în MONITORUL OFICIAL nr. 295 din 19 aprilie 2016. )
 
