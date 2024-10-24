@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "25"
 path: ["Titlul II","Capitolul II"]
-since: "2024-07-29"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/286009"
+since: "2024-10-24"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/289529"
 ---
 
 # Articolul 25 - Cheltuieli
@@ -155,6 +155,10 @@ c) abrogată.
 > (la 01-01-2024, Litera t), Alineatul (4), Articolul 25, Capitolul II, Titlul II a fost abrogată de Punctul 7., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > (la 01-01-2024, Litera ț), Alineatul (4), Articolul 25, Capitolul II, Titlul II a fost modificată de Punctul 8., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
+
+> Începând cu data de 01-01-2025, potrivit punctului 4 al articolului I coroborat cu prevederile articolului II din LEGEA nr. 290 din 20 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1163 din 21 noiembrie 2024, la alineatul (4) al art. 25 din Legea nr. 227/2015 privind Codul fiscal, publicată în Monitorul Oficial al României, Partea I, nr. 688 din 10 septembrie 2015, cu modificările și completările ulterioare, după litera ț) se introduc o literele u) și v), cu următorul cuprins:
+> u) impozitul minim pe cifra de afaceri determinat potrivit art. 18^1;
+> v) impozitul specific pe cifra de afaceri determinat conform art. 46^1 și 46^2.
 
 > (la 04-04-2020, Alineatul (4^1) din Articolul 25 , Capitolul II , Titlul II a fost modificat de Punctul 3, Articolul II din LEGEA nr. 32 din 31 martie 2020, publicată în MONITORUL OFICIAL nr. 271 din 01 aprilie 2020 )
 

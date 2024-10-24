@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "69"
 path: ["Titlul IV","Capitolul II"]
-since: "2023-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/262796"
+since: "2024-10-24"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/289529"
 ---
 
 # Articolul 69 - Stabilirea venitului net anual pe baza normelor de venit
@@ -36,6 +36,9 @@ b) publicarea acestora, anual, în cursul trimestrului IV al anului anterior cel
 > (la 01-01-2023, Alineatul (9) din Articolul 69 , Capitolul II , Titlul IV a fost modificat de Punctul 30, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
 > Potrivit literei e) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 30 al art. I se aplică începând cu veniturile aferente anului 2023.
+
+> Începând cu data de 1 ianuarie 2025, potrivit pct. 1 al art. I coroborat cu alineatul (1) al art. II din ORDONANȚA DE URGENȚĂ nr. 128 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024, la articolul 69, alineatul (9) se modifică și va avea următorul cuprins:
+> (9) Contribuabilii, pentru care venitul net se determină pe bază de norme de venit și care în anul fiscal anterior au înregistrat un venit brut anual mai mare decât echivalentul în lei al sumei de 25.000 euro, începând cu anul fiscal următor au obligația determinării venitului net anual în sistem real. Cursul de schimb valutar utilizat pentru determinarea echivalentului în lei al sumei de 25.000 euro este cursul de schimb mediu anual comunicat de Banca Națională a României, pentru anul de realizare a venitului. Această categorie de contribuabili are obligația să completeze și să depună Declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice până la termenul legal de depunere prevăzut la art. 122 alin. (3).
 
 > (la 23-03-2018, Articolul 69 din Capitolul II , Titlul IV a fost completat de Punctul 10, Articolul I din ORDONANȚA DE URGENȚĂ nr. 18 din 15 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
 

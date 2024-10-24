@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "83"
 path: ["Titlul IV","Capitolul IV"]
-since: "2024-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
+since: "2024-10-24"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/289529"
 ---
 
 # Articolul 83 - Definirea veniturilor impozabile din cedarea folosinței bunurilor
@@ -27,3 +27,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
 > (la 01-01-2021, Alineatul (4) din Articolul 83 , Capitolul IV , Titlul IV a fost modificat de Punctul 48, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
 > (la 01-01-2021, Alineatul (5) din Articolul 83 , Capitolul IV , Titlul IV a fost modificat de Punctul 48, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> Începând cu data de 1 ianuarie 2025, potrivit pct. 5 al art. I coroborat cu alineatul (1) al art. II din ORDONANȚA DE URGENȚĂ nr. 128 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024, la articolul 83, după alineatul (5) se introduc două noi alineate, alin. (6) și (7), cu următorul cuprins:
+> (6) Contribuabilii care obțin venituri din cedarea folosinței bunurilor din patrimoniul personal, altele decât veniturile din arendare și cele din închirierea în scop turistic a camerelor situate în locuințe proprietate personală, au obligația înregistrării contractului încheiat între părți, precum și a modificărilor survenite ulterior, în termen de cel mult 30 de zile de la încheierea/producerea modificării acestuia, la organul fiscal competent. În situația în care bunul este deținut în comun, prin contractul de închiriere sau, după caz, prin actul de modificare a acestuia, se desemnează proprietarul, uzufructuarul sau alt deținător legal care îndeplinește obligația înregistrării contractului încheiat între părți.
+> (7) Procedura de aplicare a prevederilor alin. (6) se stabilește prin ordin al președintelui Agenției Naționale de Administrare Fiscală.

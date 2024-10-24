@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "85"
 path: ["Titlul IV","Capitolul IV"]
-since: "2021-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
+since: "2024-10-24"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/289529"
 ---
 
 # Articolul 85 - Reguli privind stabilirea impozitului pe venitul determinat pe baza normei anuale de venit
@@ -87,9 +87,15 @@ g) venitul anual corespunzător perioadei de închiriere în scop turistic, pent
 
 > (la 01-01-2021, Articolul 85 din Capitolul IV , Titlul IV a fost completat de Punctul 52, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
+> Începând cu data de 1 ianuarie 2025, potrivit pct. 6 al art. I coroborat cu alineatul (1) al art. II din ORDONANȚA DE URGENȚĂ nr. 128 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024, la articolul 85, alineatul (4^9) se modifică și va avea următorul cuprins:
+> (4^9) Contribuabilii au obligația să completeze și să depună, la organul fiscal competent, pentru fiecare an fiscal, Declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice, până la termenul legal de depunere prevăzut la art. 122 alin. (3).
+
 > (la 23-03-2018, Alineatul (5) din Articolul 85 , Capitolul IV , Titlul IV a fost abrogat de Punctul 23, Articolul I din ORDONANȚA DE URGENȚĂ nr. 18 din 15 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
 
 > (la 01-01-2021, Alineatul (6) din Articolul 85 , Capitolul IV , Titlul IV a fost modificat de Punctul 53, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+
+> Începând cu data de 1 ianuarie 2025, potrivit pct. 6 al art. I coroborat cu alineatul (1) al art. II din ORDONANȚA DE URGENȚĂ nr. 128 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024, la articolul 85, alineatul (6) se modifică și va avea următorul cuprins:
+> (6) Impozitul anual datorat se calculează de către contribuabil, pe baza datelor din Declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice prin aplicarea cotei de 10% asupra normei anuale de venit/normei anuale de venit ajustate/venitului anual, după caz.
 
 > (la 23-03-2018, Alineatul (8) din Articolul 85 , Capitolul IV , Titlul IV a fost modificat de Punctul 24, Articolul I din ORDONANȚA DE URGENȚĂ nr. 18 din 15 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
 
@@ -102,5 +108,8 @@ g) venitul anual corespunzător perioadei de închiriere în scop turistic, pent
 > (la 24-12-2020, sintagma: 15 martie inclusiv a fost înlocuită de Alineatul (1), Articolul VI din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
 > Conform alineatului (2) al articolului VII din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, prevederile art. VI alin. (1) și (2) se aplică pentru obligațiile declarative aferente veniturilor realizate începând cu anul 2020.
+
+> Începând cu data de 1 ianuarie 2025, potrivit pct. 6 al art. I coroborat cu alineatul (1) al art. II din ORDONANȚA DE URGENȚĂ nr. 128 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024, la articolul 85, alineatul (8) se modifică și va avea următorul cuprins:
+> (8) Plata impozitului se efectuează la bugetul de stat până la termenul legal de depunere a Declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice prevăzut la art. 122 alin. (3).
 
 > (la 01-01-2021, Alineatul (8^1) din Articolul 85 , Capitolul IV , Titlul IV a fost abrogat de Punctul 54, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
