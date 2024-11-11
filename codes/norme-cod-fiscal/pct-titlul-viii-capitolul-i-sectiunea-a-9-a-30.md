@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "30"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 9-a"]
-since: "2024-04-30"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/282122"
+since: "2024-11-11"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/289668"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 9-a, punctul 30
@@ -15,8 +15,9 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/282122"
 Exemplul nr. 1: Un antrepozit pentru producția de bere, vin, băuturi fermentate, altele decât bere și vinuri, poate produce: ape și băuturi nealcoolice, plate sau carbogazoase, ambalaje necesare îmbutelierii produselor etc.; prin băuturi nealcoolice se înțelege băuturi al căror conținut de alcool este zero, cum sunt, de exemplu, băuturile răcoritoare, berea fără alcool, șampania pentru copii.
 Exemplul nr. 2: Un antrepozit de producție alcool sau distilate poate utiliza drojdia de vin, borhotul, boasca, sâmburii de struguri pentru obținerea de alte produse neaccizabile, poate produce ambalaje necesare îmbutelierii produselor etc.
 Exemplul nr. 3: Un antrepozit de producție țigarete poate fabrica filtre pentru țigarete, ambalaje, precum și materiale pentru ambalare.
-(4) Antrepozitarul autorizat care intenționează să desfășoare în antrepozitul fiscal de producție și activități de producție prevăzute la alin. (3) anunță în scris această intenție la autoritatea vamală teritorială și depune la această autoritate manualul de procedură corespunzător produselor neaccizabile pe care intenționează să le realizeze în antrepozitul fiscal de producție pe care îl deține.
-(5) În antrepozitul fiscal de producție este permisă desfășurarea tuturor activităților care fac parte din procesul de producție a produselor accizabile înscrise în autorizația de antrepozit fiscal, inclusiv a activităților prevăzute la alin. (3), începând cu procesarea materiilor prime până la realizarea produsului finit, așa cum este acesta descris în manualul de procedură, depus la momentul autorizării antrepozitului fiscal de producție, sau la momentul în care antrepozitarul autorizat a anunțat că intenționează să desfășoare în antrepozitul fiscal de producție și activități de producție prevăzute la alin. (3).
+(3^1) În aplicarea prevederilor art. 364 alin. (2) din Codul fiscal, antrepozitarii autorizați pentru producția de tutun prelucrat, astfel cum este definit la art. 354 din Codul fiscal, pot desfășura în antrepozitul fiscal de producție activitatea de producție a produselor supuse accizelor nearmonizate prevăzute la art. 439 alin. (2) lit. c) din Codul fiscal.
+(4) Antrepozitarul autorizat care intenționează să desfășoare în antrepozitul fiscal de producție și activități de producție prevăzute la alin. (3) și (3^1) anunță în scris această intenție la autoritatea vamală teritorială și depune la această autoritate manualul de procedură corespunzător produselor neaccizabile și produselor supuse accizelor nearmonizate prevăzute la art. 439 alin. (2) lit. c) din Codul fiscal, pe care intenționează să le realizeze în antrepozitul fiscal de producție pe care îl deține.
+(5) În antrepozitul fiscal de producție este permisă desfășurarea tuturor activităților care fac parte din procesul de producție a produselor accizabile înscrise în autorizația de antrepozit fiscal, inclusiv a activităților prevăzute la alin. (3) și (3^1), începând cu procesarea materiilor prime până la realizarea produsului finit, așa cum este acesta descris în manualul de procedură, depus la momentul autorizării antrepozitului fiscal de producție sau la momentul în care antrepozitarul autorizat a anunțat că intenționează să desfășoare în antrepozitul fiscal de producție și activități de producție prevăzute la alin. (3) și (3^1).
 (6) În situația în care funcționarea instalației pentru îmbutelierea apei și a băuturilor nealcoolice, plate sau carbogazoase, influențează declarația prevăzută la pct. 22 alin. (5), aceasta va fi modificată în mod corespunzător de către antrepozitarul autorizat.
 (7) Autoritatea vamală teritorială transmite o copie a documentului prevăzut la alin. (4), precum și a oricăror altor documente anexate de către antrepozitarul autorizat către autoritatea vamală teritorială competentă pentru autorizare doar în situația în care autoritatea vamală teritorială diferă de autoritatea vamală teritorială competentă pentru autorizare.
 (8) Un loc poate fi autorizat/reautorizat ca antrepozit fiscal de depozitare atunci când volumul mediu trimestrial al intrărilor/ieșirilor de produse accizabile estimate/depozitate la nivelul unui an calendaristic depășește următoarele limite:
@@ -55,6 +56,12 @@ j) antrepozitele fiscale autorizate în exclusivitate pentru a efectua operațiu
 (30) Antrepozitarii autorizați să producă produse energetice și bioetanol în cadrul aceluiași antrepozit de producție trebuie să respecte atât condițiile pentru producția de produse energetice prevăzute la alin. (26) și (27), cât și condițiile pentru producția de alcool etilic prevăzute la alin. (12)-(14), (16), (17) și (20).
 
 ## Note
+
+> (la 11-11-2024, Punctul 30. , Subsectiunea a 3-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost completat de Punctul 8. , Litera C. , Articolul I din HOTĂRÂREA nr. 1.393 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024 )
+
+> (la 11-11-2024, Alineatul (4) , Punctul 30. , Subsectiunea a 3-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 9. , Litera C. , Articolul I din HOTĂRÂREA nr. 1.393 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024 )
+
+> (la 11-11-2024, Alineatul (5) , Punctul 30. , Subsectiunea a 3-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 9. , Litera C. , Articolul I din HOTĂRÂREA nr. 1.393 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024 )
 
 > (la 09-09-2022, Alineatul (7) din Punctul 30. , Subsectiunea a 3-a , Sectiunea a 9-a , Capitolul I , Titlul VIII a fost modificat de Punctul 30, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 

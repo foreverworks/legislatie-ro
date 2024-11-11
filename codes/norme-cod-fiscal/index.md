@@ -2,14 +2,14 @@
 code: "norme-cod-fiscal"
 title: "Normele metodologice de aplicare a Codului fiscal"
 act: "HG nr. 1/2016"
-consolidation: "2024-06-01"
-document_id: 282879
-source: "https://legislatie.just.ro/Public/DetaliiDocument/282879"
+consolidation: "2024-11-11"
+document_id: 289668
+source: "https://legislatie.just.ro/Public/DetaliiDocument/289668"
 ---
 
 # Normele metodologice de aplicare a Codului fiscal
 
-HG nr. 1/2016, consolidated form in force from 2024-06-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/282879
+HG nr. 1/2016, consolidated form in force from 2024-11-11. Source: https://legislatie.just.ro/Public/DetaliiDocument/289668
 
 - [Titlul I, Capitolul I, Secțiunea 1, punctul 1](pct-titlul-i-capitolul-i-sectiunea-1-1.md)
 - [Titlul I, Capitolul I, Secțiunea a 2-a, punctul 2](pct-titlul-i-capitolul-i-sectiunea-a-2-a-2.md)
@@ -22,6 +22,7 @@ HG nr. 1/2016, consolidated form in force from 2024-06-01. Source: https://legis
 - [Titlul II, Capitolul I, Secțiunea a 2-a, punctul 2](pct-titlul-ii-capitolul-i-sectiunea-a-2-a-2.md)
 - [Titlul II, Capitolul I, Secțiunea a 2-a, punctul 3](pct-titlul-ii-capitolul-i-sectiunea-a-2-a-3.md)
 - [Titlul II, Capitolul I, Secțiunea a 3-a, punctul 4](pct-titlul-ii-capitolul-i-sectiunea-a-3-a-4.md)
+- [Titlul II, Capitolul I, Secțiunea a 4-a, punctul 4^1](pct-titlul-ii-capitolul-i-sectiunea-a-4-a-4_1.md)
 - [Titlul II, Capitolul II, Secțiunea 1, punctul 5](pct-titlul-ii-capitolul-ii-sectiunea-1-5.md)
 - [Titlul II, Capitolul II, Secțiunea 1, punctul 6](pct-titlul-ii-capitolul-ii-sectiunea-1-6.md)
 - [Titlul II, Capitolul II, Secțiunea 1, punctul 7](pct-titlul-ii-capitolul-ii-sectiunea-1-7.md)
