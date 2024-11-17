@@ -3,8 +3,8 @@ code: "cod-administrativ"
 kind: "annex"
 article: "Anexa nr. 5"
 path: []
-since: "2024-03-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/279849"
+since: "2024-11-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/290675"
 ---
 
 # Anexa nr. 5
@@ -18,7 +18,8 @@ A. Funcții publice corespunzătoare categoriei înalților funcționari publici
 3. abrogat.
 4. abrogat.
 5. inspector guvernamental.
-6. secretar general al instituției prefectului.
+6. secretar general al instituției prefectului;
+7. inspector general de stat.
 B. Funcții publice de conducere
 1. director general;
 2. director general adjunct;
@@ -44,7 +45,7 @@ A. Funcții publice de conducere
 8. comisar șef secție adjunct;
 9. controlor financiar șef;
 10. controlor financiar șef adjunct;
-11. inspector general de stat;
+11. abrogat;
 12. inspector general de stat adjunct;
 13. inspector-șef;
 14. inspector-șef adjunct;
@@ -112,9 +113,13 @@ Funcțiile publice specifice, altele decât cele prevăzute la pct. II, se pot s
 
 > (la 03-02-2021, Litera A. din Punctul I. , Anexa nr. 5 a fost completată de Punctul 12, Articolul I din ORDONANȚA DE URGENȚĂ nr. 4 din 27 ianuarie 2021, publicată în MONITORUL OFICIAL nr. 117 din 03 februarie 2021 )
 
+> (la 17-11-2024, Litera A. , Punctul I. , Anexa nr. 5 a fost completată de Punctul 3. , Articolul X din LEGEA nr. 283 din 13 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1139 din 14 noiembrie 2024 )
+
 > (la 01-11-2023, Punctul 8., Litera B., Punctul I., Anexa nr. 5 a fost abrogat de Alineatul (1), Articolul XVIII, Sectiunea 1, Capitolul III din LEGEA nr. 296 din 26 octombrie 2023, publicată în MONITORUL OFICIAL nr. 977 din 27 octombrie 2023 )
 
 > A se vedea Nota de la articolul 63 și articolul 390, alineatul (1) din prezentul act normativ.
+
+> (la 17-11-2024, Punctul 11. , Litera A. , Punctul II. , Anexa nr. 5 a fost abrogat de Punctul 4. , Articolul X din LEGEA nr. 283 din 13 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1139 din 14 noiembrie 2024 )
 
 > (la 29-12-2021, Punctul 15. din Litera A. , Punctul II. , Anexa nr. 5 a fost abrogat de Punctul 5, Articolul I din ORDONANȚA DE URGENȚĂ nr. 138 din 28 decembrie 2021, publicată în MONITORUL OFICIAL nr. 1243 din 29 decembrie 2021 )
 

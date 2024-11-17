@@ -3,8 +3,8 @@ code: "cod-administrativ"
 kind: "annex"
 article: "Anexa nr. 5^1"
 path: []
-since: "2024-06-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/284280"
+since: "2024-11-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/290675"
 ---
 
 # Anexa nr. 5^1
@@ -70,7 +70,7 @@ Echivalarea funcțiilor publice specifice cu funcții publice generale din cadru
 | 5. | Inspecția Muncii și inspectoratele teritoriale de muncă | Cu funcțiile publice de execuție de clasa I, grad profesional asistent, conform art. 392 alin. (1) din prezentul cod | Execuție | Clasa I, studii universitare de licență absolvite cu diplomă de licență sau echivalentă | Conform prevederilor art. 468 alin. (1) lit. a) din prezentul cod | Inspector de muncă, clasa I, grad profesional asistent |
 | 5. | Inspecția Muncii și inspectoratele teritoriale de muncă | Cu funcțiile publice de execuție de clasa I, grad profesional principal, conform art. 392 alin. (1) din prezentul cod | Execuție | Clasa I, studii universitare de licență absolvite cu diplomă de licență sau echivalentă | Conform prevederilor art. 468 alin. (1) lit. b) din prezentul cod | Inspector de muncă, clasa I, grad profesional principal |
 |  |  | Cu funcțiile publice de execuție de clasa I, grad profesional superior, conform art. 392 alin. (1) din prezentul cod |  |  | Conform prevederilor art. 468 alin. (1) lit. c) din prezentul cod | Inspector de muncă, clasa I, grad profesional superior |
-|  |  | Director general, respectiv director general adjunct | Conducere | Clasa I, studii universitare de licență absolvite cu diplomă de licență sau echivalentă, necesare pentru exercitarea funcțiilor publice generale de conducere, precum și studii universitare de master absolvite cu diplomă în domeniul administrației publice, managementului sau în specialitatea studiilor necesare ocupării funcției publice sau cu diplomă echivalentă conform prevederilor art. 57 alin. (2) din Legea învățământului superior nr. 199/2023 | Conform prevederilor art. 468 alin. (2) lit. b) din prezentul cod | Inspector general de stat și inspector general de stat adjunct |
+|  |  | Director general | Conducere | Clasa I, studii universitare de licență absolvite cu diplomă de licență sau echivalentă, necesare pentru exercitarea funcțiilor publice generale de conducere, precum și studii universitare de master absolvite cu diplomă în domeniul administrației publice, managementului sau în specialitatea studiilor necesare ocupării funcției publice sau cu diplomă echivalentă conform prevederilor art. 57 alin. (2) din Legea învățământului superior nr. 199/2023 | Conform prevederilor art. 468 alin. (2) lit. b) din prezentul cod | Inspector general de stat adjunct |
 |  |  | Director executiv, respectiv director executiv adjunct | Conducere | Clasa I, studii universitare de licență absolvite cu diplomă de licență sau echivalentă, necesare pentru exercitarea funcțiilor publice generale de conducere, precum și studii universitare de master absolvite cu diplomă în domeniul administrației publice, managementului sau în specialitatea studiilor necesare ocupării funcției publice sau cu diplomă echivalentă conform prevederilor art. 57 alin. (2) din Legea învățământului superior nr. 199/2023 |  | Inspector-șef și inspector-șef adjunct (județene) |
 |  |  | Director/Șef serviciu/Șef birou | Conducere | Clasa I, studii universitare de licență absolvite cu diplomă de licență sau echivalentă, necesare pentru exercitarea funcțiilor publice generale de conducere, precum și studii universitare de master absolvite cu diplomă în domeniul administrației publice, managementului sau în specialitatea studiilor necesare ocupării funcției publice sau cu diplomă echivalentă conform prevederilor art. 57 alin. (2) din Legea învățământului superior nr. 199/2023 | Conform prevederilor art. 468 alin. (2) din prezentul cod | Director/Șef serviciu/Șef birou al direcțiilor cu atribuții de control |
 | 6. | Inspectoratul de Stat în Construcții | Cu funcțiile publice de execuție de clasa I, grad profesional debutant, conform art. 392 alin. (1) din prezentul cod | Execuție | Clasa I, studii universitare de licență absolvite cu diplomă de licență sau echivalentă |  | Inspector în construcții, clasa I, grad profesional debutant |
@@ -228,4 +228,4 @@ Echivalarea funcțiilor publice specifice, prevăzute în prezenta anexă, cu fu
 
 ## Note
 
-> (la 25-06-2024, Anexa nr. 5^1 a fost modificată de Articolul I din ORDONANȚA DE URGENȚĂ nr. 73 din 21 iunie 2024, publicată în MONITORUL OFICIAL nr. 589 din 25 iunie 2024 )
+> (la 17-11-2024, Anexa nr. 5^1 a fost modificată de Punctul 5. , Articolul X din LEGEA nr. 283 din 13 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1139 din 14 noiembrie 2024 )

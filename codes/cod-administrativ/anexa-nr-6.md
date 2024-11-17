@@ -3,16 +3,15 @@ code: "cod-administrativ"
 kind: "annex"
 article: "Anexa nr. 6"
 path: []
-since: "2024-09-06"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/287321"
+since: "2024-11-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/290675"
 ---
 
 # Anexa nr. 6
 
 METODOLOGIE
-pentru realizarea procesului de evaluare a performanțelor
-profesionale individuale ale funcționarilor publici aplicabilă
-pentru activitatea desfășurată începând cu 1 ianuarie 2020,
-precum și pentru realizarea procesului de evaluare a activității
-funcționarilor publici debutanți numiți în funcția publică ulterior
-datei de 1 ianuarie 2020
+pentru realizarea procesului de evaluare a performanțelor profesionale
+individuale ale funcționarilor publici aplicabilă pentru activitatea desfășurată
+începând cu 1 ianuarie 2020, precum și pentru realizarea procesului de
+evaluare a activității funcționarilor publici debutanți numiți în funcția publică
+ulterior datei de 1 ianuarie 2020
