@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "47"
 path: ["Titlul II","Capitolul III"]
-since: "2023-03-09"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/265012"
+since: "2024-11-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/290668"
 ---
 
 # Articolul 47
@@ -20,6 +20,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/265012"
 > Decizie de admitere: HP nr. 23/2023, publicată în Monitorul Oficial nr. 364 din 28 aprilie 2023:
 > În interpretarea și aplicarea prevederilor art. 47 alin. (1) și (2) din Legea nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare, raportate la dispozițiile art. 1 alin. (1), (3) și (4) din Legea-cadru nr. 153/2017 privind salarizarea personalului plătit din fonduri publice, cu modificările și completările ulterioare, unui salariat detașat de la un angajator în cadrul căruia drepturile salariale se stabilesc prin negociere nu îi pot fi plătite de către angajatorul cesionar, instituție sau autoritate publică, drepturi care depășesc nivelul maxim prevăzut de Legea-cadru nr. 153/2017.
 > În interpretarea și aplicarea prevederilor art. 256 alin. (1) din Codul muncii, raportat la art. 47 alin. (2) din același act normativ, cu referire la dispozițiile art. 1 alin. (1), (3) și (4) din Legea-cadru nr. 153/2017, salariatul detașat care a încasat de la angajatorul cesionar drepturi salariale ce depășesc nivelul maxim prevăzut de Legea-cadru nr. 153/2017 pentru postul pe care a fost detașat nu este obligat să le restituie.
+> Decizie de respingere: HP nr. 259/2025, publicată în Monitorul Oficial nr. 789 din 25 august 2025.
 
 > Decizie de admitere: HP nr. 23/2023, publicată în Monitorul Oficial nr. 364 din 28 aprilie 2023:
 > În interpretarea și aplicarea prevederilor art. 47 alin. (1) și (2) din Legea nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare, raportate la dispozițiile art. 1 alin. (1), (3) și (4) din Legea-cadru nr. 153/2017 privind salarizarea personalului plătit din fonduri publice, cu modificările și completările ulterioare, unui salariat detașat de la un angajator în cadrul căruia drepturile salariale se stabilesc prin negociere nu îi pot fi plătite de către angajatorul cesionar, instituție sau autoritate publică, drepturi care depășesc nivelul maxim prevăzut de Legea-cadru nr. 153/2017.

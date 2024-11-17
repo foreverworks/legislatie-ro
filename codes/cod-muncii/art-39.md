@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "39"
 path: ["Titlul II","Capitolul II"]
-since: "2022-10-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/260027"
+since: "2024-11-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/290668"
 ---
 
 # Articolul 39
@@ -39,3 +39,5 @@ g) alte obligații prevăzute de lege sau de contractele colective de muncă apl
 > (la 22-10-2022, Alineatul (1) din Articolul 39 , Capitolul II , Titlul II a fost completat de Punctul 14, Articolul I din LEGEA nr. 283 din 17 octombrie 2022, publicată în MONITORUL OFICIAL nr. 1013 din 19 octombrie 2022 )
 
 > Conform articolului II din LEGEA nr. 283 din 17 octombrie 2022, publicată în MONITORUL OFICIAL nr. 1013 din 19 octombrie 2022, pentru salariatul care are raporturi de muncă stabilite anterior datei de intrare în vigoare a prezentei legi, informațiile suplimentare privind condițiile aplicabile raportului de muncă se comunică de către angajator, la cerere, în maximum 30 de zile lucrătoare de la data primirii solicitării scrise a salariatului. Lipsa unei astfel de solicitări nu exclude aplicarea drepturilor minime stabilite la art. 35 alin. (1), art. 39 alin. (1), art. 40 alin. (2) lit. j), art. 194 și art. 278^2 din Legea nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare, inclusiv cu cele aduse prin prezenta lege.
+
+> Decizie de respingere: HP nr. 124/2025, publicată în Monitorul Oficial nr. 513 din 2 iunie 2025.

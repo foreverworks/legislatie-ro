@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "56"
 path: ["Titlul II","Capitolul V","Secțiunea 1"]
-since: "2023-03-09"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/265012"
+since: "2024-11-17"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/290668"
 ---
 
 # Articolul 56
@@ -38,6 +38,7 @@ j) retragerea acordului părinților sau al reprezentanților legali, în cazul 
 > Decizie de admitere: HP nr. 54/2022, publicată în Monitorul Oficial nr. 1055 din 31 octombrie 2022:
 > În interpretarea și aplicarea dispozițiilor art. 56 alin. (1) lit. c) și art. 56 alin. (2) din Legea nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare, stabilește că:
 > Respingerea cererii de pensionare pentru limită de vârstă cu reducerea vârstei standard de pensionare în procedura revizuirii prevăzută la art. 107 din Legea nr. 263/2010 privind sistemul unitar de pensii publice, cu modificările și completările ulterioare, atrage aplicarea normelor de drept din Codul civil ce reglementează efectele nulității actului juridic, în privința deciziei de constatare a cazului de încetare de drept a contractului individual de muncă emise de angajator în temeiul dispozițiilor art. 56 alin. (2) coroborat cu art. 56 alin. (1) lit. c) din Codul muncii.
+> Decizie de respingere: HP nr. 74/2025, publicată în Monitorul Oficial nr. 350 din 22 aprilie 2025.
 
 > Decizie de admitere: HP nr. 54/2022, publicată în Monitorul Oficial nr. 1055 din 31 octombrie 2022:
 > În interpretarea și aplicarea dispozițiilor art. 56 alin. (1) lit. c) și art. 56 alin. (2) din Legea nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare, stabilește că:
