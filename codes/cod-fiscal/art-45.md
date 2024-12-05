@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "45"
 path: ["Titlul II","Capitolul VI"]
-since: "2024-09-26"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/288464"
+since: "2024-12-05"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/291539"
 ---
 
 # Articolul 45 - Reguli specifice
@@ -31,6 +31,9 @@ b) pentru contribuabilii care intră sub incidența art. 16 alin. (5), cu prima 
 (18) Începând cu 1 ianuarie 2024/anul fiscal modificat care începe în anul 2024, sumele care se scad din impozitul pe profit anual, prevăzute la art. I alin. (12) lit. a) din Ordonanța de urgență a Guvernului nr. 153/2020, nu mai cuprind bursele private și costul de achiziție a aparatelor de marcat electronice fiscale.
 (19) Costurile excedentare ale îndatorării reportate la 31 decembrie 2023 potrivit prevederilor art. 40^2 se alocă, pentru aplicarea alin. (4) al acestui articol în anii fiscali următori, plafonului deductibil reprezentat de echivalentul în lei al sumei de 1.000.000 euro.
 (20) Prevederile art. 18^1 alin. (11^1) se aplică și pentru determinarea impozitului minim pe cifra de afaceri aferent anului fiscal 2024/anului fiscal modificat care începe în anul 2024.
+(21) Contribuabilii care intră sub incidența art. 46^1 și art. 46^2 din titlul II^1, pe perioada aplicării acestor prevederi, sunt exceptați de la aplicarea prevederilor art. 18^1.
+(22) În cazul grupului fiscal, prevederile art. 46^1 și 46^2 din titlul II^1 se aplică în mod corespunzător de către membri, în funcție de situația individuală.
+(23) Începând cu anul fiscal 2025, respectiv anul fiscal modificat care începe în anul 2025, trimiterea la prevederile art. 18^3 alin. (2) și (9) din cadrul art. 40^2 se consideră efectuată la prevederile art. 46^2 alin. (2) și (7).
 
 ## Note
 
@@ -65,3 +68,9 @@ b) pentru contribuabilii care intră sub incidența art. 16 alin. (5), cu prima 
 > (la 01-01-2024, Articolul 45, Capitolul VI, Titlul II a fost completat de Punctul 27., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > (la 26-09-2024, Articolul 45 , Capitolul VI , Titlul II a fost completat de Punctul 2. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 115 din 25 septembrie 2024, publicată în MONITORUL OFICIAL nr. 970 din 26 septembrie 2024 )
+
+> (la 05-12-2024, Articolul 45 , Capitolul VI , Titlul II a fost completat de Punctul 2. , Articolul VI din ORDONANȚA DE URGENȚĂ nr. 138 din 4 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1222 din 5 decembrie 2024 )
+
+> (la 05-12-2024, Articolul 45 , Capitolul VI , Titlul II a fost completat de Punctul 2. , Articolul VI din ORDONANȚA DE URGENȚĂ nr. 138 din 4 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1222 din 5 decembrie 2024 )
+
+> (la 05-12-2024, Articolul 45 , Capitolul VI , Titlul II a fost completat de Punctul 2. , Articolul VI din ORDONANȚA DE URGENȚĂ nr. 138 din 4 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1222 din 5 decembrie 2024 )
