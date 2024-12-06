@@ -2,14 +2,14 @@
 code: "legea-31-1990"
 title: "Legea societăților"
 act: "Legea nr. 31/1990"
-consolidation: "2024-10-08"
-document_id: 288587
-source: "https://legislatie.just.ro/Public/DetaliiDocument/288587"
+consolidation: "2024-12-06"
+document_id: 291512
+source: "https://legislatie.just.ro/Public/DetaliiDocument/291512"
 ---
 
 # Legea societăților
 
-Legea nr. 31/1990, consolidated form in force from 2024-10-08. Source: https://legislatie.just.ro/Public/DetaliiDocument/288587
+Legea nr. 31/1990, consolidated form in force from 2024-12-06. Source: https://legislatie.just.ro/Public/DetaliiDocument/291512
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
@@ -104,6 +104,7 @@ Legea nr. 31/1990, consolidated form in force from 2024-10-08. Source: https://l
 - [Articolul 84](art-84.md)
 - [Articolul 85](art-85.md)
 - [Articolul 86](art-86.md)
+- [Articolul 86^1](art-86_1.md)
 - [Articolul 87](art-87.md)
 - [Articolul 88](art-88.md)
 - [Articolul 89](art-89.md)
@@ -150,6 +151,7 @@ Legea nr. 31/1990, consolidated form in force from 2024-10-08. Source: https://l
 - [Articolul 123](art-123.md)
 - [Articolul 124](art-124.md)
 - [Articolul 125](art-125.md)
+- [Articolul 125^1](art-125_1.md)
 - [Articolul 126](art-126.md)
 - [Articolul 127](art-127.md)
 - [Articolul 128](art-128.md)
@@ -257,11 +259,13 @@ Legea nr. 31/1990, consolidated form in force from 2024-10-08. Source: https://l
 - [Articolul 188](art-188.md)
 - [Articolul 189](art-189.md)
 - [Articolul 190](art-190.md)
+- [Articolul 190^1](art-190_1.md)
 - [Articolul 191](art-191.md)
 - [Articolul 192](art-192.md)
 - [Articolul 193](art-193.md)
 - [Articolul 194](art-194.md)
 - [Articolul 195](art-195.md)
+- [Articolul 195^1](art-195_1.md)
 - [Articolul 196](art-196.md)
 - [Articolul 196^1](art-196_1.md)
 - [Articolul 197](art-197.md)

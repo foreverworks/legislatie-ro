@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "7"
 path: ["Titlul II","Capitolul I"]
-since: "2022-11-26"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/261157"
+since: "2024-12-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/291512"
 ---
 
 # Articolul 7
@@ -18,7 +18,7 @@ d^1) modalitatea de adoptare a hotărârilor adunării generale a asociaților, 
 e) asociații care reprezintă și administrează societatea sau administratorii neasociați, datele lor de identificare, durata mandatului, puterile ce li s-au conferit și dacă ei urmează să le exercite împreună sau separat;
 e^1) în cazul societăților cu răspundere limitată, dacă sunt numiți cenzori sau auditor financiar, datele de identificare ale primilor cenzori, respectiv ale primului auditor financiar;
 f) partea fiecărui asociat la beneficii și la pierderi;
-f^1) după caz, acolo unde legea prevede, datele de identificare a beneficiarilor reali și a modalităților în care se exercită controlul asupra societății;
+f^1) abrogată;
 g) sediile secundare - sucursale, agenții, reprezentanțe sau alte asemenea unități fără personalitate juridică -, atunci când se înființează o dată cu societatea, sau condițiile pentru înființarea lor ulterioară, dacă se are în vedere o atare înființare;
 h) durata societății;
 i) modul de dizolvare și de lichidare a societății; modalitățile de asigurare a stingerii pasivului sau de regularizare a lui în acord cu creditorii, în cazul dizolvării fără lichidare, atunci când asociații sunt de acord cu privire la repartizarea și lichidarea patrimoniului societății.
@@ -37,6 +37,6 @@ i) modul de dizolvare și de lichidare a societății; modalitățile de asigura
 
 > (la 29-06-2007, Lit. e^1) a art. 7 a fost modificată de pct. 2 al art. I din ORDONANȚA DE URGENȚĂ nr. 82 din 28 iunie 2007, publicată în MONITORUL OFICIAL nr. 446 din 29 iunie 2007. )
 
-> (la 26-11-2022, Articolul 7 din Capitolul I , Titlul II a fost completat de Punctul 6, Articolul 129, Sectiunea a 10-a, Capitolul IV din LEGEA nr. 265 din 22 iulie 2022, publicată în MONITORUL OFICIAL nr. 750 din 26 iulie 2022 )
+> (la 06-12-2024, Litera f^1) , Articolul 7 , Capitolul I , Titlul II a fost abrogată de Punctul 1. , ARTICOLUL UNIC din LEGEA nr. 299 din 2 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1212 din 3 decembrie 2024 )
 
 > (la 26-11-2022, Litera i) din Articolul 7 , Capitolul I , Titlul II a fost modificată de Punctul 5, Articolul 129, Sectiunea a 10-a, Capitolul IV din LEGEA nr. 265 din 22 iulie 2022, publicată în MONITORUL OFICIAL nr. 750 din 26 iulie 2022 )

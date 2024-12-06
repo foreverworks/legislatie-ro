@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "8"
 path: ["Titlul II","Capitolul I"]
-since: "2022-11-26"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/261157"
+since: "2024-12-06"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/291512"
 ---
 
 # Articolul 8
@@ -25,7 +25,7 @@ i) clauze privind conducerea, administrarea, funcționarea și controlul gestiun
 i^1) abrogată;
 j) durata societății;
 k) modul de distribuire a beneficiilor și de suportare a pierderilor;
-k^1) după caz, datele de identificare a beneficiarilor reali și a modalităților în care se exercită controlul asupra societății;
+k^1) abrogată;
 l) sediile secundare - sucursale, agenții, reprezentanțe sau alte asemenea unități fără personalitate juridică -, atunci când se înființează o dată cu societatea, sau condițiile pentru înființarea lor ulterioară, dacă se are în vedere o atare înființare;
 m) orice avantaj special acordat, în momentul înființării societății sau până în momentul în care societatea este autorizată să își înceapă activitatea, oricărei persoane care a participat la constituirea societății ori la tranzacții conducând la acordarea autorizației în cauză, precum și identitatea beneficiarilor unor astfel de avantaje;
 n) numărul acțiunilor comanditarilor în societatea în comandită pe acțiuni;
@@ -58,7 +58,7 @@ p) modul de dizolvare și de lichidare a societății.
 
 > (la 17-04-2009, Lit. i^1) a art. 8 a fost abrogată de pct. 1 al art. unic din LEGEA nr. 88 din 8 aprilie 2009, publicată în MONITORUL OFICIAL nr. 246 din 14 aprilie 2009, care completează art. I din ORDONANȚA DE URGENȚĂ nr. 82 din 28 iunie 2007, publicată în MONITORUL OFICIAL nr. 446 din 29 iunie 2007, cu pct. 2^2. )
 
-> (la 26-11-2022, Articolul 8 din Capitolul I , Titlul II a fost completat de Punctul 8, Articolul 129, Sectiunea a 10-a, Capitolul IV din LEGEA nr. 265 din 22 iulie 2022, publicată în MONITORUL OFICIAL nr. 750 din 26 iulie 2022 )
+> (la 06-12-2024, Litera k^1) , Articolul 8 , Capitolul I , Titlul II a fost abrogată de Punctul 2. , ARTICOLUL UNIC din LEGEA nr. 299 din 2 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1212 din 3 decembrie 2024 )
 
 > (la 01-12-2006, Lit. m) a art. 8 a fost modificată de pct. 4 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006. )
 
