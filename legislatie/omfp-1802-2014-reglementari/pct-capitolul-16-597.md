@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "597"
 path: ["Capitolul 16"]
-since: "2024-06-10"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/283559"
+since: "2024-12-22"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/292609"
 ---
 
 # Capitolul 16, punctul 597
@@ -2255,10 +2255,10 @@ Cu ajutorul acestui cont se ține evidența cheltuielilor cu impozitul pe profit
 În debitul contului 691 «Cheltuieli cu impozitul pe profit» se înregistrează:
 - valoarea impozitului pe profit (441).
 În cazul grupului fiscal în domeniul impozitului pe profit, definit potrivit Codului fiscal, persoana juridică responsabilă înregistrează în debitul contului 691 «Cheltuieli cu impozitul pe profit» cheltuiala totală cu impozitul pe profit datorat de grupul fiscal.
-Contul 694 «Cheltuieli cu impozitul pe profit rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit»
-Cu ajutorul acestui cont se ține evidența cheltuielilor cu impozitul pe profit rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit, definit potrivit Codului fiscal.
-În debitul contului 694 «Cheltuieli cu impozitul pe profit rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit» se înregistrează:
-- valoarea impozitului pe profit datorat ca urmare a decontărilor între membrii grupului fiscal în domeniul impozitului pe profit (451 și alte conturi în care urmează să se evidențieze datoriile respective).
+Contul 694 «Cheltuieli cu impozitul pe profit, respectiv impozitul pe profit la nivelul impozitului minim pe cifra de afaceri, rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit»
+Cu ajutorul acestui cont se ține evidența cheltuielilor cu impozitul pe profit, respectiv impozitul pe profit la nivelul impozitului minim pe cifra de afaceri, rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit, definit potrivit Codului fiscal.
+În debitul contului 694 «Cheltuieli cu impozitul pe profit, respectiv impozitul pe profit la nivelul impozitului minim pe cifra de afaceri, rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit», se înregistrează:
+- valoarea impozitului pe profit, respectiv a impozitului pe profit la nivelul impozitului minim pe cifra de afaceri, datorat ca urmare a decontărilor între membrii grupului fiscal în domeniul impozitului pe profit (451 și alte conturi în care urmează să se evidențieze datoriile respective).
 Contul 697 «Cheltuieli cu impozitul pe profit la nivelul impozitului minim pe cifra de afaceri»
 Cu ajutorul acestui cont se ține evidența cheltuielilor cu impozitul pe profit la nivelul impozitului minim pe cifra de afaceri, reglementat potrivit Codului fiscal.
 În debitul contului 697 «Cheltuieli cu impozitul pe profit la nivelul impozitului minim pe cifra de afaceri» se înregistrează:
@@ -2486,10 +2486,10 @@ Cu ajutorul acestui cont se ține evidența veniturilor financiare din amortizar
 - sumele reprezentând diminuarea sau anularea ajustărilor pentru deprecierea creanțelor - decontări în cadrul grupului și cu acționarii/asociații (495);
 - sumele reprezentând diminuarea sau anularea ajustărilor pentru pierderea de valoare a conturilor de trezorerie (591, 595, 596, 598);
 - valoarea diferențelor favorabile aferente titlurilor de stat achiziționate, amortizate (472).
-Contul 794 «Venituri din impozitul pe profit rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit»
-Cu ajutorul acestui cont se ține evidența veniturilor din impozitul pe profit rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit, definit potrivit Codului fiscal.
-În creditul contului 794 «Venituri din impozitul pe profit rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit» se înregistrează:
-- valoarea impozitului pe profit de recuperat în urma decontărilor între membrii grupului fiscal în domeniul impozitului pe profit (451 și alte conturi în care urmează să se evidențieze creanțele respective).
+Contul 794 «Venituri din impozitul pe profit, respectiv impozitul pe profit la nivelul impozitului minim pe cifra de afaceri, rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit»
+Cu ajutorul acestui cont se ține evidența veniturilor din impozitul pe profit, respectiv impozitul pe profit la nivelul impozitului minim pe cifra de afaceri, rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit, definit potrivit Codului fiscal.
+În creditul contului 794 «Venituri din impozitul pe profit, respectiv impozitul pe profit la nivelul impozitului minim pe cifra de afaceri, rezultat din decontările în cadrul grupului fiscal în domeniul impozitului pe profit», se înregistrează:
+- valoarea impozitului pe profit, respectiv a impozitului pe profit la nivelul impozitului minim pe cifra de afaceri, de recuperat în urma decontărilor între membrii grupului fiscal în domeniul impozitului pe profit (451 și alte conturi în care urmează să se evidențieze creanțele respective).
 CLASA 8 "CONTURI SPECIALE"
 Din clasa 8 "Conturi speciale" fac parte două grupe de conturi: grupa 80 "Conturi în afara bilanțului" și grupa 89 "Bilanț".
 Pentru grupa 80 "Conturi în afara bilanțului" se folosește metoda de înregistrare în partidă simplă, conform căreia înregistrările se fac în debitul și creditul unui singur cont, fără folosirea de conturi corespondente.
@@ -2637,7 +2637,7 @@ Cu ajutorul acestui cont se asigură închiderea tuturor conturilor.
 
 > (la 06-10-2023, Funcțiunea contului 691 din Capitolul 16 a fost modificată de Punctul 8., Articolul I din ORDINUL nr. 2.649 din 28 septembrie 2023, publicat în MONITORUL OFICIAL nr. 903 din 6 octombrie 2023 )
 
-> (la 06-01-2023, Funcțiunea contului 694 din Capitolul 16 a fost introdusă de Punctul 13, Articolul I din ORDINUL nr. 4.291 din 20 decembrie 2022, publicat în MONITORUL OFICIAL nr. 18 din 06 ianuarie 2023 )
+> (la 22-12-2024, Funcțiunea contului 694 din Capitolul 16 a fost modificată de Punctul 5. , Articolul III din ORDINUL nr. 6.670 din 13 decembrie 2024, publicat în MONITORUL OFICIAL nr. 1303 din 22 decembrie 2024 )
 
 > (la 10-06-2024, Capitolul 16 a fost completat de Punctul 6. , Articolul I din ORDINUL nr. 981 din 3 iunie 2024, publicat în MONITORUL OFICIAL nr. 539 din 10 iunie 2024 )
 
@@ -2661,7 +2661,7 @@ Cu ajutorul acestui cont se asigură închiderea tuturor conturilor.
 
 > (la 12-01-2016, Funcțiunea contului 786 din cap. 16 a fost introdusă de pct. 36 al art. I din ORDINUL nr. 4.160 din 31 decembrie 2015 publicat în MONITORUL OFICIAL nr. 21 din 12 ianuarie 2016. )
 
-> (la 06-01-2023, Funcțiunea contului 794 din Capitolul 16 a fost introdusă de Punctul 13, Articolul I din ORDINUL nr. 4.291 din 20 decembrie 2022, publicat în MONITORUL OFICIAL nr. 18 din 06 ianuarie 2023 )
+> (la 22-12-2024, Funcțiunea contului 794 din Capitolul 16 a fost modificată de Punctul 5. , Articolul III din ORDINUL nr. 6.670 din 13 decembrie 2024, publicat în MONITORUL OFICIAL nr. 1303 din 22 decembrie 2024 )
 
 > (la 01-02-2017, Contul 8031 Imobilizări corporale luate cu chirie a fost eliminat de Punctul 15, Articolul 12 ORDINUL nr. 166 din 25 ianuarie 2017, publicat în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2017 )
 
