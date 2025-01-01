@@ -3,8 +3,8 @@ code: "oug-120-2021"
 kind: "article"
 article: "4"
 path: ["Capitolul I","Secțiunea a 2-a"]
-since: "2024-12-05"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/291545"
+since: "2025-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/292691"
 ---
 
 # Articolul 4
@@ -28,6 +28,7 @@ k) informații privind creditări sau debitări;
 l) informații privind pozițiile de pe factură;
 m) defalcarea TVA;
 n) totalul facturii.
+(2^1) În facturile emise pentru operațiunile realizate în baza unor contracte de achiziții publice, de achiziții sectoriale, de concesiune de lucrări și de concesiune de servicii, precum și, după caz, contracte de achiziții publice în domeniile apărării și securității se înscriu, în mod obligatoriu, codurile CPV corespunzătoare prevăzute în nomenclatorul de referință în domeniul achizițiilor publice, adoptat prin Regulamentul (CE) nr. 2.195/2002 al Parlamentului European și al Consiliului din 5 noiembrie 2002 privind Vocabularul comun privind achizițiile publice (CPV).
 (3) Factura electronică se transmite de către emitent în sistemul național privind factura electronică RO e-Factura.
 (4) În situația în care factura electronică transmisă respectă structura prevăzută la alin. (1), se aplică sigiliul electronic al Ministerului Finanțelor și se comunică de îndată destinatarului. Aplicarea sigiliului electronic al Ministerului Finanțelor atestă primirea acesteia în sistemul național privind factura electronică RO e-Factura.
 (5) În situația în care factura electronică transmisă nu respectă structura prevăzută la alin. (1), emitentul primește mesaj cu erorile identificate. După corectarea erorilor identificate, factura electronică se transmite în cadrul aceluiași sistem național privind factura electronică RO e-Factura.
@@ -40,8 +41,7 @@ n) totalul facturii.
 
 ## Note
 
-> Începând cu data de 1 ianuarie 2025, potrivit pct. 1 al art. I coroborat cu art. XXV din ORDONANȚA DE URGENȚĂ nr. 138 din 4 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1222 din 5 decembrie 2024, la articolul 4, după alineatul (2) se introduce un nou alineat, alin. (2^1), cu următorul cuprins:
-> (2^1) În facturile emise pentru operațiunile realizate în baza unor contracte de achiziții publice, de achiziții sectoriale, de concesiune de lucrări și de concesiune de servicii, precum și, după caz, contracte de achiziții publice în domeniile apărării și securității se înscriu, în mod obligatoriu, codurile CPV corespunzătoare prevăzute în nomenclatorul de referință în domeniul achizițiilor publice, adoptat prin Regulamentul (CE) nr. 2.195/2002 al Parlamentului European și al Consiliului din 5 noiembrie 2002 privind Vocabularul comun privind achizițiile publice (CPV).
+> (la 01-01-2025, Articolul 4 , Sectiunea a 2-a , Capitolul I a fost completat de Punctul 1. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 138 din 4 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1222 din 5 decembrie 2024 )
 
 > (la 20-05-2022, Alineatul (4) din Articolul 4 , Sectiunea a 2-a , Capitolul I a fost modificat de Punctul 2, Articolul I din LEGEA nr. 139 din 17 mai 2022, publicată în MONITORUL OFICIAL nr. 490 din 17 mai 2022 )
 
