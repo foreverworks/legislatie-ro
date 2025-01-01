@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "85"
 path: ["Titlul IV","Capitolul IV"]
-since: "2024-10-24"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/289529"
+since: "2025-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/292576"
 ---
 
 # Articolul 85 - Reguli privind stabilirea impozitului pe venitul determinat pe baza normei anuale de venit
@@ -49,11 +49,11 @@ g) venitul anual corespunzător perioadei de închiriere în scop turistic, pent
 (4^6) Direcțiile generale regionale ale finanțelor publice, respectiv a municipiului București publică normele anuale de venit corespunzătoare unei camere de închiriat, transmise anual de Ministerul Economiei, Energiei și Mediului de Afaceri - Turism în conformitate cu prevederile alin. (4^1), în cursul trimestrului IV al anului anterior celui în care urmează a se aplica.
 (4^7) Contribuabilii au obligația, pentru fiecare an fiscal, să completeze și să păstreze fișa capacității de cazare, astfel încât să permită identificarea și controlul, de către organul fiscal competent, a informațiilor utilizate la completarea declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoane fizice.
 (4^8) Modelul, conținutul, precum și modalitatea de gestionare a formularului tipizat „Fișa capacității de cazare“ se aprobă prin ordin al președintelui A.N.A.F.
-(4^9) Contribuabilii au obligația să completeze și să depună la organul fiscal competent, pentru fiecare an fiscal, până la data de 25 mai, inclusiv a anului următor celui de realizare a veniturilor, declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice - cap. I - Date privind veniturile realizate, prevăzută la art. 122.
+(4^9) Contribuabilii au obligația să completeze și să depună, la organul fiscal competent, pentru fiecare an fiscal, Declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice, până la termenul legal de depunere prevăzut la art. 122 alin. (3).
 (5) Abrogat.
-(6) Impozitul anual datorat se calculează de către contribuabil, pe baza datelor din declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice prin aplicarea cotei de 10% asupra normei anuale de venit/normei anuale de venit ajustate/venitului anual, după caz, impozitul fiind final.
+(6) Impozitul anual datorat se calculează de către contribuabil, pe baza datelor din Declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice prin aplicarea cotei de 10% asupra normei anuale de venit/normei anuale de venit ajustate/venitului anual, după caz.
 (7) Impozitul anual datorat se plătește integral la bugetul de stat.
-(8) Plata impozitului se efectuează la bugetul de stat până la data de 25 mai, inclusiv a anului fiscal următor celui de realizare a venitului.
+(8) Plata impozitului se efectuează la bugetul de stat până la termenul legal de depunere a Declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice prevăzut la art. 122 alin. (3).
 (8^1) Abrogat.
 (9) Contribuabilii care obțin venituri determinate pe baza normei anuale de venit nu au obligații de completare a Registrului de evidență fiscală și de conducere a evidenței contabile.
 
@@ -85,31 +85,18 @@ g) venitul anual corespunzător perioadei de închiriere în scop turistic, pent
 
 > Conform alineatului (1) al articolului V din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, ordinele președintelui A.N.A.F., prevăzute la art. 85 alin. (4^8), la art. 96 alin. (4) și la art. 183 alin. (3) din Legea nr. 227/2015, cu modificările și completările ulterioare, precum și cu modificările și completările aduse prin prezenta lege, se emit în termen de 60 de zile de la data publicării în Monitorul Oficial al României, Partea I, a prezentei legi.
 
-> (la 01-01-2021, Articolul 85 din Capitolul IV , Titlul IV a fost completat de Punctul 52, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+> (la 01-01-2025, Alineatul (4^9) , Articolul 85 , Capitolul IV , Titlul IV a fost modificat de Punctul 6. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 128 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024 )
 
-> Începând cu data de 1 ianuarie 2025, potrivit pct. 6 al art. I coroborat cu alineatul (1) al art. II din ORDONANȚA DE URGENȚĂ nr. 128 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024, la articolul 85, alineatul (4^9) se modifică și va avea următorul cuprins:
-> (4^9) Contribuabilii au obligația să completeze și să depună, la organul fiscal competent, pentru fiecare an fiscal, Declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice, până la termenul legal de depunere prevăzut la art. 122 alin. (3).
+> Potrivit alineatului (2) al articolului II din ORDONANȚA DE URGENȚĂ nr. 128 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024, prevederile art. I pct. 1-4, 6-10, 12-17, 18 referitoare la dispozițiile art. 133 alin. (30) și pct. 19-24 se aplică începând cu veniturile aferente anului 2025.
 
 > (la 23-03-2018, Alineatul (5) din Articolul 85 , Capitolul IV , Titlul IV a fost abrogat de Punctul 23, Articolul I din ORDONANȚA DE URGENȚĂ nr. 18 din 15 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
 
-> (la 01-01-2021, Alineatul (6) din Articolul 85 , Capitolul IV , Titlul IV a fost modificat de Punctul 53, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+> (la 01-01-2025, Alineatul (6) , Articolul 85 , Capitolul IV , Titlul IV a fost modificat de Punctul 6. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 128 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024 )
 
-> Începând cu data de 1 ianuarie 2025, potrivit pct. 6 al art. I coroborat cu alineatul (1) al art. II din ORDONANȚA DE URGENȚĂ nr. 128 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024, la articolul 85, alineatul (6) se modifică și va avea următorul cuprins:
-> (6) Impozitul anual datorat se calculează de către contribuabil, pe baza datelor din Declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice prin aplicarea cotei de 10% asupra normei anuale de venit/normei anuale de venit ajustate/venitului anual, după caz.
+> Potrivit alineatului (2) al articolului II din ORDONANȚA DE URGENȚĂ nr. 128 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024, prevederile art. I pct. 1-4, 6-10, 12-17, 18 referitoare la dispozițiile art. 133 alin. (30) și pct. 19-24 se aplică începând cu veniturile aferente anului 2025.
 
-> (la 23-03-2018, Alineatul (8) din Articolul 85 , Capitolul IV , Titlul IV a fost modificat de Punctul 24, Articolul I din ORDONANȚA DE URGENȚĂ nr. 18 din 15 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
+> (la 01-01-2025, Alineatul (8) , Articolul 85 , Capitolul IV , Titlul IV a fost modificat de Punctul 6. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 128 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024 )
 
-> Art. V din ORDONANȚA nr. 6 din 28 ianuarie 2020, publicată în Monitorul Oficial nr. 72 din 31 ianuarie 2020, în anul 2020, prevede:
-> Articolul V
-> (1) În anul 2020, termenul de 25 mai, inclusiv prevăzut pentru depunerea Declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice, în situațiile reglementate de Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, denumit în continuare Cod fiscal, precum și în alte acte normative, se prorogă până la data de 25 mai 2020 inclusiv.
-> (2) În anul 2020, termenul de 25 mai, inclusiv prevăzut pentru depunerea formularului 230 ”Cerere privind destinația sumei reprezentând 2% sau 3,5% din impozitul anual pe veniturile din salarii și din pensii”/”Cerere privind destinația sumei reprezentând până la 3,5% din impozitul anual datorat”, după caz, în situațiile reglementate de Hotărârea Guvernului nr. 1/2016 pentru aprobarea Normelor metodologice de aplicare a Legii nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, se prorogă până la data de 25 mai 2020 inclusiv.
-> (3) În anul 2020, termenul de 25 mai, inclusiv prevăzut pentru plata impozitului pe venit și a contribuțiilor sociale obligatorii, datorate de persoanele fizice în situațiile reglementate de Codul fiscal, se prorogă până la data de 25 mai 2020 inclusiv.
-
-> (la 24-12-2020, sintagma: 15 martie inclusiv a fost înlocuită de Alineatul (1), Articolul VI din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
-
-> Conform alineatului (2) al articolului VII din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, prevederile art. VI alin. (1) și (2) se aplică pentru obligațiile declarative aferente veniturilor realizate începând cu anul 2020.
-
-> Începând cu data de 1 ianuarie 2025, potrivit pct. 6 al art. I coroborat cu alineatul (1) al art. II din ORDONANȚA DE URGENȚĂ nr. 128 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024, la articolul 85, alineatul (8) se modifică și va avea următorul cuprins:
-> (8) Plata impozitului se efectuează la bugetul de stat până la termenul legal de depunere a Declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice prevăzut la art. 122 alin. (3).
+> Potrivit alineatului (2) al articolului II din ORDONANȚA DE URGENȚĂ nr. 128 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024, prevederile art. I pct. 1-4, 6-10, 12-17, 18 referitoare la dispozițiile art. 133 alin. (30) și pct. 19-24 se aplică începând cu veniturile aferente anului 2025.
 
 > (la 01-01-2021, Alineatul (8^1) din Articolul 85 , Capitolul IV , Titlul IV a fost abrogat de Punctul 54, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )

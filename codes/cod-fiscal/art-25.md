@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "25"
 path: ["Titlul II","Capitolul II"]
-since: "2024-12-20"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/291661"
+since: "2025-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/292576"
 ---
 
 # Articolul 25 - Cheltuieli
@@ -83,6 +83,8 @@ s) cheltuielile înregistrate în evidența contabilă, indiferent de natura lor
 ș) cheltuielile din evaluarea/reevaluarea titlurilor de participare, dacă la data evaluării/reevaluării sunt îndeplinite condițiile prevăzute la art. 23 lit. i);
 t) abrogată;
 ț) cheltuielile privind bunurile, mijloacele financiare și serviciile acordate Fondului Națiunilor Unite Pentru Copii - UNICEF, precum și altor organizații internaționale care își desfășoară activitatea potrivit prevederilor unor acorduri speciale la care România este parte; contribuabilii care efectuează aceste cheltuieli le însumează cu cele prevăzute la lit. i) și scad valoarea astfel rezultată din impozitul pe profit datorat, în limita prevăzută la lit. i). În situația în care valoarea stabilită, potrivit art. 25 alin. (4) lit. i) și prezentei litere, diminuată cu sumele reportate, potrivit legii, nu a fost utilizată integral, contribuabilii pot dispune redirecționarea impozitului pe profit în limita valorii astfel calculate și către Fondul Națiunilor Unite Pentru Copii - UNICEF și către alte organizații internaționale care își desfășoară activitatea potrivit prevederilor unor acorduri speciale la care România este parte, până la termenele de depunere a declarației anuale de impozit pe profit, prin depunerea unui/unor formular/formulare de redirecționare. În acest caz, redirecționarea impozitului pe profit se efectuează, potrivit art. 42 alin. (4), fără a exista obligația înscrierii entității beneficiare respective în Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale.
+u) impozitul minim pe cifra de afaceri determinat potrivit art. 18^1;
+v) impozitul specific pe cifra de afaceri determinat conform art. 46^1 și 46^2.
 (4^1) Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale se organizează de A.N.A.F., astfel cum se stabilește prin ordin al președintelui A.N.A.F. Registrul este public și se afișează pe site-ul A.N.A.F. Înscrierea în Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale se realizează pe baza solicitării entității, dacă sunt îndeplinite cumulativ, la data depunerii cererii, următoarele condiții:
 a) desfășoară activitate în domeniul pentru care a fost constituită, pe baza declarației pe propria răspundere;
 b) și-a îndeplinit toate obligațiile fiscale declarative prevăzute de lege;
@@ -156,9 +158,9 @@ c) abrogată.
 
 > (la 01-01-2024, Litera ț), Alineatul (4), Articolul 25, Capitolul II, Titlul II a fost modificată de Punctul 8., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
-> Începând cu data de 01-01-2025, potrivit punctului 4 al articolului I coroborat cu prevederile articolului II din LEGEA nr. 290 din 20 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1163 din 21 noiembrie 2024, la alineatul (4) al art. 25 din Legea nr. 227/2015 privind Codul fiscal, publicată în Monitorul Oficial al României, Partea I, nr. 688 din 10 septembrie 2015, cu modificările și completările ulterioare, după litera ț) se introduc o literele u) și v), cu următorul cuprins:
-> u) impozitul minim pe cifra de afaceri determinat potrivit art. 18^1;
-> v) impozitul specific pe cifra de afaceri determinat conform art. 46^1 și 46^2.
+> (la 01-01-2025, Alineatul (4) , Articolul 25 , Capitolul II , Titlul II a fost completat de Punctul 4. , Articolul I din LEGEA nr. 290 din 20 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1163 din 21 noiembrie 2024 )
+
+> (la 01-01-2025, Alineatul (4) , Articolul 25 , Capitolul II , Titlul II a fost completat de Punctul 4. , Articolul I din LEGEA nr. 290 din 20 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1163 din 21 noiembrie 2024 )
 
 > (la 04-04-2020, Alineatul (4^1) din Articolul 25 , Capitolul II , Titlul II a fost modificat de Punctul 3, Articolul II din LEGEA nr. 32 din 31 martie 2020, publicată în MONITORUL OFICIAL nr. 271 din 01 aprilie 2020 )
 

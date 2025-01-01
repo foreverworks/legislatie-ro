@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2024-12-26"
-document_id: 292547
-source: "https://legislatie.just.ro/Public/DetaliiDocument/292547"
+consolidation: "2025-01-01"
+document_id: 292576
+source: "https://legislatie.just.ro/Public/DetaliiDocument/292576"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2024-12-26. Source: https://legislatie.just.ro/Public/DetaliiDocument/292547
+Legea nr. 227/2015, consolidated form in force from 2025-01-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/292576
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -31,8 +31,8 @@ Legea nr. 227/2015, consolidated form in force from 2024-12-26. Source: https://
 - [Articolul 17 - Cota de impozitare](art-17.md)
 - [Articolul 18 - Regimul special pentru contribuabilii care desfășoară activități de natura barurilor de noapte, cluburilor de noapte, discotecilor, cazinourilor](art-18.md)
 - [Articolul 18^1 - Impozit minim](art-18_1.md)
-- [Articolul 18^2 - Impozit suplimentar pentru instituțiile de credit - persoane juridice române și sucursalele din România ale instituțiilor de credit - persoane juridice străine](art-18_2.md)
-- [Articolul 18^3 - Impozit suplimentar pentru persoanele juridice care desfășoară activități în sectoarele petrol și gaze naturale](art-18_3.md)
+- [Articolul 18^2](art-18_2.md)
+- [Articolul 18^3](art-18_3.md)
 - [Articolul 19 - Reguli generale](art-19.md)
 - [Articolul 20 - Deduceri pentru cheltuielile de cercetare-dezvoltare](art-20.md)
 - [Articolul 21 - Reguli fiscale pentru contribuabilii care aplică reglementările contabile conforme cu Standardele internaționale de raportare financiară](art-21.md)
@@ -83,6 +83,8 @@ Legea nr. 227/2015, consolidated form in force from 2024-12-26. Source: https://
 - [Articolul 44 - Pierderi fiscale din perioadele de scutire](art-44.md)
 - [Articolul 45 - Reguli specifice](art-45.md)
 - [Articolul 46 - Reguli pentru contribuabilii-instituții de credit care aplică reglementările contabile conforme cu Standardele internaționale de raportare financiară](art-46.md)
+- [Articolul 46^1 - Impozit suplimentar pentru instituțiile de credit - persoane juridice române și sucursalele din România ale instituțiilor de credit - persoane juridice străine](art-46_1.md)
+- [Articolul 46^2 - Impozit suplimentar pentru persoanele juridice care desfășoară activități în sectoarele petrol și gaze naturale](art-46_2.md)
 - [Articolul 47 - Definiția microîntreprinderii](art-47.md)
 - [Articolul 48 - Reguli de aplicare a sistemului de impunere pe veniturile microîntreprinderii](art-48.md)
 - [Articolul 49 - Aria de cuprindere a impozitului](art-49.md)
@@ -98,7 +100,7 @@ Legea nr. 227/2015, consolidated form in force from 2024-12-26. Source: https://
 - [Articolul 58 - Contribuabili](art-58.md)
 - [Articolul 59 - Sfera de cuprindere a impozitului](art-59.md)
 - [Articolul 60 - Scutiri](art-60.md)
-- [Articolul 60^1 - Reguli speciale privind aplicarea scutirii de la plata impozitului pe venit](art-60_1.md)
+- [Articolul 60^1](art-60_1.md)
 - [Articolul 61 - Categorii de venituri supuse impozitului pe venit](art-61.md)
 - [Articolul 62 - Venituri neimpozabile](art-62.md)
 - [Articolul 63 - Reguli generale aplicabile veniturilor realizate din operațiunea de fiducie](art-63.md)
@@ -169,10 +171,10 @@ Legea nr. 227/2015, consolidated form in force from 2024-12-26. Source: https://
 - [Articolul 117 - Definirea și impozitarea veniturilor a căror sursă nu a fost identificată](art-117.md)
 - [Articolul 118 - Stabilirea venitului anual impozabil](art-118.md)
 - [Articolul 119 - Stabilirea câștigului net anual impozabil](art-119.md)
-- [Articolul 120 - Declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice - Capitolul II. Date privind impozitul pe veniturile estimate/norma de venit a se realiza în România și contribuțiile sociale datorate](art-120.md)
-- [Articolul 120^1 - Determinarea și plata impozitului pe venitul anual estimat](art-120_1.md)
+- [Articolul 120](art-120.md)
+- [Articolul 120^1](art-120_1.md)
 - [Articolul 121 - Bonificație pentru plata impozitului pe venitul anual](art-121.md)
-- [Articolul 122 - Declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice - Capitolul I. Date privind veniturile realizate](art-122.md)
+- [Articolul 122 - Declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice](art-122.md)
 - [Articolul 123 - Stabilirea și plata impozitului anual datorat](art-123.md)
 - [Articolul 123^1 - Acordarea dreptului contribuabilului de a dispune asupra destinației unei sume din impozit](art-123_1.md)
 - [Articolul 124 - Venituri din bunuri sau drepturi care sunt deținute în comun](art-124.md)
@@ -192,11 +194,11 @@ Legea nr. 227/2015, consolidated form in force from 2024-12-26. Source: https://
 - [Articolul 136 - Contribuabilii/Plătitorii de venit la sistemul public de pensii](art-136.md)
 - [Articolul 137 - Categorii de venituri supuse contribuțiilor de asigurări sociale](art-137.md)
 - [Articolul 138 - Cotele de contribuții de asigurări sociale](art-138.md)
-- [Articolul 138^1 - Prevederi speciale pentru domeniul construcțiilor](art-138_1.md)
-- [Articolul 138^2 - Prevederi speciale pentru sectorul agricol](art-138_2.md)
+- [Articolul 138^1](art-138_1.md)
+- [Articolul 138^2](art-138_2.md)
 - [Articolul 138^3](art-138_3.md)
-- [Articolul 138^4 - Prevederi speciale pentru activitatea de creare de programe pentru calculator](art-138_4.md)
-- [Articolul 138^5 - Prevederi specifice activității de creare de programe pentru calculator, sectorului construcții, sectorului agricol și industriei alimentare](art-138_5.md)
+- [Articolul 138^4](art-138_4.md)
+- [Articolul 138^5](art-138_5.md)
 - [Articolul 139 - Baza de calcul al contribuției de asigurări sociale în cazul persoanelor fizice care realizează venituri din salarii sau asimilate salariilor](art-139.md)
 - [Articolul 139^1 - Baza anuală de calcul al contribuției de asigurări sociale datorate pentru venituri asimilate salariilor pentru activitatea desfășurată în străinătate](art-139_1.md)
 - [Articolul 140 - Baza de calcul al contribuției de asigurări sociale datorate de angajatori sau persoane asimilate acestora](art-140.md)
@@ -296,6 +298,7 @@ Legea nr. 227/2015, consolidated form in force from 2024-12-26. Source: https://
 - [Articolul 220^5 - Excepții specifice contribuției asiguratorii pentru muncă](art-220_5.md)
 - [Articolul 220^6 - Stabilirea și plata contribuției asiguratorie pentru muncă](art-220_6.md)
 - [Articolul 220^7 - Depunerea Declarației privind obligațiile de plată a contribuțiilor sociale, impozitului pe venit și evidența nominală a persoanelor asigurate](art-220_7.md)
+- [Articolul 220^8 - Dispoziții tranzitorii](art-220_8.md)
 - [Articolul 221 - Contribuabili](art-221.md)
 - [Articolul 222 - Sfera de cuprindere a impozitului](art-222.md)
 - [Articolul 223 - Venituri impozabile obținute din România](art-223.md)
@@ -622,7 +625,7 @@ Legea nr. 227/2015, consolidated form in force from 2024-12-26. Source: https://
 - [Articolul 497 - Definiția construcțiilor](art-497.md)
 - [Articolul 498 - Cota de impozitare și baza impozabilă](art-498.md)
 - [Articolul 499 - Plata impozitului și depunerea declarației fiscale](art-499.md)
-- [Articolul 500 - Perioada de aplicare](art-500.md)
+- [Articolul 500](art-500.md)
 - [Articolul 500^1 - Contribuabili](art-500_1.md)
 - [Articolul 500^2 - Cota de impozitare](art-500_2.md)
 - [Articolul 500^3 - Plata impozitului și depunerea declarației fiscale](art-500_3.md)

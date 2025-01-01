@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "47"
 path: ["Titlul III"]
-since: "2024-03-29"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/280296"
+since: "2025-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/292576"
 ---
 
 # Articolul 47 - Definiția microîntreprinderii
@@ -12,10 +12,10 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/280296"
 (1) În sensul prezentului titlu, o microîntreprindere este o persoană juridică română care îndeplinește cumulativ următoarele condiții, la data de 31 decembrie a anului fiscal precedent:
 a) Abrogată.
 b) Abrogată.
-c) a realizat venituri care nu au depășit echivalentul în lei a 500.000 euro. Cursul de schimb pentru determinarea echivalentului în euro este cel valabil la închiderea exercițiului financiar în care s-au înregistrat veniturile;
+c) a realizat venituri care nu au depășit echivalentul în lei a 250.000 euro, respectiv 100.000 euro începând cu 1 ianuarie 2026. Cursul de schimb pentru determinarea echivalentului în euro este cel valabil la închiderea exercițiului financiar în care s-au înregistrat veniturile;
 d) capitalul social al acesteia este deținut de persoane, altele decât statul și unitățile administrativ-teritoriale;
 e) nu se află în dizolvare, urmată de lichidare, înregistrată în registrul comerțului sau la instanțele judecătorești, potrivit legii.
-f) a realizat venituri, altele decât cele din consultanță și/sau management, cu excepția veniturilor din consultanță fiscală, corespunzătoare codului CAEN: 6920 - «Activități de contabilitate și audit financiar; consultanță în domeniul fiscal», în proporție de peste 80% din veniturile totale;
+f) abrogată;
 g) are cel puțin un salariat, cu excepția situației prevăzute la art. 48 alin. (3);
 h) are asociați/acționari care dețin, în mod direct sau indirect, peste 25% din valoarea/numărul titlurilor de participare sau al drepturilor de vot și este singura persoană juridică stabilită de către asociați/acționari să aplice prevederile prezentului titlu;
 i) a depus în termen situațiile financiare anuale, dacă are această obligație potrivit legii.
@@ -45,11 +45,9 @@ i) persoana juridică română care desfășoară activități de explorare, dez
 
 > (la 01-01-2018, Litera b) din Alineatul (1) , Articolul 47 , Titlul III a fost abrogată de Punctul 6, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
 
-> (la 01-01-2023, Litera c) din Alineatul (1) , Articolul 47 , Titlul III a fost modificată de Punctul 4, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
+> (la 01-01-2025, Litera c) , Alineatul (1) , Articolul 47 , Titlul III a fost modificată de Punctul 2. , Articolul LXIV din ORDONANȚA DE URGENȚĂ nr. 156 din 30 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1334 din 31 decembrie 2024 )
 
-> Potrivit literei e) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, cu modificările aduse prin LEGEA nr. 370 din 20 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1228 din 20 decembrie 2022, prevederile pct. 4 al art. I se aplică începând cu veniturile aferente anului 2023.
-
-> (la 01-01-2023, Alineatul (1) din Articolul 47 , Titlul III a fost completat de Punctul 2, Articolul I din LEGEA nr. 370 din 20 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1228 din 20 decembrie 2022, care modifică punctul 5, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
+> (la 01-01-2025, Litera f) , Alineatul (1) , Articolul 47 , Titlul III a fost abrogată de Punctul 3. , Articolul LXIV din ORDONANȚA DE URGENȚĂ nr. 156 din 30 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1334 din 31 decembrie 2024 )
 
 > (la 01-01-2023, Alineatul (1) din Articolul 47 , Titlul III a fost completat de Punctul 5, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 

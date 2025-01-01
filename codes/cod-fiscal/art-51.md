@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "51"
 path: ["Titlul III"]
-since: "2024-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
+since: "2025-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/292576"
 ---
 
 # Articolul 51 - Cotele de impozitare
@@ -14,6 +14,7 @@ a) 1%, pentru microîntreprinderile care realizează venituri care nu depășesc
 b) 3%, pentru microîntreprinderile care:
 1. realizează venituri peste 60.000 euro; sau
 2. desfășoară activități, principale sau secundare, corespunzătoare codurilor CAEN: 5821 - Activități de editare a jocurilor de calculator, 5829 - Activități de editare a altor produse software, 6201 - Activități de realizare a soft-ului la comandă (software orientat client), 6209 - Alte activități de servicii privind tehnologia informației, 5510 - Hoteluri și alte facilități de cazare similare, 5520 - Facilități de cazare pentru vacanțe și perioade de scurtă durată, 5530 - Parcuri pentru rulote, campinguri și tabere, 5590 - Alte servicii de cazare, 5610 - Restaurante, 5621 - Activități de alimentație (catering) pentru evenimente, 5629 - Alte servicii de alimentație n.c.a., 5630 - Baruri și alte activități de servire a băuturilor, 6910 - Activități juridice - numai pentru societățile cu personalitate juridică care nu sunt entități transparente fiscal, constituite de avocați potrivit legii, 8621 - Activități de asistență medicală generală, 8622 -Activități de asistență medicală specializată, 8623 - Activități de asistență stomatologică, 8690 - Alte activități referitoare la sănătatea umană.
+(1^1) Pentru aplicarea prevederilor alin. (1) lit. b) pct. 2, începând cu 1 ianuarie 2025, se au în vedere, după caz, și activitățile, principale sau secundare, corespunzătoare codurilor CAEN 6210 - Activități de realizare a softului la comandă (software orientat client), 6290 - Alte activități de servicii privind tehnologia informației, 5611 - Restaurante, 5612 - Activități ale unităților mobile de alimentație, 5622 - Alte servicii de alimentație n.c.a.
 (2) Abrogat.
 (3) Abrogat.
 (4) În sensul prezentului titlu, prin salariat se înțelege persoana angajată cu contract individual de muncă cu normă întreagă, potrivit Legii nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare. Condiția se consideră îndeplinită și în cazul microîntreprinderilor care:
@@ -28,6 +29,8 @@ b) au încheiate contracte de administrare sau mandat, potrivit legii, în cazul
 ## Note
 
 > (la 01-01-2024, Alineatul (1), Articolul 51, Titlul III a fost modificat de Punctul 3., Articolul III, Capitolul II din LEGEA nr. 296 din 26 octombrie 2023, publicată în MONITORUL OFICIAL nr. 977 din 27 octombrie 2023 )
+
+> (la 01-01-2025, Articolul 51 , Titlul III a fost completat de Punctul 4. , Articolul LXIV din ORDONANȚA DE URGENȚĂ nr. 156 din 30 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1334 din 31 decembrie 2024 )
 
 > (la 24-12-2020, Alineatul (2) din Articolul 51 , Titlul III a fost abrogat de Punctul 22, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 

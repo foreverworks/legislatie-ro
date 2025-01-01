@@ -3,14 +3,15 @@ code: "cod-fiscal"
 kind: "article"
 article: "2"
 path: ["Titlul I","Capitolul I"]
-since: "2024-10-24"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/289529"
+since: "2025-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/292576"
 ---
 
 # Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal
 
 (1) Impozitele și taxele reglementate prin prezentul cod sunt următoarele:
 a) impozitul pe profit;
+a^1) impozitul suplimentar;
 b) impozitul pe veniturile microîntreprinderilor;
 c) impozitul pe venit;
 d) impozitul pe veniturile obținute din România de nerezidenți;
@@ -27,8 +28,7 @@ c) contribuția asiguratorie pentru muncă, datorată bugetului general consolid
 
 ## Note
 
-> Începând cu data de 01-01-2025, potrivit punctului 1 al articolului I coroborat cu prevederile articolului II din LEGEA nr. 290 din 20 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1163 din 21 noiembrie 2024, la alineatul (1) al art. 2 din Legea nr. 227/2015 privind Codul fiscal, publicată în Monitorul Oficial al României, Partea I, nr. 688 din 10 septembrie 2015, cu modificările și completările ulterioare, după litera a) se introduce o nouă literă, litera a^1), cu următorul cuprins:
-> a^1) impozitul suplimentar;
+> (la 01-01-2025, Alineatul (1) , Articolul 2 , Capitolul I , Titlul I a fost completat de Punctul 1. , Articolul I din LEGEA nr. 290 din 20 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1163 din 21 noiembrie 2024 )
 
 > (la 01-01-2024, Alineatul (1), Articolul 2, Capitolul I, Titlul I a fost completat de Punctul 1., Articolul III, Capitolul II din LEGEA nr. 296 din 26 octombrie 2023, publicată în MONITORUL OFICIAL nr. 977 din 27 octombrie 2023 )
 
