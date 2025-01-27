@@ -1,13 +1,13 @@
 ---
 code: "opanaf-179-2022"
 kind: "annex"
-article: "Anexa nr. 2^1)"
+article: "Anexa nr. 2"
 path: []
-since: "2023-01-17"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/263576"
+since: "2025-01-27"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/293331"
 ---
 
-# Anexa nr. 2^1) - ^1) Formularul 207 este reprodus în facsimil.
+# Anexa nr. 2 - ^1) Formularul 207 este reprodus în facsimil.
 
 INSTRUCȚIUNI
 privind completarea formularului 207 „Declarație informativă privind impozitul reținut la sursă/impozitul
