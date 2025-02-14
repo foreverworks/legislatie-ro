@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "597"
 path: ["Capitolul 16"]
-since: "2024-12-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/292609"
+since: "2025-02-14"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/294347"
 ---
 
 # Capitolul 16, punctul 597
@@ -2262,7 +2262,8 @@ Cu ajutorul acestui cont se ține evidența cheltuielilor cu impozitul pe profit
 Contul 697 «Cheltuieli cu impozitul pe profit la nivelul impozitului minim pe cifra de afaceri»
 Cu ajutorul acestui cont se ține evidența cheltuielilor cu impozitul pe profit la nivelul impozitului minim pe cifra de afaceri, reglementat potrivit Codului fiscal.
 În debitul contului 697 «Cheltuieli cu impozitul pe profit la nivelul impozitului minim pe cifra de afaceri» se înregistrează:
-- valoarea impozitului pe profit la nivelul impozitului minim pe cifra de afaceri (441).
+- valoarea impozitului pe profit la nivelul impozitului minim pe cifra de afaceri (contul 441).
+În cazul grupului fiscal în domeniul impozitului pe profit, definit potrivit Codului fiscal, persoana juridică responsabilă înregistrează în debitul contului 697 «Cheltuieli cu impozitul pe profit la nivelul impozitului minim pe cifra de afaceri» cheltuiala totală cu impozitul pe profit la nivelul impozitului minim pe cifra de afaceri datorat de grupul fiscal.
 Contul 698 "Cheltuieli cu impozitul pe venit și cu alte impozite care nu apar în elementele de mai sus"
 Cu ajutorul acestui cont se ține evidența cheltuielilor cu impozitul pe venit plătit de microîntreprinderi și a altor impozite, conform reglementărilor emise în acest scop.
 În debitul contului 698 "Cheltuieli cu impozitul pe venit și cu alte impozite care nu apar în elementele de mai sus" se înregistrează:
@@ -2639,7 +2640,7 @@ Cu ajutorul acestui cont se asigură închiderea tuturor conturilor.
 
 > (la 22-12-2024, Funcțiunea contului 694 din Capitolul 16 a fost modificată de Punctul 5. , Articolul III din ORDINUL nr. 6.670 din 13 decembrie 2024, publicat în MONITORUL OFICIAL nr. 1303 din 22 decembrie 2024 )
 
-> (la 10-06-2024, Capitolul 16 a fost completat de Punctul 6. , Articolul I din ORDINUL nr. 981 din 3 iunie 2024, publicat în MONITORUL OFICIAL nr. 539 din 10 iunie 2024 )
+> (la 14-02-2025, Funcțiunea contului 697 din Capitolul 16 a fost modificată de Articolul IV din ORDINUL nr. 255 din 10 februarie 2025, publicat în MONITORUL OFICIAL nr. 135 din 14 februarie 2025 )
 
 > (la 06-01-2023, Preambulul funcțiunii clasei 7 a fost modificat de Punctul 12, Articolul I din ORDINUL nr. 4.291 din 20 decembrie 2022, publicat în MONITORUL OFICIAL nr. 18 din 06 ianuarie 2023 )
 
