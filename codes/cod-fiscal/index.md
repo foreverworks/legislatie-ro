@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2025-02-04"
-document_id: 293421
-source: "https://legislatie.just.ro/Public/DetaliiDocument/293421"
+consolidation: "2025-03-15"
+document_id: 294553
+source: "https://legislatie.just.ro/Public/DetaliiDocument/294553"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2025-02-04. Source: https://legislatie.just.ro/Public/DetaliiDocument/293421
+Legea nr. 227/2015, consolidated form in force from 2025-03-15. Source: https://legislatie.just.ro/Public/DetaliiDocument/294553
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -152,7 +152,7 @@ Legea nr. 227/2015, consolidated form in force from 2025-02-04. Source: https://
 - [Articolul 99 - Definirea veniturilor din pensii](art-99.md)
 - [Articolul 100 - Stabilirea venitului impozabil lunar din pensii](art-100.md)
 - [Articolul 101 - Calculul impozitului pe venitul din pensii și termenul de plată](art-101.md)
-- [Articolul 101^1 - Prevederi speciale la calculul impozitului pe venitul din pensii](art-101_1.md)
+- [Articolul 101^1](art-101_1.md)
 - [Articolul 102 - Acordarea dreptului contribuabilului de a dispune asupra destinației unei sume din impozit](art-102.md)
 - [Articolul 103 - Definirea veniturilor](art-103.md)
 - [Articolul 104 - Determinarea venitului net anual în sistem real, pe baza datelor din contabilitate](art-104.md)

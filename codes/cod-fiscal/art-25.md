@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "25"
 path: ["Titlul II","Capitolul II"]
-since: "2025-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/292576"
+since: "2025-03-15"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/294553"
 ---
 
 # Articolul 25 - Cheltuieli
@@ -180,7 +180,7 @@ c) abrogată.
 > (ii) sunt aferente unor lucrări a căror recepție la terminarea lucrărilor a avut loc cu cel mult 2 ani înainte de data intrării în vigoare a prezentei legi; restituirea TVA este permisă numai pentru achizițiile a căror exigibilitate a intervenit într-un termen de cel mult 3 ani înainte de data recepției la terminarea lucrărilor;
 > b) achizițiile de bunuri prevăzute la art. 294 alin. (5) lit. b) și b^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, a căror exigibilitate a intervenit, similar lucrărilor, în termenele prevăzute la lit. a).
 
-> (la 29-07-2024, Alineatul (6) , Articolul 25 , Capitolul II , Titlul II a fost completat de Articolul III din ORDONANȚA DE URGENȚĂ nr. 100 din 25 iulie 2024, publicată în MONITORUL OFICIAL nr. 740 din 29 iulie 2024 )
+> (la 15-03-2025, Litera b^1) , Alineatul (6) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Articolul III din LEGEA nr. 14 din 12 martie 2025, publicată în MONITORUL OFICIAL nr. 218 din 12 martie 2025 )
 
 > (la 28-07-2022, Litera c) a alineatului (6) din Articolul 25 , Capitolul II , Titlul II a fost abrogată de Articolul IV din LEGEA nr. 247 din 20 iulie 2022, publicată în MONITORUL OFICIAL nr. 746 din 25 iulie 2022 )
 
