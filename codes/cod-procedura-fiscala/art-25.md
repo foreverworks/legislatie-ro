@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "25"
 path: ["Titlul II","Capitolul II"]
-since: "2020-02-03"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/222230"
+since: "2025-03-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/295429"
 ---
 
 # Articolul 25 - Răspunderea solidară
@@ -34,6 +34,18 @@ b) control indirect - activitatea prin care o persoană exercită controlul prin
 
 > (la 03-02-2020, Litera b) din Alineatul (1) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Punctul 1, Articolul I din ORDONANȚA nr. 5 din 28 ianuarie 2020, publicată în MONITORUL OFICIAL nr. 68 din 31 ianuarie 2020 )
 
+> Prin DECIZIA CURȚII CONSTITUȚIONALE nr. 49 din 18 februarie 2025, publicată în MONITORUL OFICIAL nr. 237 din 18 martie 2025, s-a admis excepția de neconstituționalitate, constatându-se că soluția legislativă cuprinsă în art. 25 alin. (3) lit. b) și c) din Legea nr. 207/2015 privind Codul de procedură fiscală, care nu precizează criteriile necesare constatării îndeplinirii condițiilor ce atrag răspunderea solidară a persoanei juridice, este neconstituțională.
+> Conform art. 147 alin. (1) din CONSTITUȚIA ROMÂNIEI, republicată în MONITORUL OFICIAL nr. 767 din 31 octombrie 2003, dispozițiile din legile și ordonanțele în vigoare, precum și cele din regulamente, constatate ca fiind neconstituționale, își încetează efectele juridice la 45 de zile de la publicarea deciziei Curții Constituționale dacă, în acest interval, Parlamentul sau Guvernul, după caz, nu pun de acord prevederile neconstițutionale cu dispozițiile Constituției. Pe durata acestui termen, dispozițiile constatate ca fiind neconstițutionale sunt suspendate de drept.
+> Prin urmare, începând cu data de 18 martie 2025, soluția legislativă cuprinsă în art. 25 alin. (3) lit. b) și c) din Legea nr. 207/2015 privind Codul de procedură fiscală, care nu precizează criteriile necesare constatării îndeplinirii condițiilor ce atrag răspunderea solidară a persoanei juridice, se suspendă de drept, urmând să-și înceteze efectele juridice începând cu data 2 mai 2025, dacă legiuitorul nu intervine pentru modificarea prevederilor atacate.
+
 > (la 03-09-2017, Alineatul (1) din Articolul 25 , Capitolul II , Titlul II a fost completat de Punctul 5, Articolul I din ORDONANȚA nr. 30 din 30 august 2017, publicată în MONITORUL OFICIAL nr. 708 din 31 august 2017 )
 
 > (la 03-09-2017, Articolul 25 din Capitolul II , Titlul II a fost completat de Punctul 6, Articolul I din ORDONANȚA nr. 30 din 30 august 2017, publicată în MONITORUL OFICIAL nr. 708 din 31 august 2017 )
+
+> Prin DECIZIA CURȚII CONSTITUȚIONALE nr. 49 din 18 februarie 2025, publicată în MONITORUL OFICIAL nr. 237 din 18 martie 2025, s-a admis excepția de neconstituționalitate, constatându-se că soluția legislativă cuprinsă în art. 25 alin. (3) lit. b) și c) din Legea nr. 207/2015 privind Codul de procedură fiscală, care nu precizează criteriile necesare constatării îndeplinirii condițiilor ce atrag răspunderea solidară a persoanei juridice, este neconstituțională.
+> Conform art. 147 alin. (1) din CONSTITUȚIA ROMÂNIEI, republicată în MONITORUL OFICIAL nr. 767 din 31 octombrie 2003, dispozițiile din legile și ordonanțele în vigoare, precum și cele din regulamente, constatate ca fiind neconstituționale, își încetează efectele juridice la 45 de zile de la publicarea deciziei Curții Constituționale dacă, în acest interval, Parlamentul sau Guvernul, după caz, nu pun de acord prevederile neconstițutionale cu dispozițiile Constituției. Pe durata acestui termen, dispozițiile constatate ca fiind neconstițutionale sunt suspendate de drept.
+> Prin urmare, începând cu data de 18 martie 2025, soluția legislativă cuprinsă în art. 25 alin. (3) lit. b) și c) din Legea nr. 207/2015 privind Codul de procedură fiscală, care nu precizează criteriile necesare constatării îndeplinirii condițiilor ce atrag răspunderea solidară a persoanei juridice, se suspendă de drept, urmând să-și înceteze efectele juridice începând cu data 2 mai 2025, dacă legiuitorul nu intervine pentru modificarea prevederilor atacate.
+
+> Prin DECIZIA CURȚII CONSTITUȚIONALE nr. 49 din 18 februarie 2025, publicată în MONITORUL OFICIAL nr. 237 din 18 martie 2025, s-a admis excepția de neconstituționalitate, constatându-se că soluția legislativă cuprinsă în art. 25 alin. (3) lit. b) și c) din Legea nr. 207/2015 privind Codul de procedură fiscală, care nu precizează criteriile necesare constatării îndeplinirii condițiilor ce atrag răspunderea solidară a persoanei juridice, este neconstituțională.
+> Conform art. 147 alin. (1) din CONSTITUȚIA ROMÂNIEI, republicată în MONITORUL OFICIAL nr. 767 din 31 octombrie 2003, dispozițiile din legile și ordonanțele în vigoare, precum și cele din regulamente, constatate ca fiind neconstituționale, își încetează efectele juridice la 45 de zile de la publicarea deciziei Curții Constituționale dacă, în acest interval, Parlamentul sau Guvernul, după caz, nu pun de acord prevederile neconstițutionale cu dispozițiile Constituției. Pe durata acestui termen, dispozițiile constatate ca fiind neconstițutionale sunt suspendate de drept.
+> Prin urmare, începând cu data de 18 martie 2025, soluția legislativă cuprinsă în art. 25 alin. (3) lit. b) și c) din Legea nr. 207/2015 privind Codul de procedură fiscală, care nu precizează criteriile necesare constatării îndeplinirii condițiilor ce atrag răspunderea solidară a persoanei juridice, se suspendă de drept, urmând să-și înceteze efectele juridice începând cu data 2 mai 2025, dacă legiuitorul nu intervine pentru modificarea prevederilor atacate.
