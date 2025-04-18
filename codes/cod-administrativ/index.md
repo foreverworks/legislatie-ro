@@ -2,14 +2,14 @@
 code: "cod-administrativ"
 title: "Codul administrativ"
 act: "OUG nr. 57/2019"
-consolidation: "2025-03-07"
-document_id: 294508
-source: "https://legislatie.just.ro/Public/DetaliiDocument/294508"
+consolidation: "2025-04-18"
+document_id: 296160
+source: "https://legislatie.just.ro/Public/DetaliiDocument/296160"
 ---
 
 # Codul administrativ
 
-OUG nr. 57/2019, consolidated form in force from 2025-03-07. Source: https://legislatie.just.ro/Public/DetaliiDocument/294508
+OUG nr. 57/2019, consolidated form in force from 2025-04-18. Source: https://legislatie.just.ro/Public/DetaliiDocument/296160
 
 - [Articolul 1 - Obiectul de reglementare](art-1.md)
 - [Articolul 2 - Autoritățile administrației publice centrale](art-2.md)
@@ -58,6 +58,20 @@ OUG nr. 57/2019, consolidated form in force from 2025-03-07. Source: https://leg
 - [Articolul 45 - Demisia din funcția de membru al Guvernului](art-45.md)
 - [Articolul 46 - Interimatul funcției de membru al Guvernului](art-46.md)
 - [Articolul 47 - Numirea în funcție în caz de remaniere guvernamentală sau de vacanță a postului](art-47.md)
+- [Articolul 47^1 - Scop și obiective](art-47_1.md)
+- [Articolul 47^2 - Domeniul de aplicare](art-47_2.md)
+- [Articolul 47^3 - Definiții](art-47_3.md)
+- [Articolul 47^4 - Interdicții privind cadourile](art-47_4.md)
+- [Articolul 47^5 - Restituirea cadourilor](art-47_5.md)
+- [Articolul 47^6 - Păstrarea cadourilor primite în cadrul unor activități oficiale](art-47_6.md)
+- [Articolul 47^7 - Notificarea abținerii în procesul decizional](art-47_7.md)
+- [Articolul 47^8 - Notificarea intereselor](art-47_8.md)
+- [Articolul 47^9 - Măsuri prealabile](art-47_9.md)
+- [Articolul 47^10 - Utilizarea resurselor publice](art-47_10.md)
+- [Articolul 47^11 - Registrul Unic al Transparenței Intereselor (RUTI)](art-47_11.md)
+- [Articolul 47^12 - Programe de formare și perfecționare](art-47_12.md)
+- [Articolul 47^13 - Consiliere](art-47_13.md)
+- [Articolul 47^14 - Aplicarea normelor de etică și conduită altor categorii de personal](art-47_14.md)
 - [Articolul 48 - Respectarea principiului legalității](art-48.md)
 - [Articolul 49 - Răspunderea politică](art-49.md)
 - [Articolul 50 - Alte tipuri de răspundere a Guvernului](art-50.md)
