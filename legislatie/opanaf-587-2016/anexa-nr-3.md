@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 3"
 path: []
-since: "2025-02-07"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/294307"
+since: "2025-05-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/297190"
 ---
 
 # Anexa nr. 3
@@ -98,7 +98,7 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 | 84. | Taxă datorată Comitetului Olimpic și Sportiv Român | Legea nr. 30/2022 pentru modificarea și completarea art. 13 din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc și pentru completarea art. 20^2 alin. (3) din Legea educației fizice și sportului nr. 69/2000 |
 | 85. | Taxă datorată Comitetului Național Paralimpic | Legea nr. 30/2022 pentru modificarea și completarea art. 13 din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc și pentru completarea art. 20^2 alin. (3) din Legea educației fizice și sportului nr. 69/2000 |
 | 86. | Taxa de promovare a activităților de jocuri de noroc | Art. 1^2 din Ordonanța de urgență a Guvernului nr. 77/2009 privind organizarea și exploatarea jocurilor de noroc, aprobată cu modificări și completări prin Legea nr. 246/2010, cu modificările și completările ulterioare |
-| 87. | Contribuție la Fondul de Tranziție Energetică | Ordonanța de urgență a Guvernului nr. 27/2022 privind măsurile aplicabile clienților finali din piața de energie electrică și gaze naturale în perioada 1 aprilie 2022-31 martie 2023, precum și pentru modificarea și completarea unor acte normative din domeniul energiei, aprobată cu modificări și completări prin Legea nr. 206/2022, cu modificările și completările ulterioare |
+| 87 | Contribuție la Fondul de Tranziție Energetică | Ordonanța de urgență a Guvernului nr. 6/2025 privind măsurile aplicabile clienților finali din piața de energie electrică în perioada 1 aprilie 2025-30 iunie 2025, respectiv măsurile aplicabile clienților finali din piața de gaze naturale în perioada 1 aprilie 2025-31 martie 2026, precum și pentru modificarea și completarea unor acte normative din domeniul energiei, cu modificările și completările ulterioare |
 | 88. | Contribuție de solidaritate | Ordonanța de urgență a Guvernului nr. 186/2022 privind unele măsuri de punere în aplicare a Regulamentului (UE) 2022/1.854 al Consiliului din 6 octombrie 2022 privind o intervenție de urgență pentru abordarea problemei prețurilor ridicate la energie |
 | 89. | Impozit pe veniturile din înstrăinarea prin vânzare a terenurilor agricole situate în extravilan | art. 4^2 alin. (1) și (7) din Legea nr. 17/2014 privind unele măsuri de reglementare a vânzării terenurilor agricole situate în extravilan și de modificare a Legii nr. 268/2001 privind privatizarea societăților ce dețin în administrare terenuri proprietate publică și privată a statului cu destinație agricolă și înființarea Agenției Domeniilor Statului, cu modificările și completările ulterioare |
 | 90. | Impozit pe veniturile din transferul titlurilor de valoare și din operațiuni cu instrumente financiare derivate | art. 97 alin. (8^4) și art. 132 alin. (1) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
@@ -127,6 +127,6 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 
 ## Note
 
-> (la 07-02-2025, Anexa nr. 3 a fost modificată și completată de Subpunctele 1.1. și 1.2., Punctul 1. , Articolul I din ORDINUL nr. 193 din 6 februarie 2025, publicat în MONITORUL OFICIAL nr. 114 din 7 februarie 2025 )
+> (la 12-05-2025, Anexa nr. 3 a fost modificată de Punctul 1. , Articolul I din ORDINUL nr. 623 din 8 mai 2025, publicat în MONITORUL OFICIAL nr. 436 din 12 mai 2025 )
 
 > Conform alineatului (2) al articolului III din ORDINUL nr. 193 din 6 februarie 2025, publicat în MONITORUL OFICIAL nr. 114 din 7 februarie 2025, prin excepție de la alin. (1), pentru pozițiile 109 „Impozit suplimentar“ și 110 „Impozit suplimentar național“, prevederile prezentului ordin se aplică pentru obligațiile aferente exercițiilor financiare care încep de la data de 31 decembrie 2023, pentru care termenele de declarare se împlinesc începând cu anul 2026.
