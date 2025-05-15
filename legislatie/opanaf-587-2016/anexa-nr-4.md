@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 4"
 path: []
-since: "2025-05-12"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/297190"
+since: "2025-05-15"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/297211"
 ---
 
 # Anexa nr. 4
@@ -80,6 +80,7 @@ s) anual, până la data de 30 martie a fiecărui an pentru obligațiile de plat
 t) în termen de cel mult 15 luni de la ultima zi de închidere a exercițiului financiar, în cazul impozitului suplimentar, potrivit art. 48 alin. (8) din Legea nr. 431/2023 privind asigurarea unui nivel minim global de impozitare a grupurilor de întreprinderi multinaționale și a grupurilor naționale de mari dimensiuni;
 ț) în termen de cel mult 15 luni de la ultima zi de închidere a exercițiului financiar în cazul impozitului suplimentar național, potrivit art. 48 alin. (9) din Legea nr. 431/2023 privind asigurarea unui nivel minim global de impozitare a grupurilor de întreprinderi multinaționale și a grupurilor naționale de mari dimensiuni; prin excepție, pentru primul an de aplicare, declararea și plata impozitului suplimentar național se realizează în termen de cel mult 18 luni de la ultima zi a exercițiului financiar de raportare;
 u) până la data de 25 mai inclusiv a anului pentru care se datorează impozitul, în cazul impozitului pe construcții, potrivit art. 499 alin. (1) din Legea nr. 227/2015, cu modificările și completările ulterioare.
+Pentru contribuabilii care intră sub incidența art. 16 alin. (5) din Legea nr. 227/2015, declararea impozitului pe construcții se efectuează până la data de 25 inclusiv a lunii a cincea a anului fiscal modificat pentru care se datorează impozitul.“;
 1.4. Semestrial, pentru obligațiile de plată reprezentând:
 a) abrogată;
 b) redevența obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase, datorată potrivit Legii minelor nr. 85/2003, cu modificările și completările ulterioare, și redevența obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului, reprezentând terenuri cu destinație agricolă, datorată potrivit Ordonanței de urgență a Guvernului nr. 57/2019 privind Codul administrativ, cu modificările și completările ulterioare.
@@ -193,6 +194,10 @@ Se va avea în vedere și procedura privind declararea și plata impozitului sup
 3.2.16. Obligațiile prevăzute la pozițiile 96 și 97 din Nomenclatorul obligațiilor de plată la bugetul de stat se declară de către agențiile/autoritățile/instituțiile autonome care se află în coordonarea/subordonarea Parlamentului României și sunt autonome din punct de vedere funcțional și financiar, precum și de instituțiile publice de interes național care din activitatea desfășurată încasează taxe/tarife sau alte venituri ca urmare a exercitării unor atribuții în regim de putere publică care constau în administrarea patrimoniului statului român sau a altor active publice, indiferent de natura acestora, sau care desfășoară activități specifice rezultate din darea în administrarea/ concesiunea/operarea/exploatarea unor bunuri/active publice proprietate publică a statului român, în conformitate cu prevederile art. XLIV din Legea nr. 296/2023, cu modificările și completările ulterioare.
 La poziția 96 se declară plățile anticipate datorate trimestrial în contul taxei speciale anuale, în conformitate cu prevederile art. XLIV din Legea nr. 296/2023 privind unele măsuri fiscal-bugetare pentru asigurarea sustenabilității financiare a României pe termen lung, cu modificările și completările ulterioare.
 La poziția 97 se declară taxa specială anuală regularizată în conformitate cu prevederile art. XLIV din Legea nr. 296/2023 privind unele măsuri fiscal-bugetare pentru asigurarea sustenabilității financiare a României pe termen lung, cu modificările și completările ulterioare, precum și sumele de plată/de restituit rezultate din regularizarea anuală a acesteia.
+3.2.17. Obligația prevăzută la poziția 112 «Impozit pe construcții» din Nomenclatorul obligațiilor de plată la bugetul de stat se declară de către contribuabilii prevăzuți la art. 496 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, după cum urmează:
+Rândul 1 «Suma datorată» - se înscrie suma reprezentând impozitul pe construcții datorat în perioada de raportare, conform legii.
+Rândul 2 «Bonificație» - se înscrie numai de către contribuabilii care îndeplinesc condițiile prevăzute la art. 499 alin. (4^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, suma reprezentând bonificația.
+Rândul 3 «Suma de plată» - se înscrie diferența dintre suma înscrisă la rândul 1 și suma înscrisă la rândul 2 numai de către contribuabilii care îndeplinesc condițiile prevăzute la art. 499 alin. (4^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, ceilalți contribuabili înscriind suma de la rândul 1.
 3.3. Declarația privind obligațiile de plată la bugetul de stat se completează și se depune și de către contribuabilii care beneficiază de facilități fiscale, cărora le revin, potrivit legislației în vigoare, obligațiile declarative pentru impozitele, taxele și obligațiile scutite de la plată, cuprinse în Nomenclatorul obligațiilor scutite de la plată, potrivit legii.
 Tabelul de la punctul III «Impozite, taxe și alte obligații scutite de la plată, potrivit legii» din formular se completează pentru declararea obligațiilor scutite de la plată, cuprinse în nomenclatorul prevăzut în anexa nr. 3^1 la ordin.
 Contribuabilii care beneficiază de facilități fiscale, în conformitate cu prevederile Legii cooperației agricole nr. 566/2004, cu modificările și completările ulterioare, inclusiv cele aduse prin Legea nr. 164/2016, declară trimestrial, până la data de 25 inclusiv a lunii următoare trimestrului, suma reprezentând facilitatea fiscală, prevăzută de lege.
@@ -277,7 +282,7 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 
 > (la 07-02-2025, Subpunctul 1.3. , Capitolul I. , Anexa nr. 4 a fost completat de Punctul 2.1.3. , Punctul 2.1. , Punctul 2. , Articolul I din ORDINUL nr. 193 din 6 februarie 2025, publicat în MONITORUL OFICIAL nr. 114 din 7 februarie 2025 )
 
-> (la 07-02-2025, Subpunctul 1.3. , Capitolul I. , Anexa nr. 4 a fost completat de Punctul 2.1.3. , Punctul 2.1. , Punctul 2. , Articolul I din ORDINUL nr. 193 din 6 februarie 2025, publicat în MONITORUL OFICIAL nr. 114 din 7 februarie 2025 )
+> (la 15-05-2025, Litera u), Punctul 1.3., Capitolul I., Anexa nr. 4 a fost modificată de Litera a), Punctul 3., Articolul I din ORDINUL nr. 649 din 13 mai 2025, publicat în MONITORUL OFICIAL nr. 453 din 15 mai 2025 )
 
 > (la 09-11-2023, Litera a), Punctul 1.4., Capitolul I., Anexa nr. 4 a fost abrogată de Litera c), Punctul 2.1., Punctul 2., Articolul I din ORDINUL nr. 1.857 din 6 noiembrie 2023, publicat în MONITORUL OFICIAL nr. 1021 din 9 noiembrie 2023 )
 
@@ -350,5 +355,7 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 > (la 13-07-2023, Punctul 3., Capitolul II., Anexa nr. 4 a fost completat de Punctul 2., Articolul II din ORDINUL nr. 1.090 din 7 iulie 2023, publicat în MONITORUL OFICIAL nr. 643 din 13 iulie 2023 )
 
 > (la 02-02-2024, Punctul 3., Capitolul II., Anexa nr. 4 a fost completat de Litera f), Punctul 4.2., Punctul 4., Articolul I din ORDINUL nr. 172 din 31 ianuarie 2024, publicat în MONITORUL OFICIAL nr. 100 din 2 februarie 2024 )
+
+> (la 15-05-2025, Punctul 3., Capitolul II., Anexa nr. 4 a fost completat de Litera b), Punctul 3., Articolul I din ORDINUL nr. 649 din 13 mai 2025, publicat în MONITORUL OFICIAL nr. 453 din 15 mai 2025 )
 
 > (la 18-05-2018, Secțiunea B din Punctul 3. , Capitolul II. din Anexa nr. 4 a fost completată de Litera e), Punctul 6, Articolul I din ORDINUL nr. 1.203 din 10 mai 2018, publicat în MONITORUL OFICIAL nr. 424 din 18 mai 2018 )
