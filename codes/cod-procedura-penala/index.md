@@ -2,14 +2,14 @@
 code: "cod-procedura-penala"
 title: "Codul de procedură penală"
 act: "Legea nr. 135/2010"
-consolidation: "2025-04-11"
-document_id: 296143
-source: "https://legislatie.just.ro/Public/DetaliiDocument/296143"
+consolidation: "2025-05-16"
+document_id: 297195
+source: "https://legislatie.just.ro/Public/DetaliiDocument/297195"
 ---
 
 # Codul de procedură penală
 
-Legea nr. 135/2010, consolidated form in force from 2025-04-11. Source: https://legislatie.just.ro/Public/DetaliiDocument/296143
+Legea nr. 135/2010, consolidated form in force from 2025-05-16. Source: https://legislatie.just.ro/Public/DetaliiDocument/297195
 
 - [Articolul 1 - Normele de procedură penală și scopul acestora](art-1.md)
 - [Articolul 2 - Legalitatea procesului penal](art-2.md)
