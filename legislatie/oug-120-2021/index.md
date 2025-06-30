@@ -2,14 +2,14 @@
 code: "oug-120-2021"
 title: "OUG privind sistemul național RO e-Factura"
 act: "OUG nr. 120/2021"
-consolidation: "2025-01-01"
-document_id: 292691
-source: "https://legislatie.just.ro/Public/DetaliiDocument/292691"
+consolidation: "2025-06-30"
+document_id: 298707
+source: "https://legislatie.just.ro/Public/DetaliiDocument/298707"
 ---
 
 # OUG privind sistemul național RO e-Factura
 
-OUG nr. 120/2021, consolidated form in force from 2025-01-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/292691
+OUG nr. 120/2021, consolidated form in force from 2025-06-30. Source: https://legislatie.just.ro/Public/DetaliiDocument/298707
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
