@@ -3,14 +3,17 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "52"
 path: ["Titlul III","Capitolul IV"]
-since: "2022-09-03"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/258163"
+since: "2025-07-27"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/298827"
 ---
 
 # Articolul 52 - Soluția fiscală individuală anticipată și acordul de preț în avans
 
 (1) Soluția fiscală individuală anticipată este actul administrativ emis de organul fiscal central în vederea soluționării unei cereri a contribuabilului/plătitorului referitoare la reglementarea unei situații fiscale de fapt viitoare. Cererea pentru emiterea soluției fiscale se depune pentru o singură situație fiscală de fapt viitoare și o singură obligație fiscală principală. Contribuabilul/Plătitorul poate depune mai multe cereri în vederea reglementării mai multor situații fiscale de fapt viitoare. Situația fiscală de fapt viitoare se apreciază în funcție de data depunerii cererii.
 (2) Acordul de preț în avans este actul administrativ emis de organul fiscal central în vederea soluționării unei cereri a contribuabilului/plătitorului, referitoare la stabilirea condițiilor și modalităților în care urmează să fie determinate, pe parcursul unei perioade fixe, prețurile de transfer, în cazul tranzacțiilor efectuate cu persoane afiliate, astfel cum sunt definite în Codul fiscal. Tranzacțiile viitoare care fac obiectul acordului de preț în avans se apreciază în funcție de data depunerii cererii. Contribuabilul/plătitorul va putea solicita un acord de preț în avans și pentru determinarea rezultatului fiscal atribuibil unui sediu permanent.
+(2^1) Prin excepție de la prevederile alin. (2), dacă tranzacțiile prevăzute la respectivul alineat au avut loc și anterior momentului depunerii cererii în condiții similare, contribuabilul/plătitorul poate solicita extinderea valabilității acordului de preț în avans pentru o perioadă anterioară celei acoperite în cadrul unui acord de preț în avans, perioadă de până la cinci ani fiscali încheiați anteriori anului în care s-a depus cererea.
+(2^2) Extinderea valabilității acordului de preț în avans pentru o perioadă anterioară celei acoperite în cadrul unui acord de preț în avans se aprobă de către organul fiscal competent în emiterea acordului de preț în avans, în condițiile stabilite de acesta prin ordin al președintelui A.N.A.F.
+(2^3) În situația în care cererea privind emiterea unui acord de preț în avans se află în curs de soluționare în cadrul A.N.A.F., inclusiv cererea privind extinderea valabilității acordului de preț în avans pentru o perioadă anterioară anului în care s-a depus cererea, iar la contribuabilul în cauză se află în curs de desfășurare o acțiune de inspecție fiscală care vizează impozitele și perioadele ce fac obiectul cererii privind emiterea unui acord de preț în avans, conducătorul organului de inspecție fiscală competent poate decide suspendarea inspecției fiscale în cauză.
 (3) Anterior depunerii cererii de emitere a unei soluții fiscale individuale anticipate sau de emitere/modificare a unui acord de preț în avans, contribuabilul/Plătitorul poate solicita în scris organului fiscal competent o discuție preliminară pentru emiterea unei soluții fiscale, respectiv pentru încheierea unui acord sau, după caz, stabilirea condițiilor pentru modificarea acordului.
 (4) Cererea pentru emiterea soluției fiscale individuale anticipate sau a acordului de preț în avans trebuie să fie însoțită de documente relevante pentru emitere, precum și de dovada plății taxei de emitere.
 (5) Prin cerere contribuabilul/plătitorul propune conținutul soluției fiscale individuale anticipate sau al acordului de preț în avans, după caz.
@@ -41,11 +44,23 @@ b) analiză pe fond - analiza efectuată de organul fiscal competent, ulterior f
 (19^2) Prin excepție de la prevederile alin. (19^1), contribuabilii/plătitorii care au depus cereri pentru emiterea soluției fiscale individuale anticipate, anterior intrării în vigoare a prevederilor alin. (19^1), au dreptul la restituirea taxei achitate în cazul în care organul fiscal competent respinge emiterea soluției fiscale individuale anticipate.
 (20) Soluția fiscală individuală anticipată și acordul de preț în avans nu mai sunt valabile dacă prevederile legale de drept material fiscal în baza cărora a fost luată decizia se modifică.
 (21) Soluția fiscală individuală anticipată, precum și respingerea cererii de emitere a soluției fiscale individuale anticipate se aprobă prin ordin al ministrului finanțelor. Acordul de preț în avans, precum și respingerea cererii de emitere a acordului de preț în avans se aprobă prin ordin al președintelui A.N.A.F.
-(22) Prin ordin al ministrului finanțelor se stabilește procedura privind emiterea soluției fiscale individuale anticipate, precum și conținutul cererii pentru emiterea soluției fiscale individuale anticipate. Prin ordin al președintelui A.N.A.F. se stabilește procedura privind emiterea acordului de preț în avans, precum și conținutul cererii pentru emiterea acordului de preț în avans și a cererii de modificare, extindere sau revizuire a acordului de preț în avans.
+(22) Prin ordin al ministrului finanțelor se stabilesc procedura privind emiterea soluției fiscale individuale anticipate, precum și conținutul cererii pentru emiterea soluției fiscale individuale anticipate. Prin ordin al președintelui A.N.A.F. se stabilesc procedura privind emiterea acordului de preț în avans, precum și conținutul cererii pentru emiterea acordului de preț în avans și a cererii de modificare, extindere, revizuire sau extindere pentru o perioadă anterioară celei acoperite în cadrul unui acord de preț în avans.
 
 ## Note
 
 > (la 03-09-2022, Alineatul (1) din Articolul 52 , Capitolul IV , Titlul III a fost modificat de Punctul 2, Articolul I din ORDONANȚA nr. 31 din 31 august 2022, publicată în MONITORUL OFICIAL nr. 857 din 31 august 2022 )
+
+> (la 27-07-2025, Articolul 52 , Capitolul IV , Titlul III a fost completat de Punctul 2. , Articolul I din ORDONANȚA nr. 11 din 24 iulie 2025, publicată în MONITORUL OFICIAL nr. 695 din 24 iulie 2025 )
+
+> Conform articolului II din ORDONANȚA nr. 11 din 24 iulie 2025, publicată în MONITORUL OFICIAL nr. 695 din 24 iulie 2025, prevederile art. I pct. 2-5 se aplică și pentru acordurile de preț în avans aflate în curs de soluționare, iar pct. 1 și 6 se aplică și pentru procedurile amiabile aflate în curs de soluționare, indiferent de stadiul acestora.
+
+> (la 27-07-2025, Articolul 52 , Capitolul IV , Titlul III a fost completat de Punctul 2. , Articolul I din ORDONANȚA nr. 11 din 24 iulie 2025, publicată în MONITORUL OFICIAL nr. 695 din 24 iulie 2025 )
+
+> Conform articolului II din ORDONANȚA nr. 11 din 24 iulie 2025, publicată în MONITORUL OFICIAL nr. 695 din 24 iulie 2025, prevederile art. I pct. 2-5 se aplică și pentru acordurile de preț în avans aflate în curs de soluționare, iar pct. 1 și 6 se aplică și pentru procedurile amiabile aflate în curs de soluționare, indiferent de stadiul acestora.
+
+> (la 27-07-2025, Articolul 52 , Capitolul IV , Titlul III a fost completat de Punctul 2. , Articolul I din ORDONANȚA nr. 11 din 24 iulie 2025, publicată în MONITORUL OFICIAL nr. 695 din 24 iulie 2025 )
+
+> Conform articolului II din ORDONANȚA nr. 11 din 24 iulie 2025, publicată în MONITORUL OFICIAL nr. 695 din 24 iulie 2025, prevederile art. I pct. 2-5 se aplică și pentru acordurile de preț în avans aflate în curs de soluționare, iar pct. 1 și 6 se aplică și pentru procedurile amiabile aflate în curs de soluționare, indiferent de stadiul acestora.
 
 > (la 03-09-2022, Alineatul (3) din Articolul 52 , Capitolul IV , Titlul III a fost modificat de Punctul 2, Articolul I din ORDONANȚA nr. 31 din 31 august 2022, publicată în MONITORUL OFICIAL nr. 857 din 31 august 2022 )
 
@@ -61,6 +76,6 @@ b) analiză pe fond - analiza efectuată de organul fiscal competent, ulterior f
 
 > (la 03-02-2022, Alineatul (21) din Articolul 52 , Capitolul IV , Titlul III a fost modificat de Punctul 5, Articolul I din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022 )
 
-> (la 03-02-2022, Alineatul (22) din Articolul 52 , Capitolul IV , Titlul III a fost modificat de Punctul 5, Articolul I din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022 )
+> (la 27-07-2025, Alineatul (22) , Articolul 52 , Capitolul IV , Titlul III a fost modificat de Punctul 3. , Articolul I din ORDONANȚA nr. 11 din 24 iulie 2025, publicată în MONITORUL OFICIAL nr. 695 din 24 iulie 2025 )
 
-> Conform articolului IX din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022, cererile de emitere a soluției fiscale individuale anticipate în curs de soluționare la data intrării în vigoare a prezentei ordonanțe, se soluționează de către Ministerul Finanțelor.
+> Conform articolului II din ORDONANȚA nr. 11 din 24 iulie 2025, publicată în MONITORUL OFICIAL nr. 695 din 24 iulie 2025, prevederile art. I pct. 2-5 se aplică și pentru acordurile de preț în avans aflate în curs de soluționare, iar pct. 1 și 6 se aplică și pentru procedurile amiabile aflate în curs de soluționare, indiferent de stadiul acestora.
