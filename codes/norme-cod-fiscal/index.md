@@ -2,14 +2,14 @@
 code: "norme-cod-fiscal"
 title: "Normele metodologice de aplicare a Codului fiscal"
 act: "HG nr. 1/2016"
-consolidation: "2024-11-11"
-document_id: 289668
-source: "https://legislatie.just.ro/Public/DetaliiDocument/289668"
+consolidation: "2025-08-01"
+document_id: 300083
+source: "https://legislatie.just.ro/Public/DetaliiDocument/300083"
 ---
 
 # Normele metodologice de aplicare a Codului fiscal
 
-HG nr. 1/2016, consolidated form in force from 2024-11-11. Source: https://legislatie.just.ro/Public/DetaliiDocument/289668
+HG nr. 1/2016, consolidated form in force from 2025-08-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/300083
 
 - [Titlul I, Capitolul I, Secțiunea 1, punctul 1](pct-titlul-i-capitolul-i-sectiunea-1-1.md)
 - [Titlul I, Capitolul I, Secțiunea a 2-a, punctul 2](pct-titlul-i-capitolul-i-sectiunea-a-2-a-2.md)
@@ -222,6 +222,7 @@ HG nr. 1/2016, consolidated form in force from 2024-11-11. Source: https://legis
 - [Titlul VII, Capitolul VII, Secțiunea a 4-a, punctul 34](pct-titlul-vii-capitolul-vii-sectiunea-a-4-a-34.md)
 - [Titlul VII, Capitolul VII, Secțiunea a 5-a, punctul 35](pct-titlul-vii-capitolul-vii-sectiunea-a-5-a-35.md)
 - [Titlul VII, Capitolul VIII, punctul 36](pct-titlul-vii-capitolul-viii-36.md)
+- [Titlul VII, Capitolul VIII, punctul 36^1](pct-titlul-vii-capitolul-viii-36_1.md)
 - [Titlul VII, Capitolul VIII, punctul 37](pct-titlul-vii-capitolul-viii-37.md)
 - [Titlul VII, Capitolul VIII, punctul 38](pct-titlul-vii-capitolul-viii-38.md)
 - [Titlul VII, Capitolul VIII, punctul 39](pct-titlul-vii-capitolul-viii-39.md)
