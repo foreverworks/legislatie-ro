@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "25"
 path: ["Titlul II","Capitolul II"]
-since: "2025-03-15"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/294553"
+since: "2025-08-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/298836"
 ---
 
 # Articolul 25 - Cheltuieli
@@ -170,15 +170,6 @@ c) abrogată.
 > a) valoarea calculată prin aplicarea a 0,15% la cifra de afaceri; pentru situațiile în care reglementările contabile aplicabile nu definesc indicatorul cifra de afaceri, această limită se determină potrivit normelor;
 > b) valoarea reprezentând 20% din impozitul pe profit datorat.
 > (2) În cazul sponsorizărilor efectuate către entități persoane juridice fără scop lucrativ, inclusiv unități de cult, sumele aferente acestora se scad din impozitul pe profit datorat, în limitele prevăzute de prezenta literă, doar dacă beneficiarul sponsorizării este înscris, la data încheierii contractului, în Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale, potrivit art. 25 alin. (4^1) din Legea nr. 227/2015, cu modificările și completările ulterioare.
-
-> Reproducem mai jos prevederile art. II din LEGEA nr. 204 din 27 iunie 2024, publicată în MONITORUL OFICIAL nr. 600 din 27 iunie 2024, astfel cum a fost modificat de articolul III din LEGEA nr. 313 din 16 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1270 din 17 decembrie 2024:
-> Articolul II
-> (1) Se restituie TVA, inclusiv pentru operațiunile pentru care exigibilitatea TVA a intervenit și înainte de intrarea în vigoare a prezentei legi, potrivit prevederilor art. 294 alin. (6) lit. b) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, pentru achizițiile de bunuri/servicii prevăzute la art. 294 alin. (5) lit. a)-b^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, efectuate anterior datei de intrare în vigoare a prezentei legi de către entitățile nonprofit înscrise în Registrul public organizat de A.N.A.F. în baza prevederilor art. 25 alin. (4^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, precum și de societățile deținute integral de acestea.
-> (2) Sunt eligibile pentru restituirea TVA:
-> a) achizițiile de servicii și/sau de bunuri prevăzute la art. 294 alin. (5) lit. a) și a^1) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, în măsura în care se face dovada că:
-> (i) sunt aferente unor lucrări în curs de execuție de natura investițiilor la unități spitalicești la data intrării în vigoare a prezentei legi. Restituirea TVA este permisă numai pentru achizițiile a căror exigibilitate a intervenit într-un termen de cel mult 5 ani înainte de data intrării în vigoare a prezentei legi;
-> (ii) sunt aferente unor lucrări a căror recepție la terminarea lucrărilor a avut loc cu cel mult 2 ani înainte de data intrării în vigoare a prezentei legi; restituirea TVA este permisă numai pentru achizițiile a căror exigibilitate a intervenit într-un termen de cel mult 3 ani înainte de data recepției la terminarea lucrărilor;
-> b) achizițiile de bunuri prevăzute la art. 294 alin. (5) lit. b) și b^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, a căror exigibilitate a intervenit, similar lucrărilor, în termenele prevăzute la lit. a).
 
 > (la 15-03-2025, Litera b^1) , Alineatul (6) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Articolul III din LEGEA nr. 14 din 12 martie 2025, publicată în MONITORUL OFICIAL nr. 218 din 12 martie 2025 )
 

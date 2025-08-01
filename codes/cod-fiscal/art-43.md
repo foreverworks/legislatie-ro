@@ -3,14 +3,14 @@ code: "cod-fiscal"
 kind: "article"
 article: "43"
 path: ["Titlul II","Capitolul V"]
-since: "2025-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/292576"
+since: "2025-08-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/298836"
 ---
 
 # Articolul 43 - Declararea, reținerea și plata impozitului pe dividende
 
 (1) O persoană juridică română care plătește dividende către o persoană juridică română are obligația să rețină, să declare și să plătească impozitul pe dividende reținut către bugetul de stat, astfel cum se prevede în prezentul articol.
-(2) Impozitul pe dividende se stabilește prin aplicarea unei cote de impozit de 10% asupra dividendului brut plătit unei persoane juridice române. Impozitul pe dividende se declară și se plătește la bugetul de stat, până la data de 25 inclusiv a lunii următoare celei în care se plătește dividendul.
+(2) Impozitul pe dividende se stabilește prin aplicarea unei cote de impozit de 16% asupra dividendului brut plătit unei persoane juridice române. Impozitul pe dividende se declară și se plătește la bugetul de stat, până la data de 25 inclusiv a lunii următoare celei în care se plătește dividendul.
 (3) Prin excepție de la prevederile alin. (1) și (2), în cazul în care dividendele distribuite, potrivit legii, nu au fost plătite până la sfârșitul anului în care s-a aprobat distribuirea acestora, impozitul pe dividende aferent se plătește, după caz, până la data de 25 ianuarie a anului următor, respectiv până la data de 25 a primei luni a anului fiscal modificat următor anului în care s-a aprobat distribuirea dividendelor. Aceste prevederi nu se aplică pentru dividendele distribuite și neplătite până la sfârșitul anului în care s-a aprobat distribuirea acestora, dacă în ultima zi a anului fiscal respectiv, calendaristic sau modificat, după caz, sunt îndeplinite condițiile prevăzute la alin. (4) lit. a) și b).
 (4) Prevederile prezentului articol nu se aplică în cazul dividendelor plătite de o persoană juridică română unei alte persoane juridice române, dacă, la data plății dividendelor, fiecare dintre aceste persoane îndeplinește cumulativ următoarele condiții:
 a) persoana juridică beneficiară a dividendelor:
@@ -25,10 +25,12 @@ b) persoana juridică care plătește dividendele:
 
 ## Note
 
-> (la 01-01-2025, Alineatul (2) , Articolul 43 , Capitolul V , Titlul II a fost modificat de Punctul 1. , Articolul LXIV din ORDONANȚA DE URGENȚĂ nr. 156 din 30 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1334 din 31 decembrie 2024 )
+> (la 01-08-2025, Alineatul (2) , Articolul 43 , Capitolul V , Titlul II a fost modificat de Punctul 1. , Articolul II din LEGEA nr. 141 din 25 iulie 2025, publicată în MONITORUL OFICIAL nr. 699 din 25 iulie 2025 )
 
-> Potrivit alin. (2) al art. LXV din ORDONANȚA DE URGENȚĂ nr. 156 din 30 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1334 din 31 decembrie 2024, prin excepție de la alin. (1), pentru contribuabilii care intră sub incidența art. 16 alin. (5) din Codul fiscal, prevederile art. LXIV pct. 1 intră în vigoare în prima zi a anului fiscal modificat care începe în anul 2025.
-> Conform alin. (4) al art. LXV din ORDONANȚA DE URGENȚĂ nr. 156 din 30 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1334 din 31 decembrie 2024, prevederile art. LXIV pct. 1, 9 și 15 se aplică veniturilor din dividende distribuite după data de 1 ianuarie 2025. Totodată conform alin. (5) al art. LXV din același act normativ, în cazul dividendelor distribuite în baza situațiilor financiare interimare întocmite în cursul anului 2024/anului fiscal modificat care începe în anul 2024, cota de impozit pe dividende este de 8%, fără recalcularea impozitului pe dividendele respective, după regularizarea acestora pe baza situațiilor financiare anuale aferente exercițiului financiar 2024/anului fiscal modificat care începe în anul 2024, aprobate potrivit legii.
+> Litera a) a alineatului (1), articolul VII din LEGEA nr. 141 din 25 iulie 2025, publicată în MONITORUL OFICIAL nr. 699 din 25 iulie 2025 prevede:
+> (1) Prevederile art. II-VI intră în vigoare la data de 1 august 2025 și se aplică după cum urmează:
+> a) prevederile art. II pct. 1, referitoare la modificarea art. 43 alin. (2) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, se aplică veniturilor din dividende distribuite începând cu data de 1 ianuarie 2026, respectiv începând cu prima zi a anului fiscal modificat care începe în anul 2026 pentru contribuabilii care intră sub incidența art. 16 alin. (5) din Legea nr. 227/2015, cu modificările și completările ulterioare;
+> Conform alineatului (2), articolul VII din LEGEA nr. 141 din 25 iulie 2025, publicată în MONITORUL OFICIAL nr. 699 din 25 iulie 2025, în cazul dividendelor distribuite în baza situațiilor financiare interimare întocmite în cursul anului 2025/anului fiscal modificat care începe în anul 2025, cota de impozit pe dividende este de 10%, fără recalcularea impozitului pe dividendele respective, după regularizarea acestora pe baza situațiilor financiare anuale aferente exercițiului financiar 2025/anului fiscal modificat care începe în anul 2025, aprobate potrivit legii.
 
 > (la 18-07-2022, Alineatul (3) din Articolul 43 , Capitolul V , Titlul II a fost modificat de Punctul 3, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 

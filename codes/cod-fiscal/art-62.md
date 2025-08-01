@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "62"
 path: ["Titlul IV","Capitolul I"]
-since: "2024-12-05"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/291539"
+since: "2025-08-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/298836"
 ---
 
 # Articolul 62 - Venituri neimpozabile
@@ -15,7 +15,7 @@ b) indemnizațiile pentru incapacitate temporară de muncă acordate, potrivit l
 c) indemnizațiile pentru: risc maternal, maternitate, creșterea copilului și îngrijirea copilului bolnav, îngrijirea pacientului cu afecțiuni oncologice, potrivit legii;
 d) recompense acordate conform legii din fonduri publice;
 e) veniturile realizate din valorificarea, prin centrele de colectare, a bunurilor mobile sub forma deșeurilor care fac obiectul programelor naționale finanțate din bugetul de stat sau din alte fonduri publice;
-f) veniturile de orice fel, în bani sau în natură, primite la predarea deșeurilor din patrimoniul personal;
+f) veniturile de orice fel, în bani sau în natură, primite ca urmare a predării deșeurilor din patrimoniul personal, altele decât metale feroase și neferoase și aliajele acestora din patrimoniul personal, încadrate ca deșeuri potrivit legii, prevăzute la art. 114;
 g) sumele încasate din asigurări de orice fel reprezentând despăgubiri, sume asigurate, precum și orice alte drepturi, cu excepția câștigurilor primite de la societățile de asigurări ca urmare a contractului de asigurare încheiat între părți, cu ocazia tragerilor de amortizare;
 h) despăgubirile în bani sau în natură primite de către o persoană fizică ca urmare a unui prejudiciu material suferit de aceasta, inclusiv despăgubirile reprezentând daunele morale;
 i) sumele primite ca urmare a exproprierii pentru cauză de utilitate publică, conform legii;
@@ -45,6 +45,12 @@ z) alte venituri care nu sunt impozabile, astfel cum sunt precizate la fiecare c
 ## Note
 
 > (la 18-07-2022, Litera c) din Articolul 62 , Capitolul I , Titlul IV a fost modificată de Punctul 29, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
+
+> (la 01-08-2025, Litera f) , Articolul 62 , Capitolul I , Titlul IV a fost modificată de Punctul 4. , Articolul II din LEGEA nr. 141 din 25 iulie 2025, publicată în MONITORUL OFICIAL nr. 699 din 25 iulie 2025 )
+
+> Litera b) a alineatului (1), articolul VII din LEGEA nr. 141 din 25 iulie 2025, publicată în MONITORUL OFICIAL nr. 699 din 25 iulie 2025 prevede:
+> (1) Prevederile art. II-VI intră în vigoare la data de 1 august 2025 și se aplică după cum urmează:
+> b) prevederile art. II pct. 4, 8 și 9 se aplică pentru veniturile plătite începând cu data de 1 august 2025;
 
 > (la 05-12-2024, Litera m) , Articolul 62 , Capitolul I , Titlul IV a fost modificată de Punctul 3. , Articolul VI din ORDONANȚA DE URGENȚĂ nr. 138 din 4 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1222 din 5 decembrie 2024 )
 

@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2025-04-04"
-document_id: 296079
-source: "https://legislatie.just.ro/Public/DetaliiDocument/296079"
+consolidation: "2025-08-01"
+document_id: 298836
+source: "https://legislatie.just.ro/Public/DetaliiDocument/298836"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2025-04-04. Source: https://legislatie.just.ro/Public/DetaliiDocument/296079
+Legea nr. 227/2015, consolidated form in force from 2025-08-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/298836
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -148,6 +148,7 @@ Legea nr. 227/2015, consolidated form in force from 2025-04-04. Source: https://
 - [Articolul 96 - Determinarea câștigului net anual/pierderii nete anuale din transferul titlurilor de valoare și orice alte operațiuni cu instrumente financiare, care nu sunt efectuate prin entitățile prevăzute la art. 96^1 alin. (1), precum și din transferul aurului de investiții](art-96.md)
 - [Articolul 96^1 - Stabilirea obligațiilor intermediarilor definiți potrivit legislației în materie, societăților de administrare a investițiilor, societăților de investiții autoadministrate și administratorilor de fonduri de investiții alternative, rezidenți fiscali români sau nerezidenți care au în România un sediu permanent ce are calitatea de intermediar](art-96_1.md)
 - [Articolul 97 - Reținerea impozitului din veniturile din investiții](art-97.md)
+- [Articolul 97^1 - Stabilirea impozitului pentru unele venituri din dobânzi](art-97_1.md)
 - [Articolul 98 - Impozitarea câștigului net anual impozabil](art-98.md)
 - [Articolul 99 - Definirea veniturilor din pensii](art-99.md)
 - [Articolul 100 - Stabilirea venitului impozabil lunar din pensii](art-100.md)
@@ -222,9 +223,13 @@ Legea nr. 227/2015, consolidated form in force from 2025-04-04. Source: https://
 - [Articolul 157 - Baza de calcul al contribuției de asigurări sociale de sănătate în cazul persoanelor fizice care realizează venituri din salarii sau asimilate salariilor:](art-157.md)
 - [Articolul 157^1 - Baza lunară de calcul al contribuției de asigurări sociale de sănătate datorate pentru persoanele fizice prevăzute la art. 153 alin. (1) lit. f^1) pe perioada suspendării din funcție a acestora, în condițiile legii](art-157_1.md)
 - [Articolul 157^2 - Baza anuală de calcul al contribuției de asigurări sociale de sănătate datorată pentru venituri asimilate salariilor pentru activitatea desfășurată în străinătate](art-157_2.md)
-- [Articolul 157^3 - Baza lunară de calcul al contribuției de asigurări sociale de sănătate datorate pentru persoanele fizice care realizează veniturile prevăzute la art. 155 alin. (1) lit. a^1)](art-157_3.md)
+- [Articolul 157^3](art-157_3.md)
 - [Articolul 157^4 - Baza lunară de calcul al contribuției de asigurări sociale de sănătate datorate pentru persoanele fizice prevăzute la art. 153 alin. (1) lit. f^4) și f^5)](art-157_4.md)
 - [Articolul 157^5 - Baza lunară de calcul al contribuției de asigurări sociale de sănătate datorate de persoanele fizice prevăzute la art. 153 alin. (1) lit. f^6)](art-157_5.md)
+- [Articolul 157^6 - Baza lunară de calcul al contribuției de asigurări sociale de sănătate datorate pentru persoanele fizice care realizează venituri din pensii prevăzute la art. 155 alin. (1) lit. a^2)](art-157_6.md)
+- [Articolul 157^7 - Baza lunară de calcul al contribuției de asigurări sociale de sănătate datorate pentru persoanele fizice care realizează venituri din cele prevăzute la art. 155 alin. (1) lit. k)](art-157_7.md)
+- [Articolul 157^8 - Baza lunară de calcul al contribuției de asigurări sociale de sănătate datorate pentru persoanele fizice care realizează venituri din cele prevăzute la art. 155 alin. (1) lit. l)](art-157_8.md)
+- [Articolul 157^9 - Baza lunară de calcul al contribuției de asigurări sociale de sănătate datorate pentru persoanele fizice care realizează venituri din cele prevăzute la art. 155 alin. (1) lit. m)](art-157_9.md)
 - [Articolul 158](art-158.md)
 - [Articolul 159](art-159.md)
 - [Articolul 160](art-160.md)
@@ -238,7 +243,7 @@ Legea nr. 227/2015, consolidated form in force from 2025-04-04. Source: https://
 - [Articolul 168 - Stabilirea și plata contribuției de asigurări sociale de sănătate](art-168.md)
 - [Articolul 169 - Depunerea declarațiilor](art-169.md)
 - [Articolul 169^1 - Obligații declarative pentru persoanele fizice prevăzute la art. 157^2](art-169_1.md)
-- [Articolul 169^2 - Obligații declarative pentru persoanele fizice care obțin din străinătate venituri din pensii prevăzute la art. 155 litera a^1)](art-169_2.md)
+- [Articolul 169^2 - Obligații declarative pentru persoanele fizice care obțin din străinătate venituri din pensii prevăzute la art. 155 alin. (1) lit. a^2).](art-169_2.md)
 - [Articolul 170 - Baza de calcul al contribuției de asigurări sociale de sănătate datorate de persoanele fizice care realizează veniturile prevăzute la art. 155 alin. (1) lit. b)-h)](art-170.md)
 - [Articolul 171](art-171.md)
 - [Articolul 172](art-172.md)
@@ -253,6 +258,7 @@ Legea nr. 227/2015, consolidated form in force from 2025-04-04. Source: https://
 - [Articolul 180 - Contribuția de asigurări sociale de sănătate datorată de către persoanele fizice care optează pentru plata contribuției](art-180.md)
 - [Articolul 181](art-181.md)
 - [Articolul 182 - Plata contribuției](art-182.md)
+- [Articolul 182^1 - Contribuția de asigurări sociale de sănătate datorată de persoanele fizice pentru persoanele aflate în întreținere](art-182_1.md)
 - [Articolul 183 - Prevederi privind încetarea plății contribuției de asigurări sociale de sănătate](art-183.md)
 - [Articolul 184](art-184.md)
 - [Articolul 185](art-185.md)
