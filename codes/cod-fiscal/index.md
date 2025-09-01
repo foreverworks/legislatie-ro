@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2025-08-01"
-document_id: 298836
-source: "https://legislatie.just.ro/Public/DetaliiDocument/298836"
+consolidation: "2025-09-01"
+document_id: 301684
+source: "https://legislatie.just.ro/Public/DetaliiDocument/301684"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2025-08-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/298836
+Legea nr. 227/2015, consolidated form in force from 2025-09-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/301684
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -399,7 +399,9 @@ Legea nr. 227/2015, consolidated form in force from 2025-08-01. Source: https://
 - [Articolul 307 - Persoana obligată la plata taxei pentru operațiunile taxabile din România](art-307.md)
 - [Articolul 308 - Persoana obligată la plata taxei pentru achiziții intracomunitare](art-308.md)
 - [Articolul 309 - Persoana obligată la plata taxei pentru importul de bunuri](art-309.md)
-- [Articolul 310 - Regimul special de scutire pentru întreprinderile mici](art-310.md)
+- [Articolul 310 - Regimul special de scutire pentru întreprinderile mici aplicabil în România de persoanele impozabile cu sediul activității economice în România](art-310.md)
+- [Articolul 310^1 - Reguli pentru persoanele impozabile cu sediul activității economice în România care aplică regimul special de scutire pentru întreprinderile mici în alte state membre](art-310_1.md)
+- [Articolul 310^2 - Regimul special de scutire pentru întreprinderile mici aplicat în România de persoane impozabile cu sediul activității economice în alte state membre](art-310_2.md)
 - [Articolul 311 - Regimul special pentru agențiile de turism](art-311.md)
 - [Articolul 312 - Regimuri speciale pentru bunurile second-hand, opere de artă, obiecte de colecție și antichități](art-312.md)
 - [Articolul 313 - Regimul special pentru aurul de investiții](art-313.md)
