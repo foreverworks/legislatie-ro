@@ -2,14 +2,14 @@
 code: "opanaf-3769-2015"
 title: "Ordinul privind formularul 394"
 act: "OPANAF nr. 3769/2015"
-consolidation: "2022-01-31"
-document_id: 250746
-source: "https://legislatie.just.ro/Public/DetaliiDocument/250746"
+consolidation: "2025-09-17"
+document_id: 174685
+source: "https://legislatie.just.ro/Public/DetaliiDocument/174685"
 ---
 
 # Ordinul privind formularul 394
 
-OPANAF nr. 3769/2015, consolidated form in force from 2022-01-31. Source: https://legislatie.just.ro/Public/DetaliiDocument/250746
+OPANAF nr. 3769/2015, consolidated form in force from 2025-09-17. Source: https://legislatie.just.ro/Public/DetaliiDocument/174685
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
