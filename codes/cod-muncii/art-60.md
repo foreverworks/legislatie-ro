@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "60"
 path: ["Titlul II","Capitolul V","Secțiunea a 2-a"]
-since: "2022-10-22"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/260027"
+since: "2025-10-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/302270"
 ---
 
 # Articolul 60
@@ -22,6 +22,9 @@ i) pe durata efectuării concediului paternal și a concediului de îngrijitor s
 (2) Prevederile alin. (1) nu se aplică în cazul concedierii pentru motive ce intervin ca urmare a reorganizării judiciare, a falimentului sau a dizolvării angajatorului, în condițiile legii.
 
 ## Note
+
+> Decizie de admitere: RIL nr. 18/2025, publicată în Monitorul Oficial nr. 967 din 20 octombrie 2025:
+> În interpretarea și aplicarea unitară a dispozițiilor art. 60 alin. (1) lit. a) din Codul muncii, interdicția de concediere privește momentul emiterii deciziei de concediere, moment care nu se poate situa în perioada în care salariatul se află în incapacitate temporară de muncă stabilită prin certificat medical conform legii.
 
 > Prin DECIZIA CURȚII CONSTITUȚIONALE nr. 814 din 24 noiembrie 2015, publicată în MONITORUL OFICIAL nr. 950 din 22 decembrie 2015, s-a admis excepția de neconstituționalitate a prevederilor art. 60 alin. (1) lit. g) din Legea nr. 53/2003 - Codul muncii, constatându-se că acestea sunt neconstituționale.
 > Conform art. 147 alin. (1) din CONSTITUȚIA ROMÂNIEI republicată în MONITORUL OFICIAL nr. 767 din 31 octombrie 2003 dispozițiile din legile și ordonanțele în vigoare, precum și cele din regulamente, constatate ca fiind neconstituționale, își încetează efectele juridice la 45 de zile de la publicarea deciziei Curții Constituționale dacă, în acest interval, Parlamentul sau Guvernul, după caz, nu pun de acord prevederile neconstituționale cu dispozițiile Constituției. Pe durata acestui termen, dispozițiile constatate ca fiind neconstituționale sunt suspendate de drept.

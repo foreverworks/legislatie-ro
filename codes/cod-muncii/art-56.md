@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "56"
 path: ["Titlul II","Capitolul V","Secțiunea 1"]
-since: "2025-09-29"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/302142"
+since: "2025-10-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/302270"
 ---
 
 # Articolul 56
@@ -44,10 +44,12 @@ j) retragerea acordului părinților sau al reprezentanților legali, în cazul 
 > În interpretarea și aplicarea dispozițiilor art. 56 alin. (1) lit. c) și art. 56 alin. (2) din Legea nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare, stabilește că:
 > Respingerea cererii de pensionare pentru limită de vârstă cu reducerea vârstei standard de pensionare în procedura revizuirii prevăzută la art. 107 din Legea nr. 263/2010 privind sistemul unitar de pensii publice, cu modificările și completările ulterioare, atrage aplicarea normelor de drept din Codul civil ce reglementează efectele nulității actului juridic, în privința deciziei de constatare a cazului de încetare de drept a contractului individual de muncă emise de angajator în temeiul dispozițiilor art. 56 alin. (2) coroborat cu art. 56 alin. (1) lit. c) din Codul muncii.
 > Decizie de respingere: HP nr. 74/2025, publicată în Monitorul Oficial nr. 350 din 22 aprilie 2025.
+> Decizie de respingere: HP nr. 333/2025, publicată în Monitorul Oficial nr. 996 din 29 octombrie 2025.
 
 > Decizie de admitere: HP nr. 54/2022, publicată în Monitorul Oficial nr. 1055 din 31 octombrie 2022:
 > În interpretarea și aplicarea dispozițiilor art. 56 alin. (1) lit. c) și art. 56 alin. (2) din Legea nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare, stabilește că:
 > Respingerea cererii de pensionare pentru limită de vârstă cu reducerea vârstei standard de pensionare în procedura revizuirii prevăzută la art. 107 din Legea nr. 263/2010 privind sistemul unitar de pensii publice, cu modificările și completările ulterioare, atrage aplicarea normelor de drept din Codul civil ce reglementează efectele nulității actului juridic, în privința deciziei de constatare a cazului de încetare de drept a contractului individual de muncă emise de angajator în temeiul dispozițiilor art. 56 alin. (2) coroborat cu art. 56 alin. (1) lit. c) din Codul muncii.
+> Decizie de respingere: HP nr. 333/2025, publicată în Monitorul Oficial nr. 996 din 29 octombrie 2025.
 
 > (la 14-11-2018, Articolul 56 din Sectiunea 1 , Capitolul V , Titlul II a fost completat de Punctul 2, Articolul IV din ORDONANȚA DE URGENȚĂ nr. 96 din 9 noiembrie 2018, publicată în MONITORUL OFICIAL nr. 963 din 14 noiembrie 2018 )
 

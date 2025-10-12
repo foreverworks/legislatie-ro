@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "52"
 path: ["Titlul II","Capitolul IV"]
-since: "2023-05-29"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/267746"
+since: "2025-10-12"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/302270"
 ---
 
 # Articolul 52
@@ -36,3 +36,4 @@ f) pe durata suspendării temporare a activității și/sau a reducerii acesteia
 
 > Decizie de admitere: HP nr. 35/2023, publicată în Monitorul Oficial nr. 600 din 30 iunie 2023:
 > În interpretarea și aplicarea prevederilor art. 513 alin. (1) lit. l) din Codul administrativ, în contextul abrogării prevederilor art. 86 alin. (3) din Legea nr. 188/1999, acordarea drepturilor salariale aferente perioadei de suspendare se realizează în condițiile art. 52 alin. (2) din Codul muncii, în raport cu prevederile art. 367 din Codul administrativ.
+> Decizie de respingere: HP nr. 305/2025, publicată în Monitorul Oficial nr. 938 din 10 octombrie 2025.
