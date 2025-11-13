@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "16"
 path: ["Titlul II","Capitolul I"]
-since: "2021-07-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/244538"
+since: "2025-11-13"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/303235"
 ---
 
 # Articolul 16
@@ -46,5 +46,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/244538"
 > (la 25-07-2021, Articolul 16 din Capitolul I , Titlul II a fost completat de Punctul 1^1, Punctul 5, ARTICOLUL UNIC din LEGEA nr. 208 din 21 iulie 2021, publicată în MONITORUL OFICIAL nr. 720 din 22 iulie 2021 )
 
 > (la 13-04-2018, Alineatul (2) din Articolul 16 , Capitolul I , Titlul II a fost modificat de Punctul 2, ARTICOL UNIC din LEGEA nr. 88 din 4 aprilie 2018, publicată în MONITORUL OFICIAL nr. 315 din 10 aprilie 2018 )
+
+> Decizie de respingere: HP nr. 310/2025, publicată în Monitorul Oficial nr. 1077 din 21 noiembrie 2025.
 
 > (la 07-08-2017, Articolul 16 din Capitolul I , Titlul II a fost modificat de Punctul 2, Articolul I din ORDONANȚA DE URGENȚĂ nr. 53 din 4 august 2017, publicată în MONITORUL OFICIAL nr. 644 din 07 august 2017 )

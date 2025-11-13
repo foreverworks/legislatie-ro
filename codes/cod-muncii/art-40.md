@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "40"
 path: ["Titlul II","Capitolul II"]
-since: "2024-11-17"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/290668"
+since: "2025-11-13"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/303235"
 ---
 
 # Articolul 40
@@ -29,6 +29,8 @@ i) să asigure confidențialitatea datelor cu caracter personal ale salariațilo
 j) să răspundă motivat, în scris, în termen de 30 de zile de la primirea solicitării salariatului, prevăzută la art. 39 alin. (1) lit. m^1).
 
 ## Note
+
+> Decizie de respingere: HP nr. 368/2025, publicată în Monitorul Oficial nr. 1150 din 11 decembrie 2025.
 
 > (la 22-10-2022, Alineatul (2) din Articolul 40 , Capitolul II , Titlul II a fost completat de Punctul 15, Articolul I din LEGEA nr. 283 din 17 octombrie 2022, publicată în MONITORUL OFICIAL nr. 1013 din 19 octombrie 2022 )
 
