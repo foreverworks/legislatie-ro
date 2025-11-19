@@ -2,14 +2,14 @@
 code: "omfp-1802-2014-reglementari"
 title: "Reglementările contabile privind situațiile financiare"
 act: "OMFP nr. 1802/2014, reglementări"
-consolidation: "2025-08-22"
-document_id: 300254
-source: "https://legislatie.just.ro/Public/DetaliiDocument/300254"
+consolidation: "2025-11-19"
+document_id: 303279
+source: "https://legislatie.just.ro/Public/DetaliiDocument/303279"
 ---
 
 # Reglementările contabile privind situațiile financiare
 
-OMFP nr. 1802/2014, reglementări, consolidated form in force from 2025-08-22. Source: https://legislatie.just.ro/Public/DetaliiDocument/300254
+OMFP nr. 1802/2014, reglementări, consolidated form in force from 2025-11-19. Source: https://legislatie.just.ro/Public/DetaliiDocument/303279
 
 - [Capitolul 1, punctul 1](pct-capitolul-1-1.md)
 - [Capitolul 1, punctul 2](pct-capitolul-1-2.md)
@@ -317,6 +317,7 @@ OMFP nr. 1802/2014, reglementări, consolidated form in force from 2025-08-22. S
 - [Capitolul 9, Secțiunea 9.1, punctul 560](pct-capitolul-9-sectiunea-9-1-560.md)
 - [Capitolul 9, Secțiunea 9.2, punctul 561](pct-capitolul-9-sectiunea-9-2-561.md)
 - [Capitolul 9, Secțiunea 9.3, punctul 562](pct-capitolul-9-sectiunea-9-3-562.md)
+- [Capitolul 9^1, punctul 562^1](pct-capitolul-9_1-562_1.md)
 - [Capitolul 10, Secțiunea 10.1, punctul 563](pct-capitolul-10-sectiunea-10-1-563.md)
 - [Capitolul 10, Secțiunea 10.1, punctul 564](pct-capitolul-10-sectiunea-10-1-564.md)
 - [Capitolul 10, Secțiunea 10.1, punctul 564^1](pct-capitolul-10-sectiunea-10-1-564_1.md)
