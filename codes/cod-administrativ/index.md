@@ -2,14 +2,14 @@
 code: "cod-administrativ"
 title: "Codul administrativ"
 act: "OUG nr. 57/2019"
-consolidation: "2025-07-28"
-document_id: 300038
-source: "https://legislatie.just.ro/Public/DetaliiDocument/300038"
+consolidation: "2025-11-22"
+document_id: 304267
+source: "https://legislatie.just.ro/Public/DetaliiDocument/304267"
 ---
 
 # Codul administrativ
 
-OUG nr. 57/2019, consolidated form in force from 2025-07-28. Source: https://legislatie.just.ro/Public/DetaliiDocument/300038
+OUG nr. 57/2019, consolidated form in force from 2025-11-22. Source: https://legislatie.just.ro/Public/DetaliiDocument/304267
 
 - [Articolul 1 - Obiectul de reglementare](art-1.md)
 - [Articolul 2 - Autoritățile administrației publice centrale](art-2.md)
@@ -72,6 +72,7 @@ OUG nr. 57/2019, consolidated form in force from 2025-07-28. Source: https://leg
 - [Articolul 47^12 - Programe de formare și perfecționare](art-47_12.md)
 - [Articolul 47^13 - Consiliere](art-47_13.md)
 - [Articolul 47^14 - Aplicarea normelor de etică și conduită altor categorii de personal](art-47_14.md)
+- [Articolul 47^15 - Restricții la încheierea mandatului sau încetarea activității](art-47_15.md)
 - [Articolul 48 - Respectarea principiului legalității](art-48.md)
 - [Articolul 49 - Răspunderea politică](art-49.md)
 - [Articolul 50 - Alte tipuri de răspundere a Guvernului](art-50.md)
@@ -261,6 +262,7 @@ OUG nr. 57/2019, consolidated form in force from 2025-07-28. Source: https://leg
 - [Articolul 228 - Regimul general aplicabil conflictului de interese pentru aleșii locali](art-228.md)
 - [Articolul 229 - Declarația de interese și declarația de avere](art-229.md)
 - [Articolul 230 - Sancțiuni pentru nedepunerea declarației de avere și a declarației de interese](art-230.md)
+- [Articolul 230^1 - Restricții la încheierea mandatului](art-230_1.md)
 - [Articolul 231 - Tipurile de răspundere a aleșilor locali](art-231.md)
 - [Articolul 232 - Răspunderea consilierilor locali și a consilierilor județeni](art-232.md)
 - [Articolul 233 - Sancțiunile disciplinare aplicabile consilierilor locali și consilierilor județeni](art-233.md)
