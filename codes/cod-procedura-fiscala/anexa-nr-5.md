@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "annex"
 article: "Anexa nr. 5"
 path: []
-since: "2023-02-03"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/264153"
+since: "2025-12-10"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/304475"
 ---
 
 # Anexa nr. 5
@@ -62,6 +62,7 @@ C. Alte definiții
 7. Bun Imobil Listat înseamnă toate unitățile bunului imobil situate la aceeași adresă fizică, deținute de același proprietar și oferite spre închiriere pe o Platformă de către același Vânzător.
 8. Număr de Identificare a Contului Financiar înseamnă numărul sau referința unic/ă de identificare a contului bancar sau a unui alt cont de servicii de plată similar în care este plătită sau creditată Contraprestația, de care dispune Operatorul de platformă.
 9. Bunuri înseamnă orice bun corporal.
+10. «Serviciu de Identificare» înseamnă un proces electronic pus gratuit de către un stat membru sau de către Uniunea Europeană la dispoziția unui Operator de platformă care are obligația de raportare, în scopul stabilirii identității și a rezidenței fiscale a unui Vânzător.
 Secțiunea II Procedura de diligență fiscală
 În scopul identificării Vânzătorilor Raportabili se aplică procedura descrisă în continuare.
 A. Vânzători care nu fac obiectul examinării
@@ -81,7 +82,7 @@ c) orice NIF emis Vânzătorului respectiv, inclusiv fiecare stat membru emitent
 d) numărul TVA al Vânzătorului respectiv, dacă există;
 e) numărul de înregistrare în Registrul Comerțului;
 f) existența oricărui sediu permanent prin care se realizează Activități Relevante în România sau în oricare alt stat membru, dacă informația este disponibilă, indicând fiecare stat membru în care este situat un astfel de sediu permanent.
-3. Prin excepție de la pct. 1 și 2, Operatorul de platformă care are obligația de raportare nu este obligat să colecteze informațiile prevăzute la pct. 1 lit. b)-e) și pct. 2 lit. b)-f) în cazul în care se bazează pe confirmarea directă a identității și a rezidenței Vânzătorului prin intermediul unui serviciu de identificare pus la dispoziție de un stat membru sau de Uniunea Europeană pentru a stabili identitatea și rezidența fiscală a Vânzătorului.
+3. Abrogat.
 4. Prin excepție de la pct. 1 lit. c) și pct. 2 lit. c) și e), Operatorul de platformă care are obligația de raportare nu este obligat să colecteze NIF-ul sau, după caz, numărul de înregistrare în Registrul Comerțului în niciuna dintre situațiile următoare:
 a) statul membru de rezidență al Vânzătorului nu îi emite acestuia un NIF sau un număr de înregistrare în Registrul Comerțului;
 b) statul membru de rezidență al Vânzătorului nu impune colectarea NIF-ului emis Vânzătorului.
@@ -140,6 +141,7 @@ e) adresa fiecărui Bun Imobil Listat, stabilită pe baza procedurii prevăzute 
 f) Contraprestația totală plătită sau creditată în fiecare trimestru al Perioadei de Raportare și numărul de activități relevante corespunzător fiecărui Bun Imobil Listat;
 g) orice onorarii, comisioane sau taxe reținute sau percepute de Operatorul de platformă care are obligația de raportare în fiecare trimestru al Perioadei de Raportare;
 h) dacă este disponibil, numărul de zile pentru care a fost închiriat fiecare Bun Imobil Listat în timpul Perioadei de Raportare și tipul fiecărui Bun Imobil Listat.
+4. Fără a aduce atingere pct. 2 lit. a) și pct. 3 lit. a) din prezenta secțiune, Operatorul de platformă care are obligația de raportare nu este obligat să raporteze informațiile care trebuie colectate în temeiul subsecțiunii B secțiunea II în cazul în care raportează către o autoritate competentă care folosește un Serviciu de Identificare și se bazează pe confirmarea directă a identității și a rezidenței Vânzătorului prin intermediul unui Serviciu de Identificare pus la dispoziție de un stat membru sau de Uniunea Europeană pentru a stabili identitatea și toate rezidențele fiscale ale Vânzătorului. În cazul în care Operatorul de platformă care are obligația de raportare s-a bazat pe un Serviciu de Identificare pentru a stabili identitatea și toate rezidențele fiscale ale unui Vânzător Raportabil, acesta trebuie să raporteze numele, identificatorul (identificatorii) Serviciului de Identificare și statul membru (statele membre) emitent(e).
 Secțiunea IV Punerea în aplicare efectivă
 Procedura administrativă de alegere a unui singur stat membru în care să se raporteze informațiile
 În cazul în care un Operator de platformă care are obligația de raportare în sensul pct. 4 lit. a) din subsecțiunea A a secțiunii I îndeplinește oricare dintre condițiile prevăzute la această dispoziție și în România și în alte state membre, atunci Operatorul de platformă care are obligația de raportare poate alege să efectueze fie în România, fie în alt stat membru procedurile de raportare prevăzute la secțiunea III.
@@ -150,7 +152,13 @@ Prin ordin al președintelui Agenției Naționale de Administrare Fiscală se st
 
 > Conform articolului V din ORDONANȚA nr. 16 din 31 ianuarie 2023, publicată în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2023, în termen de 90 de zile de la intrarea în vigoare a prezentei ordonanțe Operatorii de platformă care au obligația de raportare în sensul pct. 4 lit. b) din subsecțiunea A a secțiunii I din anexa nr. 5 la Legea nr. 207/2015 privind Codul de procedură fiscală, cu modificările și completările ulterioare, precum și cu modificările și completările aduse prin prezenta ordonanță, trebuie să se înregistreze potrivit art. 291^5 alin. (10).
 
+> (la 10-12-2025, Litera C. , Sectiunea I , Anexa nr. 5 a fost completată de Punctul 61. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 71 din 5 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1146 din 10 decembrie 2025 )
+
+> (la 10-12-2025, Punctul 3. , Litera B. , Sectiunea II , Anexa nr. 5 a fost abrogat de Punctul 62. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 71 din 5 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1146 din 10 decembrie 2025 )
+
 > Conform articolului IV din ORDONANȚA nr. 16 din 31 ianuarie 2023, publicată în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2023, ordinul ministrului finanțelor prevăzut la pct. 3 lit. b) din subsecțiunea C a secțiunii II din anexa nr. 5 la Legea nr. 207/2015 privind Codul de procedură fiscală, cu modificările și completările ulterioare, precum și cu modificările și completările aduse prin prezenta ordonanță, se aprobă în termen de 60 de zile de la data intrării în vigoare a prezentei ordonanțe.
+
+> (la 10-12-2025, Litera B. , Sectiunea III , Anexa nr. 5 a fost completată de Punctul 63. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 71 din 5 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1146 din 10 decembrie 2025 )
 
 > Conform articolului III din ORDONANȚA nr. 16 din 31 ianuarie 2023, publicată în MONITORUL OFICIAL nr. 86 din 31 ianuarie 2023, ordinele președintelui Agenției Naționale de Administrare Fiscală prevăzute la art. 291^5 alin. (8), (9) și (11) și în cadrul secțiunii IV din anexa nr. 5 la Legea nr. 207/2015 privind Codul de procedură fiscală, cu modificările și completările ulterioare, precum și cu modificările și completările aduse prin prezenta ordonanță, se aprobă în termen de 90 de zile de la data intrării în vigoare a prezentei ordonanțe.
 

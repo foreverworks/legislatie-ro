@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2025-07-27"
-document_id: 298827
-source: "https://legislatie.just.ro/Public/DetaliiDocument/298827"
+consolidation: "2025-12-10"
+document_id: 304475
+source: "https://legislatie.just.ro/Public/DetaliiDocument/304475"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2025-07-27. Source: https://legislatie.just.ro/Public/DetaliiDocument/298827
+Legea nr. 207/2015, consolidated form in force from 2025-12-10. Source: https://legislatie.just.ro/Public/DetaliiDocument/304475
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
@@ -364,6 +364,7 @@ Legea nr. 207/2015, consolidated form in force from 2025-07-27. Source: https://
 - [Articolul 291^3 - Domeniul de aplicare și condițiile schimbului automat obligatoriu de informații cu privire la raportul pentru fiecare țară în parte](art-291_3.md)
 - [Articolul 291^4 - Domeniul de aplicare și condițiile schimbului automat obligatoriu de informații cu privire la aranjamentele transfrontaliere care fac obiectul raportării](art-291_4.md)
 - [Articolul 291^5 - Domeniul de aplicare și condițiile schimbului automat obligatoriu de informații raportate de Operatorii de platforme](art-291_5.md)
+- [Articolul 291^6 - Domeniul de aplicare și condițiile pentru schimbul automat obligatoriu de informații raportate de Furnizorii de Servicii de Criptoactive Raportori](art-291_6.md)
 - [Articolul 292 - Sfera de aplicare și condițiile schimbului spontan de informații](art-292.md)
 - [Articolul 293 - Termene pentru schimbul spontan de informații](art-293.md)
 - [Articolul 294 - Sfera de aplicare și condiții](art-294.md)
@@ -379,6 +380,7 @@ Legea nr. 207/2015, consolidated form in force from 2025-07-27. Source: https://
 - [Articolul 303 - Formulare-tip și formate electronice](art-303.md)
 - [Articolul 304 - Măsuri practice](art-304.md)
 - [Articolul 305 - Obligații speciale](art-305.md)
+- [Articolul 305^1](art-305_1.md)
 - [Articolul 306 - Evaluare](art-306.md)
 - [Articolul 306^1 - Confidențialitatea informațiilor](art-306_1.md)
 - [Articolul 307 - Schimbul de informații cu țările terțe](art-307.md)
@@ -438,3 +440,4 @@ Legea nr. 207/2015, consolidated form in force from 2025-07-27. Source: https://
 - [Anexa nr. 3](anexa-nr-3.md)
 - [Anexa nr. 4](anexa-nr-4.md)
 - [Anexa nr. 5](anexa-nr-5.md)
+- [Anexa nr. 6](anexa-nr-6.md)
