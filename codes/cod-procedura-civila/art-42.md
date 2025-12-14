@@ -3,8 +3,8 @@ code: "cod-procedura-civila"
 kind: "article"
 article: "42"
 path: ["Cartea I","Titlul II","Capitolul I"]
-since: "2015-07-20"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/169940"
+since: "2025-12-14"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/167140"
 ---
 
 # Articolul 42 - Alte cazuri de incompatibilitate
@@ -24,3 +24,8 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/169940"
 12. dacă soțul, o rudă ori un afin al său până la gradul al patrulea inclusiv a reprezentat sau a asistat partea în aceeași pricină înaintea altei instanțe;
 13. atunci când există alte elemente care nasc în mod întemeiat îndoieli cu privire la imparțialitatea sa.
 (2) Dispozițiile alin. (1) privitoare la soț se aplică și în cazul concubinilor.
+
+## Note
+
+> Decizie de admitere: RIL nr. 20/2025, publicată în Monitorul Oficial nr. 1194 din 23 decembrie 2025:
+> În interpretarea și aplicarea unitară a dispozițiilor art. 42 alin. (1) pct. 5 din Codul de procedură civilă, sintagma „instanța la care una dintre părți este judecător“ are o semnificație restrânsă, aceea de complet de judecată în cadrul căruia una dintre părți este judecător.

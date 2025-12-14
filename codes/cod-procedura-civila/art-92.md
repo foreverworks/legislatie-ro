@@ -3,8 +3,8 @@ code: "cod-procedura-civila"
 kind: "article"
 article: "92"
 path: ["Cartea I","Titlul II","Capitolul III"]
-since: "2022-08-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/257061"
+since: "2025-12-14"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/167140"
 ---
 
 # Articolul 92 - Modalități de participare
@@ -19,3 +19,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/257061"
 ## Note
 
 > (la 18-08-2022, Alineatul (1) din Articolul 92 , Capitolul III , Titlul II , Cartea I a fost modificat de Punctul 3, Articolul 8, Capitolul II din LEGEA nr. 140 din 17 mai 2022, publicată în MONITORUL OFICIAL nr. 500 din 20 mai 2022 )
+
+> Decizie de admitere: HP nr. 82/2026, publicată în Monitorul Oficial nr. 784 din 16 septembrie 2026:
+> În interpretarea și aplicarea art. 406 din Codul de procedură civilă coroborat cu art. 2 alin. (2), art. 92 alin. (1) și art. 93 din Codul de procedură civilă și prin raportare la art. I pct. 2 din Legea nr. 232/2025, stabilește că:
+> Victima poate renunța la judecarea cererii de emitere a unui ordin de protecție, atunci când cererea este introdusă de către procuror în numele victimei, conform art. 40 alin. (3) lit. a) sau art. 34 alin. (6) din Legea nr. 217/2003.
