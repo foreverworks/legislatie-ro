@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "annex"
 article: "Anexa nr. 2"
 path: ["Titlul VIII"]
-since: "2025-08-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/298836"
+since: "2025-12-15"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/304438"
 ---
 
 # Anexa nr. 2
@@ -18,7 +18,8 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/298836"
 | 4 | Băuturi nealcoolice cu zahăr adăugat pentru care nivelul total de zahăr este cuprins între 5 g-8 g/100 ml | hl | 40 | 44 | 48,4 |
 | 5 | Băuturi nealcoolice cu zahăr adăugat pentru care nivelul total de zahăr este peste 8 g/100 ml | hl | 60 | 66 | 72,6 |
 | 6 | Produse cu nicotină, care nu conțin tutun, destinate consumului pe cale orală | kg | 115 | 120,5 | 126 |
+| 7 | Tutunuri pentru mestecat și tutunuri pentru uz nazal | kg | - | 1.172,45 | 1.198,28 |
 
 ## Note
 
-> (la 01-08-2025, Anexa nr. 2 , Titlul VIII a fost modificată de Punctul 50. , Articolul II din LEGEA nr. 141 din 25 iulie 2025, publicată în MONITORUL OFICIAL nr. 699 din 25 iulie 2025 )
+> (la 15-12-2025, Anexa nr. 2 , Titlul VIII a fost completată de Punctul 20. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 68 din 5 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1132 din 8 decembrie 2025 )
