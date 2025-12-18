@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "58"
 path: ["Titlul II","Capitolul IV"]
-since: "2022-11-26"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/261157"
+since: "2025-12-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/798"
 ---
 
 # Articolul 58
@@ -16,6 +16,6 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/261157"
 
 ## Note
 
-> (la 02-06-2012, Alin. (1) al art. 58 a fost modificat de pct. 7 al art. 18, Titlul IV din LEGEA nr. 76 din 24 mai 2012, publicată în MONITORUL OFICIAL nr. 365 din 30 mai 2012. )
+> (la 15-02-2013, Alin. (1) al art. 58 a fost modificat de pct. 7 al art. 18, Titlul IV din LEGEA nr. 76 din 24 mai 2012, publicată în MONITORUL OFICIAL nr. 365 din 30 mai 2012. )
 
 > (la 26-11-2022, Alineatul (3) din Articolul 58 , Capitolul IV , Titlul II a fost modificat de Punctul 27, Articolul 129, Sectiunea a 10-a, Capitolul IV din LEGEA nr. 265 din 22 iulie 2022, publicată în MONITORUL OFICIAL nr. 750 din 26 iulie 2022 )

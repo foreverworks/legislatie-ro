@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "43"
 path: ["Titlul II","Capitolul III"]
-since: "2018-08-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/202991"
+since: "2025-12-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/798"
 ---
 
 # Articolul 43
@@ -16,8 +16,8 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/202991"
 
 ## Note
 
-> (la 02-06-2012, Alin. (1) al art. 43 a fost modificat de pct. 31 al art. 18, Titlul IV din LEGEA nr. 76 din 24 mai 2012, publicată în MONITORUL OFICIAL nr. 365 din 30 mai 2012, prin înlocuirea sintagmei "societăți comerciale" cu termenul "societăți". )
+> (la 15-02-2013, Alin. (1) al art. 43 a fost modificat de pct. 31 al art. 18, Titlul IV din LEGEA nr. 76 din 24 mai 2012, publicată în MONITORUL OFICIAL nr. 365 din 30 mai 2012, prin înlocuirea sintagmei societăți comerciale cu termenul societăți )
 
-> (la 02-06-2012, Alin. (3) al art. 43 a fost modificat de pct. 31 al art. 18, Titlul IV din LEGEA nr. 76 din 24 mai 2012, publicată în MONITORUL OFICIAL nr. 365 din 30 mai 2012, prin înlocuirea sintagmei "societăți comerciale" cu termenul "societăți". )
+> (la 15-02-2013, Alin. (3) al art. 43 a fost modificat de pct. 31 al art. 18, Titlul IV din LEGEA nr. 76 din 24 mai 2012, publicată în MONITORUL OFICIAL nr. 365 din 30 mai 2012, prin înlocuirea sintagmei societăți comerciale cu termenul societăți )
 
 > (la 01-12-2006, Art. 43 a fost modificat de pct. 29 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006. )

@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "48"
 path: ["Titlul II","Capitolul IV"]
-since: "2018-08-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/202991"
+since: "2025-12-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/798"
 ---
 
 # Articolul 48
@@ -15,4 +15,4 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/202991"
 
 ## Note
 
-> (la 02-06-2012, Alin. (2) al art. 48 a fost modificat de pct. 6 al art. 18, Titlul IV din LEGEA nr. 76 din 24 mai 2012, publicată în MONITORUL OFICIAL nr. 365 din 30 mai 2012. )
+> (la 15-02-2013, Alin. (2) al art. 48 a fost modificat de pct. 6 al art. 18, Titlul IV din LEGEA nr. 76 din 24 mai 2012, publicată în MONITORUL OFICIAL nr. 365 din 30 mai 2012. )

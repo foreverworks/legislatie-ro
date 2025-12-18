@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "38"
 path: ["Titlul II","Capitolul III"]
-since: "2022-11-26"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/261157"
+since: "2025-12-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/798"
 ---
 
 # Articolul 38
@@ -17,6 +17,6 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/261157"
 
 > (la 26-11-2022, Alineatul (1) din Articolul 38 , Capitolul III , Titlul II a fost modificat de Punctul 18, Articolul 129, Sectiunea a 10-a, Capitolul IV din LEGEA nr. 265 din 22 iulie 2022, publicată în MONITORUL OFICIAL nr. 750 din 26 iulie 2022 )
 
-> (la 02-06-2012, Alin. (3) al art. 38 a fost modificat de pct. 31 al art. 18, Titlul IV din LEGEA nr. 76 din 24 mai 2012, publicată în MONITORUL OFICIAL nr. 365 din 30 mai 2012, prin înlocuirea sintagmei "societăți comerciale" cu termenul "societăți". )
+> (la 15-02-2013, Alin. (3) al art. 38 a fost modificat de pct. 31 al art. 18, Titlul IV din LEGEA nr. 76 din 24 mai 2012, publicată în MONITORUL OFICIAL nr. 365 din 30 mai 2012, prin înlocuirea sintagmei societăți comerciale cu termenul societăți )
 
 > (la 01-12-2006, Art. 38 a fost modificat de pct. 27 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006. )

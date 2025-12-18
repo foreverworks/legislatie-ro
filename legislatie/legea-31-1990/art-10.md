@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "10"
 path: ["Titlul II","Capitolul I"]
-since: "2018-08-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/202991"
+since: "2025-12-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/798"
 ---
 
 # Articolul 10
@@ -15,8 +15,8 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/202991"
 
 ## Note
 
-> (la 02-06-2012, Alin. (2) al art. 10 a fost modificat de pct. 5 al art. 18, Titlul IV din LEGEA nr. 76 din 24 mai 2012, publicată în MONITORUL OFICIAL nr. 365 din 30 mai 2012. )
+> (la 15-02-2013, Alin. (2) al art. 10 a fost modificat de pct. 5 al art. 18, Titlul IV din LEGEA nr. 76 din 24 mai 2012, publicată în MONITORUL OFICIAL nr. 365 din 30 mai 2012. )
 
-> (la 02-06-2012, Alin. (3) al art. 10 a fost modificat de pct. 5 al art. 18, Titlul IV din LEGEA nr. 76 din 24 mai 2012, publicată în MONITORUL OFICIAL nr. 365 din 30 mai 2012. )
+> (la 15-02-2013, Alin. (3) al art. 10 a fost modificat de pct. 5 al art. 18, Titlul IV din LEGEA nr. 76 din 24 mai 2012, publicată în MONITORUL OFICIAL nr. 365 din 30 mai 2012. )
 
 > (la 01-12-2006, Art. 10 a fost modificat de pct. 11 al art. I din LEGE nr. 441 din 27 noiembrie 2006, publicată în MONITORUL OFICIAL nr. 955 din 28 noiembrie 2006. )

@@ -3,8 +3,8 @@ code: "legea-31-1990"
 kind: "article"
 article: "67"
 path: ["Titlul III","Capitolul I"]
-since: "2018-08-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/202991"
+since: "2025-12-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/798"
 ---
 
 # Articolul 67
@@ -13,6 +13,10 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/202991"
 (2) Dividendele se distribuie asociaților proporțional cu cota de participare la capitalul social vărsat, opțional trimestrial pe baza situațiilor financiare interimare și anual, după regularizarea efectuată prin situațiile financiare anuale, dacă prin actul constitutiv nu se prevede altfel. Acestea se pot plăti în mod opțional trimestrial în termenul stabilit de adunarea generală a asociaților sau, după caz, prin legile speciale, regularizarea diferențelor rezultate din distribuirea dividendelor în timpul anului urmând să se facă prin situațiile financiare anuale. Plata diferențelor rezultate din regularizare se face în termen de 60 de zile de la data aprobării situațiilor financiare anuale aferente exercițiului financiar încheiat. În caz contrar, societatea datorează, după acest termen, dobândă penalizatoare calculată conform art. 3 din Ordonanța Guvernului nr. 13/2011 privind dobânda legală remuneratorie și penalizatoare pentru obligații bănești, precum și pentru reglementarea unor măsuri financiar-fiscale în domeniul bancar, aprobată prin Legea nr. 43/2012, cu completările ulterioare, dacă prin actul constitutiv sau prin hotărârea adunării generale a acționarilor care a aprobat situațiile financiare aferente exercițiului financiar încheiat nu sa stabilit o dobândă mai mare.
 (2^1) În cazul distribuirii parțiale a dividendelor între asociați sau acționari în cursul anului financiar, situațiile financiare anuale vor evidenția dividendele atribuite parțial și vor regulariza diferențele rezultate, în mod corespunzător.
 (2^2) În cazul în care asociații sau acționarii datorează restituiri de dividende, în urma regularizării operate în situațiile financiare anuale, acestea se achită societății în termen de 60 de zile de la data aprobării situațiilor financiare anuale. În caz contrar, asociații sau acționarii datorează, după acest termen, dobândă penalizatoare calculată conform art. 3 din Ordonanța Guvernului nr. 13/2011, aprobată prin Legea nr. 43/2012, cu completările ulterioare, dacă prin actul constitutiv sau prin hotărârea adunării generale a acționarilor care a aprobat situațiile financiare aferente exercițiului financiar încheiat nu s-a stabilit o dobândă mai mare.
+(2^3) Societățile care distribuie trimestrial dividende, potrivit legii, nu pot acorda acționarilor sau asociaților, după caz, sau altor persoane afiliate, așa cum sunt definite conform reglementărilor contabile aplicabile, împrumuturi, până la regularizarea diferențelor rezultate din distribuirea dividendelor în cursul anului.
+(2^4) Societățile care, pe baza situațiilor financiare anuale, aprobate potrivit legii, au o valoare a activului net diminuată la mai puțin de jumătate din valoarea capitalului social subscris nu pot restitui acționarilor sau asociaților, după caz, sau altor persoane afiliate, așa cum sunt definite conform reglementărilor contabile aplicabile, împrumuturile luate de la aceștia.
+(2^5) În cazul nerespectării interdicției prevăzute la alin. (2^3) și (2^4) se dispune atragerea răspunderii solidare a societății și a acționarului/asociatului care a beneficiat de plata de dividende interimare, fără a fi regularizate, sau căruia i s-au restituit împrumuturi, deși societatea avea activul net sub limita prevăzută de lege. Societatea, împreună cu acționarii/asociații, răspund solidar pentru obligațiile bugetare restante datorate de societate și administrate de organul fiscal central, în limita sumelor care au făcut obiectul împrumutului acordat, respectiv restituit.
+(2^6) Nerespectarea de către societăți a interdicției prevăzute la alin. (2^3) și (2^4) constituie contravenție. Prin derogare de la prevederile art. 8 alin. (2) din Ordonanța Guvernului nr. 2/2001, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare, aceasta se sancționează cu amendă de la 10.000 lei la 200.000 lei de către persoanele cu atribuții în acest sens din cadrul Agenției Naționale de Administrare Fiscală stabilite prin ordin al președintelui Agenției Naționale de Administrare Fiscală.
 (3) Nu se vor putea distribui dividende decât din profituri determinate potrivit legii.
 (4) Dividendele plătite contrar dispozițiilor alin. (2), (2^1), (2^2) și (3) se restituie, dacă societatea dovedește că asociații au cunoscut neregularitatea distribuirii sau, în împrejurările existente, trebuia să o cunoască.
 (5) Dreptul la acțiunea de restituire a dividendelor, plătite contrar prevederilor alin. (2) și (3), se prescrie în termen de 3 ani de la data distribuirii lor.
@@ -25,6 +29,16 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/202991"
 > (la 15-07-2018, Articolul 67 din Capitolul I , Titlul III a fost completat de Punctul 2, Articolul II din LEGEA nr. 163 din 10 iulie 2018, publicată în MONITORUL OFICIAL nr. 595 din 12 iulie 2018 )
 
 > (la 15-07-2018, Articolul 67 din Capitolul I , Titlul III a fost completat de Punctul 2, Articolul II din LEGEA nr. 163 din 10 iulie 2018, publicată în MONITORUL OFICIAL nr. 595 din 12 iulie 2018 )
+
+> (la 18-12-2025, Articolul 67 , Capitolul I , Titlul III a fost completat de Punctul 1. , Articolul XXIV din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 )
+
+> (la 18-12-2025, Articolul 67 , Capitolul I , Titlul III a fost completat de Punctul 1. , Articolul XXIV din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 )
+
+> (la 18-12-2025, Articolul 67 , Capitolul I , Titlul III a fost completat de Punctul 1. , Articolul XXIV din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 )
+
+> (la 18-12-2025, Articolul 67 , Capitolul I , Titlul III a fost completat de Punctul 1. , Articolul XXIV din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 )
+
+> Conform articolului XXV din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025, prin derogare de la prevederile art. 16 alin. (1) și art. 28 alin. (1) din Ordonanța Guvernului nr. 2/2001 privind regimul juridic al contravențiilor, aprobată cu modificări și completări prin Legea nr. 180/2002, cu modificările și completările ulterioare, contravenientul nu beneficiază de posibilitatea achitării, în termen de 15 zile de la data înmânării sau comunicării procesului-verbal, a jumătate din minimul amenzii prevăzute la art. 67 alin. (2^6) și art. 153^24 alin. (4^1) și (4^3) din Legea societăților nr. 31/1990, republicată, cu modificările și completările ulterioare, inclusiv cu cele aduse prin prezenta lege.
 
 > (la 15-07-2018, Alineatul (4) din Articolul 67 , Capitolul I , Titlul III a fost modificat de Punctul 3, Articolul II din LEGEA nr. 163 din 10 iulie 2018, publicată în MONITORUL OFICIAL nr. 595 din 12 iulie 2018 )
 
