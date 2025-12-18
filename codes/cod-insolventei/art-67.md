@@ -3,8 +3,8 @@ code: "cod-insolventei"
 kind: "article"
 article: "67"
 path: ["Titlul II","Capitolul I","Secțiunea a 3-a","§ 1."]
-since: "2022-07-17"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
+since: "2025-12-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/159286"
 ---
 
 # Articolul 67
@@ -12,7 +12,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
 (1) Cererea debitorului trebuie să fie însoțită de următoarele acte:
 a) ultima situație financiară anuală, certificată de către administrator și cenzor/auditor, balanța de verificare pentru luna precedentă datei înregistrării cererii de deschidere a procedurii;
 b) lista completă a tuturor bunurilor debitorului, incluzând toate conturile și băncile prin care debitorul își rulează fondurile; pentru bunurile grevate se vor menționa datele din registrele de publicitate;
-c) lista numelor și a adreselor creditorilor, oricum ar fi creanțele acestora: certe sau sub condiție, lichide ori nelichide, scadente sau nescadente, necontestate ori contestate, arătându-se suma, cauza și drepturile de preferință;
+c) lista numelor și a adreselor creditorilor, oricum ar fi creanțele acestora: certe sau sub condiție, lichide ori nelichide, scadente sau nescadente, necontestate ori contestate, arătându-se suma, cauza și drepturile de preferință, precizând, dacă este cazul, și care dintre creditori intră în categoria persoanelor strâns legate de debitor.
 d) lista cuprinzând plățile și transferurile patrimoniale efectuate de debitor în cele 6 luni anterioare înregistrării cererii introductive;
 e) contul de profit și pierdere pe anul anterior depunerii cererii;
 f) lista membrilor grupului de interes economic sau, după caz, a asociaților cu răspundere nelimitată, pentru societățile în nume colectiv și cele în comandită;
@@ -27,6 +27,8 @@ n) dovada notificării organului fiscal competent.
 (2) Documentele prevăzute la alin. (1) se depun odată cu cererea de deschidere a procedurii sau, cel mai târziu, până la termenul de judecată stabilit de judecătorul-sindic. Nedepunerea documentelor prevăzute la alin. (1) lit. a)-g) și k)-n) atrage respingerea cererii de deschidere a procedurii, cu excepția cazurilor prevăzute la art. 38 alin. (2) lit. c) și d), precum și a cazului în care cererea de deschidere a procedurii este formulată de lichidatorul numit în procedura de lichidare prevăzută de Legea nr. 31/1990, republicată, cu modificările și completările ulterioare. Nedepunerea documentelor prevăzute la alin. (1) lit. h)-j) este sancționată cu decăderea din dreptul de a depune un plan de reorganizare.
 
 ## Note
+
+> (la 18-12-2025, Litera c) , Alineatul (1) , Articolul 67 , Sectiunea a 3-a , Capitolul I , Titlul II a fost modificată de Punctul 27. , Articolul XXIX din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 )
 
 > (la 17-07-2022, Litera j) din Alineatul (1) , Articolul 67 , Paragraful § 1. , Sectiunea a 3-a , Capitolul I , Titlul II a fost modificată de Punctul 68, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
 

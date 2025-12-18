@@ -3,8 +3,8 @@ code: "cod-insolventei"
 kind: "article"
 article: "45"
 path: ["Titlul II","Capitolul I","Secțiunea a 2-a","§ 2."]
-since: "2022-07-17"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
+since: "2025-12-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/159286"
 ---
 
 # Articolul 45
@@ -16,6 +16,7 @@ c) judecarea opoziției creditorilor la deschiderea procedurii;
 d) desemnarea motivată, după verificarea eventualelor incompatibilități, prin sentința de deschidere a procedurii, după caz, a administratorului judiciar provizoriu/lichidatorului judiciar provizoriu, solicitat de creditorul care a depus cererea de deschidere a procedurii ori de către debitor, dacă cererea îi aparține acestuia. În lipsa unei astfel de propuneri făcute de către debitor sau de către oricare dintre creditori, desemnarea se va face dintre practicienii în insolvență înscriși în Tabloul Uniunii Naționale a Practicienilor în Insolvență din România, care și-au depus ofertă la dosar. Dacă nu s-a depus nicio ofertă, va desemna aleatoriu pe oricare dintre practicienii în insolvență înscriși în Tabloul Uniunii Naționale a Practicienilor în Insolvență din România. În cazul în care atât debitorul, cât și creditorul au solicitat desemnarea câte unui administrator judiciar/lichidator judiciar va avea prevalență cererea creditorului. Dacă creditorii solicită a fi desemnați administratori judiciari/lichidatori judiciari diferiți, judecătorul-sindic va desemna motivat pe unul dintre cei propuși de aceștia. Desemnarea se va face pentru administrarea procedurii până la confirmarea acestuia în condițiile legii. Totodată, judecătorul-sindic va fixa onorariul în conformitate cu criteriile stabilite de Ordonanța de urgență a Guvernului nr. 86/2006, republicată, cu modificările și completările ulterioare, precum și a atribuțiilor acestuia pentru această perioadă;
 e) confirmarea, prin încheiere, a administratorului judiciar sau a lichidatorului judiciar desemnat de adunarea creditorilor ori de creditorul care deține mai mult de 50% din valoarea creanțelor. Dacă nu există contestații asupra legalității hotărârii adunării creditorilor sau a deciziei creditorului care deține mai mult de 50% din valoarea creanțelor, confirmarea se face în camera de consiliu, fără citarea părților, în termen de 5 zile de la sesizarea judecătorului-sindic;
 f) înlocuirea, pentru motive temeinice, prin încheiere, a administratorului judiciar sau a lichidatorului judiciar, potrivit prevederilor art. 57 alin. (4);
+f^1) desemnarea primului comitet al creditorilor și confirmarea, prin încheiere, a comitetului creditorilor desemnat de adunarea creditorilor;
 g) judecarea cererilor de a i se ridica debitorului dreptul de ași mai conduce activitatea;
 h) judecarea cererilor de atragere a răspunderii membrilor organelor de conducere care au contribuit la ajungerea debitorului în insolvență, potrivit art. 169, sau sesizarea organelor de urmărire penală atunci când există date cu privire la săvârșirea unei infracțiuni;
 i) judecarea acțiunilor introduse de administratorul judiciar sau de lichidatorul judiciar pentru anularea unor acte ori operațiuni frauduloase, potrivit prevederilor art. 117-122 și a acțiunilor în nulitatea plăților sau operațiunilor efectuate de către debitor, fără drept, după deschiderea procedurii;
@@ -34,6 +35,8 @@ r) orice alte atribuții prevăzute de lege.
 
 > Decizie de admitere: RIL nr. 4/2021, publicată în Monitorul Oficial nr. 426 din 22 aprilie 2021:
 > În aplicarea dispozițiilor art. 45 alin. (1) lit. a) și art. 43 alin. (7) din Legea nr. 85/2014 coroborate cu prevederile art. 480 alin. (2) și alin. (3) din Codul de procedură civilă, curtea de apel, învestită cu soluționarea apelului declarat împotriva hotărârii judecătorului-sindic prin care s-a respins o cerere de trecere a debitorului la procedura falimentului sau prin care confirmă un plan de reorganizare, admițând apelul, va anula hotărârea și va trimite cauza judecătorului-sindic, cu dispoziție obligatorie de trecere a debitorului în faliment.
+
+> (la 18-12-2025, Alineatul (1) , Articolul 45 , Sectiunea a 2-a , Capitolul I , Titlul II a fost completat de Punctul 17. , Articolul XXIX din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 )
 
 > Decizie de admitere: HP nr. 28/2022, publicată în Monitorul Oficial nr. 534 din 31 mai 2022:
 > Dispozițiile art. 45 alin. (1) lit. k) și o) din Legea nr. 85/2014 privind procedurile de prevenire a insolvenței și de insolvență, cu modificările și completările ulterioare, trebuie interpretate în sensul că judecătorul-sindic poate confirma un plan de reorganizare numai în măsura în care există o hotărâre de aprobare de către adunarea creditorilor a respectivului plan de reorganizare.

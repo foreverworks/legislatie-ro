@@ -3,8 +3,8 @@ code: "cod-insolventei"
 kind: "article"
 article: "28"
 path: ["Titlul I","Capitolul III","Secțiunea a 2-a"]
-since: "2022-07-17"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
+since: "2025-12-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/159286"
 ---
 
 # Articolul 28
@@ -29,7 +29,7 @@ a) sunt îndeplinite condițiile prevăzute la pct. A lit. b)-h);
 b) planul de restructurare a fost aprobat:
 (i) de o majoritate a categoriilor de creanțe, din care una trebuie să fie o categorie de creanțe care beneficiază de cauze de preferință sau orice altă categorie de creanțe decât categoria de creanțe prevăzută la art. 27 alin. (4) lit. e);
 sau, în caz contrar,
-(ii) cel puțin o categorie de creanțe cu drept de vot, alta decât o categorie de creanțe care nu ar primi nicio plată în caz de faliment;
+(ii) de cel puțin o categorie de creanțe cu drept de vot, alta decât o categorie de creanțe care nu ar primi nicio plată în caz de faliment, sub rezerva ca, în cazul în care pentru cel puțin o categorie de creanțe, prin plan, s-a prevăzut o reducere a cuantumului și/sau a accesoriilor creanței, votul favorabil aparține cel puțin uneia dintre aceste categorii.
 c) categoriile de creanțe care nu au votat planul de restructurare sunt tratate mai favorabil decât orice altă categorie de creanțe de rang inferior, astfel cum rezultă din ierarhia prevăzută la art. 27 alin. (4);
 d) planul de restructurare a fost votat de cel puțin 30% din totalul creanțelor afectate.
 (3) În cazul constituirii de subcategorii de creanțe potrivit prevederilor art. 27 alin. (5), judecătorul-sindic verifică și dacă:
@@ -45,5 +45,7 @@ c) creditorii să primească un tratament mai puțin favorabil față de ceilal�
 (7) Modificarea planului de restructurare, inclusiv prelungirea acestuia, se poate face oricând pe parcursul procedurii, fără a se putea depăși durata totală maximă a derulării planului de la omologarea inițială. Modificarea și votarea modificării planului se vor face în aceleași condiții prevăzute pentru întocmirea și votarea planului, în raport de creanțele afectate rămase în sold la data votului. Modificarea planului va trebui să fie omologată de judecătorul-sindic.
 
 ## Note
+
+> (la 18-12-2025, Punctul (ii) , Litera b) , Litera B. , Alineatul (2) , Articolul 28 , Sectiunea a 2-a , Capitolul III , Titlul I a fost modificat de Punctul 14. , Articolul XXIX din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 )
 
 > (la 17-07-2022, Articolul 28 din Sectiunea a 2-a , Capitolul III , Titlul I a fost modificat de Punctul 46, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )

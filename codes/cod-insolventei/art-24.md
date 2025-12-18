@@ -3,8 +3,8 @@ code: "cod-insolventei"
 kind: "article"
 article: "24"
 path: ["Titlul I","Capitolul III","Secțiunea 1"]
-since: "2022-07-17"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/257116"
+since: "2025-12-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/159286"
 ---
 
 # Articolul 24
@@ -15,7 +15,7 @@ a) datele de identificare ale debitorului și ale administratorului concordatar;
 b) componența patrimoniului debitorului, defalcată pe mase patrimoniale unde este cazul, respectiv activele și pasivele în momentul întocmirii planului de restructurare, valoarea acestora la data întocmirii planului;
 c) analiza situației economice a debitorului, a situației salariaților, precum și o descriere a cauzelor și a nivelului dificultăților debitorului la momentul propunerii planului;
 d) lista creanțelor, cu identificarea creditorilor, grupate pe categorii de creanțe și împărțite în:
-- creanțe a căror realizare va fi afectată de planul de restructurare, cu indicarea gradului de îndestulare a acestora;
+- creanțe a căror realizare va fi afectată de planul de restructurare, cu indicarea gradului de îndestulare a acestora; o creanță afectată a unui creditor cu mai mulți debitori solidari aflați în procedură de concordat va fi înscrisă în lista creanțelor cu valoarea nominală a creanței deținute, cu indicarea gradului de îndestulare, creditorul având obligația ca, în cazul în care a primit o plată parțială de la un codebitor sau de la un fidejusor, să raporteze orice sumă încasată, în termen de 3 zile de la momentul încasării, lista creanțelor fiind actualizată în mod corespunzător sau, după caz, creanța va fi înscrisă în lista creanțelor numai pentru partea pe care nu a încasat-o încă;
 - creanțe neafectate, împreună cu o descriere a motivelor pentru care debitorul propune ca acestea să nu fie afectate de planul de restructurare;
 e) creanțele în litigiu și tratamentul acestora; propunerea unui tratament pentru creanțele în litigiu nu echivalează cu recunoașterea dreptului litigios;
 f) expunere de motive care explică de ce planul de restructurare are perspective rezonabile de a preveni insolvența debitorului și de a asigura viabilitatea afacerii, inclusiv premisele necesare pentru reușita lui. Această expunere de motive va fi realizată sau validată de către administratorul concordatar;
@@ -47,5 +47,7 @@ c) categoriile și, dacă este cazul, subcategoriile în care sunt grupate crean
 d) drepturi de preferință.
 
 ## Note
+
+> (la 18-12-2025, Prima liniuță de la litera d) , Alineatul (1) , Articolul 24 , Sectiunea 1 , Capitolul III , Titlul I a fost modificată de Punctul 13. , Articolul XXIX din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 )
 
 > (la 17-07-2022, Articolul 24 din Sectiunea 1 , Capitolul III , Titlul I a fost modificat de Punctul 40, Articolul I din LEGEA nr. 216 din 14 iulie 2022, publicată în MONITORUL OFICIAL nr. 709 din 14 iulie 2022 )
