@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "83"
 path: ["Titlul II","Capitolul VI"]
-since: "2012-07-27"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/139946"
+since: "2025-12-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/304539"
 ---
 
 # Articolul 83
@@ -18,3 +18,7 @@ e) angajarea unei persoane care, în termen de 5 ani de la data angajării, înd
 f) ocuparea unei funcții eligibile în cadrul organizațiilor sindicale, patronale sau al organizațiilor neguvernamentale, pe perioada mandatului;
 g) angajarea pensionarilor care, în condițiile legii, pot cumula pensia cu salariul;
 h) în alte cazuri prevăzute expres de legi speciale ori pentru desfășurarea unor lucrări, proiecte sau programe.
+
+## Note
+
+> Decizie de respingere: HP nr. 365/2025, publicată în Monitorul Oficial nr. 1178 din 19 decembrie 2025.
