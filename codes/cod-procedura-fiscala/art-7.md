@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "7"
 path: ["Titlul I","Capitolul II"]
-since: "2022-12-29"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/262777"
+since: "2025-12-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/304520"
 ---
 
 # Articolul 7 - Rolul activ și alte reguli de conduită pentru organul fiscal
@@ -24,6 +24,9 @@ a) criterii cu privire la înregistrarea fiscală;
 b) criterii cu privire la depunerea declarațiilor fiscale;
 c) criterii cu privire la nivelul de declarare;
 d) criterii cu privire la realizarea obligațiilor de plată către bugetul general consolidat și către alți creditori.
+e) criterii cu privire la utilizarea mijloacelor moderne de plată;
+f) criterii de avertizare timpurie cu privire la capacitatea financiară de a achita obligațiile fiscale;
+g) criterii cu privire la informațiile/faptele înscrise în cazierul fiscal.
 (7^1) În cadrul criteriilor generale prevăzute la alin. (7) se vor avea în vedere inclusiv criteriile de natură economică.
 (8) Dezvoltarea claselor principale de risc în subclase de risc și dezvoltarea criteriilor generale în subcriterii, precum și procedurile de stabilire a subclaselor și subcriteriilor se aprobă prin ordin al președintelui A.N.A.F.
 (9) Procedura de soluționare a contestațiilor nu se realizează în funcție de clasa/subclasa de risc.
@@ -39,6 +42,12 @@ d) criterii cu privire la realizarea obligațiilor de plată către bugetul gene
 > (la 20-01-2019, Articolul 7 din Capitolul II , Titlul I a fost completat de Punctul 1^-1, Punctul 22, Articolul I din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019 )
 
 > (la 20-01-2019, Articolul 7 din Capitolul II , Titlul I a fost completat de Punctul 1^-1, Punctul 22, Articolul I din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019 )
+
+> (la 18-12-2025, Alineatul (7) , Articolul 7 , Capitolul II , Titlul I a fost completat de Punctul 2. , Articolul I din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 )
+
+> (la 18-12-2025, Alineatul (7) , Articolul 7 , Capitolul II , Titlul I a fost completat de Punctul 2. , Articolul I din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 )
+
+> (la 18-12-2025, Alineatul (7) , Articolul 7 , Capitolul II , Titlul I a fost completat de Punctul 2. , Articolul I din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 )
 
 > (la 20-01-2019, Articolul 7 din Capitolul II , Titlul I a fost completat de Punctul 1^-1, Punctul 22, Articolul I din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019 )
 

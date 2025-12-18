@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "1"
 path: ["Titlul I"]
-since: "2022-12-29"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/262777"
+since: "2025-12-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/304520"
 ---
 
 # Articolul 1 - Definiții
@@ -60,6 +60,8 @@ c) bunurile și veniturile impozabile, precum și alte elemente ale bazei de imp
 38. titlu de creanță bugetară - actul prin care, potrivit legii, se stabilește și se individualizează creanța bugetară;
 39. vector fiscal - totalitatea tipurilor de obligații fiscale pentru care există obligații de declarare cu caracter permanent;
 40. date de identificare - numele și prenumele în cazul persoanelor fizice sau denumirea în cazul persoanelor juridice și entităților fără personalitate juridică, domiciliul fiscal și codul de identificare fiscală.
+41. mijloc modern de plată - instrument de plată, în înțelesul menționat la art. 5 alin. (1) pct. 31 din Legea nr. 209/2019 privind serviciile de plată și pentru modificarea unor acte normative, cu modificările și completările ulterioare, care include cardurile de debit, de credit sau preplătite, precum și soluțiile moderne de plată, care se bazează pe aplicații ce facilitează inițierea unui ordin de plată pentru a se efectua plățile de tip cont la cont;
+42. cont de plăți - are înțelesul menționat la art. 5 alin. (1) pct. 11 din Legea nr. 209/2019, cu modificările și completările ulterioare.
 
 ## Note
 
@@ -70,3 +72,7 @@ c) bunurile și veniturile impozabile, precum și alte elemente ale bazei de imp
 > (la 29-12-2022, Articolul 1 din Titlul I a fost completat de Punctul 1, Articolul I din ORDONANȚA DE URGENȚĂ nr. 188 din 28 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1272 din 29 decembrie 2022 )
 
 > (la 24-12-2020, Punctul 31. din Articolul 1 , Titlul I a fost modificat de Punctul 1, Articolul I din LEGEA nr. 295 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1266 din 21 decembrie 2020 )
+
+> (la 18-12-2025, Articolul 1 , Titlul I a fost completat de Punctul 1. , Articolul I din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 )
+
+> (la 18-12-2025, Articolul 1 , Titlul I a fost completat de Punctul 1. , Articolul I din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 )

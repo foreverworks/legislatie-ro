@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "25"
 path: ["Titlul II","Capitolul II"]
-since: "2025-03-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/295429"
+since: "2025-12-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/304520"
 ---
 
 # Articolul 25 - Răspunderea solidară
@@ -34,10 +34,6 @@ b) control indirect - activitatea prin care o persoană exercită controlul prin
 
 > (la 03-02-2020, Litera b) din Alineatul (1) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Punctul 1, Articolul I din ORDONANȚA nr. 5 din 28 ianuarie 2020, publicată în MONITORUL OFICIAL nr. 68 din 31 ianuarie 2020 )
 
-> Prin DECIZIA CURȚII CONSTITUȚIONALE nr. 49 din 18 februarie 2025, publicată în MONITORUL OFICIAL nr. 237 din 18 martie 2025, s-a admis excepția de neconstituționalitate, constatându-se că soluția legislativă cuprinsă în art. 25 alin. (3) lit. b) și c) din Legea nr. 207/2015 privind Codul de procedură fiscală, care nu precizează criteriile necesare constatării îndeplinirii condițiilor ce atrag răspunderea solidară a persoanei juridice, este neconstituțională.
-> Conform art. 147 alin. (1) din CONSTITUȚIA ROMÂNIEI, republicată în MONITORUL OFICIAL nr. 767 din 31 octombrie 2003, dispozițiile din legile și ordonanțele în vigoare, precum și cele din regulamente, constatate ca fiind neconstituționale, își încetează efectele juridice la 45 de zile de la publicarea deciziei Curții Constituționale dacă, în acest interval, Parlamentul sau Guvernul, după caz, nu pun de acord prevederile neconstițutionale cu dispozițiile Constituției. Pe durata acestui termen, dispozițiile constatate ca fiind neconstițutionale sunt suspendate de drept.
-> Prin urmare, începând cu data de 18 martie 2025, soluția legislativă cuprinsă în art. 25 alin. (3) lit. b) și c) din Legea nr. 207/2015 privind Codul de procedură fiscală, care nu precizează criteriile necesare constatării îndeplinirii condițiilor ce atrag răspunderea solidară a persoanei juridice, se suspendă de drept, urmând să-și înceteze efectele juridice începând cu data 2 mai 2025, dacă legiuitorul nu intervine pentru modificarea prevederilor atacate.
-
 > (la 03-09-2017, Alineatul (1) din Articolul 25 , Capitolul II , Titlul II a fost completat de Punctul 5, Articolul I din ORDONANȚA nr. 30 din 30 august 2017, publicată în MONITORUL OFICIAL nr. 708 din 31 august 2017 )
 
 > (la 03-09-2017, Articolul 25 din Capitolul II , Titlul II a fost completat de Punctul 6, Articolul I din ORDONANȚA nr. 30 din 30 august 2017, publicată în MONITORUL OFICIAL nr. 708 din 31 august 2017 )
@@ -49,3 +45,14 @@ b) control indirect - activitatea prin care o persoană exercită controlul prin
 > Prin DECIZIA CURȚII CONSTITUȚIONALE nr. 49 din 18 februarie 2025, publicată în MONITORUL OFICIAL nr. 237 din 18 martie 2025, s-a admis excepția de neconstituționalitate, constatându-se că soluția legislativă cuprinsă în art. 25 alin. (3) lit. b) și c) din Legea nr. 207/2015 privind Codul de procedură fiscală, care nu precizează criteriile necesare constatării îndeplinirii condițiilor ce atrag răspunderea solidară a persoanei juridice, este neconstituțională.
 > Conform art. 147 alin. (1) din CONSTITUȚIA ROMÂNIEI, republicată în MONITORUL OFICIAL nr. 767 din 31 octombrie 2003, dispozițiile din legile și ordonanțele în vigoare, precum și cele din regulamente, constatate ca fiind neconstituționale, își încetează efectele juridice la 45 de zile de la publicarea deciziei Curții Constituționale dacă, în acest interval, Parlamentul sau Guvernul, după caz, nu pun de acord prevederile neconstițutionale cu dispozițiile Constituției. Pe durata acestui termen, dispozițiile constatate ca fiind neconstițutionale sunt suspendate de drept.
 > Prin urmare, începând cu data de 18 martie 2025, soluția legislativă cuprinsă în art. 25 alin. (3) lit. b) și c) din Legea nr. 207/2015 privind Codul de procedură fiscală, care nu precizează criteriile necesare constatării îndeplinirii condițiilor ce atrag răspunderea solidară a persoanei juridice, se suspendă de drept, urmând să-și înceteze efectele juridice începând cu data 2 mai 2025, dacă legiuitorul nu intervine pentru modificarea prevederilor atacate.
+
+> Articolul V din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 prevede:
+> Articolul V
+> (1) Cesiunea părților sociale ale asociatului unei societăți cu răspundere limitată care deține controlul societății, în sensul art. 25 alin. (4) din Legea nr. 207/2015 privind Codul de procedură fiscală, cu modificările și completările ulterioare, este opozabilă organului fiscal central în următoarele condiții:
+> a) în termen de 15 zile de la data cesiunii, cedentul, cesionarul sau societatea notifică organului fiscal central actul de transmitere a părților sociale și actul constitutiv actualizat cu datele de identificare a noilor asociați;
+> b) dacă societatea înregistrează obligații fiscale restante, precum și alte creanțe bugetare individualizate în titluri executorii emise potrivit legii și existente în evidența organului fiscal central în vederea recuperării, aceasta sau cesionarul constituie garanții potrivit art. 211 lit. a) și/sau b) din Legea nr. 207/2015, cu modificările și completările ulterioare, care să acopere valoarea obligațiilor restante cuprinse în certificatul de atestare fiscală emis potrivit alin. (2);
+> c) la înregistrarea cesiunii în registrul comerțului, dacă societatea înregistrează obligații fiscale restante, precum și alte creanțe bugetare individualizate în titluri executorii emise potrivit legii și existente în evidența organului fiscal central în vederea recuperării, se prezintă dovada acordului organului fiscal cu privire la constituirea de garanții.
+> (2) Prin derogare de la prevederile art. 158 alin. (1) din Legea nr. 207/2015, cu modificările și completările ulterioare, certificatul de atestare fiscală poate fi solicitat și de cedent sau, după caz, de cesionar.
+> (3) Condițiile prevăzute la alin. (1) se verifică la înregistrarea în registrul comerțului a cesiunii care conduce la întrunirea acestui procent. Pentru verificarea condiției prevăzute la alin. (1) lit. c), Oficiul Național al Registrului Comerțului solicită certificatul de atestare fiscală de la Agenția Națională de Administrare Fiscală în condițiile art. 70^1 din Legea nr. 207/2015, cu modificările și completările ulterioare.
+> (4) Garanțiile constituite potrivit alin. (1) se eliberează de organul fiscal central la data stingerii obligațiilor de plată înscrise în certificatul de atestare fiscală eliberat potrivit alin. (1). În cazul în care obligațiile de plată înscrise în certificatul de atestare fiscală eliberat potrivit alin. (1) nu se sting în termen de 60 de zile de la data înregistrării cesiunii în registrul comerțului, garanțiile constituite potrivit alin. (1) se execută de către organul fiscal central.
+> (5) Procedura de aplicare a prezentului articol, precum și modalitatea de colaborare între Agenția Națională de Administrare Fiscală și Oficiul Național al Registrului Comerțului se aprobă prin ordin comun al președintelui Agenției Naționale de Administrare Fiscală și al ministrului justiției.

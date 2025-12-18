@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2025-12-10"
-document_id: 304475
-source: "https://legislatie.just.ro/Public/DetaliiDocument/304475"
+consolidation: "2025-12-18"
+document_id: 304520
+source: "https://legislatie.just.ro/Public/DetaliiDocument/304520"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2025-12-10. Source: https://legislatie.just.ro/Public/DetaliiDocument/304475
+Legea nr. 207/2015, consolidated form in force from 2025-12-18. Source: https://legislatie.just.ro/Public/DetaliiDocument/304520
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
@@ -218,6 +218,7 @@ Legea nr. 207/2015, consolidated form in force from 2025-12-10. Source: https://
 - [Articolul 191 - Eliberarea certificatului de atestare fiscală](art-191.md)
 - [Articolul 192 - Modul de soluționare a cererii](art-192.md)
 - [Articolul 193 - Garanții](art-193.md)
+- [Articolul 193^1 - Contract de fideiusiune](art-193_1.md)
 - [Articolul 194 - Condiții de menținere a valabilității eșalonării la plată](art-194.md)
 - [Articolul 195 - Modificarea deciziei de eșalonare la plată în perioada de valabilitate a eșalonării](art-195.md)
 - [Articolul 196 - Renunțarea la eșalonarea la plată](art-196.md)
@@ -291,6 +292,7 @@ Legea nr. 207/2015, consolidated form in force from 2025-12-10. Source: https://
 - [Articolul 248 - Valorificarea bunurilor sechestrate potrivit înțelegerii părților](art-248.md)
 - [Articolul 249 - Valorificarea bunurilor sechestrate prin vânzare directă](art-249.md)
 - [Articolul 250 - Vânzarea bunurilor sechestrate la licitație](art-250.md)
+- [Articolul 250^1 - Vânzarea la licitație, prin mijloace electronice, a bunurilor sechestrate](art-250_1.md)
 - [Articolul 251 - Comisia de licitație](art-251.md)
 - [Articolul 252 - Adjudecarea](art-252.md)
 - [Articolul 253 - Plata în rate](art-253.md)
