@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "97"
 path: ["Titlul IV","Capitolul V"]
-since: "2025-08-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/298836"
+since: "2025-12-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/304524"
 ---
 
 # Articolul 97 - Reținerea impozitului din veniturile din investiții
@@ -47,6 +47,16 @@ b) în cazul operațiunilor cu instrumente financiare derivate:
 > c) prevederile art. II pct. 5 referitor la modificarea dispozițiilor art. 97 alin. (7) din Legea nr. 227/2015, cu modificările și completările ulterioare, se aplică veniturilor din dividende distribuite începând cu data de 1 ianuarie 2026;
 
 > (la 01-01-2023, Articolul 97 , Capitolul V , Titlul IV a fost completat de pct. 8 al art. I din LEGEA nr. 142 din 20 mai 2022, publicată în MONITORUL OFICIAL nr. 502 din 23 mai 2022 )
+
+> Începând cu data de 01-01-2026, potrivit pct. 12 al art. XII coroborat cu litera a) a alin. (1) al articolului XIII din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025, la articolul 97, alineatul (8^1) se modifică și va avea următorul cuprins:
+> (8^1) Veniturile sub forma câștigurilor din transferul titlurilor de valoare și din operațiuni cu instrumente financiare derivate, determinate conform art. 94 și 95, pentru transferuri/operațiuni efectuate prin entitățile prevăzute la art. 96^1 alin. (1), se impun prin reținere la sursă astfel:
+> a) în cazul titlurilor de valoare:
+> (i) prin aplicarea unei cote de 3% asupra fiecărui câștig din transferul titlurilor de valoare care au fost dobândite și înstrăinate într-o perioadă mai mare de 365 de zile inclusiv de la data dobândirii;
+> (ii) prin aplicarea unei cote de 6% asupra fiecărui câștig din transferul titlurilor de valoare care au fost dobândite și înstrăinate într-o perioadă mai mică de 365 de zile de la data dobândirii;
+> b) în cazul operațiunilor cu instrumente financiare derivate:
+> (i) prin aplicarea unei cote de 3% asupra fiecărui câștig din efectuarea de operațiuni cu instrumente financiare derivate deținute o perioadă mai mare de 365 de zile inclusiv de la data dobândirii;
+> (ii) prin aplicarea unei cote de 6% asupra fiecărui câștig din efectuarea de operațiuni cu instrumente financiare derivate deținute o perioadă mai mică de 365 de zile de la data dobândirii.
+> Pentru determinarea perioadei în care au fost deținute se consideră că titlurile de valoare și instrumentele financiare sunt înstrăinate/răscumpărate în aceeași ordine în care au fost dobândite, respectiv primul intrat - primul ieșit, pe fiecare simbol.
 
 > (la 01-01-2023, Articolul 97 , Capitolul V , Titlul IV a fost completat de pct. 8 al art. I din LEGEA nr. 142 din 20 mai 2022, publicată în MONITORUL OFICIAL nr. 502 din 23 mai 2022 )
 

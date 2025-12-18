@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "68"
 path: ["Titlul IV","Capitolul II"]
-since: "2024-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
+since: "2025-12-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/304524"
 ---
 
 # Articolul 68 - Reguli generale de stabilire a venitului net anual din activități independente, determinat în sistem real, pe baza datelor din contabilitate
@@ -95,6 +95,9 @@ c) în venitul brut al activității care urmează să se transforme/schimbe se 
 ## Note
 
 > (la 30-03-2018, Alineatul (1) din Articolul 68 , Capitolul II , Titlul IV a fost modificat de Punctul 6, Articolul I din ORDONANȚA DE URGENȚĂ nr. 25 din 29 martie 2018, publicată în MONITORUL OFICIAL nr. 291 din 30 martie 2018 )
+
+> Începând cu data de 01-01-2026, potrivit pct. 4 al art. XII coroborat cu litera b) a alin. (1) al articolului XIII din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025, la articolul 68, alineatul (1) se modifică și va avea următorul cuprins:
+> (1) Venitul net anual din activități independente se determină în sistem real, pe baza datelor din contabilitate, ca diferență între venitul brut și cheltuielile deductibile efectuate în scopul realizării de venituri, cu excepția situațiilor în care sunt aplicabile prevederile art. 68^1, 68^3 și 69.
 
 > (la 01-01-2021, Litera c) din Alineatul (2) , Articolul 68 , Capitolul II , Titlul IV a fost modificată de Punctul 30, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 

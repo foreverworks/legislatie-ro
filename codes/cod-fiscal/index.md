@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2025-12-15"
-document_id: 304438
-source: "https://legislatie.just.ro/Public/DetaliiDocument/304438"
+consolidation: "2025-12-18"
+document_id: 304524
+source: "https://legislatie.just.ro/Public/DetaliiDocument/304524"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2025-12-15. Source: https://legislatie.just.ro/Public/DetaliiDocument/304438
+Legea nr. 227/2015, consolidated form in force from 2025-12-18. Source: https://legislatie.just.ro/Public/DetaliiDocument/304524
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -623,6 +623,8 @@ Legea nr. 227/2015, consolidated form in force from 2025-12-15. Source: https://
 - [Articolul 487^1 - Termenul de depunere a documentelor](art-487_1.md)
 - [Articolul 488 - Contracte de fiducie](art-488.md)
 - [Articolul 489 - Majorarea impozitelor și taxelor locale de consiliile locale sau consiliile județene](art-489.md)
+- [Articolul 489^1 - Stabilirea scutirilor și/sau reducerilor de la plata impozitelor și taxelor locale la nivelul consiliilor locale/Consiliului General al Municipiului București](art-489_1.md)
+- [Articolul 489^2](art-489_2.md)
 - [Articolul 490 - Controlul și colectarea impozitelor și taxelor locale](art-490.md)
 - [Articolul 491 - Indexarea impozitelor și taxelor locale](art-491.md)
 - [Articolul 492 - Elaborarea normelor](art-492.md)

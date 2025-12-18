@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "45"
 path: ["Titlul II","Capitolul VI"]
-since: "2024-12-05"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/291539"
+since: "2025-12-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/304524"
 ---
 
 # Articolul 45 - Reguli specifice
@@ -74,3 +74,10 @@ b) pentru contribuabilii care intră sub incidența art. 16 alin. (5), cu prima 
 > (la 05-12-2024, Articolul 45 , Capitolul VI , Titlul II a fost completat de Punctul 2. , Articolul VI din ORDONANȚA DE URGENȚĂ nr. 138 din 4 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1222 din 5 decembrie 2024 )
 
 > (la 05-12-2024, Articolul 45 , Capitolul VI , Titlul II a fost completat de Punctul 2. , Articolul VI din ORDONANȚA DE URGENȚĂ nr. 138 din 4 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1222 din 5 decembrie 2024 )
+
+> Începând cu data de 01-01-2026, potrivit pct. 2 al art. XII coroborat cu litera a) a alin. (1) al articolului XIII din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025, la articolul 45, după alineatul (23) se introduce un nou alineat, alin. (24), cu următorul cuprins:
+> (24) Contribuabilii care au scăzut valoarea imobilizărilor în curs de execuție/activelor potrivit indicatorilor I și A din cadrul art. 46^2 alin. (2), în vigoare până la data 31 decembrie 2025/ultima zi a anului fiscal modificat care se încheie în anul 2026, au obligația de a păstra în patrimoniu activele respective cel puțin o perioadă egală cu jumătate din durata de utilizare economică, stabilită potrivit reglementărilor contabile aplicabile, dar nu mai mult de 5 ani. În cazul nerespectării acestei condiții, pentru sumele respective se recalculează impozitul minim pe cifra de afaceri și, după caz, se percep creanțe fiscale accesorii potrivit Codului de procedură fiscală, de la trimestrul/anul scăderii acestora, potrivit art. 46^2 alin. (2), în vigoare până la data 31 decembrie 2025/ultima zi a anului fiscal modificat care se încheie în anul 2026. În acest caz, contribuabilul are obligația depunerii declarației fiscale rectificative. Nu intră sub incidența acestor prevederi activele care se înscriu în oricare dintre următoarele situații:
+> a) sunt transferate în cadrul operațiunilor de reorganizare, efectuate potrivit legii;
+> b) sunt înstrăinate în procedura de lichidare/faliment, potrivit legii;
+> c) sunt distruse, pierdute, furate sau defecte și înlocuite, în condițiile în care aceste situații sunt demonstrate sau confirmate în mod corespunzător de contribuabil. În cazul activelor furate, contribuabilul demonstrează furtul pe baza actelor doveditoare emise de organele judiciare;
+> d) sunt scoase din patrimoniu ca urmare a îndeplinirii unor obligații prevăzute de lege.

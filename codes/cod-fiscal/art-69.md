@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "69"
 path: ["Titlul IV","Capitolul II"]
-since: "2025-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/292576"
+since: "2025-12-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/304524"
 ---
 
 # Articolul 69 - Stabilirea venitului net anual pe baza normelor de venit
@@ -28,6 +28,9 @@ b) publicarea acestora, anual, în cursul trimestrului IV al anului anterior cel
 > (la 23-03-2018, Alineatul (1) din Articolul 69 , Capitolul II , Titlul IV a fost modificat de Punctul 9, Articolul I din ORDONANȚA DE URGENȚĂ nr. 18 din 15 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
 
 > (la 23-03-2018, Alineatul (2) din Articolul 69 , Capitolul II , Titlul IV a fost modificat de Punctul 9, Articolul I din ORDONANȚA DE URGENȚĂ nr. 18 din 15 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
+
+> Începând cu data de 01-01-2026, potrivit pct. 6 al art. XII coroborat cu litera b) a alin. (1) al articolului XIII din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025, la articolul 69, alineatul (3) se modifică și va avea următorul cuprins:
+> (3) Norma de venit pentru fiecare activitate desfășurată de contribuabil nu poate fi mai mică decât nivelul a 12 salarii de bază minime brute pe țară garantate în plată, în vigoare la data de 1 ianuarie a anului de realizare a venitului. Prevederile prezentului alineat se aplică și în cazul în care activitatea se desfășoară în cadrul unei asocieri fără personalitate juridică, norma de venit fiind stabilită pentru fiecare membru asociat.
 
 > (la 23-03-2018, Alineatul (5) din Articolul 69 , Capitolul II , Titlul IV a fost modificat de Punctul 9, Articolul I din ORDONANȚA DE URGENȚĂ nr. 18 din 15 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
 
