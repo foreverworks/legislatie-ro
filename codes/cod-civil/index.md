@@ -2,14 +2,14 @@
 code: "cod-civil"
 title: "Codul civil"
 act: "Legea nr. 287/2009"
-consolidation: "2024-10-07"
-document_id: 288566
-source: "https://legislatie.just.ro/Public/DetaliiDocument/288566"
+consolidation: "2025-12-19"
+document_id: 304560
+source: "https://legislatie.just.ro/Public/DetaliiDocument/304560"
 ---
 
 # Codul civil
 
-Legea nr. 287/2009, consolidated form in force from 2024-10-07. Source: https://legislatie.just.ro/Public/DetaliiDocument/288566
+Legea nr. 287/2009, consolidated form in force from 2025-12-19. Source: https://legislatie.just.ro/Public/DetaliiDocument/304560
 
 - [Articolul 1 - Izvoarele dreptului civil](art-1.md)
 - [Articolul 2 - Obiectul și conținutul Codului civil](art-2.md)
