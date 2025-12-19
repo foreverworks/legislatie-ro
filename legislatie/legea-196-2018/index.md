@@ -2,14 +2,14 @@
 code: "legea-196-2018"
 title: "Legea asociațiilor de proprietari"
 act: "Legea nr. 196/2018"
-consolidation: "2020-12-24"
-document_id: 234654
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234654"
+consolidation: "2025-12-19"
+document_id: 203233
+source: "https://legislatie.just.ro/Public/DetaliiDocument/203233"
 ---
 
 # Legea asociațiilor de proprietari
 
-Legea nr. 196/2018, consolidated form in force from 2020-12-24. Source: https://legislatie.just.ro/Public/DetaliiDocument/234654
+Legea nr. 196/2018, consolidated form in force from 2025-12-19. Source: https://legislatie.just.ro/Public/DetaliiDocument/203233
 
 - [Articolul 1](art-1.md)
 - [Articolul 2](art-2.md)
@@ -21,6 +21,7 @@ Legea nr. 196/2018, consolidated form in force from 2020-12-24. Source: https://
 - [Articolul 8](art-8.md)
 - [Articolul 9](art-9.md)
 - [Articolul 10](art-10.md)
+- [Articolul 10^1](art-10_1.md)
 - [Articolul 11](art-11.md)
 - [Articolul 12](art-12.md)
 - [Articolul 13](art-13.md)
