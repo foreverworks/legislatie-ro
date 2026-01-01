@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "78"
 path: ["Titlul IV","Capitolul III"]
-since: "2025-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/292576"
+since: "2026-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/305351"
 ---
 
 # Articolul 78 - Determinarea impozitului pe veniturile din salarii și asimilate salariilor
@@ -61,17 +61,4 @@ b) plătitorilor de venituri rezidenți fiscali români, când avantajele în ba
 
 > Potrivit literei f) a art. VI din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019, articolul I punctul 9 din lege raportat la articolul I punctul 8^2 [din ORDONANȚA DE URGENȚĂ nr. 25 din 29 martie 2018, publicată în MONITORUL OFICIAL nr. 291 din 30 martie 2018], referitor la dreptul contribuabililor de a dispune asupra destinației unei sume reprezentând până la 3,5% din impozitul stabilit potrivit art. 78 alin. (6) [care se introduce] pentru susținerea entităților nonprofit care se înființează și funcționează în condițiile legii și a unităților de cult, precum și pentru acordarea de burse private, conform legi se aplică începând cu veniturile aferente lunii aprilie 2019.
 
-> Reproducem mai jos prevederile art. LXVI din ORDONANȚA DE URGENȚĂ nr. 156 din 30 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1334 din 31 decembrie 2024, astfel cum a fost modificată prin RECTIFICAREA nr. 156 din 30 decembrie 2024, publicată în MONITORUL OFICIAL nr. 12 din 10 ianuarie 2025:
-> Articolul LXVI
-> (1) Prin derogare de la prevederile art. 78, art. 139 alin. (1), art. 140, art. 157 alin. (1) și ale art. 220^4 alin. (1) din Legea nr. 227/2015, cu modificările și completările ulterioare, începând cu data de 1 ianuarie 2025, în cazul salariaților care desfășoară activitate în baza contractului individual de muncă, încadrați cu normă întreagă, la locul unde se află funcția de bază, nu se datorează impozit pe venit și nu se cuprinde în baza lunară de calcul al contribuțiilor sociale obligatorii suma de 300 lei/lună, reprezentând venituri din salarii și asimilate salariilor, dacă sunt îndeplinite cumulativ următoarele condiții:
-> a) nivelul salariului de bază brut lunar stabilit potrivit contractului individual de muncă, fără a include sporuri și alte adaosuri, este egal cu nivelul salariului minim brut pe țară garantat în plată stabilit prin act normativ, în vigoare în luna căreia îi sunt aferente veniturile;
-> b) venitul brut realizat din salarii și asimilate salariilor, astfel cum este definit la art. 76 alin. (1)-(3) din Legea nr. 227/2015, cu modificările și completările ulterioare, fără a include contravaloarea tichetelor de masă, voucherelor de vacanță, respectiv indemnizația de hrană, după caz, acordate potrivit legii, în baza aceluiași contract individual de muncă, pentru aceeași lună, nu depășește nivelul de 4.300 lei inclusiv.
-> (2) Condiția prevăzută la alin. (1) lit. a) nu se consideră a fi îndeplinită dacă, în perioada cuprinsă între data intrării în vigoare a prezentei ordonanțe de urgență și 31 decembrie 2025, este diminuat nivelul salariului de bază brut lunar stabilit potrivit contractului individual de muncă, fără a include sporuri și alte adaosuri.
-> (3) Prevederile alin. (1) și (2) se aplică în aceleași condiții și în cazul veniturilor din salarii și asimilate salariilor, astfel cum sunt definite la art. 76 alin. (1)-(3) din Legea nr. 227/2015, cu modificările și completările ulterioare, obținute în baza unui raport de serviciu, potrivit legii.
-> (4) Suma de 300 lei prevăzută la alin. (1) se diminuează în funcție de:
-> a) perioada din lună în care salariul de bază/solda lunar(ă) din contractul individual de muncă sau raportul de serviciu, după caz, este menținut(ă) la nivelul salariului minim brut pe țară garantat în plată stabilit prin act normativ;
-> b) data de la care angajații noi sunt încadrați în muncă la un nivel al salariului/soldei lunar(e), după caz, egal cu nivelul salariului minim brut pe țară garantat în plată;
-> c) fracția din lună pentru care se determină veniturile din salarii și asimilate salariilor;
-> d) data de la care încetează contractul individual de muncă/raportul de serviciu, după caz.
-> (5) Prin derogare de la prevederile art. 146 alin. (5^6) și ale art. 168 alin. (6^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, pentru veniturile aferente anului 2025, nivelul salariului de bază minim brut pe țară garantat în plată în vigoare în luna pentru care se aplică prevederile art. 146 alin. (5^6)-(5^9) și ale art. 168 alin. (6^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, se diminuează cu suma de 300 lei lunar.
-> (6) Prevederile prezentului articol se aplică veniturilor aferente lunilor ianuarie-decembrie 2025 inclusiv.
+> A se vedea prevederile articolului III din ORDONANȚA DE URGENȚĂ nr. 89 din 23 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1203 din 24 decembrie 2025.

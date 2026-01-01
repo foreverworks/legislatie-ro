@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "69"
 path: ["Titlul IV","Capitolul II"]
-since: "2025-12-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/304524"
+since: "2026-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/305351"
 ---
 
 # Articolul 69 - Stabilirea venitului net anual pe baza normelor de venit
@@ -13,7 +13,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/304524"
 (2) Ministerul Finanțelor Publice elaborează nomenclatorul activităților pentru care venitul net se poate determina pe baza normelor anuale de venit, care se aprobă prin ordin al ministrului finanțelor publice, în conformitate cu activitățile din Clasificarea activităților din economia națională - CAEN, aprobată prin ordin al președintelui Institutului Național de Statistică. Direcțiile generale regionale ale finanțelor publice, respectiv a municipiului București au următoarele obligații:
 a) stabilirea nivelului normelor de venit;
 b) publicarea acestora, anual, în cursul trimestrului IV al anului anterior celui în care urmează a se aplica, precum și a coeficienților de corecție stabiliți prin consultarea consiliilor județene/Consiliului General al Municipiului București, după caz.
-(3) Norma de venit pentru fiecare activitate desfășurată de contribuabil nu poate fi mai mică decât salariul de bază minim brut pe țară garantat în plată, în vigoare la momentul stabilirii acesteia, înmulțit cu 12. Prevederile prezentului alineat se aplică și în cazul în care activitatea se desfășoară în cadrul unei asocieri fără personalitate juridică, norma de venit fiind stabilită pentru fiecare membru asociat.
+(3) Norma de venit pentru fiecare activitate desfășurată de contribuabil nu poate fi mai mică decât nivelul a 12 salarii de bază minime brute pe țară garantate în plată, în vigoare la data de 1 ianuarie a anului de realizare a venitului. Prevederile prezentului alineat se aplică și în cazul în care activitatea se desfășoară în cadrul unei asocieri fără personalitate juridică, norma de venit fiind stabilită pentru fiecare membru asociat.
 (4) La stabilirea normelor anuale de venit, plafonul de venit determinat prin înmulțirea cu 12 a salariului de bază minim brut pe țară garantat în plată reprezintă venitul net anual înainte de aplicarea criteriilor. Criteriile pentru stabilirea normelor de venit de către direcțiile generale regionale ale finanțelor publice sunt cele prevăzute în normele metodologice.
 (5) În cazul în care un contribuabil desfășoară o activitate care generează venituri din activități independente, altele decât venituri din profesii liberale, definite la art. 67 alin. (2), pe perioade mai mici decât anul calendaristic, norma de venit aferentă acelei activități se reduce proporțional, astfel încât să reflecte perioada de an calendaristic în care a fost desfășurată activitatea respectivă.
 (6) Dacă un contribuabil desfășoară două sau mai multe activități care generează venituri din activități independente, altele decât venituri din profesii liberale, definite la art. 67 alin. (2), venitul net din aceste activități se stabilește de către contribuabil prin însumarea nivelului normelor de venit corespunzătoare fiecărei activități.
@@ -29,8 +29,9 @@ b) publicarea acestora, anual, în cursul trimestrului IV al anului anterior cel
 
 > (la 23-03-2018, Alineatul (2) din Articolul 69 , Capitolul II , Titlul IV a fost modificat de Punctul 9, Articolul I din ORDONANȚA DE URGENȚĂ nr. 18 din 15 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
 
-> Începând cu data de 01-01-2026, potrivit pct. 6 al art. XII coroborat cu litera b) a alin. (1) al articolului XIII din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025, la articolul 69, alineatul (3) se modifică și va avea următorul cuprins:
-> (3) Norma de venit pentru fiecare activitate desfășurată de contribuabil nu poate fi mai mică decât nivelul a 12 salarii de bază minime brute pe țară garantate în plată, în vigoare la data de 1 ianuarie a anului de realizare a venitului. Prevederile prezentului alineat se aplică și în cazul în care activitatea se desfășoară în cadrul unei asocieri fără personalitate juridică, norma de venit fiind stabilită pentru fiecare membru asociat.
+> (la 01-01-2026, Alineatul (3) , Articolul 69 , Capitolul II , Titlul IV a fost modificat de Punctul 6. , Articolul XII din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 )
+
+> Conform literei b) a alineatului (2) al articolului XIII din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025, prevederile art. XII pct. 6 se aplică începând cu veniturile aferente anului 2026.
 
 > (la 23-03-2018, Alineatul (5) din Articolul 69 , Capitolul II , Titlul IV a fost modificat de Punctul 9, Articolul I din ORDONANȚA DE URGENȚĂ nr. 18 din 15 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
 

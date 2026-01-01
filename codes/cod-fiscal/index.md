@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2025-12-31"
-document_id: 305349
-source: "https://legislatie.just.ro/Public/DetaliiDocument/305349"
+consolidation: "2026-01-01"
+document_id: 305351
+source: "https://legislatie.just.ro/Public/DetaliiDocument/305351"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2025-12-31. Source: https://legislatie.just.ro/Public/DetaliiDocument/305349
+Legea nr. 227/2015, consolidated form in force from 2026-01-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/305351
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -41,6 +41,7 @@ Legea nr. 227/2015, consolidated form in force from 2025-12-31. Source: https://
 - [Articolul 23 - Venituri neimpozabile](art-23.md)
 - [Articolul 24 - Regimul fiscal al dividendelor primite din statele membre ale Uniunii Europene](art-24.md)
 - [Articolul 25 - Cheltuieli](art-25.md)
+- [Articolul 25^1 - Regimul special pentru contribuabilii care înregistrează cheltuieli cu entități afiliate care nu sunt înființate/ constituite și nu au locul conducerii efective în România](art-25_1.md)
 - [Articolul 26 - Provizioane/ajustări pentru depreciere și rezerve](art-26.md)
 - [Articolul 27](art-27.md)
 - [Articolul 28 - Amortizarea fiscală](art-28.md)
@@ -112,6 +113,7 @@ Legea nr. 227/2015, consolidated form in force from 2025-12-31. Source: https://
 - [Articolul 68 - Reguli generale de stabilire a venitului net anual din activități independente, determinat în sistem real, pe baza datelor din contabilitate](art-68.md)
 - [Articolul 68^1 - Stabilirea impozitului pentru veniturile din activități independente realizate în baza contractelor de activitate sportivă, potrivit legii](art-68_1.md)
 - [Articolul 68^2 - Plăți anticipate ale impozitului pentru unele venituri din activități independente](art-68_2.md)
+- [Articolul 68^3 - Stabilirea impozitului pentru veniturile realizate din prestarea de servicii de cazare](art-68_3.md)
 - [Articolul 69 - Stabilirea venitului net anual pe baza normelor de venit](art-69.md)
 - [Articolul 69^1 - Opțiunea de a stabili venitul net anual, în sistem real pe baza datelor din contabilitate](art-69_1.md)
 - [Articolul 69^2 - Stabilirea impozitului pentru veniturile din activități independente pentru care venitul net anual se stabilește pe baza normelor de venit](art-69_2.md)
@@ -130,12 +132,12 @@ Legea nr. 227/2015, consolidated form in force from 2025-12-31. Source: https://
 - [Articolul 80 - Termenul de plată a impozitului](art-80.md)
 - [Articolul 81 - Obligații declarative ale plătitorilor de venituri din salarii](art-81.md)
 - [Articolul 82 - Plata impozitului pentru anumite venituri salariale și asimilate salariilor](art-82.md)
-- [Articolul 83 - Definirea veniturilor impozabile din cedarea folosinței bunurilor](art-83.md)
+- [Articolul 83 - Definirea veniturilor impozabile din cedarea folosinței bunurilor din patrimoniul personal](art-83.md)
 - [Articolul 84 - Stabilirea venitului net anual din cedarea folosinței bunurilor](art-84.md)
-- [Articolul 84^1 - Reguli privind stabilirea impozitului pentru veniturile din cedarea folosinței bunurilor, altele decât cele din arendarea bunurilor agricole și din închirierea în scop turistic a camerelor situate în locuințe proprietate personală, plătite de persoane juridice sau alte entități care au obligația de a conduce evidență contabilă](art-84_1.md)
-- [Articolul 85 - Reguli privind stabilirea impozitului pe venitul determinat pe baza normei anuale de venit](art-85.md)
+- [Articolul 84^1 - Reguli privind stabilirea impozitului pentru veniturile din cedarea folosinței bunurilor, altele decât cele din arendarea bunurilor agricole și din închirierea pe termen scurt de către proprietari, uzufructuari sau alți deținători legali a camerelor situate în locuințe proprietate personală, plătite de persoane juridice sau alte entități care au obligația de a conduce evidență contabilă](art-84_1.md)
+- [Articolul 85 - Reguli de stabilire a impozitului pentru veniturile realizate din închirierea pe termen scurt a camerelor situate în locuințe proprietate personală](art-85.md)
 - [Articolul 86](art-86.md)
-- [Articolul 87 - Reguli de stabilire a impozitului final pentru veniturile realizate din închirierea în scop turistic în cazul depășirii numărului de 5 camere în cursul anului fiscal](art-87.md)
+- [Articolul 87](art-87.md)
 - [Articolul 88](art-88.md)
 - [Articolul 89 - Impozitarea venitului net din cedarea folosinței bunurilor](art-89.md)
 - [Articolul 90](art-90.md)
@@ -620,7 +622,7 @@ Legea nr. 227/2015, consolidated form in force from 2025-12-31. Source: https://
 - [Articolul 485 - Scutiri](art-485.md)
 - [Articolul 486 - Alte taxe locale](art-486.md)
 - [Articolul 487 - Scutiri](art-487.md)
-- [Articolul 487^1 - Termenul de depunere a documentelor](art-487_1.md)
+- [Articolul 487^1](art-487_1.md)
 - [Articolul 488 - Contracte de fiducie](art-488.md)
 - [Articolul 489 - Majorarea impozitelor și taxelor locale de consiliile locale sau consiliile județene](art-489.md)
 - [Articolul 489^1 - Stabilirea scutirilor și/sau reducerilor de la plata impozitelor și taxelor locale la nivelul consiliilor locale/Consiliului General al Municipiului București](art-489_1.md)

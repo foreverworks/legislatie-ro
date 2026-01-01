@@ -3,100 +3,27 @@ code: "cod-fiscal"
 kind: "article"
 article: "85"
 path: ["Titlul IV","Capitolul IV"]
-since: "2025-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/292576"
+since: "2026-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/305351"
 ---
 
-# Articolul 85 - Reguli privind stabilirea impozitului pe venitul determinat pe baza normei anuale de venit
+# Articolul 85 - Reguli de stabilire a impozitului pentru veniturile realizate din închirierea pe termen scurt a camerelor situate în locuințe proprietate personală
 
-(1) Contribuabilii care realizează venituri din închirierea în scop turistic a camerelor situate în locuințe proprietate personală, cuprinsă între una și 5 camere inclusiv, indiferent de numărul de locuințe în care sunt situate acestea, datorează un impozit pe venitul stabilit ca normă anuală de venit.
-(2) Nivelul normelor anuale de venit, pe categorii de localități, în funcție de amplasamentul locuinței, se stabilește prin ordin al ministrului economiei, energiei și mediului de afaceri - turism. Ministerul Economiei, Energiei și Mediului de Afaceri - Turism transmite anual Agenției Naționale de Administrare Fiscală nivelul normelor anuale de venit, în cursul trimestrului IV, dar nu mai târziu de data de 30 noiembrie a anului anterior celui în care urmează a se aplica.
-(3) Categoriile de localități în care sunt amplasate locuințele proprietate personală prevăzute la alin. (2) sunt diferențiate potrivit legislației în materie astfel:
-a) stațiuni turistice de interes național, cu excepția celor de pe litoralul Mării Negre;
-b) stațiuni turistice de interes local, cu excepția celor de pe litoralul Mării Negre;
-c) stațiuni balneare, climatice și balneoclimaterice, cu excepția celor de pe litoralul Mării Negre;
-d) localități din Delta Dunării și de pe litoralul Mării Negre;
-e) alte localități decât cele prevăzute la lit. a)-d).
-(4) Normele anuale de venit prevăzute la alin. (2) se ajustează în funcție de următoarele criterii:
-a) inexistența mijloacelor de transport în comun rutiere sau feroviare;
-b) situarea locuinței în mediul rural;
-c) materialele de construcții din care sunt construite clădirile în care sunt situate camerele sunt altele decât beton sau cărămidă;
-d) lipsa cel puțin a uneia dintre următoarele utilități, de care beneficiază imobilele din care fac parte camerele închiriate prin racordare la rețeaua publică: apă, canalizare, energie electrică, gaz;
-e) grupul sanitar aferent camerei închiriate nu este pus în exclusivitate la dispoziția turiștilor;
-f) suprafața camerei închiriate în scop turistic nu depășește 15 mp.
-(4^1) Nivelul normelor anuale de venit transmise anual de Ministerul Economiei, Energiei și Mediului de Afaceri - Turism, potrivit alin. (2), se consideră că reprezintă nivelul maxim al veniturilor ce pot fi realizate din închirierea în scop turistic a unei camere situate în locuința proprietate personală.
-(4^2) Normele anuale de venit transmise de către Ministerul Economiei, Energiei și Mediului de Afaceri - Turism pot fi ajustate de către contribuabili prin reducerea acestora cu 30%, în situația în care sunt îndeplinite cel puțin 3 dintre criteriile prevăzute la alin. (4) lit. a)-f).
-(4^3) Norma anuală de venit/Norma anuală de venit ajustată, după caz, se reduce astfel încât să reflecte perioada din anul calendaristic pe parcursul căreia închirierea a fost efectuată, în funcție de următoarele situații:
-a) începerea realizării de venituri din închirierea în scop turistic;
-b) încetarea realizării de venituri din închirierea în scop turistic.
-(4^4) Prin începerea realizării de venituri se înțelege prima zi de închiriere a unei camere, iar prin încetarea realizării de venituri se înțelege ultima zi de închiriere a aceleiași camere.
-(4^5) În cazul începerii sau încetării închirierii în scop turistic, în cursul anului fiscal, pentru determinarea venitului anual stabilit în funcție de norma anuală de venit/norma anuală de venit ajustată, corespunzătoare perioadei de închiriere, se procedează după cum urmează:
-a) se determină norma lunară de venit/norma lunară de venit ajustată, prin împărțirea la 12 a valorii normei anuale de venit/normei anuale de venit ajustate, după caz;
-b) norma lunară de venit/norma lunară de venit ajustată se multiplică cu numărul de luni întregi în care închirierea în scop turistic a fost desfășurată, în cursul anului fiscal respectiv;
-c) în cazul în care contribuabilii încep și încetează închirierea în scop turistic în cursul aceleiași luni, venitul realizat în luna respectivă se consideră egal cu:
-(i) norma lunară de venit/norma lunară de venit ajustată, după caz, dacă perioada de închiriere este de cel puțin 15 zile;
-(ii) jumătate din norma lunară de venit/norma lunară de venit ajustată, după caz, dacă perioada de închiriere este mai mică de 15 zile;
-d) în cazul în care contribuabilii încep închirierea în scop turistic în cursul unei luni, fără a-și înceta activitatea în luna respectivă, venitul realizat în luna respectivă se consideră egal cu:
-(i) norma lunară de venit/norma lunară de venit ajustată, după caz, dacă evenimentul s-a produs anterior datei de 15 a lunii respective;
-(ii) jumătate din norma lunară de venit/norma lunară de venit ajustată, după caz, dacă evenimentul s-a produs începând cu data de 15 a lunii respective;
-e) în cazul în care contribuabilii încetează închirierea în scop turistic în cursul unei luni, venitul realizat în luna respectivă se consideră că este egal cu:
-(i) jumătate din norma lunară de venit/norma lunară de venit ajustată, dacă evenimentul s-a produs anterior datei de 15 a lunii respective;
-(ii) norma lunară de venit/norma lunară de venit ajustată, dacă evenimentul s-a produs începând cu data de 15 a lunii respective;
-f) venitul anual stabilit în funcție de norma anuală de venit/norma anuală de venit ajustată, după caz, corespunzător perioadei de închiriere în scop turistic a unei camere, în cursul anului fiscal respectiv, se determină prin însumarea următoarelor elemente:
-(i) valoarea normei lunare de venit/normei lunare de venit ajustate, după caz, multiplicată cu numărul de luni întregi în care închirierea în scop turistic a fost desfășurată;
-(ii) norma lunară de venit/norma lunară de venit ajustată, după caz, sau jumătate din valorile corespunzătoare acestora, luate în calcul în funcție de situațiile prevăzute la lit. c), d) și e);
-g) venitul anual corespunzător perioadei de închiriere în scop turistic, pentru un număr de până la 5 camere inclusiv, în cursul anului fiscal respectiv, se stabilește prin însumarea venitului anual determinat potrivit lit. f) pentru fiecare cameră.
-(4^6) Direcțiile generale regionale ale finanțelor publice, respectiv a municipiului București publică normele anuale de venit corespunzătoare unei camere de închiriat, transmise anual de Ministerul Economiei, Energiei și Mediului de Afaceri - Turism în conformitate cu prevederile alin. (4^1), în cursul trimestrului IV al anului anterior celui în care urmează a se aplica.
-(4^7) Contribuabilii au obligația, pentru fiecare an fiscal, să completeze și să păstreze fișa capacității de cazare, astfel încât să permită identificarea și controlul, de către organul fiscal competent, a informațiilor utilizate la completarea declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoane fizice.
-(4^8) Modelul, conținutul, precum și modalitatea de gestionare a formularului tipizat „Fișa capacității de cazare“ se aprobă prin ordin al președintelui A.N.A.F.
-(4^9) Contribuabilii au obligația să completeze și să depună, la organul fiscal competent, pentru fiecare an fiscal, Declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice, până la termenul legal de depunere prevăzut la art. 122 alin. (3).
-(5) Abrogat.
-(6) Impozitul anual datorat se calculează de către contribuabil, pe baza datelor din Declarația unică privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice prin aplicarea cotei de 10% asupra normei anuale de venit/normei anuale de venit ajustate/venitului anual, după caz.
-(7) Impozitul anual datorat se plătește integral la bugetul de stat.
-(8) Plata impozitului se efectuează la bugetul de stat până la termenul legal de depunere a Declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice prevăzut la art. 122 alin. (3).
-(8^1) Abrogat.
-(9) Contribuabilii care obțin venituri determinate pe baza normei anuale de venit nu au obligații de completare a Registrului de evidență fiscală și de conducere a evidenței contabile.
+(1) Contribuabilii care realizează venituri din închirierea pe termen scurt a camerelor situate în locuințe proprietate personală, între 1 și 7 camere inclusiv, indiferent de numărul de locuințe în care sunt situate acestea, alții decât cei care realizează venituri din activități independente pentru care sunt aplicabile prevederile art. 68^3, datorează impozit pe venit.
+(2) Venitul net anual din închirierea pe termen scurt a camerelor situate în locuințe proprietate personală se determină prin deducerea din venitul brut a cheltuielilor determinate prin aplicarea cotei forfetare de 30% asupra venitului brut. Venitul brut reprezintă totalitatea sumelor în bani și/sau echivalentul în lei al veniturilor în natură încasate în cursul anului fiscal.
+(3) Nu se cuprinde în venitul brut comisionul reținut de către entitățile care facilitează închirierea pe termen scurt a camerelor situate în locuințe proprietate personală, inclusiv interfețele electronice, cum ar fi o piață online, o platformă, un portal sau alte mijloace similare.
+(4) În situația în care sumele sunt încasate în valută, echivalentul în lei al acestora se determină prin utilizarea cursului de schimb valutar comunicat de Banca Națională a României în ultima zi bancară anterioară încasării.
+(5) Veniturile din închirierea pe termen scurt a camerelor situate în locuințe proprietate personală, realizate într-o fracțiune de an sau în perioade diferite ce reprezintă fracțiuni ale aceluiași an, se consideră venit anual.
+(6) Impozitul anual datorat se calculează prin aplicarea cotei de 10% asupra venitului net anual, determinat potrivit alin. (2), impozitul fiind final.
+(7) Pentru determinarea venitului net din închirierea pe termen scurt a camerelor situate în locuințe proprietate personală, contribuabilii completează numai partea referitoare la venituri din Registrul de evidență fiscală și nu au obligații privind evidența contabilă.
+(8) Contribuabilii au obligația să completeze și să păstreze fișa de ocupare a capacității de cazare, astfel încât să rezulte perioada de ocupare a camerei, precum și datele de identificare a persoanei/persoanelor care a/au ocupat-o.
+(9) Modelul, conținutul, precum și modalitatea de gestionare a formularului tipizat «Fișa de ocupare a capacității de cazare» se aprobă prin ordin al președintelui A.N.A.F.
+(10) Impozitul anual datorat se stabilește de contribuabil prin depunerea Declarației unice privind impozitul pe venit și contribuțiile sociale datorate de persoanele fizice, până la termenul legal de depunere prevăzut la art. 122 alin. (3).
+(11) Impozitul anual datorat se plătește integral la bugetul de stat.
 
 ## Note
 
-> (la 01-01-2021, Alineatul (1) din Articolul 85 , Capitolul IV , Titlul IV a fost modificat de Punctul 51, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+> (la 01-01-2026, Articolul 85 , Capitolul IV , Titlul IV a fost modificat de Punctul 10. , Articolul XII din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 )
 
-> (la 01-01-2021, Alineatul (2) din Articolul 85 , Capitolul IV , Titlul IV a fost modificat de Punctul 51, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
-
-> (la 01-01-2021, Alineatul (3) din Articolul 85 , Capitolul IV , Titlul IV a fost modificat de Punctul 51, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
-
-> (la 01-01-2021, Alineatul (4) din Articolul 85 , Capitolul IV , Titlul IV a fost modificat de Punctul 51, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
-
-> (la 01-01-2021, Articolul 85 din Capitolul IV , Titlul IV a fost completat de Punctul 52, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
-
-> (la 01-01-2021, Articolul 85 din Capitolul IV , Titlul IV a fost completat de Punctul 52, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
-
-> (la 01-01-2021, Articolul 85 din Capitolul IV , Titlul IV a fost completat de Punctul 52, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
-
-> (la 01-01-2021, Articolul 85 din Capitolul IV , Titlul IV a fost completat de Punctul 52, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
-
-> (la 01-01-2021, Articolul 85 din Capitolul IV , Titlul IV a fost completat de Punctul 52, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
-
-> (la 01-01-2021, Articolul 85 din Capitolul IV , Titlul IV a fost completat de Punctul 52, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
-
-> (la 01-01-2021, Articolul 85 din Capitolul IV , Titlul IV a fost completat de Punctul 52, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
-
-> (la 01-01-2021, Articolul 85 din Capitolul IV , Titlul IV a fost completat de Punctul 52, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
-
-> Conform alineatului (1) al articolului V din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, ordinele președintelui A.N.A.F., prevăzute la art. 85 alin. (4^8), la art. 96 alin. (4) și la art. 183 alin. (3) din Legea nr. 227/2015, cu modificările și completările ulterioare, precum și cu modificările și completările aduse prin prezenta lege, se emit în termen de 60 de zile de la data publicării în Monitorul Oficial al României, Partea I, a prezentei legi.
-
-> (la 01-01-2025, Alineatul (4^9) , Articolul 85 , Capitolul IV , Titlul IV a fost modificat de Punctul 6. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 128 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024 )
-
-> Potrivit alineatului (2) al articolului II din ORDONANȚA DE URGENȚĂ nr. 128 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024, prevederile art. I pct. 1-4, 6-10, 12-17, 18 referitoare la dispozițiile art. 133 alin. (30) și pct. 19-24 se aplică începând cu veniturile aferente anului 2025.
-
-> (la 23-03-2018, Alineatul (5) din Articolul 85 , Capitolul IV , Titlul IV a fost abrogat de Punctul 23, Articolul I din ORDONANȚA DE URGENȚĂ nr. 18 din 15 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
-
-> (la 01-01-2025, Alineatul (6) , Articolul 85 , Capitolul IV , Titlul IV a fost modificat de Punctul 6. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 128 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024 )
-
-> Potrivit alineatului (2) al articolului II din ORDONANȚA DE URGENȚĂ nr. 128 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024, prevederile art. I pct. 1-4, 6-10, 12-17, 18 referitoare la dispozițiile art. 133 alin. (30) și pct. 19-24 se aplică începând cu veniturile aferente anului 2025.
-
-> (la 01-01-2025, Alineatul (8) , Articolul 85 , Capitolul IV , Titlul IV a fost modificat de Punctul 6. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 128 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024 )
-
-> Potrivit alineatului (2) al articolului II din ORDONANȚA DE URGENȚĂ nr. 128 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024, prevederile art. I pct. 1-4, 6-10, 12-17, 18 referitoare la dispozițiile art. 133 alin. (30) și pct. 19-24 se aplică începând cu veniturile aferente anului 2025.
-
-> (la 01-01-2021, Alineatul (8^1) din Articolul 85 , Capitolul IV , Titlul IV a fost abrogat de Punctul 54, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
+> Conform literei b) a alineatului (2) al articolului XIII din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025, prevederile art. XII pct. 10 se aplică începând cu veniturile aferente anului 2026.
+> Conform alineatului (2) al articolului XIV din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025, ordinul președintelui Agenției Naționale de Administrare Fiscală prevăzut la art. XII pct. 10 se emite în termen de 90 de zile de la data publicării în Monitorul Oficial al României, Partea I, a prezentei legi.

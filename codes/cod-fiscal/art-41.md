@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "41"
 path: ["Titlul II","Capitolul IV"]
-since: "2022-02-03"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/250764"
+since: "2026-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/305351"
 ---
 
 # Articolul 41 - Declararea și plata impozitului pe profit
@@ -56,3 +56,5 @@ Nu intră sub incidența acestor prevederi contribuabilii care se dizolvă cu li
 > (la 20-01-2019, Alineatul (7) din Articolul 41 , Capitolul IV , Titlul II a fost modificat de Punctul 1^6, Punctul 1, Articolul I din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019 )
 
 > (la 03-02-2022, Articolul 41 din Capitolul IV , Titlul II a fost completat de Punctul 2, Articolul II din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022 )
+
+> A se vedea Ordinul viceprim-ministrului, ministrul finanțelor, nr. 540/2025 pentru aprobarea Procedurii de acordare a bonificației de 3% din impozitul pe profit anual și din impozitul pe veniturile microîntreprinderilor aferente anului fiscal 2024/anului fiscal modificat care începe în anul 2024, publicat în Monitorul Oficial nr. 331 din 14 aprilie 2025, astfel cum a fost modificat prin Ordinul nr. 5 din 5 ianuarie 2026, publicat în Monitorul Oficial nr. 37 din 19 ianuarie 2026.

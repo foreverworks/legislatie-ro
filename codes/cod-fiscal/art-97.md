@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "97"
 path: ["Titlul IV","Capitolul V"]
-since: "2025-12-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/304524"
+since: "2026-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/305351"
 ---
 
 # Articolul 97 - Reținerea impozitului din veniturile din investiții
@@ -19,11 +19,12 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/304524"
 (8) În cazul dividendelor și/sau dobânzilor plătite de societatea emitentă a valorilor mobiliare împrumutate, pe parcursul perioadei de împrumut înaintea restituirii acestora, calculul și reținerea impozitului se efectuează de plătitorul de venit la data la care acestea sunt plătite. Termenul de virare a impozitului este până la data de 25 inclusiv a lunii următoare celei în care au fost plătite contribuabilului îndreptățit.
 (8^1) Veniturile sub forma câștigurilor din transferul titlurilor de valoare și din operațiuni cu instrumente financiare derivate, determinate conform art. 94 și 95, pentru transferuri/operațiuni efectuate prin entitățile prevăzute la art. 96^1 alin. (1), se impun prin reținere la sursă astfel:
 a) în cazul titlurilor de valoare:
-(i) prin aplicarea unei cote de 1% asupra fiecărui câștig din transferul titlurilor de valoare care au fost dobândite și înstrăinate într-o perioadă mai mare de 365 de zile, inclusiv, de la data dobândirii;
-(ii) prin aplicarea unei cote de 3% asupra fiecărui câștig din transferul titlurilor de valoare care au fost dobândite și înstrăinate într-o perioadă mai mică de 365 de zile de la data dobândirii;
+(i) prin aplicarea unei cote de 3% asupra fiecărui câștig din transferul titlurilor de valoare care au fost dobândite și înstrăinate într-o perioadă mai mare de 365 de zile inclusiv de la data dobândirii;
+(ii) prin aplicarea unei cote de 6% asupra fiecărui câștig din transferul titlurilor de valoare care au fost dobândite și înstrăinate într-o perioadă mai mică de 365 de zile de la data dobândirii;
 b) în cazul operațiunilor cu instrumente financiare derivate:
-(i) prin aplicarea unei cote de 1% asupra fiecărui câștig din efectuarea de operațiuni cu instrumente financiare derivate deținute o perioadă mai mare de 365 de zile, inclusiv, de la data dobândirii;
-(ii) prin aplicarea unei cote de 3% asupra fiecărui câștig din efectuarea de operațiuni cu instrumente financiare derivate deținute o perioadă mai mică de 365 de zile de la data dobândirii. Pentru determinarea perioadei în care au fost deținute se consideră că titlurile de valoare și instrumentele financiare sunt înstrăinate/ răscumpărate în aceeași ordine în care au fost dobândite, respectiv primul intrat - primul ieșit, pe fiecare simbol.
+(i) prin aplicarea unei cote de 3% asupra fiecărui câștig din efectuarea de operațiuni cu instrumente financiare derivate deținute o perioadă mai mare de 365 de zile inclusiv de la data dobândirii;
+(ii) prin aplicarea unei cote de 6% asupra fiecărui câștig din efectuarea de operațiuni cu instrumente financiare derivate deținute o perioadă mai mică de 365 de zile de la data dobândirii.
+Pentru determinarea perioadei în care au fost deținute se consideră că titlurile de valoare și instrumentele financiare sunt înstrăinate/răscumpărate în aceeași ordine în care au fost dobândite, respectiv primul intrat - primul ieșit, pe fiecare simbol.
 (8^2) Pentru calculul câștigului prevăzut la alin. (8^1), valoarea fiscală se determină prin aplicarea metodei prețului mediu ponderat, cuprinzând și costurile aferente transferului/ operațiunii, pe fiecare simbol, indiferent de perioada de deținere.
 (8^3) Obligația calculării și reținerii la sursă a impozitului pe venit rezultat din alin. (8^1) revine entităților prevăzute la art. 96^1 alin. (1), la fiecare transfer/operațiune.
 (8^4) Impozitul pe venit calculat și reținut la sursă se declară și se virează la bugetul de stat de către entitățile prevăzute la art. 96^1 alin. (1) până la data de 25 inclusiv a lunii următoare celei în care a fost reținut și este impozit final.
@@ -40,23 +41,17 @@ b) în cazul operațiunilor cu instrumente financiare derivate:
 
 > (la 01-01-2018, Prima teză a alineatului (5) a articolului 97, Capitolul V, Titlul IV a fost modificată de Punctul 28, Articolul I ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
 
+> Conform alineatului (12) al articolului VIII din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025, în termen de 5 zile de la terminarea lichidării, lichidatorii depun la registrul comerțului cererea de radiere a societății din registrul comerțului, pe baza raportului final de lichidare și a situațiilor financiare de lichidare prin care se prezintă situația patrimoniului, a creanțelor și repartizarea activelor rămase, după caz, inclusiv, dacă este cazul, dovada îndeplinirii obligației de calculare, reținere și plată a impozitului pe venit din lichidarea societății, prevăzută la art. 97 alin. (5) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, respectiv a impozitului pe veniturile realizate de nerezidenți din lichidarea unui rezident, prevăzut la art. 223 alin. (1) lit. o) coroborat cu art. 224 din Legea nr. 227/2015, cu modificările și completările ulterioare, sub sancțiunea unei amenzi de 20 lei pe zi de întârziere, care va fi aplicată, din oficiu sau la sesizarea oricărei părți interesate, de către registratorul de registrul comerțului. Încheierea prin care se constată încheiată lichidarea și se dispune radierea societății din registrul comerțului se publică în Buletinul electronic al registrului comerțului.
+
 > (la 01-08-2025, Alineatul (7) , Articolul 97 , Capitolul V , Titlul IV a fost modificat de Punctul 5. , Articolul II din LEGEA nr. 141 din 25 iulie 2025, publicată în MONITORUL OFICIAL nr. 699 din 25 iulie 2025 )
 
 > Litera c) a alineatului (1), articolul VII din LEGEA nr. 141 din 25 iulie 2025, publicată în MONITORUL OFICIAL nr. 699 din 25 iulie 2025 prevede:
 > (1) Prevederile art. II-VI intră în vigoare la data de 1 august 2025 și se aplică după cum urmează:
 > c) prevederile art. II pct. 5 referitor la modificarea dispozițiilor art. 97 alin. (7) din Legea nr. 227/2015, cu modificările și completările ulterioare, se aplică veniturilor din dividende distribuite începând cu data de 1 ianuarie 2026;
 
-> (la 01-01-2023, Articolul 97 , Capitolul V , Titlul IV a fost completat de pct. 8 al art. I din LEGEA nr. 142 din 20 mai 2022, publicată în MONITORUL OFICIAL nr. 502 din 23 mai 2022 )
+> (la 01-01-2026, Alineatul (8^1) , Articolul 97 , Capitolul V , Titlul IV a fost modificat de Punctul 12. , Articolul XII din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 )
 
-> Începând cu data de 01-01-2026, potrivit pct. 12 al art. XII coroborat cu litera a) a alin. (1) al articolului XIII din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025, la articolul 97, alineatul (8^1) se modifică și va avea următorul cuprins:
-> (8^1) Veniturile sub forma câștigurilor din transferul titlurilor de valoare și din operațiuni cu instrumente financiare derivate, determinate conform art. 94 și 95, pentru transferuri/operațiuni efectuate prin entitățile prevăzute la art. 96^1 alin. (1), se impun prin reținere la sursă astfel:
-> a) în cazul titlurilor de valoare:
-> (i) prin aplicarea unei cote de 3% asupra fiecărui câștig din transferul titlurilor de valoare care au fost dobândite și înstrăinate într-o perioadă mai mare de 365 de zile inclusiv de la data dobândirii;
-> (ii) prin aplicarea unei cote de 6% asupra fiecărui câștig din transferul titlurilor de valoare care au fost dobândite și înstrăinate într-o perioadă mai mică de 365 de zile de la data dobândirii;
-> b) în cazul operațiunilor cu instrumente financiare derivate:
-> (i) prin aplicarea unei cote de 3% asupra fiecărui câștig din efectuarea de operațiuni cu instrumente financiare derivate deținute o perioadă mai mare de 365 de zile inclusiv de la data dobândirii;
-> (ii) prin aplicarea unei cote de 6% asupra fiecărui câștig din efectuarea de operațiuni cu instrumente financiare derivate deținute o perioadă mai mică de 365 de zile de la data dobândirii.
-> Pentru determinarea perioadei în care au fost deținute se consideră că titlurile de valoare și instrumentele financiare sunt înstrăinate/răscumpărate în aceeași ordine în care au fost dobândite, respectiv primul intrat - primul ieșit, pe fiecare simbol.
+> Conform literei c) a alineatului (2) al articolului XIII din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025, prevederile art. XII pct. 12 se aplică câstigurilor din transferul titlurilor de valoare și din operațiuni cu instrumente financiare derivate obținute din transferuri/operațiuni efectuate începând cu data de 1 ianuarie 2026.
 
 > (la 01-01-2023, Articolul 97 , Capitolul V , Titlul IV a fost completat de pct. 8 al art. I din LEGEA nr. 142 din 20 mai 2022, publicată în MONITORUL OFICIAL nr. 502 din 23 mai 2022 )
 
