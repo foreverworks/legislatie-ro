@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "7"
 path: ["Titlul I","Capitolul II"]
-since: "2025-12-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/304520"
+since: "2026-01-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/305377"
 ---
 
 # Articolul 7 - Rolul activ și alte reguli de conduită pentru organul fiscal
@@ -30,7 +30,7 @@ g) criterii cu privire la informațiile/faptele înscrise în cazierul fiscal.
 (7^1) În cadrul criteriilor generale prevăzute la alin. (7) se vor avea în vedere inclusiv criteriile de natură economică.
 (8) Dezvoltarea claselor principale de risc în subclase de risc și dezvoltarea criteriilor generale în subcriterii, precum și procedurile de stabilire a subclaselor și subcriteriilor se aprobă prin ordin al președintelui A.N.A.F.
 (9) Procedura de soluționare a contestațiilor nu se realizează în funcție de clasa/subclasa de risc.
-(10) Analiza de risc se efectuează periodic, caz în care organul fiscal stabilește și clasa/subclasa de risc fiscal a contribuabilului.
+(10) Analiza de risc se efectuează periodic, caz în care organul fiscal stabilește și clasa/subclasa de risc fiscal a contribuabilului. Clasa/Subclasa de risc fiscal se comunică contribuabilului, la cererea acestuia, prin orice mijloc de comunicare care asigură dovada primirii informației, cu excepția cazului în care obiective de interes general justifică restrângerea accesului la această informație.
 (11) Contribuabilul nu poate face obiecții cu privire la modul de stabilire a riscului și a clasei/subclasei de risc fiscal în care a fost încadrat.
 (12) Procedurile de administrare corespunzătoare fiecărei clase/subclase de risc fiscal se stabilesc prin ordin al președintelui A.N.A.F.
 (13) Ordinele prevăzute la alin. (8) și (12) se elaborează în termen de 90 de zile de la data intrării în vigoare a prezentei legi și se publică în Monitorul Oficial al României, Partea I.
@@ -57,10 +57,7 @@ g) criterii cu privire la informațiile/faptele înscrise în cazierul fiscal.
 
 > (la 20-01-2019, Articolul 7 din Capitolul II , Titlul I a fost completat de Punctul 1^-1, Punctul 22, Articolul I din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019 )
 
-> (la 24-12-2020, Alineatul (10) din Articolul 7 , Capitolul II , Titlul I a fost modificat de Punctul 2, Articolul I din LEGEA nr. 295 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1266 din 21 decembrie 2020 )
-
-> Începând cu data de 01-01-2026, conform dispozițiilor punctului 4, articolul I din ORDONANȚA DE URGENȚĂ nr. 188 din 28 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1272 din 29 decembrie 2022 coroborate cu prevederile literei a) a alineatului (1) al articolului III din ORDONANȚA DE URGENȚĂ nr. 188 din 28 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1272 din 29 decembrie 2022, la articolul 7, alineatul (10) se modifică și va avea următorul cuprins:
-> (10) Analiza de risc se efectuează periodic, caz în care organul fiscal stabilește și clasa/subclasa de risc fiscal a contribuabilului. Clasa/Subclasa de risc fiscal se comunică contribuabilului, la cererea acestuia, prin orice mijloc de comunicare care asigură dovada primirii informației, cu excepția cazului în care obiective de interes general justifică restrângerea accesului la această informație.
+> (la 01-01-2026, Alineatul (10) , Articolul 7 , Capitolul II , Titlul I a fost modificat de Punctul 4. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 188 din 28 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1272 din 29 decembrie 2022 )
 
 > (la 20-01-2019, Articolul 7 din Capitolul II , Titlul I a fost completat de Punctul 1^-1, Punctul 22, Articolul I din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019 )
 
