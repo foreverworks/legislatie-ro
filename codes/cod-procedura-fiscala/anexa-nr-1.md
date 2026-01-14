@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "annex"
 article: "Anexa nr. 1"
 path: []
-since: "2025-12-10"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/304475"
+since: "2026-01-14"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/305984"
 ---
 
 # Anexa nr. 1
@@ -31,6 +31,7 @@ b) încasările brute totale din vânzarea sau răscumpărarea activelor financi
 Veniturile brute totale dintr-o vânzare sau răscumpărare înseamnă suma totală realizată ca urmare a unei vânzări sau răscumpărări de active financiare. În cazul unei vânzări efectuate de un broker, încasările brute totale dintr-o vânzare sau răscumpărare înseamnă suma totală plătită sau creditată în sau cu privire la contul persoanei îndreptățite la plată, majorată cu orice sumă care nu a fost plătită din cauza rambursării marjei împrumutului; brokerul poate, dar nu este obligat, să ia în considerare comisioanele cu privire la vânzare pentru a stabili încasările brute totale. În cazul vânzării unui titlu de creanță purtător de dobândă, încasările brute includ orice dobândă acumulată între datele de plată a dobânzii;
 6. în cazul oricărui cont de depozit, cuantumul brut total al dobânzilor plătite sau creditate în cont în cursul anului calendaristic sau al altei perioade de raportare adecvate;
 6^1. în cazul oricărei participații în capitalurile proprii deținute într-o entitate de investiții care este o construcție juridică, rolul (rolurile) în temeiul căruia (cărora) persoana care face obiectul raportării este un deținător de participații în capitalurile proprii;
+7. în cazul oricărui cont care nu este descris la pct. 5 sau la pct. 6, cuantumul brut total plătit sau creditat titularului de cont în legătură cu respectivul cont în cursul anului calendaristic relevant sau al altei perioade de raportare adecvate în legătură cu care instituția financiară raportoare este debitoare sau datoare să îl plătească, inclusiv cuantumul agregat al oricăror rambursări plătite titularului de cont în cursul anului calendaristic relevant sau al altei perioade de raportare adecvate.
 B. Informațiile trebuie raportate în moneda în care este exprimat contul, iar informațiile raportate trebuie să identifice moneda în care este exprimată fiecare sumă. În cazul unui cont exprimat în mai multe monede, instituția financiară raportoare poate alege să raporteze informațiile într-o monedă în care este exprimat contul și este obligată să identifice moneda în care este raportat contul.
 Dacă soldul sau valoarea unui cont financiar sau orice altă sumă este exprimată într-o monedă diferită de moneda utilizată de către România, în scopul stabilirii pragurilor și al limitelor, instituțiile financiare raportoare din România trebuie să calculeze soldul sau valoarea prin aplicarea cursului zilnic de referință, valabil în ultima zi a anului calendaristic relevant sau al altei perioade de raportare adecvată pentru care contul respectiv este raportat, pentru a transforma soldul sau valoarea în moneda echivalentă.
 C. Fără a aduce atingere pct. 1 din subsecțiunea A, cu privire la fiecare cont care face obiectul raportării care este un cont preexistent:
