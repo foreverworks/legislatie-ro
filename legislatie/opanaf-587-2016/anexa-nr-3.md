@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 3"
 path: []
-since: "2025-05-12"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/297190"
+since: "2026-01-23"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/306099"
 ---
 
 # Anexa nr. 3
@@ -124,9 +124,9 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 | 110. | Impozit suplimentar național | Legea nr. 431/2023 privind asigurarea unui nivel minim global de impozitare a grupurilor de întreprinderi multinaționale și a grupurilor naționale de mari dimensiuni |
 | 111. | Impozit pe veniturile din transferul dezmembrămintelor dreptului de proprietate sub condiție suspensivă reținut la sursă de către persoanele juridice sau alte entități care au obligația de a conduce evidență contabilă | art. 111 alin. (6^4)-(6^6) și art. 132 alin. (1) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
 | 112. | Impozit pe construcții | art. 499 alin. (1) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
+| 113. | Taxă logistică pentru gestionarea fluxurilor de bunuri extracomunitare | art. XXII din Legea nr. 239/2025 privind stabilirea unor măsuri de redresare și eficientizare a resurselor publice și pentru modificarea și completarea unor acte normative, cu modificările și completările ulterioare |
+| 114. | Accize pentru tutunuri pentru mestecat și tutunuri pentru uz nazal | art. 439 alin. (2) lit. g) și art. 446 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
 
 ## Note
 
-> (la 12-05-2025, Anexa nr. 3 a fost modificată de Punctul 1. , Articolul I din ORDINUL nr. 623 din 8 mai 2025, publicat în MONITORUL OFICIAL nr. 436 din 12 mai 2025 )
-
-> Conform alineatului (2) al articolului III din ORDINUL nr. 193 din 6 februarie 2025, publicat în MONITORUL OFICIAL nr. 114 din 7 februarie 2025, prin excepție de la alin. (1), pentru pozițiile 109 „Impozit suplimentar“ și 110 „Impozit suplimentar național“, prevederile prezentului ordin se aplică pentru obligațiile aferente exercițiilor financiare care încep de la data de 31 decembrie 2023, pentru care termenele de declarare se împlinesc începând cu anul 2026.
+> (la 23-01-2026, Anexa nr. 3 a fost completată de Punctul 2. , Articolul I din ORDINUL nr. 57 din 19 ianuarie 2026, publicat în MONITORUL OFICIAL nr. 55 din 23 ianuarie 2026 )
