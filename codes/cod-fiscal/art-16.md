@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "16"
 path: ["Titlul II","Capitolul I"]
-since: "2026-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/305351"
+since: "2026-01-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/306152"
 ---
 
 # Articolul 16 - Anul fiscal
@@ -46,6 +46,8 @@ b) contribuabilii care modifică anul fiscal potrivit lit. b), în termen de 15 
 > Conform literei b), Articolul LXXVIII, Capitolul IV din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la data de 1 ianuarie 2024 se abrogă prevederile referitoare la reportarea burselor private din cadrul art. II alin. (2) din Legea nr. 322/2021 pentru completarea Legii nr. 227/2015 privind Codul fiscal, publicată în Monitorul Oficial al României, Partea I, nr. 1245 din 30 decembrie 2021.
 
 > Conform alineatului (2) al articolului II din ORDONANȚA DE URGENȚĂ nr. 89 din 23 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1203 din 24 decembrie 2025, pentru contribuabilii care intră sub incidența prevederilor art. 16 alin. (5) din Legea nr. 227/2015, cu modificările și completările ulterioare, prevederile art. I pct. 1-3 se aplică începând cu anul fiscal modificat care începe în anul 2026.
+
+> Potrivit articolului V din ORDONANȚA nr. 6 din 30 ianuarie 2026, publicată în MONITORUL OFICIAL nr. 77 din 30 ianuarie 2026, pentru contribuabilii plătitori de impozit pe profit, cheltuielile care au intrat sub incidența art. 25^1 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, urmează regimul deductibilității stabilit de art. 25 din Legea nr. 227/2015, cu modificările și completările ulterioare, pentru determinarea rezultatului fiscal începând cu trimestrul I al anului 2026, respectiv pentru determinarea rezultatului fiscal al anului 2026 în cazul contribuabililor care aplică sistemul anual de declarare și plată a impozitului pe profit. Prevederile prezentului articol se aplică în mod corespunzător și în cazul contribuabililor care intră sub incidența art. 16 alin. (5) din Legea nr. 227/2015, cu modificările și completările ulterioare.
 
 > (la 01-01-2017, Articolul 16 din Capitolul I , Titlul II a fost completat de Punctul 3, Articolul I din ORDONANȚA DE URGENȚĂ nr. 84 din 16 noiembrie 2016, publicată în MONITORUL OFICIAL nr. 977 din 06 decembrie 2016 )
 

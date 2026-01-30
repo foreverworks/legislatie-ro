@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "25"
 path: ["Titlul II","Capitolul II"]
-since: "2025-08-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/298836"
+since: "2026-01-30"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/306152"
 ---
 
 # Articolul 25 - Cheltuieli
@@ -186,3 +186,5 @@ c) abrogată.
 > (la 01-01-2024, Articolul 25, Capitolul II, Titlul II a fost completat de Punctul 9., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > (la 01-01-2024, Alineatul (13), Articolul 25, Capitolul II, Titlul II a fost modificat de Punctul 10., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
+
+> Potrivit articolului V din ORDONANȚA nr. 6 din 30 ianuarie 2026, publicată în MONITORUL OFICIAL nr. 77 din 30 ianuarie 2026, pentru contribuabilii plătitori de impozit pe profit, cheltuielile care au intrat sub incidența art. 25^1 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, urmează regimul deductibilității stabilit de art. 25 din Legea nr. 227/2015, cu modificările și completările ulterioare, pentru determinarea rezultatului fiscal începând cu trimestrul I al anului 2026, respectiv pentru determinarea rezultatului fiscal al anului 2026 în cazul contribuabililor care aplică sistemul anual de declarare și plată a impozitului pe profit. Prevederile prezentului articol se aplică în mod corespunzător și în cazul contribuabililor care intră sub incidența art. 16 alin. (5) din Legea nr. 227/2015, cu modificările și completările ulterioare.
