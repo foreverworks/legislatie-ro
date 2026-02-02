@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2026-01-30"
-document_id: 306152
-source: "https://legislatie.just.ro/Public/DetaliiDocument/306152"
+consolidation: "2026-02-02"
+document_id: 306154
+source: "https://legislatie.just.ro/Public/DetaliiDocument/306154"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2026-01-30. Source: https://legislatie.just.ro/Public/DetaliiDocument/306152
+Legea nr. 227/2015, consolidated form in force from 2026-02-02. Source: https://legislatie.just.ro/Public/DetaliiDocument/306154
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -41,7 +41,7 @@ Legea nr. 227/2015, consolidated form in force from 2026-01-30. Source: https://
 - [Articolul 23 - Venituri neimpozabile](art-23.md)
 - [Articolul 24 - Regimul fiscal al dividendelor primite din statele membre ale Uniunii Europene](art-24.md)
 - [Articolul 25 - Cheltuieli](art-25.md)
-- [Articolul 25^1 - Regimul special pentru contribuabilii care înregistrează cheltuieli cu entități afiliate care nu sunt înființate/ constituite și nu au locul conducerii efective în România](art-25_1.md)
+- [Articolul 25^1](art-25_1.md)
 - [Articolul 26 - Provizioane/ajustări pentru depreciere și rezerve](art-26.md)
 - [Articolul 27](art-27.md)
 - [Articolul 28 - Amortizarea fiscală](art-28.md)
