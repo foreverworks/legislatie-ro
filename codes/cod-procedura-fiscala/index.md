@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2026-01-14"
-document_id: 305984
-source: "https://legislatie.just.ro/Public/DetaliiDocument/305984"
+consolidation: "2026-02-02"
+document_id: 306111
+source: "https://legislatie.just.ro/Public/DetaliiDocument/306111"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2026-01-14. Source: https://legislatie.just.ro/Public/DetaliiDocument/305984
+Legea nr. 207/2015, consolidated form in force from 2026-02-02. Source: https://legislatie.just.ro/Public/DetaliiDocument/306111
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
@@ -102,6 +102,7 @@ Legea nr. 207/2015, consolidated form in force from 2026-01-14. Source: https://
 - [Articolul 83 - Prevederi speciale privind înregistrarea fiscală a persoanelor nerezidente](art-83.md)
 - [Articolul 84 - Identificarea contribuabilului/plătitorului în relația cu organul fiscal local](art-84.md)
 - [Articolul 85 - Declararea filialelor și sediilor secundare](art-85.md)
+- [Articolul 85^1 - Prevederi speciale privind înregistrarea sediilor secundare ca plătitoare de salarii și de venituri asimilate salariilor potrivit Legii nr. 273/2006](art-85_1.md)
 - [Articolul 86 - Forma și conținutul declarației de înregistrare fiscală](art-86.md)
 - [Articolul 87 - Certificatul de înregistrare fiscală](art-87.md)
 - [Articolul 88 - Modificări ulterioare înregistrării fiscale](art-88.md)
@@ -367,6 +368,9 @@ Legea nr. 207/2015, consolidated form in force from 2026-01-14. Source: https://
 - [Articolul 291^4 - Domeniul de aplicare și condițiile schimbului automat obligatoriu de informații cu privire la aranjamentele transfrontaliere care fac obiectul raportării](art-291_4.md)
 - [Articolul 291^5 - Domeniul de aplicare și condițiile schimbului automat obligatoriu de informații raportate de Operatorii de platforme](art-291_5.md)
 - [Articolul 291^6 - Domeniul de aplicare și condițiile pentru schimbul automat obligatoriu de informații raportate de Furnizorii de Servicii de Criptoactive Raportori](art-291_6.md)
+- [Articolul 291^7 - Formatul pentru depunerea declarațiilor și schimbul de informații cu privire la Declarațiile informative privind impozitul suplimentar în temeiul art. 48 din Legea nr. 431/2023, cu modificările și completările ulterioare](art-291_7.md)
+- [Articolul 291^8 - Primul An fiscal de raportare și comunicarea de informații în temeiul art. 291^7](art-291_8.md)
+- [Articolul 291^9 - Colaborarea în ceea ce privește corecțiile, respectarea și aplicarea normelor în legătură cu Declarațiile informative privind impozitul suplimentar](art-291_9.md)
 - [Articolul 292 - Sfera de aplicare și condițiile schimbului spontan de informații](art-292.md)
 - [Articolul 293 - Termene pentru schimbul spontan de informații](art-293.md)
 - [Articolul 294 - Sfera de aplicare și condiții](art-294.md)
@@ -443,3 +447,4 @@ Legea nr. 207/2015, consolidated form in force from 2026-01-14. Source: https://
 - [Anexa nr. 4](anexa-nr-4.md)
 - [Anexa nr. 5](anexa-nr-5.md)
 - [Anexa nr. 6](anexa-nr-6.md)
+- [Anexa nr. 7](anexa-nr-7.md)
