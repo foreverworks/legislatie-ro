@@ -3,13 +3,13 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "170^1"
 path: ["Titlul VIII","Capitolul II","Secțiunea a 3-a"]
-since: "2024-04-30"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/282122"
+since: "2026-02-02"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/306834"
 ---
 
 # Titlul VIII, Capitolul II, Secțiunea a 3-a, punctul 170^1
 
-(1) În aplicarea art. 448^2 alin. (1) din Codul fiscal, pentru produsele prevăzute la art. 439 alin. (2) lit. a) din Codul fiscal, fabricate în antrepozite fiscale de producție din România, pentru care accizele nearmonizate au fost plătite în România și care ulterior sunt livrate intracomunitar, accizele virate la bugetul de stat pot fi restituite dacă livrarea este însoțită de documentul prevăzut în anexa nr. 46, care face parte integrantă din prezentele norme metodologice, și dacă se face dovada că produsele au fost recepționate în statul membru de destinație.
+(1) În aplicarea art. 448^2 alin. (1) din Codul fiscal, pentru produsele prevăzute la art. 439 alin. (2) lit. a) și g) din Codul fiscal, fabricate în antrepozite fiscale de producție din România, pentru care accizele nearmonizate au fost plătite în România și care ulterior sunt livrate intracomunitar, accizele virate la bugetul de stat pot fi restituite dacă livrarea este însoțită de documentul prevăzut în anexa nr. 46, care face parte integrantă din prezentele norme metodologice, și dacă se face dovada că produsele au fost recepționate în statul membru de destinație.
 (2) Antrepozitarul anunță în scris autoritatea vamală teritorială despre intenția de a expedia produsele accizabile într-un alt stat membru, cu cel puțin 2 zile lucrătoare înainte de expediere.
 (2^1) În cazul în care produsele accizabile sunt marcate cu timbre, autoritatea vamală teritorială desemnează un reprezentant care vizează procesul-verbal de dezlipire a marcajelor, ce cuprinde seria și numărul de identificare ale timbrelor dezlipite.
 (3) Documentul prevăzut la alin. (1) se întocmește de către antrepozitar în 3 exemplare și se utilizează după cum urmează:
@@ -29,7 +29,7 @@ d) procesul-verbal de dezlipire a marcajelor, prevăzut la alin. (2^1), în cazu
 
 ## Note
 
-> (la 01-01-2024, Alineatul (1), Punctul 170^1., Sectiunea a 3-a, Capitolul II, Titlul VIII a fost modificat de Punctul 8., Litera C., Articolul I din HOTĂRÂREA nr. 1.336 din 29 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1196 din 29 decembrie 2023 )
+> (la 02-02-2026, Alineatul (1) , Punctul 170^1. , Sectiunea a 3-a , Capitolul II , Titlul VIII a fost modificat de Punctul 4. , ARTICOLUL UNIC din HOTĂRÂREA nr. 39 din 30 ianuarie 2026, publicată în MONITORUL OFICIAL nr. 82 din 2 februarie 2026 )
 
 > (la 30-04-2024, Punctul 170^1. , Sectiunea a 3-a , Capitolul II , Titlul VIII a fost completat de Punctul 23. , Litera B. , ARTICOLUL UNIC din HOTĂRÂREA nr. 451 din 30 aprilie 2024, publicată în MONITORUL OFICIAL nr. 410 din 30 aprilie 2024 )
 

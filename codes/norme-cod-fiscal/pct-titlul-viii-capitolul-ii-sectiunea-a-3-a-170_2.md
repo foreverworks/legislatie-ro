@@ -3,13 +3,13 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "170^2"
 path: ["Titlul VIII","Capitolul II","Secțiunea a 3-a"]
-since: "2024-04-30"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/282122"
+since: "2026-02-02"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/306834"
 ---
 
 # Titlul VIII, Capitolul II, Secțiunea a 3-a, punctul 170^2
 
-(1) În aplicarea art. 448^2 alin. (1) din Codul fiscal, pentru produsele prevăzute la art. 439 alin. (2) lit. a) din Codul fiscal, fabricate în antrepozite fiscale de producție din România, care sunt exportate, accizele virate la bugetul de stat pot fi restituite dacă se face dovada că produsele accizabile au părăsit teritoriul Uniunii Europene.
+(1) În aplicarea art. 448^2 alin. (1) din Codul fiscal, pentru produsele prevăzute la art. 439 alin. (2) lit. a) și g) din Codul fiscal, fabricate în antrepozite fiscale de producție din România, care sunt exportate, accizele virate la bugetul de stat pot fi restituite dacă se face dovada că produsele accizabile au părăsit teritoriul Uniunii Europene.
 (2) Exportatorul anunță în scris autoritatea vamală teritorială despre intenția de a exporta produsele accizabile, cu cel puțin 2 zile lucrătoare înainte de expediere.
 (3) Documentul prevăzut la alin. (2) cuprinde următoarele informații: cantitățile de produse accizabile care fac obiectul exportului, data eliberării pentru consum, valoarea accizelor nearmonizate aferente produselor exportate și dovada care atestă că acestea au fost virate la bugetul de stat.
 (3^1) În cazul în care produsele accizabile sunt marcate cu timbre, autoritatea vamală teritorială desemnează un reprezentant care vizează procesul-verbal de dezlipire a marcajelor, ce cuprinde seria și numărul de identificare ale timbrelor dezlipite.
@@ -25,7 +25,7 @@ c) procesul-verbal de dezlipire a marcajelor, prevăzut la alin. (3^1), în cazu
 
 ## Note
 
-> (la 01-01-2024, Alineatul (1), Punctul 170^2., Sectiunea a 3-a, Capitolul II, Titlul VIII a fost modificat de Punctul 9., Litera C., Articolul I din HOTĂRÂREA nr. 1.336 din 29 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1196 din 29 decembrie 2023 )
+> (la 02-02-2026, Alineatul (1) , Punctul 170^2. , Sectiunea a 3-a , Capitolul II , Titlul VIII a fost modificat de Punctul 5. , ARTICOLUL UNIC din HOTĂRÂREA nr. 39 din 30 ianuarie 2026, publicată în MONITORUL OFICIAL nr. 82 din 2 februarie 2026 )
 
 > (la 30-04-2024, Punctul 170^2. , Sectiunea a 3-a , Capitolul II , Titlul VIII a fost completat de Punctul 26. , Litera B. , ARTICOLUL UNIC din HOTĂRÂREA nr. 451 din 30 aprilie 2024, publicată în MONITORUL OFICIAL nr. 410 din 30 aprilie 2024 )
 
