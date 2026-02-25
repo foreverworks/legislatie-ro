@@ -3,14 +3,14 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "11"
 path: ["Titlul I","Capitolul II"]
-since: "2022-02-03"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/250749"
+since: "2026-02-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/307012"
 ---
 
 # Articolul 11 - Secretul fiscal
 
 (1) Personalul din cadrul organului fiscal este obligat să păstreze secretul asupra informațiilor de care a luat cunoștință ca urmare a exercitării atribuțiilor de serviciu.
-(2) În categoria informațiilor de natura celor considerate a fi secret fiscal intră datele referitoare la contribuabil/plătitor, cum ar fi: datele de identificare, natura și cuantumul obligațiilor fiscale, natura, sursa și cuantumul veniturilor, natura, sursa și valoarea bunurilor, plăți, conturi, rulaje, transferuri de numerar, solduri, încasări, deduceri, credite, datorii, valoarea patrimoniului net sau orice fel de informații obținute din declarații ori documente prezentate de către contribuabil/plătitor sau terți.
+(2) În categoria informațiilor de natura celor considerate a fi secret fiscal intră datele referitoare la contribuabil/plătitor, cum ar fi: plăți, conturi, rulaje, transferuri de numerar, solduri, încasări, deduceri, credite, datorii, valoarea patrimoniului net sau orice fel de informații obținute din declarații ori documente prezentate de către contribuabil/plătitor sau terți.
 (3) Organul fiscal poate transmite informațiile pe care le deține:
 a) autorităților și instituțiilor publice în scopul îndeplinirii obligațiilor prevăzute de lege;
 a^1) instituțiilor de interes public definite potrivit actelor normative de organizare și funcționare, care sunt învestite să îndeplinească un serviciu de interes public, în scopul îndeplinirii obligațiilor prevăzute de lege;
@@ -32,6 +32,8 @@ b) ori de câte ori, prin acte administrative sau prin hotărâri judecătoreșt
 (10) Prelucrarea datelor cu caracter personal de către organele fiscale centrale și locale se realizează cu respectarea prevederilor Regulamentului (UE) 2016/679 al Parlamentului European și al Consiliului din 27 aprilie 2016 privind protecția persoanelor fizice în ceea ce privește prelucrarea datelor cu caracter personal și privind libera circulație a acestor date și de abrogare a Directivei 95/46/CE (Regulamentul general privind protecția datelor), cu modificările ulterioare, în scopul exercitării atribuțiilor de administrare a creanțelor fiscale.
 
 ## Note
+
+> (la 25-02-2026, Alineatul (2) , Articolul 11 , Capitolul II , Titlul I a fost modificat de Punctul 1. , Articolul VI din ORDONANȚA DE URGENȚĂ nr. 7 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 146 din 25 februarie 2026 )
 
 > (la 03-02-2022, Litera a) din Alineatul (3) , Articolul 11 , Capitolul II , Titlul I a fost modificată de Punctul 1, Articolul I din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022 )
 

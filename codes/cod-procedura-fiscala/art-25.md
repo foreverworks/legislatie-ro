@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "25"
 path: ["Titlul II","Capitolul II"]
-since: "2025-12-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/304520"
+since: "2026-02-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/307012"
 ---
 
 # Articolul 25 - Răspunderea solidară
@@ -35,6 +35,10 @@ b) control indirect - activitatea prin care o persoană exercită controlul prin
 > (la 03-02-2020, Litera b) din Alineatul (1) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Punctul 1, Articolul I din ORDONANȚA nr. 5 din 28 ianuarie 2020, publicată în MONITORUL OFICIAL nr. 68 din 31 ianuarie 2020 )
 
 > (la 03-09-2017, Alineatul (1) din Articolul 25 , Capitolul II , Titlul II a fost completat de Punctul 5, Articolul I din ORDONANȚA nr. 30 din 30 august 2017, publicată în MONITORUL OFICIAL nr. 708 din 31 august 2017 )
+
+> Decizie de respingere: HP nr. 26/2026, publicată în Monitorul Oficial nr. 201 din 16 martie 2026.
+
+> Decizie de respingere: HP nr. 26/2026, publicată în Monitorul Oficial nr. 201 din 16 martie 2026.
 
 > (la 03-09-2017, Articolul 25 din Capitolul II , Titlul II a fost completat de Punctul 6, Articolul I din ORDONANȚA nr. 30 din 30 august 2017, publicată în MONITORUL OFICIAL nr. 708 din 31 august 2017 )
 
