@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "53"
 path: ["Titlul III"]
-since: "2023-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/262796"
+since: "2026-02-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/306994"
 ---
 
 # Articolul 53 - Baza impozabilă
@@ -15,7 +15,7 @@ b) veniturile aferente costurilor serviciilor în curs de execuție;
 c) veniturile din producția de imobilizări corporale și necorporale;
 d) veniturile din subvenții;
 e) veniturile din provizioane, ajustări pentru depreciere sau pentru pierdere de valoare, care au fost cheltuieli nedeductibile la calculul profitului impozabil sau au fost constituite în perioada în care persoana juridică română era supusă impozitului pe veniturile microîntreprinderilor;
-e^1) veniturile din ajustări pentru pierderi așteptate aferente activelor financiare constituite de persoanele juridice române care desfășoară activități în domeniul bancar, în domeniile asigurărilor și reasigurărilor, al pieței de capital, care au fost cheltuieli nedeductibile la calculul profitului impozabil sau au fost constituite în perioada în care persoana juridică română era supusă impozitului pe veniturile microîntreprinderilor.
+e^1) abrogată;
 f) veniturile rezultate din restituirea sau anularea unor dobânzi și/sau penalități de întârziere, care au fost cheltuieli nedeductibile la calculul profitului impozabil;
 g) veniturile realizate din despăgubiri, de la societățile de asigurare/reasigurare, pentru pagubele produse bunurilor de natura stocurilor sau a activelor corporale proprii;
 h) veniturile din diferențe de curs valutar;
@@ -26,6 +26,7 @@ l) despăgubirile primite în baza hotărârilor Curții Europene a Drepturilor 
 m) veniturile obținute dintr-un stat străin cu care România are încheiată convenție de evitare a dublei impuneri, dacă acestea au fost impozitate în statul străin.
 n) dividendele primite de la o persoană juridică română.
 o) dividendele primite de la o filială a microîntreprinderii, persoană juridică situată într-un alt stat membru al Uniunii Europene, în măsura în care atât microîntreprinderea, cât și filiala îndeplinesc condițiile prevăzute la art. 24; dispozițiile prezentei litere prevalează față de cele ale lit. m).
+p) veniturile reprezentând bonificația acordată de către organul fiscal;
 (2) Pentru determinarea impozitului pe veniturile microîntreprinderilor, la baza impozabilă determinată potrivit alin. (1) se adaugă următoarele:
 a) valoarea reducerilor comerciale primite ulterior facturării, înregistrate în contul "609", potrivit reglementărilor contabile aplicabile;
 b) în trimestrul IV sau în ultimul trimestru al perioadei impozabile, în cazul contribuabililor care își încetează existența, diferența favorabilă dintre veniturile din diferențe de curs valutar/veniturile financiare aferente creanțelor și datoriilor cu decontare în funcție de cursul unei valute, rezultate din evaluarea sau decontarea acestora, și cheltuielile din diferențe de curs valutar/cheltuielile financiare aferente, înregistrate cumulat de la începutul anului; în cazul microîntreprinderilor care devin plătitoare de impozit pe profit, potrivit art. 52, această diferență reprezintă elemente similare veniturilor în primul trimestru pentru care datorează impozit pe profit; în cazul microîntreprinderilor care devin plătitoare de impozit pe profit, potrivit art. 52, în primul trimestru al anului fiscal, diferența respectivă nu reprezintă elemente similare veniturilor în acest prim trimestru;
@@ -37,11 +38,13 @@ d) rezervele reprezentând facilități fiscale, constituite în perioada în ca
 
 > (la 01-10-2017, Litera e) din Alineatul (1) , Articolul 53 , Titlul III a fost modificată de Punctul 5, Articolul I din LEGEA nr. 177 din 18 iulie 2017, publicată în MONITORUL OFICIAL nr. 584 din 21 iulie 2017 )
 
-> (la 20-01-2019, Alineatul (1) din Articolul 53 , Titlul III a fost completat de Punctul 4^1, Punctul 2, Articolul I din LEGEA nr. 30 din 10 ianuarie 2019, publicată în MONITORUL OFICIAL nr. 44 din 17 ianuarie 2019 )
+> (la 25-02-2026, Litera e^1) , Alineatul (1) , Articolul 53 , Titlul III a fost abrogată de Punctul 22. , Articolul 6 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026 )
 
 > (la 24-12-2020, Alineatul (1) din Articolul 53 , Titlul III a fost completat de Punctul 23, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
 > (la 01-01-2023, Alineatul (1) din Articolul 53 , Titlul III a fost completat de Punctul 16, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
+
+> (la 25-02-2026, Alineatul (1) , Articolul 53 , Titlul III a fost completat de Punctul 23. , Articolul 6 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026 )
 
 > (la 01-01-2023, Litera b) din Alineatul (2) , Articolul 53 , Titlul III a fost modificată de Punctul 17, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 

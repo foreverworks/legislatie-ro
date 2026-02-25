@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2026-02-02"
-document_id: 306154
-source: "https://legislatie.just.ro/Public/DetaliiDocument/306154"
+consolidation: "2026-02-25"
+document_id: 306994
+source: "https://legislatie.just.ro/Public/DetaliiDocument/306994"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2026-02-02. Source: https://legislatie.just.ro/Public/DetaliiDocument/306154
+Legea nr. 227/2015, consolidated form in force from 2026-02-25. Source: https://legislatie.just.ro/Public/DetaliiDocument/306994
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -35,6 +35,7 @@ Legea nr. 227/2015, consolidated form in force from 2026-02-02. Source: https://
 - [Articolul 18^3](art-18_3.md)
 - [Articolul 19 - Reguli generale](art-19.md)
 - [Articolul 20 - Deduceri pentru cheltuielile de cercetare-dezvoltare](art-20.md)
+- [Articolul 20^1 - Credit fiscal pentru cheltuielile de cercetare-dezvoltare](art-20_1.md)
 - [Articolul 21 - Reguli fiscale pentru contribuabilii care aplică reglementările contabile conforme cu Standardele internaționale de raportare financiară](art-21.md)
 - [Articolul 22 - Scutirea de impozit a profitului reinvestit](art-22.md)
 - [Articolul 22^1 - Scutirea de impozit pe profit a contribuabililor care desfășoară exclusiv activitate de inovare, cercetare-dezvoltare](art-22_1.md)

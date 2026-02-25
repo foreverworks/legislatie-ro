@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "78"
 path: ["Titlul IV","Capitolul III"]
-since: "2026-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/305351"
+since: "2026-02-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/306994"
 ---
 
 # Articolul 78 - Determinarea impozitului pe veniturile din salarii și asimilate salariilor
@@ -35,6 +35,13 @@ b) plătitorilor de venituri rezidenți fiscali români, când avantajele în ba
 
 > (la 24-12-2020, Litera (ii) din Alineatul (2) , Articolul 78 , Capitolul III , Titlul IV a fost modificată de Punctul 42, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
+> Începând cu data de 01-03-2026, potrivit pct. 32 al art. 6 coroborat cu alin. (1) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, la articolul 78 alineatul (2) litera a), punctul (iii) se modifică și va avea următorul cuprins:
+> (iii) contribuțiile la fondurile de pensii facultative potrivit Legii nr. 204/2006, cu modificările și completările ulterioare, și cele reprezentând contribuții la scheme de pensii facultative, calificate astfel în conformitate cu legislația privind pensiile facultative de către Autoritatea de Supraveghere Financiară, administrate de către entități autorizate stabilite în state membre ale Uniunii Europene sau aparținând Spațiului Economic European, ori de către entități autorizate într-un stat aderent la codurile de liberalizare ale Organizației pentru Cooperare și Dezvoltare Economică, suportate de angajați, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro;
+
+> Începând cu data de 01-03-2026, potrivit pct. 33 al art. 6 coroborat cu alin. (1) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, la articolul 78 alineatul (2) litera a), după punctul (iii) se introduc două noi puncte, pct. (iii^1) și (iii^2), cu următorul cuprins:
+> (iii^1) contribuțiile la fondurile de pensii ocupaționale potrivit Legii nr. 1/2020, cu modificările și completările ulterioare și cele reprezentând contribuții la scheme de pensii ocupaționale, calificate astfel în conformitate cu legislația privind pensiile ocupaționale de către Autoritatea de Supraveghere Financiară, administrate de către entități autorizate stabilite în state membre ale Uniunii Europene sau aparținând Spațiului Economic European ori de către entități autorizate într-un stat aderent la codurile de liberalizare ale Organizației pentru Cooperare și Dezvoltare Economică, suportate de angajați, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro;
+> (iii^2) contribuțiile la produsele paneuropene de pensii personale potrivit Regulamentului (UE) 2019/1.238 al Parlamentului European și al Consiliului din 20 iunie 2019, suportate de angajați, astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro;
+
 > (la 01-01-2023, Punctul (iv) din Litera a), Alineatul (2), Articolul 78, Capitolul III , Titlul IV a fost modificat de Punctul 41, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
 > Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 41 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
@@ -42,6 +49,13 @@ b) plătitorilor de venituri rezidenți fiscali români, când avantajele în ba
 > (la 01-01-2024, Litera (v), Alineatul (2), Articolul 78, Capitolul III, Titlul IV a fost modificată de Punctul 60., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > Potrivit alin. (2) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 60 al art. LIII se aplică începând cu veniturile aferente lunii ianuarie 2024.
+
+> Începând cu data de 01-03-2026, potrivit pct. 34 al art. 6 coroborat cu alin. (1) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, la articolul 78 alineatul (2) litera a), după punctul (v) se introduce un nou punct, pct. (vi), cu următorul cuprins:
+> (vi) sumele suportate de angajați pentru dobândirea de acțiuni, obligațiuni și/sau titluri de participare emise de organisme de plasament colectiv în valori mobiliare tranzacționabile (Exchange Traded Fund - ETF) definite potrivit legislației în materie, prin intermediul entităților prevăzute la art. 96^1 alin. (1), astfel încât la nivelul anului să nu se depășească echivalentul în lei al sumei de 400 euro, fără a include costurile aferente tranzacției.
+> Sumele se deduc din veniturile lunii în care s-a efectuat decontarea tranzacției, pe baza documentelor justificative emise de către entitățile prevăzute la art. 96^1 alin. (1), indiferent de numărul acestora.
+> Documentul justificativ cuprinde cel puțin următoarele elemente: datele de identificare ale persoanei fizice, data decontării tranzacției, acțiunile, obligațiunile și/sau titlurile de participare emise de organisme de plasament colectiv în valori mobiliare tranzacționabile (Exchange Traded Fund - ETF), definite potrivit legislației în materie, dobândite și valoarea acestora, precum și faptul că emitentul documentului justificativ este entitate prevăzută la art. 96^1 alin. (1).
+> Pentru verificarea încadrării în plafonul anual, cursul de schimb utilizat pentru determinarea echivalentului în euro este cursul leu/euro comunicat de Banca Națională a României, în vigoare în ultima zi a lunii pentru care se plătesc drepturile salariale.
+> În cazul unui angajat care se mută în cursul anului la un alt angajator unde obține venituri din salarii la funcția de bază, verificarea încadrării în plafonul anual a sumelor, suportate de angajați, pentru dobândirea de acțiuni, obligațiuni și/sau titluri de participare emise de organisme de plasament colectiv în valori mobiliare tranzacționabile (Exchange Traded Fund - ETF) definite potrivit legislației în materie, prin intermediul entităților prevăzute la art. 96^1 alin. (1), pentru care se acordă deducerea, se efectuează în baza documentelor justificative eliberate de către angajatorul anterior prin care se atestă nivelul deducerilor acordate până la momentul mutării.
 
 > (la 01-01-2018, Litera b) din Alineatul (2) , Articolul 78 , Capitolul III , Titlul IV a fost modificată de Punctul 23, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
 

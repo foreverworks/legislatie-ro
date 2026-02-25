@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "76"
 path: ["Titlul IV","Capitolul III"]
-since: "2025-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/292576"
+since: "2026-02-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/306994"
 ---
 
 # Articolul 76 - Definirea veniturilor din salarii și asimilate salariilor
@@ -221,6 +221,12 @@ j) diferența favorabilă dintre dobânda preferențială stabilită prin negoci
 
 > Conform alineatului (2) al art. VII din LEGEA nr. 296 din 26 octombrie 2023, publicată în MONITORUL OFICIAL nr. 977 din 27 octombrie 2023, prevederile pct. 12 ale art. III se aplică începând cu veniturile aferente lunii ianuarie 2024.
 
+> Începând cu data de 01-03-2026, potrivit pct. 29 al art. 6 coroborat cu alin. (1) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, la articolul 76 alineatul (4^1), litera e) se modifică și va avea următorul cuprins:
+> e) contribuțiile la un fond de pensii facultative potrivit Legii nr. 204/2006, cu modificările și completările ulterioare, și cele reprezentând contribuții la scheme de pensii facultative, calificate astfel în conformitate cu legislația privind pensiile facultative de către Autoritatea de Supraveghere Financiară, administrate de către entități autorizate stabilite în state membre ale Uniunii Europene sau aparținând Spațiului Economic European ori de către entități autorizate într-un stat aderent la codurile de liberalizare ale Organizației pentru Cooperare și Dezvoltare Economică, suportate de angajator pentru angajații proprii, în limita a 400 euro anual pentru fiecare persoană;
+
+> Începând cu data de 01-03-2026, potrivit pct. 30 al art. 6 coroborat cu alin. (1) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, la articolul 76 alineatul (4^1), după litera e) se introduce o nouă literă, lit. e^1), cu următorul cuprins:
+> e^1) contribuțiile la un fond de pensii ocupațional potrivit Legii nr. 1/2020, cu modificările și completările ulterioare, și cele reprezentând contribuții la scheme de pensii ocupaționale, calificate astfel în conformitate cu legislația privind pensiile ocupaționale de către Autoritatea de Supraveghere Financiară, administrate de către entități autorizate stabilite în state membre ale Uniunii Europene sau aparținând Spațiului Economic European ori de către entități autorizate într-un stat aderent la codurile de liberalizare ale Organizației pentru Cooperare și Dezvoltare Economică, suportate de angajator pentru angajații proprii, în limita a 400 euro anual pentru fiecare persoană;
+
 > (la 01-01-2024, Litera g), Alineatul (4^1), Articolul 76, Capitolul III, Titlul IV a fost abrogată de Punctul 55., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > Potrivit alin. (2) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 55 al art. LIII se aplică începând cu veniturile aferente lunii ianuarie 2024.
@@ -261,6 +267,9 @@ j) diferența favorabilă dintre dobânda preferențială stabilită prin negoci
 > (la 01-01-2024, Articolul 76, Capitolul III, Titlul IV a fost completat de Punctul 59., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > (la 01-01-2024, Articolul 76, Capitolul III, Titlul IV a fost completat de Punctul 59., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
+
+> Începând cu data de 01-03-2026, potrivit pct. 31 al art. 6 coroborat cu alin. (1) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, la articolul 76, alineatul (9) se modifică și va avea următorul cuprins:
+> (9) Sumele reprezentând contribuțiile la un fond de pensii facultative, după caz, contribuții la un fond de pensii ocupaționale suportate de angajator pentru angajații proprii, în condițiile alin. (4^1) lit. e) și e^1), se consideră venituri aferente lunilor corespunzătoare celor pentru care s-a efectuat plata, pe baza documentelor justificative.
 
 > (la 01-01-2024, Articolul 76, Capitolul III, Titlul IV a fost completat de Punctul 59., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 

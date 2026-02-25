@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "68"
 path: ["Titlul IV","Capitolul II"]
-since: "2026-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/305351"
+since: "2026-02-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/306994"
 ---
 
 # Articolul 68 - Reguli generale de stabilire a venitului net anual din activități independente, determinat în sistem real, pe baza datelor din contabilitate
@@ -112,6 +112,13 @@ c) în venitul brut al activității care urmează să se transforme/schimbe se 
 
 > Potrivit alin. (3) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 46 al art. LIII se aplică începând cu veniturile aferente anului 2024.
 
+> Începând cu data de 01-03-2026, potrivit pct. 26 al art. 6 coroborat cu alin. (1) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, la articolul 68 alineatul (5), litera g) se modifică și va avea următorul cuprins:
+> g) contribuțiile la fonduri de pensii facultative potrivit Legii nr. 204/2006 privind pensiile facultative, cu modificările și completările ulterioare, și cele reprezentând contribuții la schemele de pensii facultative, calificate astfel în conformitate cu legislația privind pensiile facultative de către Autoritatea de Supraveghere Financiară, administrate de către entități autorizate, stabilite în state membre ale Uniunii Europene sau aparținând Spațiului Economic European ori de către entități autorizate într-un stat aderent la codurile de liberalizare ale Organizației pentru Cooperare și Dezvoltare Economică, plătite în scopul personal al contribuabilului, indiferent dacă activitatea se desfășoară individual sau într-o formă de asociere, în limita echivalentului în lei a 400 euro anual pentru fiecare persoană;
+
+> Începând cu data de 01-03-2026, potrivit pct. 27 al art. 6 coroborat cu alin. (1) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, la articolul 68 alineatul (5), după litera g) se introduc două noi litere, lit. g^1) și g^2), cu următorul cuprins:
+> g^1) contribuțiile la fonduri de pensii ocupaționale potrivit Legii nr. 1/2020 privind pensiile ocupaționale, cu modificările și completările ulterioare, și cele reprezentând contribuții la schemele de pensii ocupaționale, calificate astfel în conformitate cu legislația privind pensiile ocupaționale de către Autoritatea de Supraveghere Financiară, administrate de către entități autorizate, stabilite în state membre ale Uniunii Europene sau aparținând Spațiului Economic European ori de către entități autorizate într-un stat aderent la codurile de liberalizare ale Organizației pentru Cooperare și Dezvoltare Economică, plătite în scopul personal al contribuabilului, indiferent dacă activitatea se desfășoară individual sau într-o formă de asociere, în limita echivalentului în lei a 400 euro anual pentru fiecare persoană;
+> g^2) contribuțiile la produsele paneuropene de pensii personale potrivit Regulamentului (UE) 2019/1.238 al Parlamentului European și al Consiliului din 20 iunie 2019, plătite în scopul personal al contribuabilului, indiferent dacă activitatea se desfășoară individual sau într-o formă de asociere, în limita echivalentului în lei a 400 euro anual pentru fiecare persoană.
+
 > (la 26-03-2018, Litera h) din Alineatul (5) , Articolul 68 , Capitolul II , Titlul IV a fost modificată de Punctul 3, Articolul I din LEGEA nr. 72 din 22 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
 
 > (la 01-01-2018, Litera k) din Alineatul (5) , Articolul 68 , Capitolul II , Titlul IV a fost modificată de Punctul 17, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
@@ -121,6 +128,9 @@ c) în venitul brut al activității care urmează să se transforme/schimbe se 
 > (la 01-01-2024, Litera r), Alineatul (5), Articolul 68, Capitolul II, Titlul IV a fost modificată de Punctul 46., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > Potrivit alin. (3) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 46 al art. LIII se aplică începând cu veniturile aferente anului 2024.
+
+> Începând cu data de 01-03-2026, potrivit pct. 28 al art. 6 coroborat cu alin. (1) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, la articolul 68 alineatul (5), după litera r) se introduce o nouă literă, lit. s), cu următorul cuprins:
+> s) sumele plătite în scopul personal al contribuabilului, pentru dobândirea de acțiuni, obligațiuni și/sau titluri de participare emise de organisme de plasament colectiv în valori mobiliare tranzacționabile (Exchange Traded Fund - ETF) definite potrivit legislației în materie, prin intermediul entităților prevăzute la art. 96^1 alin. (1), indiferent dacă activitatea se desfășoară individual sau într-o formă de asociere, în limita echivalentului în lei a 400 euro anual pentru fiecare persoană, fără a include costurile aferente tranzacției. Deducerea sumelor se realizează pe baza documentelor justificative emise de către entitățile prevăzute la art. 96^1 alin. (1), indiferent de numărul acestora. Documentul justificativ cuprinde cel puțin următoarele elemente: datele de identificare ale persoanei fizice, data decontării tranzacției, acțiunile, obligațiunile și/sau titlurile de participare emise de organisme de plasament colectiv în valori mobiliare tranzacționabile (Exchange Traded Fund - ETF), definite potrivit legislației în materie, dobândite și valoarea acestora, precum și faptul că emitentul documentului justificativ este entitate prevăzută la art. 96^1 alin. (1).
 
 > (la 01-01-2024, Alineatul (6), Articolul 68, Capitolul II, Titlul IV a fost modificat de Punctul 47., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 

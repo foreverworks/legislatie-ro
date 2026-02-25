@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "28"
 path: ["Titlul II","Capitolul II"]
-since: "2024-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
+since: "2026-02-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/306994"
 ---
 
 # Articolul 28 - Amortizarea fiscală
@@ -12,7 +12,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
 (1) Cheltuielile aferente achiziționării, producerii, construirii mijloacelor fixe amortizabile, precum și investițiile efectuate la acestea se recuperează din punct de vedere fiscal prin deducerea amortizării potrivit prevederilor prezentului articol.
 (2) Mijlocul fix amortizabil este orice imobilizare corporală care îndeplinește cumulativ următoarele condiții:
 a) este deținut și utilizat în producția, livrarea de bunuri sau în prestarea de servicii, pentru a fi închiriat terților sau în scopuri administrative;
-b) are o valoare fiscală egală sau mai mare decât limita stabilită prin hotărâre a Guvernului, la data intrării în patrimoniul contribuabilului;
+b) la data intrării în patrimoniul contribuabilului, are o valoare fiscală egală sau mai mare decât suma de 5.000 lei; această limită se actualizată anual, în funcție de indicele de inflație, prin hotărâre a Guvernului;
 c) are o durată normală de utilizare mai mare de un an.
 (3) Sunt, de asemenea, considerate mijloace fixe amortizabile:
 a) investițiile efectuate la mijloacele fixe care fac obiectul unor contracte de închiriere, concesiune, locație de gestiune, asociere în participațiune și altele asemenea;
@@ -45,6 +45,13 @@ c) 2,5, dacă durata normală de utilizare a mijlocului fix amortizabil este mai
 (8) În cazul metodei de amortizare accelerată, amortizarea se calculează după cum urmează:
 a) pentru primul an de utilizare, amortizarea nu poate depăși 50% din valoarea fiscală de la data intrării în patrimoniul contribuabilului a mijlocului fix;
 b) pentru următorii ani de utilizare, amortizarea se calculează prin raportarea valorii rămase de amortizare a mijlocului fix la durata normală de utilizare rămasă a acestuia.
+(8^1) Prin excepție de la prevederile alin. (5) și (8), pentru activele noi, achiziționate/produse și puse în funcțiune, în perioada cuprinsă între 1 ianuarie 2026-31 decembrie 2026 inclusiv, respectiv în anul fiscal modificat care începe în anul 2026, după caz, din subgrupa 2.1 - Echipamente tehnologice, respectiv mașini, unelte și instalații de lucru și/sau subgrupa 2.4 - «Animale și plantații» se poate aplica o metodă de amortizare superaccelerată potrivit căreia amortizarea se calculează după cum urmează:
+a) pentru primul an de utilizare, amortizarea nu poate depăși 65% din valoarea fiscală de la data intrării în patrimoniul contribuabilului a activului;
+b) pentru următorii ani de utilizare, amortizarea se calculează prin raportarea valorii rămase de amortizare a activului la durata normală de utilizare rămasă a acestuia.
+(8^2) În cazul imobilizărilor în curs de execuție ocazionate de achiziția/producția de active prevăzute la alin. (8^1), începute până la data de 31 decembrie 2025 inclusiv/până în ultima zi a anului fiscal modificat care se încheie în anul 2026 inclusiv, prevederile alin. (8^1) se aplică doar pentru valoarea imobilizărilor în curs de execuție ocazionate de achiziția/producția activelor puse în funcțiune în perioada cuprinsă între 1 ianuarie 2026-31 decembrie 2026 inclusiv, respectiv în anul fiscal modificat care începe în anul 2026.
+(8^3) În cazul contribuabililor prevăzuți la art. 16 alin. (5) se aplică următoarele reguli:
+a) în cazul contribuabililor care optează pentru modificarea anului calendaristic și primul an fiscal modificat începe în anul 2026, prevederile alin. (8^1) se aplică pentru activele noi, achiziționate/produse și puse în funcțiune, în perioada corespunzătoare anului modificat care începe în anul 2026 care nu cuprinde perioada din anul calendaristic cuprinsă între 1 ianuarie și ziua anterioară primei zile a anului fiscal modificat, iar prevederile alin. (8^2) se aplică în mod corespunzător celor referitoare la anul fiscal modificat, pentru investițiile în curs începute până în ziua anterioară primei zile a anului fiscal modificat pentru care contribuabilul a optat, și care începe în anul 2026, inclusiv, și puse în funcțiune în perioada cuprinsă între prima și ultima zi a anului fiscal modificat pentru care contribuabilul a optat și care începe în anul 2026;
+b) în cazul contribuabililor care optează ca anul fiscal modificat să redevină an fiscal calendaristic și ultimul an fiscal modificat se încheie în anul 2026, prevederile alin. (8^1) se aplică pentru activele noi, achiziționate/produse și puse în funcțiune, în perioada 1 ianuarie-31 decembrie 2026 inclusiv, iar prevederile alin. (8^2) se aplică în mod corespunzător celor referitoare la anul fiscal calendaristic, pentru investițiile în curs începute până la data de 31 decembrie 2025 inclusiv și puse în funcțiune în perioada 1 ianuarie-31 decembrie 2026 inclusiv.
 (9) Cheltuielile aferente achiziționării de brevete, drepturi de autor, licențe, mărci de comerț sau fabrică, drepturi de explorare a resurselor naturale și alte imobilizări necorporale recunoscute din punct de vedere contabil, cu excepția cheltuielilor de constituire, a fondului comercial, a imobilizărilor necorporale cu durată de viață utilă nedeterminată, încadrate astfel potrivit reglementărilor contabile aplicabile, precum și cheltuielile de dezvoltare care din punct de vedere contabil reprezintă imobilizări necorporale se recuperează prin intermediul deducerilor de amortizare liniară pe perioada contractului sau pe durata de utilizare, după caz. Cheltuielile aferente achiziționării sau producerii programelor informatice se recuperează prin intermediul deducerilor de amortizare liniară sau degresivă pe o perioadă de 3 ani. Pentru brevetele de invenție se poate utiliza și metoda de amortizare degresivă sau accelerată. Cheltuielile aferente achiziționării contractelor de clienți, recunoscute ca imobilizări necorporale potrivit reglementărilor contabile aplicabile, se amortizează pe durata acestor contracte.
 (10) Cheltuielile ulterioare recunoscute în valoarea contabilă a unei imobilizări necorporale, potrivit reglementărilor contabile aplicabile, se recuperează prin intermediul deducerilor de amortizare liniară pe perioada din contract/durata de utilizare rămasă. În cazul în care cheltuielile ulterioare sunt recunoscute în valoarea contabilă a unei imobilizări necorporale după expirarea duratei de utilizare, amortizarea fiscală se determină pe baza duratei normale de utilizare stabilite de către o comisie tehnică internă sau un expert tehnic independent.
 (11) În cazul în care cheltuielile de constituire sunt înregistrate ca imobilizări necorporale, potrivit reglementărilor contabile aplicabile, acestea se recuperează prin intermediul cheltuielilor cu amortizarea pe o perioadă de maximum 5 ani.
@@ -85,13 +92,33 @@ Intră sub incidența acestor prevederi și sondele de explorare abandonate, pot
 (22) Cheltuielile aferente achiziționării sau producerii de containere sau ambalaje, care circulă între contribuabil și clienți, se recuperează prin deduceri de amortizare, prin metoda liniară, pe durata normală de utilizare stabilită de contribuabilul care își menține dreptul de proprietate asupra containerelor sau a ambalajelor.
 (23) Ministerul Finanțelor Publice elaborează normele privind clasificația și duratele normale de funcționare a mijloacelor fixe.
 (24) Pentru titularii de acorduri petroliere și subcontractanții acestora, care desfășoară operațiuni petroliere în perimetre marine ce includ zone cu adâncime de apă de peste 100 m, se calculează amortizarea imobilizărilor corporale și necorporale aferente operațiunilor petroliere, a căror durată de folosire este limitată de durata rezervelor, pe unitatea de produs, cu un grad de utilizare de 100%, în funcție de rezerva exploatabilă de substanță minerală utilă, pe durata acordului petrolier. Cheltuielile aferente investițiilor în curs, imobilizărilor corporale și necorporale efectuate pentru operațiunile petroliere vor fi reflectate în contabilitate atât în lei, cât și în euro; aceste cheltuieli, înregistrate în contabilitate în lei, vor fi reevaluate la sfârșitul fiecărui exercițiu financiar pe baza valorilor înregistrate în contabilitate în euro, la cursul de schimb euro/leu comunicat de Banca Națională a României pentru ultima zi a fiecărui exercițiu financiar.
-(25) Prevederile Legii nr. 15/1994 privind amortizarea capitalului imobilizat în active corporale și necorporale, republicată, cu modificările și completările ulterioare, nu se aplică la calculul rezultatului fiscal, cu excepția prevederilor art. 3 alin. 2 lit. a) și ale art. 8 din aceeași lege.
+(25) Prevederile Legii nr. 15/1994 privind amortizarea capitalului imobilizat în active corporale și necorporale, republicată, cu modificările și completările ulterioare, nu se aplică la calculul rezultatului fiscal, cu excepția prevederilor art. 8 din aceeași lege.
 (26) În cazul contribuabililor care aplică reglementările contabile conforme cu Standardele internaționale de raportare financiară, pentru activele imobilizate deținute pentru activitatea proprie, transferate în categoria activelor imobilizate deținute în vederea vânzării și reclasificate în categoria activelor imobilizate deținute pentru activitatea proprie, valoarea fiscală rămasă neamortizată este valoarea fiscală dinaintea reclasificării ca active imobilizate deținute în vederea vânzării. Durata de amortizare este durata normală de utilizare rămasă, determinată în baza duratei normale de utilizare inițiale, din care se scade durata în care a fost clasificat în categoria activelor imobilizate deținute în vederea vânzării. Amortizarea fiscală se calculează începând cu luna următoare celei în care a fost reclasificat în categoria activelor imobilizate deținute pentru activitatea proprie, prin recalcularea cotei de amortizare fiscală.
 
 ## Note
+
+> (la 25-02-2026, Litera b) , Alineatul (2) , Articolul 28 , Capitolul II , Titlul II a fost modificată de Punctul 7. , Articolul 6 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026 )
+
+> Potrivit alin. (2) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, prevederile art. 6 pct. 7 se aplică începând cu anul fiscal 2026.
 
 > (la 09-11-2020, Litera h) din Alineatul (3) , Articolul 28 , Capitolul II , Titlul II a fost modificată de Punctul 5, ARTICOLUL UNIC din LEGEA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1041 din 06 noiembrie 2020 )
 
 > (la 09-11-2020, Litera i) din Alineatul (3) , Articolul 28 , Capitolul II , Titlul II a fost modificată de Punctul 5, ARTICOLUL UNIC din LEGEA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1041 din 06 noiembrie 2020 )
 
+> (la 25-02-2026, Articolul 28 , Capitolul II , Titlul II a fost completat de Punctul 8. , Articolul 6 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026 )
+
+> Potrivit alin. (2) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, prevederile art. 6 pct. 8 se aplică începând cu anul fiscal 2026.
+
+> (la 25-02-2026, Articolul 28 , Capitolul II , Titlul II a fost completat de Punctul 8. , Articolul 6 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026 )
+
+> Potrivit alin. (2) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, prevederile art. 6 pct. 8 se aplică începând cu anul fiscal 2026.
+
+> (la 25-02-2026, Articolul 28 , Capitolul II , Titlul II a fost completat de Punctul 8. , Articolul 6 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026 )
+
+> Potrivit alin. (2) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, prevederile art. 6 pct. 8 se aplică începând cu anul fiscal 2026.
+
 > (la 01-01-2024, Alineatul (12), Articolul 28, Capitolul II, Titlul II a fost completat de Punctul 14., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
+
+> (la 25-02-2026, Alineatul (25) , Articolul 28 , Capitolul II , Titlul II a fost modificat de Punctul 9. , Articolul 6 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026 )
+
+> Potrivit alin. (2) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, prevederile art. 6 pct. 9 se aplică începând cu anul fiscal 2026.

@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "22"
 path: ["Titlul II","Capitolul II"]
-since: "2024-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
+since: "2026-02-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/306994"
 ---
 
 # Articolul 22 - Scutirea de impozit a profitului reinvestit
@@ -22,7 +22,9 @@ a) sunt transferate în cadrul operațiunilor de reorganizare, efectuate potrivi
 b) sunt înstrăinate în procedura de lichidare/faliment, potrivit legii;
 c) sunt distruse, pierdute, furate sau defecte și înlocuite, în condițiile în care aceste situații sunt demonstrate sau confirmate în mod corespunzător de contribuabil. În cazul activelor furate, contribuabilul demonstrează furtul pe baza actelor doveditoare emise de organele judiciare.
 d) sunt scoase din patrimoniu ca urmare a îndeplinirii unor obligații prevăzute de lege.
-(9) Prin excepție de la prevederile art. 28 alin. (5) lit. b), contribuabilii care beneficiază de prevederile alin. (1) nu pot opta pentru metoda de amortizare accelerată pentru activele respective.
+(9) Contribuabilii care aplică prevederile alin. (1) nu pot opta pentru metoda de amortizare accelerată/superaccelerată, potrivit art. 28 alin. (5) lit. b) și alin. (8^1), pentru activele respective. Prin excepție de la aceste prevederi, în cazul în care scutirea de impozit se aplică în anul 2026 pentru subgrupa 2.1 - Echipamente tehnologice, respectiv mașini, unelte și instalații de lucru, precum și pentru computere și echipamente periferice ale acestora contribuabilii pot opta pentru amortizarea accelerată potrivit prevederilor art. 28 alin. (5) lit. b). Pentru contribuabilii care intră sub incidența prevederilor art. 16 alin. (5), excepția prevăzută în cadrul prezentului alineat se aplică pentru anul fiscal modificat care începe în anul 2026. În cazul contribuabililor prevăzuți la art. 16 alin. (5), se aplică și următoarele reguli:
+a) în cazul contribuabililor care optează pentru modificarea anului calendaristic și primul an fiscal modificat începe în anul 2026, excepția prevăzută în cadrul prezentului alineat se aplică pentru perioada corespunzătoare anului modificat care începe în anul 2026 care nu cuprinde perioada din anul calendaristic cuprinsă între 1 ianuarie și ziua anterioară primei zile a anului fiscal modificat pentru care contribuabilul a optat;
+b) în cazul contribuabililor care optează ca anul fiscal modificat să redevină an fiscal calendaristic și ultimul an fiscal modificat se încheie în anul 2026, excepția prevăzută în cadrul prezentului alineat se aplică pentru perioada 1 ianuarie-31 decembrie 2026, inclusiv.
 (10) Contribuabilii care intră sub incidența prevederilor art. 16 alin. (5) aplică prevederile prezentului articol în mod corespunzător pentru anul fiscal modificat.
 (10^1) Abrogat.
 (11) Abrogat.
@@ -42,6 +44,10 @@ d) sunt scoase din patrimoniu ca urmare a îndeplinirii unor obligații prevăzu
 > (la 24-12-2020, Alineatul (5) din Articolul 22 , Capitolul II , Titlul II a fost modificat de Punctul 6, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
 > (la 30-03-2018, Alineatul (8) din Articolul 22 , Capitolul II , Titlul II a fost completat de Punctul 1, Articolul I din ORDONANȚA DE URGENȚĂ nr. 25 din 29 martie 2018, publicată în MONITORUL OFICIAL nr. 291 din 30 martie 2018 )
+
+> (la 25-02-2026, Alineatul (9) , Articolul 22 , Capitolul II , Titlul II a fost modificat de Punctul 3. , Articolul 6 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026 )
+
+> Potrivit alin. (2) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, prevederile art. 6 pct. 3 se aplică începând cu anul fiscal 2026.
 
 > (la 01-01-2024, Alineatul (10^1), Articolul 22, Capitolul II, Titlul II a fost abrogat de Punctul 1., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 

@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "45"
 path: ["Titlul II","Capitolul VI"]
-since: "2026-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/305351"
+since: "2026-02-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/306994"
 ---
 
 # Articolul 45 - Reguli specifice
@@ -38,6 +38,8 @@ b) sunt înstrăinate în procedura de lichidare/faliment, potrivit legii;
 c) sunt distruse, pierdute, furate sau defecte și înlocuite, în condițiile în care aceste situații sunt demonstrate sau confirmate în mod corespunzător de contribuabil. În cazul activelor furate, contribuabilul demonstrează furtul pe baza actelor doveditoare emise de organele judiciare;
 d) sunt scoase din patrimoniu ca urmare a îndeplinirii unor obligații prevăzute de lege.
 (21^2) Costurile excedentare ale îndatorării rezultate din tranzacții/operațiuni care au finanțat achiziția/producția imobilizărilor în curs de execuție/activelor stabilite potrivit prevederilor art. 18^1 alin. (3) și (12), în vigoare până la data de 31 decembrie 2026 inclusiv/ultima zi a anului fiscal modificat care se încheie în anul 2027 inclusiv, respectiv potrivit prevederilor art. 46^2 alin. (2), în vigoare până la data de 31 decembrie 2026 inclusiv/ultima zi a anului fiscal modificat care se încheie în anul 2027 inclusiv, se alocă, pentru aplicarea prevederilor art. 40^2 alin. (4) în anii fiscali următori, plafonului deductibil reprezentat de echivalentul în lei al sumei de 1.000.000 euro.
+(21^3) În aplicarea prevederilor art. 28 alin. (2) lit. b), valoarea fiscală rămasă neamortizată a mijloacelor fixe cu valoarea fiscală de intrare cuprinsă între 2.500 lei și 5.000 lei, existente în patrimoniul contribuabililor la data de 31 decembrie 2025/ultima zi a anului fiscal modificat care se încheie în anul 2026, se recuperează pe durata normală de utilizare rămasă.
+(21^4) Prevederile art. 42 alin. (1) și (2) și art. 42^9 alin. (4) se aplică începând cu declarația anuală privind impozitul pe profit aferentă anului 2026/anului fiscal modificat care începe în anul 2026.
 (22) În cazul grupului fiscal, prevederile art. 46^1 și 46^2 din titlul II^1 se aplică în mod corespunzător de către membri, în funcție de situația individuală.
 (23) Începând cu anul fiscal 2025, respectiv anul fiscal modificat care începe în anul 2025, trimiterea la prevederile art. 18^3 alin. (2) și (9) din cadrul art. 40^2 se consideră efectuată la prevederile art. 46^2 alin. (2) și (7).
 (24) Eliminat prin abrogarea punctului 2, articolul XII din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 de către punctul 1, articolul VI din ORDONANȚA DE URGENȚĂ nr. 89 din 23 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1203 din 24 decembrie 2025.
@@ -83,6 +85,14 @@ d) sunt scoase din patrimoniu ca urmare a îndeplinirii unor obligații prevăzu
 > (la 01-01-2026, Articolul 45 , Capitolul VI , Titlul II a fost completat de Punctul 2. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 89 din 23 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1203 din 24 decembrie 2025 )
 
 > Conform alineatului (2) al articolului II din ORDONANȚA DE URGENȚĂ nr. 89 din 23 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1203 din 24 decembrie 2025, pentru contribuabilii care intră sub incidența prevederilor art. 16 alin. (5) din Legea nr. 227/2015, cu modificările și completările ulterioare, prevederile art. I pct. 1-3 se aplică începând cu anul fiscal modificat care începe în anul 2026.
+
+> (la 25-02-2026, Articolul 45 , Capitolul VI , Titlul II a fost completat de Punctul 14. , Articolul 6 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026 )
+
+> Potrivit alin. (2) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, prevederile art. 6 pct. 14 se aplică începând cu anul fiscal 2026.
+
+> (la 25-02-2026, Articolul 45 , Capitolul VI , Titlul II a fost completat de Punctul 14. , Articolul 6 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026 )
+
+> Potrivit alin. (2) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, prevederile art. 6 pct. 14 se aplică începând cu anul fiscal 2026.
 
 > (la 05-12-2024, Articolul 45 , Capitolul VI , Titlul II a fost completat de Punctul 2. , Articolul VI din ORDONANȚA DE URGENȚĂ nr. 138 din 4 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1222 din 5 decembrie 2024 )
 

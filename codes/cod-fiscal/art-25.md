@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "25"
 path: ["Titlul II","Capitolul II"]
-since: "2026-01-30"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/306152"
+since: "2026-02-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/306994"
 ---
 
 # Articolul 25 - Cheltuieli
@@ -106,6 +106,8 @@ c) abrogată.
 (12) În situația în care un beneficiar al unei sponsorizări/ burse private/mecenat restituie suma respectivă contribuabilului, potrivit legii, într-un an fiscal diferit de cel în care a fost acordată sponsorizarea/bursa privată/mecenatul, suma dedusă pentru acea sponsorizare/bursă privată sau mecenat din impozitul pe profit, în perioade fiscale precedente, în limita prevăzută de lege, se adaugă ca diferență de plată la impozitul pe profit datorat în trimestrul/anul restituirii sponsorizării/bursei private/mecenatului. Pentru situațiile în care restituirile de sponsorizări/burse private/mecenat se efectuează în același an fiscal, contribuabilul regularizează în trimestrul/anul restituirii sponsorizării/bursei private/mecenatului sumele deduse din impozitul pe profit, în trimestrele precedente, în limita prevăzută de lege.
 (12^1) În aplicarea prevederilor alin. (4) lit. e), pentru determinarea ponderii veniturilor neimpozabile în totalul veniturilor, contribuabilii care aplică reglementările contabile conforme cu Standardele internaționale de raportare financiară și care înregistrează evaluarea titlurilor de participare la valoare justă prin alte elemente ale rezultatului global, ca urmare a aplicării opțiunii irevocabile de a recunoaște astfel titlurile de participare, iau în calcul și sumele reprezentând diferențe din evaluare/reevaluare care se regăsesc în creditul conturilor de rezerve ca urmare a vânzării/cesionării titlurilor de participare.
 (13) Pentru determinarea rezultatului fiscal, contribuabilii care efectuează cheltuieli privind bursele private, potrivit Legii nr. 376/2004 privind bursele private, cu modificările ulterioare, însumează aceste cheltuieli în limita a 1.500 lei/fiecare bursă acordată, cu cele prevăzute la art. 25 alin. (3) lit. b), iar suma rezultată se deduce în limita prevăzută la art. 25 alin. (3) lit. b).
+(14) Pentru cheltuielile aferente procesului de admitere/ menținere la tranzacționare a acțiunilor pe o piață reglementată și/sau în cadrul unui sistem multilateral de tranzacționare, din România sau dintr-un stat cu care România are încheiat un instrument juridic în baza căruia să se realizeze schimbul de informații, se aplică un stimulent fiscal constând în deducerea suplimentară la calculul rezultatului fiscal, în proporție de 50%, a cheltuielilor aferente procesului de admitere la tranzacționare, precum și a cheltuielilor de menținere la tranzacționare înregistrate în primul an fiscal/an fiscal modificat ulterior celui de admitere la tranzacționare.
+(15) Cheltuielile aferente procesului de admitere/menținere la tranzacționare a acțiunilor, luate în calcul pentru aplicarea deducerilor suplimentare prevăzute la alin. (14), sunt cele stabilite prin ordin al ministrului finanțelor.
 
 ## Note
 
@@ -186,5 +188,15 @@ c) abrogată.
 > (la 01-01-2024, Articolul 25, Capitolul II, Titlul II a fost completat de Punctul 9., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > (la 01-01-2024, Alineatul (13), Articolul 25, Capitolul II, Titlul II a fost modificat de Punctul 10., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
+
+> (la 25-02-2026, Articolul 25 , Capitolul II , Titlul II a fost completat de Punctul 5. , Articolul 6 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026 )
+
+> Potrivit alin. (2) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, prevederile art. 6 pct. 5 se aplică începând cu anul fiscal 2026.
+
+> (la 25-02-2026, Articolul 25 , Capitolul II , Titlul II a fost completat de Punctul 5. , Articolul 6 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026 )
+
+> Potrivit alin. (2) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, prevederile art. 6 pct. 5 se aplică începând cu anul fiscal 2026.
+
+> Conform lit. b) a art. 11 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, ordinul ministrului finanțelor prevăzut la art. 6 pct. 5 se emite în termen de 45 de zile de la data intrării în vigoare a prezentei ordonanțe de urgență și se publică în Monitorul Oficial al României, Partea I.
 
 > Potrivit articolului V din ORDONANȚA nr. 6 din 30 ianuarie 2026, publicată în MONITORUL OFICIAL nr. 77 din 30 ianuarie 2026, pentru contribuabilii plătitori de impozit pe profit, cheltuielile care au intrat sub incidența art. 25^1 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, urmează regimul deductibilității stabilit de art. 25 din Legea nr. 227/2015, cu modificările și completările ulterioare, pentru determinarea rezultatului fiscal începând cu trimestrul I al anului 2026, respectiv pentru determinarea rezultatului fiscal al anului 2026 în cazul contribuabililor care aplică sistemul anual de declarare și plată a impozitului pe profit. Prevederile prezentului articol se aplică în mod corespunzător și în cazul contribuabililor care intră sub incidența art. 16 alin. (5) din Legea nr. 227/2015, cu modificările și completările ulterioare.

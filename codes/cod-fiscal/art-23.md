@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "23"
 path: ["Titlul II","Capitolul II"]
-since: "2024-04-30"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/282116"
+since: "2026-02-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/306994"
 ---
 
 # Articolul 23 - Venituri neimpozabile
@@ -26,9 +26,19 @@ m) despăgubirile primite în baza hotărârilor Curții Europene a Drepturilor 
 n) veniturile înregistrate printr-un sediu permanent dintr-un stat străin, în condițiile în care se aplică prevederile convenției de evitare a dublei impuneri încheiate între România și statul străin respectiv, iar convenția respectivă prevede ca metodă de evitare a dublei impuneri metoda scutirii;
 o) sumele primite ca urmare a restituirii cotei-părți din aporturile acționarilor/asociaților, cu ocazia reducerii capitalului social, potrivit legii.
 p) veniturile din reversarea ajustării creanțelor rezultate din operațiuni legate de capitalul social subscris și nevărsat, înregistrate ca active financiare potrivit reglementărilor contabile conforme cu Standardele internaționale de raportare financiară aplicabile instituțiilor de credit persoane juridice române constituite în conformitate cu prevederile Legii nr. 207/2022 pentru reglementarea unor măsuri privind cadrul general aplicabil constituirii și funcționării băncilor de dezvoltare din România, cu modificările și completările ulterioare.
+r) veniturile reprezentând diferența de credit fiscal pentru cheltuielile de cercetare-dezvoltare care se compensează sau se restituie în conformitate cu prevederile art. 20^1;
+s) veniturile reprezentând bonificația acordată de către organul fiscal.
 
 ## Note
 
 > (la 30-04-2024, Articolul 23 , Capitolul II , Titlul II a fost completat de Punctul 1. , Articolul IV din ORDONANȚA DE URGENȚĂ nr. 43 din 30 aprilie 2024, publicată în MONITORUL OFICIAL nr. 409 din 30 aprilie 2024 )
 
 > Conform literei a) a articolului VII din ORDONANȚA DE URGENȚĂ nr. 43 din 30 aprilie 2024, publicată în MONITORUL OFICIAL nr. 409 din 30 aprilie 2024, prin derogare de la prevederile art. 4 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, prevederile art. IV pct. 1 se aplică pentru calculul impozitului pe profit începând cu anul fiscal 2024.
+
+> (la 25-02-2026, Articolul 23 , Capitolul II , Titlul II a fost completat de Punctul 4. , Articolul 6 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026 )
+
+> Potrivit alin. (2) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, prevederile art. 6 pct. 4 se aplică începând cu anul fiscal 2026.
+
+> (la 25-02-2026, Articolul 23 , Capitolul II , Titlul II a fost completat de Punctul 4. , Articolul 6 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026 )
+
+> Potrivit alin. (2) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, prevederile art. 6 pct. 4 se aplică începând cu anul fiscal 2026.
