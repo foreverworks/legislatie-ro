@@ -2,14 +2,14 @@
 code: "cod-administrativ"
 title: "Codul administrativ"
 act: "OUG nr. 57/2019"
-consolidation: "2025-12-31"
-document_id: 305877
-source: "https://legislatie.just.ro/Public/DetaliiDocument/305877"
+consolidation: "2026-02-25"
+document_id: 306995
+source: "https://legislatie.just.ro/Public/DetaliiDocument/306995"
 ---
 
 # Codul administrativ
 
-OUG nr. 57/2019, consolidated form in force from 2025-12-31. Source: https://legislatie.just.ro/Public/DetaliiDocument/305877
+OUG nr. 57/2019, consolidated form in force from 2026-02-25. Source: https://legislatie.just.ro/Public/DetaliiDocument/306995
 
 - [Articolul 1 - Obiectul de reglementare](art-1.md)
 - [Articolul 2 - Autoritățile administrației publice centrale](art-2.md)
@@ -105,6 +105,7 @@ OUG nr. 57/2019, consolidated form in force from 2025-12-31. Source: https://leg
 - [Articolul 77 - Regulile procesului de descentralizare](art-77.md)
 - [Articolul 78 - Etapele transferului de competențe](art-78.md)
 - [Articolul 79 - Transferul resurselor financiare](art-79.md)
+- [Articolul 79^1 - Transferul resurselor umane](art-79_1.md)
 - [Articolul 80 - Standardele de calitate și standardele de cost](art-80.md)
 - [Articolul 81 - Rolul și atribuțiile ministerului coordonator al procesului de descentralizare](art-81.md)
 - [Articolul 82 - Comitetul tehnic interministerial pentru descentralizare și Comitetul pentru finanțe publice locale](art-82.md)
@@ -123,6 +124,7 @@ OUG nr. 57/2019, consolidated form in force from 2025-12-31. Source: https://leg
 - [Articolul 91^4 - Unele reguli specifice pentru investițiile realizate în cadrul consorțiilor administrative](art-91_4.md)
 - [Articolul 91^5 - Unele reguli specifice pentru derularea achizițiilor publice realizate în cadrul consorțiilor administrative](art-91_5.md)
 - [Articolul 91^6 - Unele reguli specifice pentru finanțarea consorțiilor administrative](art-91_6.md)
+- [Articolul 91^7 - Finanțarea programului multianual pentru sprijinirea cooperării unităților administrativ-teritoriale membre ale consorțiilor administrative](art-91_7.md)
 - [Articolul 92 - Participarea cu capital sau cu bunuri](art-92.md)
 - [Articolul 93 - Controlul administrativ și financiar](art-93.md)
 - [Articolul 94 - Folosirea limbii minorităților naționale](art-94.md)
@@ -396,6 +398,7 @@ OUG nr. 57/2019, consolidated form in force from 2025-12-31. Source: https://leg
 - [Articolul 356 - Inventarierea bunurilor imobile din domeniul privat al statului](art-356.md)
 - [Articolul 357 - Inventarierea bunurilor imobile din domeniul privat al unităților administrativ-teritoriale](art-357.md)
 - [Articolul 358 - Trecerea unui bun din domeniul privat al statului în domeniul privat al unei unități administrativ-teritoriale](art-358.md)
+- [Articolul 358^1 - Plata contravalorii bunului în cazul trecerii unui bun din domeniul privat al statului în domeniul privat al unei unități administrativ-teritoriale](art-358_1.md)
 - [Articolul 359 - Trecerea unui bun din domeniul privat al unei unități administrativ-teritoriale în domeniul privat al statului](art-359.md)
 - [Articolul 360 - Trecerea unui bun din domeniul privat al unei unități administrativ-teritoriale în domeniul privat al altei unități administrativ-teritoriale](art-360.md)
 - [Articolul 361 - Trecerea unui bun din domeniul public în domeniul privat al aceluiași titular al dreptului de proprietate](art-361.md)
@@ -414,11 +417,13 @@ OUG nr. 57/2019, consolidated form in force from 2025-12-31. Source: https://leg
 - [Articolul 373 - Principiile care stau la baza exercitării funcției publice](art-373.md)
 - [Articolul 374 - Exercitarea raporturilor de serviciu](art-374.md)
 - [Articolul 374^1](art-374_1.md)
+- [Articolul 374^2 - Exercitarea raporturilor de serviciu pe bază de mandat](art-374_2.md)
 - [Articolul 375 - Exercitarea raporturilor de serviciu pe perioadă determinată](art-375.md)
 - [Articolul 376 - Drepturile și obligațiile funcționarilor publici numiți pe perioadă determinată](art-376.md)
 - [Articolul 377 - Exercitarea raportului de serviciu prin raportare la durata timpului de muncă](art-377.md)
 - [Articolul 378 - Ocuparea unei funcții publice în baza unui raport de serviciu cu timp parțial](art-378.md)
-- [Articolul 379 - Ocuparea unei funcții publice în baza unui raport de serviciu cu timp parțial](art-379.md)
+- [Articolul 378^1 - Exercitarea raportului de serviciu cu durata redusă a timpului de muncă la jumătate de normă la nivelul autorităților administrației publice locale](art-378_1.md)
+- [Articolul 379 - Alte situații de ocupare a unei funcții publice în baza unui raport de serviciu cu timp parțial](art-379.md)
 - [Articolul 380 - Statutele speciale](art-380.md)
 - [Articolul 381 - Condiții de derogare a statutelor speciale de la prevederile prezentului cod](art-381.md)
 - [Articolul 382 - Categorii de personal bugetar cărora nu li se aplică prevederile privind funcționarii publici](art-382.md)
@@ -435,10 +440,14 @@ OUG nr. 57/2019, consolidated form in force from 2025-12-31. Source: https://leg
 - [Articolul 393 - Gradele profesionale ale funcționarilor publici de execuție](art-393.md)
 - [Articolul 394 - Ocuparea funcțiilor publice din categoria înalților funcționari publici](art-394.md)
 - [Articolul 395 - Programele de formare specializată pentru ocuparea unei funcții publice corespunzătoare categoriei înalților funcționari publici](art-395.md)
-- [Articolul 396 - Competența de gestionare a concursului pe post pentru funcțiile publice din categoria înalților funcționari publici](art-396.md)
+- [Articolul 396 - Competența de gestionare a concursului pe post pentru funcțiile publice din categoria înalților funcționari publici și a mobilității prin rotație a înalților funcționari publici](art-396.md)
 - [Articolul 397 - Competența de emitere a actelor administrative privind raporturile de serviciu ale înalților funcționari publici](art-397.md)
-- [Articolul 398 - Evaluarea performanțelor individuale ale înalților funcționari publici](art-398.md)
+- [Articolul 397^1 - Modalitatea de exercitare a mandatului înalților funcționari publici](art-397_1.md)
+- [Articolul 397^2 - Evaluarea performanțelor individuale ale înalților funcționari publici](art-397_2.md)
+- [Articolul 398](art-398.md)
 - [Articolul 398^1 - Evaluarea performanțelor profesionale individuale ale înalților funcționari publici pe bază de competențe](art-398_1.md)
+- [Articolul 398^2 - Evaluarea multianuală a performanțelor profesionale individuale ale înalților funcționari publici](art-398_2.md)
+- [Articolul 398^3 - Rezultatul evaluării multianuale a performanțelor profesionale individuale ale înalților funcționari publici](art-398_3.md)
 - [Articolul 399](art-399.md)
 - [Articolul 400 - Agenția Națională a Funcționarilor Publici](art-400.md)
 - [Articolul 401 - Atribuțiile Agenției Naționale a Funcționarilor Publici](art-401.md)
@@ -530,6 +539,10 @@ OUG nr. 57/2019, consolidated form in force from 2025-12-31. Source: https://leg
 - [Articolul 484 - Competența de organizare a concursului de promovare în funcția publică de conducere](art-484.md)
 - [Articolul 485 - Evaluarea performanțelor individuale ale funcționarilor publici](art-485.md)
 - [Articolul 485^1 - Evaluarea performanțelor profesionale individuale ale funcționarilor publici care ocupă funcții publice prevăzute de art. 385 alin. (1) și (2), pe bază de competențe](art-485_1.md)
+- [Articolul 485^2 - Evaluarea performanțelor profesionale individuale ale funcționarilor publici care ocupă funcții publice prevăzute la art. 385 alin. (3), pe bază de competențe](art-485_2.md)
+- [Articolul 485^3 - Evaluarea multianuală a performanțelor profesionale individuale ale funcționarilor publici de conducere care ocupă funcții sensibile în administrația publică centrală](art-485_3.md)
+- [Articolul 485^4 - Rezultatul evaluării multianuale a performanțelor profesionale individuale ale funcționarilor publici de conducere care ocupă funcții publice de conducere din administrația publică centrală identificate ca funcții publice de conducere sensibile](art-485_4.md)
+- [Articolul 485^5 - Reînnoirea mandatelor pentru funcționarii publici de conducere care ocupă funcții publice de conducere din administrația publică centrală identificate ca funcții publice de conducere sensibile](art-485_5.md)
 - [Articolul 486 - Perioada de stagiu a managerilor publici](art-486.md)
 - [Articolul 487 - Acordurile colective](art-487.md)
 - [Articolul 488 - Comisiile paritare](art-488.md)
@@ -548,7 +561,12 @@ OUG nr. 57/2019, consolidated form in force from 2025-12-31. Source: https://leg
 - [Articolul 500 - Ordinul sau dispoziția de imputare](art-500.md)
 - [Articolul 501 - Măsuri suplimentare asociate angajării răspunderii penale](art-501.md)
 - [Articolul 502 - Modalități de modificare a raporturilor de serviciu](art-502.md)
-- [Articolul 503 - Mobilitatea în cadrul categoriei înalților funcționari publici](art-503.md)
+- [Articolul 503 - Definiția și scopurile mobilității prin rotație](art-503.md)
+- [Articolul 503^1 - Mobilitatea prin rotație obligatorie](art-503_1.md)
+- [Articolul 503^2 - Mobilitatea prin rotație voluntară](art-503_2.md)
+- [Articolul 503^3 - Identificarea funcțiilor publice de conducere pentru care se aplică mobilitatea prin rotație obligatorie](art-503_3.md)
+- [Articolul 503^4 - Modalitatea de realizare a rotației obligatorie pentru funcționarii publici de conducere care ocupă funcții publice identificate ca funcții publice de conducere sensibile](art-503_4.md)
+- [Articolul 503^5 - Reguli privind începerea unui nou mandat pentru înalții funcționari publici și pentru funcționarii publici de conducere care ocupă funcții publice de conducere pentru care mobilitatea prin rotație este obligatorie](art-503_5.md)
 - [Articolul 504 - Delegarea](art-504.md)
 - [Articolul 505 - Detașarea](art-505.md)
 - [Articolul 506 - Transferul](art-506.md)
@@ -694,7 +712,10 @@ OUG nr. 57/2019, consolidated form in force from 2025-12-31. Source: https://leg
 - [Anexa nr. 5](anexa-nr-5.md)
 - [Anexa nr. 5^1](anexa-nr-5_1.md)
 - [Anexa nr. 6](anexa-nr-6.md)
+- [Anexa nr. 6^1](anexa-nr-6_1.md)
+- [Anexa nr. 6^2](anexa-nr-6_2.md)
 - [Anexa nr. 7](anexa-nr-7.md)
 - [Anexa nr. 8](anexa-nr-8.md)
 - [Anexa nr. 9](anexa-nr-9.md)
 - [Anexa nr. 10](anexa-nr-10.md)
+- [Anexa nr. 11](anexa-nr-11.md)

@@ -3,8 +3,8 @@ code: "cod-administrativ"
 kind: "annex"
 article: "Anexa nr. 5"
 path: []
-since: "2024-11-17"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/290675"
+since: "2026-02-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/306995"
 ---
 
 # Anexa nr. 5
@@ -17,7 +17,7 @@ A. Funcții publice corespunzătoare categoriei înalților funcționari publici
 2. secretar general adjunct din ministere și alte organe de specialitate ale administrației publice centrale;
 3. abrogat.
 4. abrogat.
-5. inspector guvernamental.
+5. Abrogat.
 6. secretar general al instituției prefectului;
 7. inspector general de stat.
 B. Funcții publice de conducere
@@ -110,6 +110,8 @@ Funcțiile publice specifice, altele decât cele prevăzute la pct. II, se pot s
 > (la 03-02-2021, Punctul 3. din Litera A. , Punctul I. , Anexa nr. 5 a fost abrogat de Punctul 11, Articolul I din ORDONANȚA DE URGENȚĂ nr. 4 din 27 ianuarie 2021, publicată în MONITORUL OFICIAL nr. 117 din 03 februarie 2021 )
 
 > (la 03-02-2021, Punctul 4. din Litera A. , Punctul I. , Anexa nr. 5 a fost abrogat de Punctul 11, Articolul I din ORDONANȚA DE URGENȚĂ nr. 4 din 27 ianuarie 2021, publicată în MONITORUL OFICIAL nr. 117 din 03 februarie 2021 )
+
+> (la 25-02-2026, Punctul 5. , Litera A. , Punctul I. , Anexa nr. 5 a fost abrogat de Punctul 65. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 7 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 146 din 25 februarie 2026 )
 
 > (la 03-02-2021, Litera A. din Punctul I. , Anexa nr. 5 a fost completată de Punctul 12, Articolul I din ORDONANȚA DE URGENȚĂ nr. 4 din 27 ianuarie 2021, publicată în MONITORUL OFICIAL nr. 117 din 03 februarie 2021 )
 

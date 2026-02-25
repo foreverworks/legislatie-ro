@@ -3,8 +3,8 @@ code: "cod-administrativ"
 kind: "article"
 article: "5"
 path: ["PARTEA I","Titlul II"]
-since: "2022-07-28"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/257218"
+since: "2026-02-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/306995"
 ---
 
 # Articolul 5 - Definiții generale
@@ -38,7 +38,7 @@ x) descentralizarea - transferul de competențe administrative și financiare de
 y) funcția publică - ansamblul atribuțiilor și responsabilităților, stabilite în temeiul legii, în scopul exercitării prerogativelor de putere publică de către autoritățile și instituțiile publice;
 z) funcția de demnitate publică - ansamblul de atribuții și responsabilități stabilite prin Constituție, legi și/sau alte acte normative, după caz, obținute prin învestire, ca urmare a rezultatului procesului electoral, direct sau indirect, ori prin numire;
 w) instituția publică - structură funcțională care acționează în regim de putere publică și/sau prestează servicii publice și care este finanțată din venituri bugetare și/sau din venituri proprii, în condițiile legii finanțelor publice;
-aa) instituția de utilitate publică - persoana juridică de drept privat care, potrivit legii, a obținut statut de utilitate publică;
+aa) instituția de utilitate publică - autoritate sau instituție publică centrală sau locală, precum și persoana juridică de drept privat care, potrivit legii, a obținut statut de utilitate publică;
 bb) majoritatea - numărul de voturi necesar a fi exprimate de membrii unui organ colegial pentru adoptarea unui act administrativ, stabilit în condițiile legii;
 cc) majoritatea absolută - primul număr natural strict mai mare decât jumătate din totalul membrilor în funcție ai organului colegial;
 dd) majoritatea calificată - primul număr natural care este mai mare decât valoarea numerică rezultată în urma aplicării fracției/procentului stabilite/stabilit prin lege la totalul membrilor organului colegial stabilit în condițiile legii;
@@ -59,5 +59,7 @@ qq) zona metropolitană - asociația de dezvoltare intercomunitară constituită
 ## Note
 
 > (la 28-07-2022, Litera e) din Articolul 5 , Titlul II , PARTEA I a fost abrogată de Punctul 1, Articolul 23, Capitolul VI din LEGEA nr. 246 din 20 iulie 2022, publicată în MONITORUL OFICIAL nr. 745 din 25 iulie 2022 )
+
+> (la 25-02-2026, Litera aa) , Articolul 5 , Titlul II , PARTEA I a fost modificată de Punctul 1. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 7 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 146 din 25 februarie 2026 )
 
 > (la 28-07-2022, Litera qq) din Articolul 5 , Titlul II , PARTEA I a fost modificată de Punctul 2, Articolul 23, Capitolul VI din LEGEA nr. 246 din 20 iulie 2022, publicată în MONITORUL OFICIAL nr. 745 din 25 iulie 2022 )
