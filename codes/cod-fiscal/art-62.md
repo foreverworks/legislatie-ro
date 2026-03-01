@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "62"
 path: ["Titlul IV","Capitolul I"]
-since: "2026-02-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/306994"
+since: "2026-03-01"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/307010"
 ---
 
 # Articolul 62 - Venituri neimpozabile
@@ -20,7 +20,7 @@ g) sumele încasate din asigurări de orice fel reprezentând despăgubiri, sume
 h) despăgubirile în bani sau în natură primite de către o persoană fizică ca urmare a unui prejudiciu material suferit de aceasta, inclusiv despăgubirile reprezentând daunele morale;
 i) sumele primite ca urmare a exproprierii pentru cauză de utilitate publică, conform legii;
 j) sumele primite drept despăgubiri pentru pagube suportate ca urmare a calamităților naturale, precum și pentru cazurile de invaliditate sau deces, conform legii;
-k) pensiile pentru invalizii de război, orfanii, văduvele/văduvii de război, pensiile acordate în cazurile de invaliditate sau de deces pentru personalul participant, potrivit legii, la misiuni și operații în afara teritoriului statului român, pensiile acordate în cazurile de invaliditate sau de deces, survenite în timpul sau din cauza serviciului, personalului încadrat în instituțiile publice de apărare, ordine publică și siguranță națională, sumele fixe pentru îngrijirea pensionarilor care au fost încadrați în gradul I de invaliditate, precum și pensiile, altele decât pensiile plătite din fonduri constituite prin contribuții obligatorii la un sistem de asigurări sociale, inclusiv cele din fonduri de pensii facultative și cele finanțate de la bugetul de stat;
+k) pensiile pentru invalizii de război, orfanii, văduvele/văduvii de război, pensiile acordate în cazurile de invaliditate sau de deces pentru personalul participant, potrivit legii, la misiuni și operații în afara teritoriului statului român, pensiile acordate în cazurile de invaliditate sau de deces, survenite în timpul sau din cauza serviciului, personalului încadrat în instituțiile publice de apărare, ordine publică și siguranță națională, sumele fixe pentru îngrijirea pensionarilor care au fost încadrați în gradul I de invaliditate, precum și pensiile, altele decât pensiile plătite din fonduri constituite prin contribuții obligatorii la un sistem de asigurări sociale, din fonduri de pensii facultative, din fonduri de pensii ocupaționale, pensiile aferente produselor paneuropene de pensii personale potrivit Regulamentului (UE) 2019/1.238 al Parlamentului European și al Consiliului din 20 iunie 2019 privind un produs paneuropean de pensii personale (PEPP) și cele finanțate de la bugetul de stat;
 l) sumele sau bunurile primite sub formă de sponsorizare sau mecenat, conform legii;
 m) veniturile primite ca urmare a transferului dreptului de proprietate asupra bunurilor imobile și mobile din patrimoniul personal, altele decât câștigurile din transferul titlurilor de valoare și/sau aurului de investiții prevăzute la cap. V - Venituri din investiții, precum și altele decât cele definite la cap. IX - Venituri din transferul proprietăților imobiliare din patrimoniul personal, și nici veniturile primite ca urmare a transmiterii prin acte pentru cauză de moarte a posesiei de fapt notate, în condițiile legii, de autorul succesiunii în cartea funciară;
 n) drepturile în bani și în natură primite de:
@@ -52,8 +52,7 @@ z) alte venituri care nu sunt impozabile, astfel cum sunt precizate la fiecare c
 > (1) Prevederile art. II-VI intră în vigoare la data de 1 august 2025 și se aplică după cum urmează:
 > b) prevederile art. II pct. 4, 8 și 9 se aplică pentru veniturile plătite începând cu data de 1 august 2025;
 
-> Începând cu data de 01-03-2026, potrivit pct. 25 al art. 6 coroborat cu alin. (1) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, la articolul 62, litera k) se modifică și va avea următorul cuprins:
-> k) pensiile pentru invalizii de război, orfanii, văduvele/văduvii de război, pensiile acordate în cazurile de invaliditate sau de deces pentru personalul participant, potrivit legii, la misiuni și operații în afara teritoriului statului român, pensiile acordate în cazurile de invaliditate sau de deces, survenite în timpul sau din cauza serviciului, personalului încadrat în instituțiile publice de apărare, ordine publică și siguranță națională, sumele fixe pentru îngrijirea pensionarilor care au fost încadrați în gradul I de invaliditate, precum și pensiile, altele decât pensiile plătite din fonduri constituite prin contribuții obligatorii la un sistem de asigurări sociale, din fonduri de pensii facultative, din fonduri de pensii ocupaționale, pensiile aferente produselor paneuropene de pensii personale potrivit Regulamentului (UE) 2019/1.238 al Parlamentului European și al Consiliului din 20 iunie 2019 privind un produs paneuropean de pensii personale (PEPP) și cele finanțate de la bugetul de stat;
+> (la 01-03-2026, Litera k) , Articolul 62 , Capitolul I , Titlul IV a fost modificată de Punctul 25. , Articolul 6 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026 )
 
 > (la 05-12-2024, Litera m) , Articolul 62 , Capitolul I , Titlul IV a fost modificată de Punctul 3. , Articolul VI din ORDONANȚA DE URGENȚĂ nr. 138 din 4 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1222 din 5 decembrie 2024 )
 
