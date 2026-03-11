@@ -3,8 +3,8 @@ code: "opanaf-179-2022"
 kind: "annex"
 article: "Anexa nr. 1"
 path: []
-since: "2025-01-27"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/293331"
+since: "2026-03-11"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/251562"
 ---
 
 # Anexa nr. 1
@@ -26,6 +26,7 @@ h) venituri provenite din încasarea bacșișului de către salariați;
 i) venituri din alte surse, altele decât veniturile provenite din încasarea bacșișului de către salariați și cele prevăzute la art. 114 alin. (2) lit. k^1) din Codul fiscal;
 j) venituri din activități independente prevăzute la art. 68^2 din Codul fiscal și venituri din alte surse prevăzute la art. 114 alin. (2) lit. k^1) din Codul fiscal;
 k) venituri din cedarea folosinței bunurilor, altele decât cele din arendarea bunurilor agricole și din închirierea în scop turistic a camerelor situate în locuințe proprietate personală, plătite de persoane juridice sau alte entități care au obligația de a conduce evidență contabilă.
+l) venituri din transferul dezmembrămintelor dreptului de proprietate sub condiție suspensivă, plătite de persoane juridice sau alte entități care au obligația de a conduce evidență contabilă.
 2. Declarația se depune și pentru declararea:
 2.1. câștigurilor/pierderilor din transferul aurului de investiții, potrivit dispozițiilor art. 96^1 alin. (2) din Codul fiscal;
 2.2. veniturilor din cedarea folosinței bunurilor plătite exclusiv în natură, precum și în cazul sumelor reprezentând garanție utilizată pentru plata chiriei stabilită prin contract, potrivit dispozițiilor art. 84^1 alin. (9) din Codul fiscal.
@@ -74,8 +75,9 @@ a) veniturile prevăzute la art. 114 alin. (2) lit. k^1) din Codul fiscal;
 b) veniturile provenite din încasarea bacșișului de către salariați, potrivit Ordonanței de urgență a Guvernului nr. 28/1999, republicată, cu modificările și completările ulterioare.
 7.7. În categoria „Venituri din activități independente prevăzute la art. 68^2 din Codul fiscal și venituri din alte surse prevăzute la art. 114 alin. (2) lit. k^1) din Codul fiscal“ se cuprind veniturile prevăzute la art. 68^2 și art. 114 alin. (2) lit. k^1) din Codul fiscal, realizate de către contribuabili, alții decât titularul dreptului de proprietate, fost proprietar sau moștenitorii legali ori testamentari ai acestuia, de la Autoritatea Națională pentru Restituirea Proprietăților, ca urmare a valorificării dreptului de creanță dobândit în legătură cu măsurile pentru finalizarea procesului de restituire, în natură sau prin echivalent, a imobilelor preluate în mod abuziv în perioada regimului comunist în România potrivit prevederilor Legii nr. 165/2013 privind măsurile pentru finalizarea procesului de restituire, în natură sau prin echivalent, a imobilelor preluate în mod abuziv în perioada regimului comunist în România, cu modificările și completările ulterioare.
 7.8. Categoria „Venituri din cedarea folosinței bunurilor, altele decât cele din arendarea bunurilor agricole și din închirierea în scop turistic a camerelor situate în locuințe proprietate personală, plătite de persoane juridice sau alte entități care au obligația de a conduce evidență contabilă“ se selectează în cazul veniturilor din cedarea folosinței bunurilor, altele decât cele din arendarea bunurilor agricole și din închirierea în scop turistic a camerelor situate în locuințe proprietate personală, pentru care impozitul pe venit se calculează prin reținere la sursă de către persoanele juridice sau alte entități care au obligația de a conduce evidență contabilă. Această categorie se selectează de persoanele juridice sau alte entități care au obligația de a conduce evidență contabilă și pentru declararea veniturilor din cedarea folosinței bunurilor plătite exclusiv în natură, precum și a sumelor reprezentând garanție utilizată pentru plata chiriei stabilită prin contract.
+7.9. Categoria «Venituri din transferul dezmembrămintelor dreptului de proprietate sub condiție suspensivă, plătite de persoane juridice sau alte entități care au obligația de a conduce evidență contabilă» se selectează în cazul veniturilor din transferul dezmembrămintelor dreptului de proprietate sub condiție suspensivă, pentru care impozitul pe venit se reține la sursă de către persoane juridice sau alte entități care au obligația de a conduce evidență contabilă.
 8. Cap. IV „Date informative privind impozitul reținut la sursă și câștigurile/pierderile din investiții, pe beneficiari de venit, altele decât cele de la cap. V și cap. VI“
-Pentru fiecare tip de venit plătit se generează, în același formular, câte un tabel, înscriindu-se datele corespunzătoare, pe beneficiari de venit. Capitolul se completează pentru tipurile de venituri prevăzute la cap. I „Depunerea declarației“ pct. 1 lit. b)-j) și pct. 2 subpct. 2.1.
+Pentru fiecare tip de venit plătit se generează, în același formular, câte un tabel, înscriindu-se datele corespunzătoare, pe beneficiari de venit. Capitolul se completează pentru tipurile de venituri prevăzute la cap. I «Depunerea declarației» pct. 1 lit. b)-j) și lit. l) și pct. 2 subpct. 2.1.
 Col. 1 - se completează pentru fiecare beneficiar de venit, înscriindu-se numele și prenumele persoanelor fizice pentru care plătitorul de venit a reținut impozit la sursă și/sau a efectuat plata veniturilor.
 Col. 2 - se completează, după caz, „rezident“ sau „nerezident“, potrivit situației fiecărui beneficiar de venit de la momentul realizării venitului.
 Col. 3 - se completează numai în situația beneficiarilor de venit nerezidenți, înscriindu-se statul al cărui rezident este persoana nerezidentă la momentul realizării venitului.
@@ -108,6 +110,18 @@ Col. 5 - se înscrie, pe fiecare beneficiar de venit, suma reprezentând baza de
 Col. 6 - se înscrie, pe fiecare beneficiar de venit, suma reprezentând totalul impozitului pe venit calculat și reținut în cursul anului.
 
 ## Note
+
+> (la 11-03-2026, Punctul 1. , Punctul I. , Anexa nr. 1 a fost completat de Punctul 1. , Articolul I din ORDINUL nr. 303 din 5 martie 2026, publicat în MONITORUL OFICIAL nr. 187 din 11 martie 2026 )
+
+> Conform articolului II din ORDINUL nr. 303 din 5 martie 2026, publicat în MONITORUL OFICIAL nr. 187 din 11 martie 2026, prevederile art. I se aplică pentru declararea, pe fiecare beneficiar de venit, a impozitului reținut la sursă, în cazul veniturilor din transferul dezmembrămintelor dreptului de proprietate sub condiție suspensivă, plătite începând cu 1 ianuarie 2025 de către persoane juridice sau alte entități care au obligația de a conduce evidență contabilă.
+
+> (la 11-03-2026, Punctul 7. , Punctul II. , Anexa nr. 1 a fost completat de Punctul 2. , Articolul I din ORDINUL nr. 303 din 5 martie 2026, publicat în MONITORUL OFICIAL nr. 187 din 11 martie 2026 )
+
+> Conform articolului II din ORDINUL nr. 303 din 5 martie 2026, publicat în MONITORUL OFICIAL nr. 187 din 11 martie 2026, prevederile art. I se aplică pentru declararea, pe fiecare beneficiar de venit, a impozitului reținut la sursă, în cazul veniturilor din transferul dezmembrămintelor dreptului de proprietate sub condiție suspensivă, plătite începând cu 1 ianuarie 2025 de către persoane juridice sau alte entități care au obligația de a conduce evidență contabilă.
+
+> (la 11-03-2026, Primul paragraf de la Punctul 8. , Punctul II. , Anexa nr. 1 a fost modificat de Punctul 3. , Articolul I din ORDINUL nr. 303 din 5 martie 2026, publicat în MONITORUL OFICIAL nr. 187 din 11 martie 2026 )
+
+> Conform articolului II din ORDINUL nr. 303 din 5 martie 2026, publicat în MONITORUL OFICIAL nr. 187 din 11 martie 2026, prevederile art. I se aplică pentru declararea, pe fiecare beneficiar de venit, a impozitului reținut la sursă, în cazul veniturilor din transferul dezmembrămintelor dreptului de proprietate sub condiție suspensivă, plătite începând cu 1 ianuarie 2025 de către persoane juridice sau alte entități care au obligația de a conduce evidență contabilă.
 
 > (la 27-01-2025, Anexa nr. 1 a fost modificată de Articolul I din ORDINUL nr. 102 din 22 ianuarie 2025, publicat în MONITORUL OFICIAL nr. 65 din 27 ianuarie 2025 )
 
