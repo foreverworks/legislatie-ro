@@ -3,15 +3,15 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "79"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 14-a"]
-since: "2023-03-06"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/265014"
+since: "2026-03-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/174823"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 14-a, punctul 79
 
 (1) Denaturarea alcoolului etilic se efectuează exclusiv în antrepozitele fiscale de producție alcool etilic - materie primă, în care respectivul alcool etilic a fost realizat.
 (2) Denaturarea alcoolului etilic se efectuează în antrepozitele fiscale de producție autorizate pentru această operațiune, sub supravegherea autorității vamale teritoriale.
-(3) Pentru obținerea soluțiilor de spălat sau de curățare este permisă numai utilizarea alcoolului tehnic rezultat exclusiv ca produs secundar din procesul de obținere a alcoolului etilic rafinat și care datorită compoziției sale nu poate fi utilizat în industria alimentară, denaturat potrivit pct. 78 alin. (3) lit. b) coroborat cu pct. 78 alin. (7) sau prin utilizarea denaturantului pentru care s-a primit avizul laboratorului vamal, potrivit pct. 78 alin. (8) și (9).
+(3) Alcoolul tehnic rezultat ca produs secundar din procesul de obținere a alcoolului etilic rafinat și care datorită compoziției sale nu poate fi utilizat în industria alimentară poate fi utilizat doar complet denaturat potrivit dispozițiilor pct. 78 alin. (1) și (2) sau denaturat potrivit pct. 78 alin. (3) lit. b) coroborat cu pct. 78 alin. (7) sau prin utilizarea denaturantului pentru care s-a primit avizul laboratorului vamal, potrivit pct. 78 alin. (8) și (9).
 (4) Realizarea în interiorul antrepozitelor fiscale de producție a produselor care nu sunt destinate consumului uman prevăzute la pct. 78 alin. (10) este interzisă, cu excepția alcoolului sanitar.
 (5) Abrogat.
 (6) Operațiunea de denaturare a alcoolului etilic se poate realiza astfel:
@@ -25,6 +25,8 @@ Prin livrare în vrac a alcoolului etilic denaturat se înțelege transportul pr
 (9) Deplasarea intracomunitară a alcoolului complet denaturat este însoțită de documentul administrativ simplificat electronic prevăzut la art. 416 din Codul fiscal.
 
 ## Note
+
+> (la 31-03-2026, Alineatul (3) , Punctul 79. , Subsectiunea a 2-a , Sectiunea a 14-a , Capitolul I , Titlul VIII a fost modificat de Punctul 46. , Articolul I din HOTĂRÂREA nr. 184 din 26 martie 2026, publicată în MONITORUL OFICIAL nr. 255 din 31 martie 2026 )
 
 > (la 16-04-2020, Alineatul (4) din Punctul 79. , Subsectiunea a 2-a , Sectiunea a 14-a , Capitolul I , Titlul VIII a fost modificat de Punctul 1, ARTICOLUL UNIC din HOTĂRÂREA nr. 284 din 9 aprilie 2020, publicată în MONITORUL OFICIAL nr. 320 din 16 aprilie 2020 )
 

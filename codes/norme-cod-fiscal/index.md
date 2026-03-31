@@ -2,14 +2,14 @@
 code: "norme-cod-fiscal"
 title: "Normele metodologice de aplicare a Codului fiscal"
 act: "HG nr. 1/2016"
-consolidation: "2026-02-02"
-document_id: 306834
-source: "https://legislatie.just.ro/Public/DetaliiDocument/306834"
+consolidation: "2026-03-31"
+document_id: 174823
+source: "https://legislatie.just.ro/Public/DetaliiDocument/174823"
 ---
 
 # Normele metodologice de aplicare a Codului fiscal
 
-HG nr. 1/2016, consolidated form in force from 2026-02-02. Source: https://legislatie.just.ro/Public/DetaliiDocument/306834
+HG nr. 1/2016, consolidated form in force from 2026-03-31. Source: https://legislatie.just.ro/Public/DetaliiDocument/174823
 
 - [Titlul I, Capitolul I, Secțiunea 1, punctul 1](pct-titlul-i-capitolul-i-sectiunea-1-1.md)
 - [Titlul I, Capitolul I, Secțiunea a 2-a, punctul 2](pct-titlul-i-capitolul-i-sectiunea-a-2-a-2.md)
@@ -317,6 +317,8 @@ HG nr. 1/2016, consolidated form in force from 2026-02-02. Source: https://legis
 - [Titlul VIII, Capitolul I, Secțiunea a 6-a, punctul 15](pct-titlul-viii-capitolul-i-sectiunea-a-6-a-15.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 6-a, punctul 16](pct-titlul-viii-capitolul-i-sectiunea-a-6-a-16.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 7-a, punctul 17](pct-titlul-viii-capitolul-i-sectiunea-a-7-a-17.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 7^1-a, punctul 17^1](pct-titlul-viii-capitolul-i-sectiunea-a-7_1-a-17_1.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 7^1-a, punctul 17^2](pct-titlul-viii-capitolul-i-sectiunea-a-7_1-a-17_2.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 8-a, punctul 18](pct-titlul-viii-capitolul-i-sectiunea-a-8-a-18.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 8-a, punctul 19](pct-titlul-viii-capitolul-i-sectiunea-a-8-a-19.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 8-a, punctul 20](pct-titlul-viii-capitolul-i-sectiunea-a-8-a-20.md)
@@ -340,6 +342,7 @@ HG nr. 1/2016, consolidated form in force from 2026-02-02. Source: https://legis
 - [Titlul VIII, Capitolul I, Secțiunea a 9-a, punctul 38](pct-titlul-viii-capitolul-i-sectiunea-a-9-a-38.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 9-a, punctul 39](pct-titlul-viii-capitolul-i-sectiunea-a-9-a-39.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 9-a, punctul 40](pct-titlul-viii-capitolul-i-sectiunea-a-9-a-40.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 9-a, punctul 40^1](pct-titlul-viii-capitolul-i-sectiunea-a-9-a-40_1.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 10-a, punctul 41](pct-titlul-viii-capitolul-i-sectiunea-a-10-a-41.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 10-a, punctul 42](pct-titlul-viii-capitolul-i-sectiunea-a-10-a-42.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 10-a, punctul 43](pct-titlul-viii-capitolul-i-sectiunea-a-10-a-43.md)
@@ -352,9 +355,15 @@ HG nr. 1/2016, consolidated form in force from 2026-02-02. Source: https://legis
 - [Titlul VIII, Capitolul I, Secțiunea a 11-a, punctul 50](pct-titlul-viii-capitolul-i-sectiunea-a-11-a-50.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 11-a, punctul 51](pct-titlul-viii-capitolul-i-sectiunea-a-11-a-51.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 11-a, punctul 52](pct-titlul-viii-capitolul-i-sectiunea-a-11-a-52.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 11-a, punctul 52^1](pct-titlul-viii-capitolul-i-sectiunea-a-11-a-52_1.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 11-a, punctul 52^2](pct-titlul-viii-capitolul-i-sectiunea-a-11-a-52_2.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 11-a, punctul 52^3](pct-titlul-viii-capitolul-i-sectiunea-a-11-a-52_3.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 11-a, punctul 52^4](pct-titlul-viii-capitolul-i-sectiunea-a-11-a-52_4.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 11-a, punctul 52^5](pct-titlul-viii-capitolul-i-sectiunea-a-11-a-52_5.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 12-a, punctul 53](pct-titlul-viii-capitolul-i-sectiunea-a-12-a-53.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 12-a, punctul 54](pct-titlul-viii-capitolul-i-sectiunea-a-12-a-54.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 12-a, punctul 55](pct-titlul-viii-capitolul-i-sectiunea-a-12-a-55.md)
+- [Titlul VIII, Capitolul I, Secțiunea a 12-a, punctul 55^1](pct-titlul-viii-capitolul-i-sectiunea-a-12-a-55_1.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 12-a, punctul 56](pct-titlul-viii-capitolul-i-sectiunea-a-12-a-56.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 12-a, punctul 57](pct-titlul-viii-capitolul-i-sectiunea-a-12-a-57.md)
 - [Titlul VIII, Capitolul I, Secțiunea a 12-a, punctul 58](pct-titlul-viii-capitolul-i-sectiunea-a-12-a-58.md)
@@ -699,7 +708,9 @@ HG nr. 1/2016, consolidated form in force from 2026-02-02. Source: https://legis
 - [Anexa nr. 16 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-16.md)
 - [Anexa nr. 17 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-17.md)
 - [Anexa nr. 18 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-18.md)
+- [Anexa nr. 18^1 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-18_1.md)
 - [Anexa nr. 19 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal)](anexa-nr-19.md)
+- [Anexa nr. 19^1 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-19_1.md)
 - [Anexa nr. 20 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-20.md)
 - [Anexa nr. 21 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-21.md)
 - [Anexa nr. 22 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal](anexa-nr-22.md)

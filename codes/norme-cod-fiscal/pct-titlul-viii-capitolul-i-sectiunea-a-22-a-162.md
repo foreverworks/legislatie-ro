@@ -3,12 +3,18 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "162"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 22-a"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2026-03-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/174823"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 22-a, punctul 162
 
-(1) În aplicarea prevederilor art. 435 alin. (9) din Codul fiscal, în vederea comercializării tutunului brut sau tutunului parțial prelucrat operatorii economici trebuie să fie autorizați de către autoritatea vamală teritorială. Prin comercializarea tutunului brut sau tutunului parțial prelucrat se înțelege achiziția acestuia de pe piața internă, din Uniunea Europeană sau din țări terțe, precum și livrarea pe piața internă, în Uniunea Europeană sau în țări terțe.
+(1) În aplicarea prevederilor art. 435 alin. (9) din Codul fiscal, operatorii economici care achiziționează de pe piața internă, din Uniunea Europeană sau din țări terțe și livrează pe piața internă, în Uniunea Europeană sau în țări terțe tutunul brut sau tutunul parțial prelucrat trebuie să se autorizeze la autoritatea vamală teritorială.
 (2) Prevederile alin. (1) nu sunt aplicabile antrepozitelor fiscale autorizate pentru producția de tutun prelucrat.
-(3) În înțelesul prezentelor norme metodologice, prin tutun brut sau tutun parțial prelucrat se înțelege produsul rezultat în urma operațiunilor de primă transformare a tutunului frunză în unități autorizate ca prim-procesatoare.
+(3) Abrogat.
+
+## Note
+
+> (la 31-03-2026, Alineatul (1) , Subsectiunea a 3-a , Sectiunea a 22-a , Capitolul I , Titlul VIII a fost modificat de Punctul 51. , Articolul I din HOTĂRÂREA nr. 184 din 26 martie 2026, publicată în MONITORUL OFICIAL nr. 255 din 31 martie 2026 )
+
+> (la 31-03-2026, Alineatul (3) , Subsectiunea a 3-a , Sectiunea a 22-a , Capitolul I , Titlul VIII a fost abrogat de Punctul 52. , Articolul I din HOTĂRÂREA nr. 184 din 26 martie 2026, publicată în MONITORUL OFICIAL nr. 255 din 31 martie 2026 )

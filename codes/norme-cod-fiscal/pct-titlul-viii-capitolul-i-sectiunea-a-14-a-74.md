@@ -3,13 +3,14 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "74"
 path: ["Titlul VIII","Capitolul I","Secțiunea a 14-a"]
-since: "2023-03-06"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/265014"
+since: "2026-03-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/174823"
 ---
 
 # Titlul VIII, Capitolul I, Secțiunea a 14-a, punctul 74
 
 (1) Scutirile de la plata accizelor prevăzute la art. 395 alin. (1) din Codul fiscal se acordă direct pe baza certificatului de scutire, al cărui model este prevăzut în anexa II la Regulamentul de punere în aplicare (UE) nr. 282/2011 al Consiliului din 15 martie 2011 de stabilire a măsurilor de punere în aplicare a Directivei 2006/112/CE privind sistemul comun al taxei pe valoarea adăugată (reformare), cu modificările și completările ulterioare, sau pe baza certificatului de scutire, al cărui model este prevăzut în anexa la Regulamentul de punere în aplicare (UE) 2022/1.637 al Comisiei din 5 iulie 2022 de stabilire a normelor de aplicare a Directivei (UE) 2020/262 a Consiliului în ceea ce privește utilizarea documentelor în contextul deplasării produselor accizabile în regim suspensiv de accize și al deplasării produselor accizabile după eliberarea pentru consum, precum și a formularului care trebuie utilizat pentru certificatul de scutire, după caz, dacă beneficiarul achiziționează produsele accizabile de la un antrepozit fiscal sau de la un expeditor înregistrat, denumiți în continuare furnizori, cu excepția situațiilor prevăzute la pct. 75-77.
+(1^1) În cazul forțelor Statelor Unite ale Americii, scutirea de la plata accizelor se acordă în baza certificatului de scutire prevăzut în anexa nr. 2 la Normele privind aplicarea scutirii de taxă pe valoarea adăugată prevăzute la art. 294 alin. (1) lit. j), k), l), l^1), l^2), m) și n) din Legea nr. 227/2015 privind Codul fiscal și la art. X și XI din Acordul dintre România și Statele Unite ale Americii privind statutul forțelor Statelor Unite ale Americii în România, semnat la Washington la 30 octombrie 2001, ratificat prin Legea nr. 260/2002, aprobate prin Ordinul ministrului finanțelor publice nr. 4.146/2015, cu modificările și completările ulterioare.
 (2) Beneficiază de scutire și contractanții forțelor armate aparținând oricărui stat parte la Tratatul Atlanticului de Nord, așa cum sunt definiți în Acordul dintre părțile la Tratatul Atlanticului de Nord cu privire la statutul forțelor lor, încheiat la Londra la 19 iunie 1951, precum și Ministerul Apărării Naționale și structurile cu personalitate juridică aflate în subordinea acestuia când achiziționează produse accizabile pentru sau în numele forțelor NATO.
 (3) Certificatul de scutire se întocmește de către beneficiarul scutirii și se certifică de autoritatea competentă a statului membru gazdă al acestuia înainte de expedierea produselor accizabile. În cazul României, autoritatea competentă pentru ștampilarea certificatelor de scutire este autoritatea vamală teritorială care deservește beneficiarul.
 (4) În situația în care beneficiarul scutirii se află pe teritoriul României, certificatul de scutire se întocmește în două exemplare:
@@ -30,6 +31,8 @@ b) exemplarul al doilea însoțește transportul de la furnizor la beneficiar ș
 ## Note
 
 > (la 06-03-2023, Alineatul (1) din Punctul 74. , Subsectiunea 1 , Sectiunea a 14-a , Capitolul I , Titlul VIII a fost modificat de Punctul 8, Articolul I din HOTĂRÂREA nr. 181 din 1 martie 2023, publicată în MONITORUL OFICIAL nr. 187 din 06 martie 2023 )
+
+> (la 31-03-2026, Punctul 74. , Subsectiunea 1 , Sectiunea a 14-a , Capitolul I , Titlul VIII a fost completat de Punctul 45. , Articolul I din HOTĂRÂREA nr. 184 din 26 martie 2026, publicată în MONITORUL OFICIAL nr. 255 din 31 martie 2026 )
 
 > (la 25-05-2018, Alineatul (2) din Punctul 74. , Subsectiunea 1 , Sectiunea a 14-a , Capitolul I , Titlul VIII a fost modificat de Punctul 122, Litera G, ARTICOL UNIC din HOTĂRÂREA nr. 354 din 16 mai 2018, publicată în MONITORUL OFICIAL nr. 442 din 25 mai 2018 )
 

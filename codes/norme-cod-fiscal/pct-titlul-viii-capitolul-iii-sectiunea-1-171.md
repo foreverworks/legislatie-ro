@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "point"
 article: "171"
 path: ["Titlul VIII","Capitolul III","Secțiunea 1"]
-since: "2023-11-05"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/268865"
+since: "2026-03-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/174823"
 ---
 
 # Titlul VIII, Capitolul III, Secțiunea 1, punctul 171
@@ -23,6 +23,7 @@ e) eliberarea în consum în vrac și deținerea în vrac în afara unui regim s
 f) nerespectarea procedurii prevăzute la pct. 38 privind sigilarea și desigilarea instalațiilor de fabricație a alcoolului și distilatelor;
 g) întocmirea studiilor prevăzute la pct. 2 alin. (1) lit. b) sau a referatelor prevăzute la pct. 25 alin. (1) cu date inexacte ori incorecte și care au influențe fiscale;
 h) utilizarea biocombustibililor și biocarburanților în amestec cu combustibili pentru încălzire sau carburanți tradiționali, dacă pentru produsul astfel obținut nu se face dovada plății accizelor la nivelul prevăzut pentru combustibilul tradițional.
+i) netransmiterea notificării către Comisia prevăzută la art. 359 alin. (1) din Codul fiscal cu privire la activitățile desfășurate și, după caz, locațiile din care se desfășoară activitatea.
 (3) Contravențiile prevăzute la alin. (2) se sancționează cu amendă de la 20.000 lei la 50.000 lei, precum și cu:
 a) confiscarea produselor, iar în situația când acestea au fost vândute, confiscarea sumelor rezultate din această vânzare, în cazurile prevăzute la lit. a), c), d), e) și h);
 b) suspendarea activității de producție a produselor accizabile prin sigilarea instalației, pentru situațiile prevăzute la lit. e) și f).
@@ -39,5 +40,7 @@ b) suspendarea activității de producție a produselor accizabile prin sigilare
 > (la 08-10-2022, Litera c) din Punctul 171. , Sectiunea 1 , Capitolul III , Titlul VIII a fost modificată de Punctul 84, Articolul I din HOTĂRÂREA nr. 1.106 din 7 septembrie 2022, publicată în MONITORUL OFICIAL nr. 887 din 09 septembrie 2022 )
 
 > (la 21-03-2016, Alin. (1) al pct. 171 din titlul VIII din Codul fiscal a fost modificat de pct. 30 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )
+
+> (la 31-03-2026, Alineatul (2) , Sectiunea 1 , Capitolul III , Titlul VIII a fost completat de Punctul 53. , Articolul I din HOTĂRÂREA nr. 184 din 26 martie 2026, publicată în MONITORUL OFICIAL nr. 255 din 31 martie 2026 )
 
 > (la 21-03-2016, Alin. (4) al pct. 171 din titlul VIII din Codul fiscal a fost modificat de pct. 30 al lit. D a art. I din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016. )

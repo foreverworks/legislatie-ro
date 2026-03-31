@@ -3,8 +3,8 @@ code: "norme-cod-fiscal"
 kind: "annex"
 article: "Anexa nr. 20"
 path: ["Titlul VIII"]
-since: "2017-05-04"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/188766"
+since: "2026-03-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/174823"
 ---
 
 # Anexa nr. 20 - la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal
@@ -28,8 +28,13 @@ g) contractele încheiate direct între importator și furnizorul extern sau rep
 h) contractele încheiate direct cu beneficiarul produselor accizabile deplasate în regim suspensiv de accize care poate fi un antrepozitar autorizat în România sau în alt stat membru ori un destinatar înregistrat din alt stat membru, în cazul expeditorului înregistrat;
 i) contractele încheiate direct cu beneficiarul dintr-o țară terță sau dintr-un teritoriu terț, precum și declarația pe propria răspundere cu privire la locul de unde produsele accizabile părăsesc teritoriul Uniunii Europene, în cazul expeditorului înregistrat;
 j) declarație pe propria răspundere care să cuprindă o prezentare a operațiunilor cu produse accizabile ce urmează a se desfășura, în cazul expeditorului înregistrat.
+k) declarație privind locul/locurile în care urmează a se primi și din care urmează a se livra produsele accizabile provenite din operațiuni de import, precum și dovada înregistrării locului/ locurilor la oficiul registrului comerțului, în cazul importatorului autorizat.
 Data .................................
 Numele și prenumele ..................
 Semnătura ............................
 ----------
 Anexa 20 la normele metodologice de aplicare a prevederilor titlului VIII din Codul fiscal a fost înlocuită cu anexa 6 din HOTĂRÂREA nr. 159 din 11 martie 2016, publicată în MONITORUL OFICIAL nr. 208 din 21 martie 2016, potrivit art. III din același act normativ.
+
+## Note
+
+> (la 31-03-2026, Anexa nr. 20 , Titlul VIII a fost completată de Punctul 56. , Articolul I din HOTĂRÂREA nr. 184 din 26 martie 2026, publicată în MONITORUL OFICIAL nr. 255 din 31 martie 2026 )
