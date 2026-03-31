@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "annex"
 article: "Anexa nr. 1"
 path: ["Titlul VIII"]
-since: "2025-08-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/298836"
+since: "2026-03-31"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/307832"
 ---
 
 # Anexa nr. 1
@@ -69,3 +69,7 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/298836"
 ## Note
 
 > (la 01-08-2025, Anexa nr. 1 , Titlul VIII a fost modificată de Punctul 49. , Articolul II din LEGEA nr. 141 din 25 iulie 2025, publicată în MONITORUL OFICIAL nr. 699 din 25 iulie 2025 )
+
+> Reproducem mai jos prevederile art. 1 din ORDONANȚA DE URGENȚĂ nr. 24 din 3 aprilie 2026, publicată în MONITORUL OFICIAL nr. 272 din 3 aprilie 2026:
+> Articolul 1
+> Începând cu data de 7 aprilie 2026, pe durata situației de criză pe piața țițeiului și/sau a produselor petroliere, declarată potrivit dispozițiilor Ordonanței de urgență a Guvernului nr. 19/2026 privind declararea situației de criză pe piața țițeiului și/sau a produselor petroliere, respectiv benzină și motorină, și pentru instituirea unor măsuri de protejare a economiei și populației pe durata situației de criză, precum și pentru modificarea Ordonanței de urgență a Guvernului nr. 12/2026 privind măsurile aplicabile clienților casnici din piața de gaze naturale în perioada 1 aprilie 2026-31 martie 2027, pentru motorina standard comercializată pe piața internă, nivelul accizei prevăzut la nr. crt. 12 din anexa nr. 1 de la titlul VIII „Accize și alte taxe speciale“ din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, se reduce temporar de la 2.804,29 lei/1.000 litri la 2.504,29 lei/1.000 litri, respectiv de la 3.318,74 lei/tonă la 2.963,70 lei/tonă.

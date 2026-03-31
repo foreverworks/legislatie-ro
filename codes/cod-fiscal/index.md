@@ -2,14 +2,14 @@
 code: "cod-fiscal"
 title: "Codul fiscal"
 act: "Legea nr. 227/2015"
-consolidation: "2026-03-01"
-document_id: 307010
-source: "https://legislatie.just.ro/Public/DetaliiDocument/307010"
+consolidation: "2026-03-31"
+document_id: 307832
+source: "https://legislatie.just.ro/Public/DetaliiDocument/307832"
 ---
 
 # Codul fiscal
 
-Legea nr. 227/2015, consolidated form in force from 2026-03-01. Source: https://legislatie.just.ro/Public/DetaliiDocument/307010
+Legea nr. 227/2015, consolidated form in force from 2026-03-31. Source: https://legislatie.just.ro/Public/DetaliiDocument/307832
 
 - [Articolul 1 - Scopul și sfera de cuprindere a Codului fiscal](art-1.md)
 - [Articolul 2 - Impozitele, taxele și contribuțiile sociale obligatorii reglementate de Codul fiscal](art-2.md)
@@ -464,6 +464,7 @@ Legea nr. 227/2015, consolidated form in force from 2026-03-01. Source: https://
 - [Articolul 357 - Cărbune, cocs și lignit](art-357.md)
 - [Articolul 358 - Energie electrică](art-358.md)
 - [Articolul 359 - Reguli generale](art-359.md)
+- [Articolul 359^1 - Comisia](art-359_1.md)
 - [Articolul 360](art-360.md)
 - [Articolul 361](art-361.md)
 - [Articolul 362 - Reguli generale](art-362.md)
@@ -490,6 +491,14 @@ Legea nr. 227/2015, consolidated form in force from 2026-03-01. Source: https://
 - [Articolul 383 - Obligațiile expeditorului înregistrat](art-383.md)
 - [Articolul 384 - Netransferabilitatea autorizației de expeditor înregistrat](art-384.md)
 - [Articolul 385 - Revocarea autorizației de expeditor înregistrat](art-385.md)
+- [Articolul 385^1 - Reguli generale](art-385_1.md)
+- [Articolul 385^2 - Cererea de înregistrare ca exportator înregistrat](art-385_2.md)
+- [Articolul 385^3 - Condiții de înregistrare ca exportator înregistrat](art-385_3.md)
+- [Articolul 385^4 - Autorizarea ca exportator înregistrat](art-385_4.md)
+- [Articolul 385^5 - Respingerea cererii de înregistrare ca exportator înregistrat](art-385_5.md)
+- [Articolul 385^6 - Obligațiile exportatorului înregistrat](art-385_6.md)
+- [Articolul 385^7 - Netransferabilitatea atestatului de exportator înregistrat](art-385_7.md)
+- [Articolul 385^8 - Revocarea atestatului de exportator înregistrat](art-385_8.md)
 - [Articolul 386 - Reguli generale](art-386.md)
 - [Articolul 387 - Cererea de autorizare ca importator autorizat](art-387.md)
 - [Articolul 388 - Condiții de autorizare ca importator autorizat](art-388.md)
