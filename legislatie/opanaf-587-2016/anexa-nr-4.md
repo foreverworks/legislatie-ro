@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 4"
 path: []
-since: "2026-01-23"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/306099"
+since: "2026-04-21"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/309192"
 ---
 
 # Anexa nr. 4
@@ -64,7 +64,7 @@ c) până la data de 25 ianuarie a anului următor, respectiv până la data de 
 d) până la data de 25 decembrie inclusiv a anului în curs pentru anul următor, pentru obligațiile de plată reprezentând taxa pentru activitatea de prospecțiune, explorare și exploatare a resurselor minerale, cuprinsă la poziția nr. 25 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin;
 e) până la termenul de plată prevăzut de lege, pentru următoarele obligații de plată: impozit pe veniturile din dobânzi, în cazul împrumuturilor acordate pe baza contractelor civile; impozit pe veniturile din lichidarea unei persoane juridice; impozit pe veniturile microîntreprinderilor în cazul persoanelor juridice care se dizolvă cu lichidare sau fără lichidare; taxa pentru obținerea licenței de organizare a jocurilor de noroc; taxa aferentă autorizației de exploatare a jocurilor de noroc pentru care obligația declarării și plății este anuală/integrală, taxa de viciu, vărsăminte din profitul net al regiilor autonome, dividende de virat la bugetul de stat de către autoritățile publice centrale, redevența obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului și a apelor minerale naturale carbogazoase sau necarbogazoase, datorată potrivit Legii minelor nr. 85/2003, cu modificările și completările ulterioare, și redevența obținută prin concesionare din activități de exploatare a resurselor la suprafață ale statului, reprezentând terenuri cu destinație agricolă, datorată potrivit Ordonanței de urgență a Guvernului nr. 57/2019 privind Codul administrativ, cu modificările și completările ulterioare, taxa datorată Comitetului Olimpic și Sportiv Român și taxa datorată Comitetului Național Paralimpic;
 f) până la termenul prevăzut la art. 346 alin. (3) din Legea nr. 227/2015, cu modificările și completările ulterioare, pentru accizele datorate de operatorii economici, în situațiile prevăzute la situațiile prevăzute la art. 340 alin. (1) lit. b) și c) și alin. (4)-(7) din aceeași lege;
-g) până la data de 25 a celei de-a doua luni următoare încheierii trimestrului pentru care se datorează contribuțiile sau până la data de 25 a celei de-a doua luni următoare celei în care s-a făcut comunicarea pentru contractele cost-volum-rezultat, pentru obligațiile de plată reprezentând contribuțiile trimestriale datorate de persoanele prevăzute la art. 4 alin. (3) și art. 13 alin. (3) din Ordonanța de urgență a Guvernului nr. 77/2011 privind stabilirea unor contribuții pentru finanțarea unor cheltuieli în domeniul sănătății, aprobată prin Legea nr. 184/2015, cu modificările și completările ulterioare;“;
+g) până la data de 25 a celei de-a doua luni următoare încheierii trimestrului pentru care se datorează contribuțiile sau până la data de 25 a celei de-a doua luni următoare celei în care s-a făcut comunicarea pentru contractele cost-volum-rezultat, pentru obligațiile de plată reprezentând contribuțiile trimestriale datorate de persoanele prevăzute la art. 4 alin. (3) și art. 13 alin. (3) din Ordonanța de urgență a Guvernului nr. 77/2011 privind stabilirea unor contribuții pentru finanțarea unor cheltuieli în domeniul sănătății, aprobată prin Legea nr. 184/2015, cu modificările și completările ulterioare, respectiv până la data de 25 a celei de-a doua luni următoare încheierii trimestrului pentru care se datorează contribuția trimestrială temporară de solidaritate, pentru deținătorii de autorizații de punere pe piață a medicamentelor prevăzuți la art. 19 alin. (1) din aceeași ordonanță;
 h) abrogată;
 i) anual, cel mai târziu până la data de 31 martie a fiecărui an pentru obligațiile de plată reprezentând compensații aferente dreptului de trecere în schimbul limitărilor aduse dreptului de folosință. Pentru primul an, până la data de 25 a lunii următoare celei în care titularul acordului a primit raportul de evaluare, proporțional cu perioada din an pentru care se exercită dreptul de trecere;
 j) până la data de 25 a lunii următoare celei în care titularii care desfășoară operațiuni petroliere offshore au primit raportul de evaluare, pentru obligațiile de plată reprezentând despăgubiri acordate pentru toate pagubele cauzate prin exercitarea dreptului de trecere.
@@ -152,7 +152,7 @@ Rândul 1 «Suma datorată» - se înscrie suma reprezentând impozitul specific
 Rândul 2 «Suma datorată anterior» - se înscrie suma reprezentând impozitul pe cifra de afaceri datorat pentru perioada anterioară celei de calcul.
 Rândul 3 «Suma de plată» - se înscrie suma de la rândul 1 sau diferența dintre suma înscrisă la rândul 1 și suma înscrisă la rândul 2, după caz.
 Rândul 4 «Suma de restituit» - se înscrie suma de restituit sau diferența dintre suma înscrisă la rândul 2 și suma înscrisă la rândul 1, după caz.
-3.2. Tabelul de la pct. II «Impozite, taxe și alte obligații care nu se plătesc în contul unic» din anexa nr. 1 la ordin se completează pentru declararea obligațiilor de plată prevăzute la pozițiile 11, 25-27, 29-51, 57-63, 65-71, 74-77, 81-89, 91-93, 96-100 și 102-114 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin.
+3.2. Tabelul de la pct. II «Impozite, taxe și alte obligații care nu se plătesc în contul unic» din anexa nr. 1 la ordin se completează pentru declararea obligațiilor de plată prevăzute la pozițiile 11, 25-27, 29-51, 57-63, 65-71, 74-77, 81-89, 91-93, 96-100 și 102-115 din Nomenclatorul obligațiilor de plată la bugetul de stat, prevăzut în anexa nr. 3 la ordin.
 Rândul 1 "Suma datorată" - se înscrie suma reprezentând impozitul/taxa/contribuția datorat/datorată în perioada de raportare, conform legii.
 Rândul 2 "Suma deductibilă/datorată anterior" - se înscrie suma reprezentând suma deductibilă sau suma datorată anterior potrivit legii.
 Rândul 3 "Suma de plată" - se înscrie suma de la rândul 1 sau diferența dintre suma înscrisă la rândul 1 și suma înscrisă la rândul 2, după caz.
@@ -205,6 +205,7 @@ Rândul 1 «Suma datorată» - se înscrie suma reprezentând impozitul pe const
 Rândul 2 «Bonificație» - se înscrie numai de către contribuabilii care îndeplinesc condițiile prevăzute la art. 499 alin. (4^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, suma reprezentând bonificația.
 Rândul 3 «Suma de plată» - se înscrie diferența dintre suma înscrisă la rândul 1 și suma înscrisă la rândul 2 numai de către contribuabilii care îndeplinesc condițiile prevăzute la art. 499 alin. (4^1) din Legea nr. 227/2015, cu modificările și completările ulterioare, ceilalți contribuabili înscriind suma de la rândul 1.
 3.2.18. Obligația prevăzută la poziția 113 «Taxă logistică pentru gestionarea fluxurilor de bunuri extracomunitare» din Nomenclatorul obligațiilor de plată la bugetul de stat se declară de către furnizorii de servicii poștale prevăzuți la art. 2 pct. 2 din Ordonanța de urgență a Guvernului nr. 13/2013 privind serviciile poștale, aprobată cu modificări și completări prin Legea nr. 187/2013, cu modificările și completările ulterioare.
+3.2.19. Obligația prevăzută la poziția 115 «Contribuție trimestrială temporară de solidaritate» din Nomenclatorul obligațiilor de plată la bugetul de stat se declară de către deținătorii de autorizații de punere pe piață a medicamentelor prevăzuți la art. 1 și art. 12 alin. (3) din Ordonanța de urgență a Guvernului nr. 77/2011, aprobată prin Legea nr. 184/2015, cu modificările și completările ulterioare, cu excepția deținătorilor autorizațiilor de punere pe piață pentru medicamentele care fac obiectul contractelor cost-volum-rezultat din aceeași ordonanță.
 3.3. Declarația privind obligațiile de plată la bugetul de stat se completează și se depune și de către contribuabilii care beneficiază de facilități fiscale, cărora le revin, potrivit legislației în vigoare, obligațiile declarative pentru impozitele, taxele și obligațiile scutite de la plată, cuprinse în Nomenclatorul obligațiilor scutite de la plată, potrivit legii.
 Tabelul de la punctul III «Impozite, taxe și alte obligații scutite de la plată, potrivit legii» din formular se completează pentru declararea obligațiilor scutite de la plată, cuprinse în nomenclatorul prevăzut în anexa nr. 3^1 la ordin.
 Contribuabilii care beneficiază de facilități fiscale, în conformitate cu prevederile Legii cooperației agricole nr. 566/2004, cu modificările și completările ulterioare, inclusiv cele aduse prin Legea nr. 164/2016, declară trimestrial, până la data de 25 inclusiv a lunii următoare trimestrului, suma reprezentând facilitatea fiscală, prevăzută de lege.
@@ -259,7 +260,7 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 
 > (la 09-11-2023, Litera e), Subpunctul 1.3., Capitolul I., Anexa nr. 4 a fost modificată de Litera b), Punctul 2.1., Punctul 2., Articolul I din ORDINUL nr. 1.857 din 6 noiembrie 2023, publicat în MONITORUL OFICIAL nr. 1021 din 9 noiembrie 2023 )
 
-> (la 17-12-2018, Litera g) din Punctul 1.3. , Punctul I. , Anexa nr. 4 a fost modificată de Punctul 2, Articolul I din ORDINUL nr. 3.105 din 11 decembrie 2018, publicat în MONITORUL OFICIAL nr. 1067 din 17 decembrie 2018 )
+> (la 21-04-2026, Litera g) , Punctul 1.3. , Capitolul I. , Anexa nr. 4 a fost modificată de Litera a) , Punctul 2. , Articolul I din ORDINUL nr. 488 din 15 aprilie 2026, publicat în MONITORUL OFICIAL nr. 314 din 21 aprilie 2026 )
 
 > (la 10-03-2017, Lit. h) a subpct. 1.3 al pct. 1 de la Capitolul I din anexa 4 a fost abrogată de Punctul 5, Articolul I din ORDINUL nr. 869 din 8 martie 2017, publicat în MONITORUL OFICIAL nr. 175 din 10 martie 2017 )
 
@@ -331,7 +332,7 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 
 > (la 23-01-2026, Punctul 3. , Capitolul II. , Anexa nr. 4 a fost completat de Punctul (i) , Litera b) , Punctul 3. , Articolul I din ORDINUL nr. 57 din 19 ianuarie 2026, publicat în MONITORUL OFICIAL nr. 55 din 23 ianuarie 2026 )
 
-> (la 23-01-2026, Primul paragraf al Subpunctului 3.2. , Punctul 3. , Capitolul II. , Anexa nr. 4 a fost modificat de Punctul (ii) , Litera b) , Punctul 3. , Articolul I din ORDINUL nr. 57 din 19 ianuarie 2026, publicat în MONITORUL OFICIAL nr. 55 din 23 ianuarie 2026 )
+> (la 21-04-2026, Primul paragraf al Subpunctului 3.2. , Punctul 3. , Capitolul II. , Anexa nr. 4 a fost modificat de Punctul (i) , Litera b) , Punctul 2. , Articolul I din ORDINUL nr. 488 din 15 aprilie 2026, publicat în MONITORUL OFICIAL nr. 314 din 21 aprilie 2026 )
 
 > (la 23-01-2026, Primul paragraf din Subpunctul 3.2.2. , Punctul 3. , Capitolul II. , Anexa nr. 4 a fost modificat de Punctul (iii) , Litera b) , Punctul 3. , Articolul I din ORDINUL nr. 57 din 19 ianuarie 2026, publicat în MONITORUL OFICIAL nr. 55 din 23 ianuarie 2026 )
 
@@ -370,5 +371,7 @@ Contribuabilii care beneficiază de facilități fiscale, în conformitate cu pr
 > (la 15-05-2025, Punctul 3., Capitolul II., Anexa nr. 4 a fost completat de Litera b), Punctul 3., Articolul I din ORDINUL nr. 649 din 13 mai 2025, publicat în MONITORUL OFICIAL nr. 453 din 15 mai 2025 )
 
 > (la 23-01-2026, Punctul 3. , Capitolul II. , Anexa nr. 4 a fost completat de Punctul (iv) , Litera b) , Punctul 3. , Articolul I din ORDINUL nr. 57 din 19 ianuarie 2026, publicat în MONITORUL OFICIAL nr. 55 din 23 ianuarie 2026 )
+
+> (la 21-04-2026, Punctul 3. , Capitolul II. , Anexa nr. 4 a fost completat de Punctul (ii) , Litera b) , Punctul 2. , Articolul I din ORDINUL nr. 488 din 15 aprilie 2026, publicat în MONITORUL OFICIAL nr. 314 din 21 aprilie 2026 )
 
 > (la 18-05-2018, Secțiunea B din Punctul 3. , Capitolul II. din Anexa nr. 4 a fost completată de Litera e), Punctul 6, Articolul I din ORDINUL nr. 1.203 din 10 mai 2018, publicat în MONITORUL OFICIAL nr. 424 din 18 mai 2018 )

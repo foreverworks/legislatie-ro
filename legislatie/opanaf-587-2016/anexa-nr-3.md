@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 3"
 path: []
-since: "2026-01-23"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/306099"
+since: "2026-04-21"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/309192"
 ---
 
 # Anexa nr. 3
@@ -126,7 +126,8 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 | 112. | Impozit pe construcții | art. 499 alin. (1) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
 | 113. | Taxă logistică pentru gestionarea fluxurilor de bunuri extracomunitare | art. XXII din Legea nr. 239/2025 privind stabilirea unor măsuri de redresare și eficientizare a resurselor publice și pentru modificarea și completarea unor acte normative, cu modificările și completările ulterioare |
 | 114. | Accize pentru tutunuri pentru mestecat și tutunuri pentru uz nazal | art. 439 alin. (2) lit. g) și art. 446 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
+| 115 | Contribuție trimestrială temporară de solidaritate | art. 19 din Ordonanța de urgență a Guvernului nr. 77/2011 privind stabilirea unor contribuții pentru finanțarea unor cheltuieli în domeniul sănătății, aprobată prin Legea nr. 184/2015, cu modificările și completările ulterioare |
 
 ## Note
 
-> (la 23-01-2026, Anexa nr. 3 a fost completată de Punctul 2. , Articolul I din ORDINUL nr. 57 din 19 ianuarie 2026, publicat în MONITORUL OFICIAL nr. 55 din 23 ianuarie 2026 )
+> (la 21-04-2026, Anexa nr. 3 a fost completată de Punctul 1. , Articolul I din ORDINUL nr. 488 din 15 aprilie 2026, publicat în MONITORUL OFICIAL nr. 314 din 21 aprilie 2026 )
