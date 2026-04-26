@@ -3,8 +3,8 @@ code: "cod-procedura-penala"
 kind: "article"
 article: "25"
 path: ["Partea GENERALĂ","Titlul II","Capitolul II"]
-since: "2018-11-13"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/206583"
+since: "2026-04-26"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/309218"
 ---
 
 # Articolul 25 - Rezolvarea acțiunii civile în procesul penal
@@ -25,3 +25,5 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/206583"
 > (la 27-02-2017, Alineatul (5) din Articolul 25 , Capitolul II , Titlul II , Partea GENERALĂ a fost modificat de Punctul 1, ARTICOL UNIC din LEGEA nr. 9 din 24 februarie 2017, publicată în MONITORUL OFICIAL nr. 144 din 24 februarie 2017 )
 
 > (la 01-02-2014, Alin. (6) al art. 25 a fost introdus de pct. 14 al art. 102, Titlul III din LEGEA nr. 255 din 19 iulie 2013, publicată în MONITORUL OFICIAL nr. 515 din 14 august 2013. )
+
+> Decizie de respingere: HP nr. 62/2026, publicată în Monitorul Oficial nr. 413 din 15 mai 2026.

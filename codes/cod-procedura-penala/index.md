@@ -2,14 +2,14 @@
 code: "cod-procedura-penala"
 title: "Codul de procedură penală"
 act: "Legea nr. 135/2010"
-consolidation: "2025-12-19"
-document_id: 305275
-source: "https://legislatie.just.ro/Public/DetaliiDocument/305275"
+consolidation: "2026-04-26"
+document_id: 309218
+source: "https://legislatie.just.ro/Public/DetaliiDocument/309218"
 ---
 
 # Codul de procedură penală
 
-Legea nr. 135/2010, consolidated form in force from 2025-12-19. Source: https://legislatie.just.ro/Public/DetaliiDocument/305275
+Legea nr. 135/2010, consolidated form in force from 2026-04-26. Source: https://legislatie.just.ro/Public/DetaliiDocument/309218
 
 - [Articolul 1 - Normele de procedură penală și scopul acestora](art-1.md)
 - [Articolul 2 - Legalitatea procesului penal](art-2.md)
@@ -324,6 +324,7 @@ Legea nr. 135/2010, consolidated form in force from 2025-12-19. Source: https://
 - [Articolul 293 - Constatarea infracțiunii flagrante](art-293.md)
 - [Articolul 294 - Examinarea sesizării](art-294.md)
 - [Articolul 294^1 - Autorizări sau alte condiții prealabile efectuării în continuare a urmăririi penale față de o persoană](art-294_1.md)
+- [Articolul 294^2 - Luarea măsurilor de ocrotire în caz de deces al unei victime ca urmare a unei fapte prevăzute de legea penală](art-294_2.md)
 - [Articolul 295 - Plângerea prealabilă](art-295.md)
 - [Articolul 296 - Termenul de introducere a plângerii prealabile](art-296.md)
 - [Articolul 297 - Obligațiile organului de urmărire penală în procedura plângerii prealabile](art-297.md)
