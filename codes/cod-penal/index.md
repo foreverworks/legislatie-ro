@@ -2,14 +2,14 @@
 code: "cod-penal"
 title: "Codul penal"
 act: "Legea nr. 286/2009"
-consolidation: "2025-12-19"
-document_id: 304554
-source: "https://legislatie.just.ro/Public/DetaliiDocument/304554"
+consolidation: "2026-04-26"
+document_id: 309216
+source: "https://legislatie.just.ro/Public/DetaliiDocument/309216"
 ---
 
 # Codul penal
 
-Legea nr. 286/2009, consolidated form in force from 2025-12-19. Source: https://legislatie.just.ro/Public/DetaliiDocument/304554
+Legea nr. 286/2009, consolidated form in force from 2026-04-26. Source: https://legislatie.just.ro/Public/DetaliiDocument/309216
 
 - [Articolul 1 - Legalitatea incriminării](art-1.md)
 - [Articolul 2 - Legalitatea sancțiunilor de drept penal](art-2.md)
@@ -207,6 +207,7 @@ Legea nr. 286/2009, consolidated form in force from 2025-12-19. Source: https://
 - [Articolul 193 - Lovirea sau alte violențe](art-193.md)
 - [Articolul 194 - Vătămarea corporală](art-194.md)
 - [Articolul 195 - Lovirile sau vătămările cauzatoare de moarte](art-195.md)
+- [Articolul 195^1 - Fapte comise în circumstanțe agravante](art-195_1.md)
 - [Articolul 196 - Vătămarea corporală din culpă](art-196.md)
 - [Articolul 197 - Relele tratamente aplicate minorului](art-197.md)
 - [Articolul 198 - Încăierarea](art-198.md)
