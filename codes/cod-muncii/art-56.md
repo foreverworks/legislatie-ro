@@ -3,8 +3,8 @@ code: "cod-muncii"
 kind: "article"
 article: "56"
 path: ["Titlul II","Capitolul V","Secțiunea 1"]
-since: "2025-12-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/304539"
+since: "2026-04-27"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/128647"
 ---
 
 # Articolul 56
@@ -20,7 +20,10 @@ g) de la data retragerii de către autoritățile sau organismele competente a a
 h) ca urmare a interzicerii exercitării unei profesii sau a unei funcții, ca măsură de siguranță ori pedeapsă complementară, de la data rămânerii definitive a hotărârii judecătorești prin care s-a dispus interdicția;
 i) la data expirării termenului contractului individual de muncă încheiat pe durată determinată;
 j) retragerea acordului părinților sau al reprezentanților legali, în cazul salariaților cu vârsta cuprinsă între 15 și 16 ani.
+k) ca urmare a respingerii cererii unice, astfel cum este definită la art. 2 lit. uu) din Ordonanța de urgență a Guvernului nr. 194/2002 privind regimul străinilor în România, republicată, cu modificările și completările ulterioare;
+l) în situația în care, față de străin, de cetățeanul Uniunii Europene, al Spațiului Economic European sau al Confederației Elvețiene, precum și față de beneficiarul art. 50 din TUE, se constată de către Inspectoratul General pentru Imigrări șederea ilegală pe teritoriul României.
 (2) Pentru situațiile prevăzute la alin. (1) lit. c)-j), constatarea cazului de încetare de drept a contractului individual de muncă se face în termen de 5 zile lucrătoare de la intervenirea acestuia, în scris, prin decizie a angajatorului, și se comunică persoanelor aflate în situațiile respective în termen de 5 zile lucrătoare.
+(2^1) Constatarea cazului de încetare de drept a contractului individual de muncă se face prin decizie a angajatorului, pentru situația prevăzută la alin. (1) lit. k) la notificarea primită prin platforma electronică prevăzută la art. 3 alin. (1) din titlul I al Ordonanței de urgență a Guvernului privind accesul străinilor pe piața muncii din România, precum și pentru modificarea și completarea unor acte normative, iar pentru situația prevăzută la alin. (1) lit. l), la notificarea Inspectoratului General pentru Imigrări transmisă angajatorului.
 (3) Angajatorul nu poate îngrădi sau limita dreptul salariatei de a continua activitatea în condițiile prevăzute la alin. (1) lit. c) teza întâi.
 (4) Pe baza unei cereri formulate cu 30 de zile înainte de data îndeplinirii cumulative a condițiilor de vârstă standard și a stagiului minim de cotizare pentru pensionare și cu aprobarea angajatorului, salariatul poate fi menținut în aceeași funcție maximum 3 ani peste vârsta standard de pensionare, cu posibilitatea prelungirii anuale a contractului individual de muncă.
 
@@ -49,10 +52,16 @@ j) retragerea acordului părinților sau al reprezentanților legali, în cazul 
 
 > Decizie de respingere: HP nr. 365/2025, publicată în Monitorul Oficial nr. 1178 din 19 decembrie 2025.
 
+> (la 27-04-2026, Alineatul (1) , Articolul 56 , Sectiunea 1 , Capitolul V , Titlul II a fost completat de Punctul 4. , Articolul 46 , Titlul III din ORDONANȚA DE URGENȚĂ nr. 32 din 23 aprilie 2026, publicată în MONITORUL OFICIAL nr. 335 din 27 aprilie 2026 )
+
+> (la 27-04-2026, Alineatul (1) , Articolul 56 , Sectiunea 1 , Capitolul V , Titlul II a fost completat de Punctul 4. , Articolul 46 , Titlul III din ORDONANȚA DE URGENȚĂ nr. 32 din 23 aprilie 2026, publicată în MONITORUL OFICIAL nr. 335 din 27 aprilie 2026 )
+
 > Decizie de admitere: HP nr. 54/2022, publicată în Monitorul Oficial nr. 1055 din 31 octombrie 2022:
 > În interpretarea și aplicarea dispozițiilor art. 56 alin. (1) lit. c) și art. 56 alin. (2) din Legea nr. 53/2003 - Codul muncii, republicată, cu modificările și completările ulterioare, stabilește că:
 > Respingerea cererii de pensionare pentru limită de vârstă cu reducerea vârstei standard de pensionare în procedura revizuirii prevăzută la art. 107 din Legea nr. 263/2010 privind sistemul unitar de pensii publice, cu modificările și completările ulterioare, atrage aplicarea normelor de drept din Codul civil ce reglementează efectele nulității actului juridic, în privința deciziei de constatare a cazului de încetare de drept a contractului individual de muncă emise de angajator în temeiul dispozițiilor art. 56 alin. (2) coroborat cu art. 56 alin. (1) lit. c) din Codul muncii.
 > Decizie de respingere: HP nr. 333/2025, publicată în Monitorul Oficial nr. 996 din 29 octombrie 2025.
+
+> (la 27-04-2026, Articolul 56 , Sectiunea 1 , Capitolul V , Titlul II a fost completat de Punctul 5. , Articolul 46 , Titlul III din ORDONANȚA DE URGENȚĂ nr. 32 din 23 aprilie 2026, publicată în MONITORUL OFICIAL nr. 335 din 27 aprilie 2026 )
 
 > (la 14-11-2018, Articolul 56 din Sectiunea 1 , Capitolul V , Titlul II a fost completat de Punctul 2, Articolul IV din ORDONANȚA DE URGENȚĂ nr. 96 din 9 noiembrie 2018, publicată în MONITORUL OFICIAL nr. 963 din 14 noiembrie 2018 )
 
