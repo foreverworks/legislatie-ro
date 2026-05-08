@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "43"
 path: ["Titlul II","Capitolul V"]
-since: "2025-08-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/298836"
+since: "2026-05-08"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/309361"
 ---
 
 # Articolul 43 - Declararea, reținerea și plata impozitului pe dividende
@@ -37,7 +37,5 @@ b) persoana juridică care plătește dividendele:
 > (la 18-07-2022, Alineatul (4) din Articolul 43 , Capitolul V , Titlul II a fost modificat de Punctul 3, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
 > (la 01-01-2023, Alineatul (5) din Articolul 43 , Capitolul V , Titlul II a fost modificat de Punctul 3, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
-
-> Potrivit literei a) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 3 referitor la modificarea art. 43 alin. (2) și (5), se aplică veniturilor din dividende distribuite după data de 1 ianuarie 2023.
 
 > (la 01-01-2016, Alin. (6) al art. 43 a fost abrogat de pct. 3 al art. I din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015. )

@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "56"
 path: ["Titlul III"]
-since: "2024-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
+since: "2026-05-08"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/309361"
 ---
 
 # Articolul 56 - Plata impozitului și depunerea declarațiilor fiscale
@@ -57,8 +57,6 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/269648"
 > (la 01-01-2024, Alineatul (2^2), Articolul 56, Titlul III a fost abrogat de Punctul 43., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > (la 09-12-2022, Articolul 56 din Titlul III a fost completat de Punctul 2, Articolul LII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 09 decembrie 2022 )
-
-> Conform articolului LX, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 09 decembrie 2022, în cazul în care impozitul pe profit/impozitul pe veniturile microîntreprinderilor datorat pentru anul 2021 se rectifică în sensul diminuării, prevederile art. LII pct. 1 și 2 se aplică indiferent de data rectificării acestor impozite.
 
 > (la 01-01-2024, Articolul 56, Titlul III a fost completat de Punctul 44., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 

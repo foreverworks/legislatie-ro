@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "22"
 path: ["Titlul II","Capitolul II"]
-since: "2026-02-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/306994"
+since: "2026-05-08"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/309361"
 ---
 
 # Articolul 22 - Scutirea de impozit a profitului reinvestit
@@ -32,8 +32,6 @@ b) în cazul contribuabililor care optează ca anul fiscal modificat să redevin
 ## Note
 
 > (la 01-01-2023, Alineatul (1) din Articolul 22 , Capitolul II , Titlul II a fost modificat de Punctul 1, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
-
-> Conform alin. (1) al art. II din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, ordinul ministrului finanțelor prevăzut la art. I pct. 1 se emite în termen de 120 de zile de la data publicării în Monitorul Oficial al României, Partea I, a prezentei ordonanțe.
 
 > (la 23-11-2020, Articolul 22 din Capitolul II , Titlul II a fost completat de Punctul 1, ARTICOLUL UNIC din LEGEA nr. 262 din 20 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1112 din 20 noiembrie 2020 )
 

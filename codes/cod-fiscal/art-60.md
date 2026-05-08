@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "60"
 path: ["Titlul IV","Capitolul I"]
-since: "2025-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/292576"
+since: "2026-05-08"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/309361"
 ---
 
 # Articolul 60 - Scutiri
@@ -35,18 +35,12 @@ c) statul de plată aferent veniturilor din salarii și asimilate salariilor, ob
 
 > (la 01-01-2025, Punctul 2. , Articolul 60 , Capitolul I , Titlul IV a fost abrogat de Punctul 7. , Articolul LXIV din ORDONANȚA DE URGENȚĂ nr. 156 din 30 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1334 din 31 decembrie 2024 )
 
-> Potrivit alin. (3) al art. LXV din ORDONANȚA DE URGENȚĂ nr. 156 din 30 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1334 din 31 decembrie 2024, prevederile art. LXIV pct. 7, 8 și 10-14 se aplică începând cu veniturile aferente lunii ianuarie 2025.
-
 > (la 17-06-2017, Punctul 3. din Articolul 60 , Capitolul I , Titlul IV a fost modificat de Punctul 1, Articolul I din LEGEA nr. 136 din 13 iunie 2017, publicată în MONITORUL OFICIAL nr. 440 din 14 iunie 2017 )
 
 > (la 01-01-2023, Punctul 4. din Articolul 60 , Capitolul I , Titlul IV a fost abrogat de Punctul 23, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
 > (la 01-01-2025, Punctul 5. , Articolul 60 , Capitolul I , Titlul IV a fost abrogat de Punctul 7. , Articolul LXIV din ORDONANȚA DE URGENȚĂ nr. 156 din 30 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1334 din 31 decembrie 2024 )
 
-> Potrivit alin. (3) al art. LXV din ORDONANȚA DE URGENȚĂ nr. 156 din 30 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1334 din 31 decembrie 2024, prevederile art. LXIV pct. 7, 8 și 10-14 se aplică începând cu veniturile aferente lunii ianuarie 2025.
-
 > (la 24-12-2020, Punctul 6. din Articolul 60 , Capitolul I , Titlul IV a fost modificat de Punctul 28, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
 > (la 01-01-2025, Punctul 7. , Articolul 60 , Capitolul I , Titlul IV a fost abrogat de Punctul 7. , Articolul LXIV din ORDONANȚA DE URGENȚĂ nr. 156 din 30 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1334 din 31 decembrie 2024 )
-
-> Potrivit alin. (3) al art. LXV din ORDONANȚA DE URGENȚĂ nr. 156 din 30 decembrie 2024, publicată în MONITORUL OFICIAL nr. 1334 din 31 decembrie 2024, prevederile art. LXIV pct. 7, 8 și 10-14 se aplică începând cu veniturile aferente lunii ianuarie 2025.

@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "47"
 path: ["Titlul III"]
-since: "2026-02-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/306994"
+since: "2026-05-08"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/309361"
 ---
 
 # Articolul 47 - Definiția microîntreprinderii
@@ -57,15 +57,11 @@ i) persoana juridică română care desfășoară activități de explorare, dez
 
 > (la 01-01-2024, Alineatul (1), Articolul 47, Titlul III a fost completat de Punctul 29., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
-> Conform literei a), Articolul LXXVIII, Capitolul IV din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, la data de 1 ianuarie 2024 se abrogă prevederile art. VI alin. (2) din Ordonanța Guvernului nr. 16/2022 pentru modificarea și completarea Legii nr. 227/2015 privind Codul fiscal, abrogarea unor acte normative și alte măsuri financiar-fiscale, publicată în Monitorul Oficial al României, Partea I, nr. 716 din 15 iulie 2022, aprobată cu modificări și completări prin Legea nr. 370/2022, cu modificările ulterioare.
-
 > (la 25-02-2026, Partea introductivă a alineatului (1^1) , Articolul 47 , Titlul III a fost modificată de Punctul 16. , Articolul 6 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026 )
 
 > Potrivit alin. (3) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, prevederile art. 6 pct. 16 se aplică pentru verificarea condițiilor prevăzute de Titlul III - Impozitul pe veniturile microîntreprinderilor din Legea nr. 227/2015, cu modificările și completările ulterioare, inclusiv pentru încadrarea ca microîntreprindere în anul fiscal 2026.
 
 > (la 29-03-2024, Alineatul (1^1) , Articolul 47 , Titlul III a fost modificat de Punctul 3. , Articolul XXV din ORDONANȚA DE URGENȚĂ nr. 31 din 28 martie 2024, publicată în MONITORUL OFICIAL nr. 274 din 29 martie 2024 )
-
-> Potrivit alin. (3) al art. XXVI din ORDONANȚA DE URGENȚĂ nr. 31 din 28 martie 2024, publicată în MONITORUL OFICIAL nr. 274 din 29 martie 2024, prevederile art. XXV pct. 3 si 4 se aplică pentru verificarea condiției de la art. 47 alin. (1) lit. c) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, inclusiv pentru încadrarea ca microîntreprindere în anul fiscal 2024.
 
 > (la 01-01-2024, Alineatul (2), Articolul 47, Titlul III a fost abrogat de Punctul 31., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 

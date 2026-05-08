@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "77"
 path: ["Titlul IV","Capitolul III"]
-since: "2023-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/262796"
+since: "2026-05-08"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/309361"
 ---
 
 # Articolul 77 - Deducere personală
@@ -74,5 +74,3 @@ b) 100 de lei lunar pentru fiecare copil cu vârsta de până la 18 ani, dacă a
 ## Note
 
 > (la 01-01-2023, Articolul 77 din Capitolul III , Titlul IV a fost modificat de Punctul 40, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
-
-> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 40 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.

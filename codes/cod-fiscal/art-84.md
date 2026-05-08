@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "84"
 path: ["Titlul IV","Capitolul IV"]
-since: "2026-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/305351"
+since: "2026-05-08"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/309361"
 ---
 
 # Articolul 84 - Stabilirea venitului net anual din cedarea folosinței bunurilor
@@ -36,12 +36,8 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/305351"
 
 > (la 01-01-2024, Alineatul (7), Articolul 84, Capitolul IV, Titlul IV a fost modificat de Punctul 62., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
-> Potrivit alin. (3) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 62 al art. LIII se aplică începând cu veniturile aferente anului 2024.
-
 > (la 01-01-2018, Alineatul (8) din Articolul 84 , Capitolul IV , Titlul IV a fost modificat de Punctul 24, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
 
 > (la 01-01-2024, Alineatul (10), Articolul 84, Capitolul IV, Titlul IV a fost modificat de Punctul 62., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
-
-> Potrivit alin. (3) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 62 al art. LIII se aplică începând cu veniturile aferente anului 2024.
 
 > (la 01-01-2024, Alineatul (11), Articolul 84, Capitolul IV, Titlul IV a fost abrogat de Punctul 63., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )

@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "68"
 path: ["Titlul IV","Capitolul II"]
-since: "2026-03-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/307010"
+since: "2026-05-08"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/309361"
 ---
 
 # Articolul 68 - Reguli generale de stabilire a venitului net anual din activități independente, determinat în sistem real, pe baza datelor din contabilitate
@@ -113,8 +113,6 @@ c) în venitul brut al activității care urmează să se transforme/schimbe se 
 
 > (la 01-01-2024, Litera a), Alineatul (5), Articolul 68, Capitolul II, Titlul IV a fost modificată de Punctul 46., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
-> Potrivit alin. (3) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 46 al art. LIII se aplică începând cu veniturile aferente anului 2024.
-
 > (la 01-03-2026, Litera g) , Alineatul (5) , Articolul 68 , Capitolul II , Titlul IV a fost modificată de Punctul 26. , Articolul 6 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026 )
 
 > Potrivit alin. (6) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, prevederile art. 6 pct. 26 se aplică începând cu veniturile aferente anului 2026. Totodată conform alin. (9) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, în anul 2026, la verificarea încadrării în limita echivalentului în lei a 400 euro anual prevăzută la art. 6 pct. 26 se iau în calcul și sumele plătite în perioada 1 ianuarie-28 februarie 2026 în cazul pensiilor facultative.
@@ -135,15 +133,11 @@ c) în venitul brut al activității care urmează să se transforme/schimbe se 
 
 > (la 01-01-2024, Litera r), Alineatul (5), Articolul 68, Capitolul II, Titlul IV a fost modificată de Punctul 46., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
-> Potrivit alin. (3) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 46 al art. LIII se aplică începând cu veniturile aferente anului 2024.
-
 > (la 01-03-2026, Alineatul (5) , Articolul 68 , Capitolul II , Titlul IV a fost completat de Punctul 28. , Articolul 6 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026 )
 
 > Potrivit alin. (7) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, prevederile art. 6 pct. 28 se aplică începând cu veniturile aferente anului 2026 pentru sumele plătite și decontate începând cu data de 1 martie 2026.
 
 > (la 01-01-2024, Alineatul (6), Articolul 68, Capitolul II, Titlul IV a fost modificat de Punctul 47., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
-
-> Potrivit alin. (3) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 47 al art. LIII se aplică începând cu veniturile aferente anului 2024.
 
 > (la 26-03-2018, Litera d) din Alineatul (7) , Articolul 68 , Capitolul II , Titlul IV a fost modificată de Punctul 3, Articolul I din LEGEA nr. 72 din 22 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
 
@@ -154,7 +148,5 @@ c) în venitul brut al activității care urmează să se transforme/schimbe se 
 > (la 01-01-2024, Alineatul (7), Articolul 68, Capitolul II, Titlul IV a fost completat de Punctul 49., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > (la 01-01-2024, Alineatul (7), Articolul 68, Capitolul II, Titlul IV a fost completat de Punctul 49., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
-
-> Potrivit alin. (4) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 49 referitoare la dispozițiile art. 68 alin. (7) lit. k^3), al art. LIII, se aplică începând cu cheltuielile aferente anului 2024.
 
 > (la 01-01-2021, Articolul 68 din Capitolul II , Titlul IV a fost completat de Punctul 32, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )

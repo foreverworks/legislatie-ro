@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "76"
 path: ["Titlul IV","Capitolul III"]
-since: "2026-03-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/307010"
+since: "2026-05-08"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/309361"
 ---
 
 # Articolul 76 - Definirea veniturilor din salarii și asimilate salariilor
@@ -138,37 +138,23 @@ j) diferența favorabilă dintre dobânda preferențială stabilită prin negoci
 
 > (la 01-01-2023, Alineatul (2) din Articolul 76 , Capitolul III , Titlul IV a fost completat de Punctul 32, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
-> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 31 și 32 ale art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
-
 > Decizie de respingere: HP nr. 74/2021, publicată în Monitorul Oficial nr. 1174 din 13 decembrie 2021.
 
 > (la 15-12-2023, Litera m), Alineatul (2), Articolul 76, Capitolul III, Titlul IV a fost modificată de Punctul 52., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > (la 24-12-2020, Litera p) din Alineatul (2) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 34, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
-> Conform literei c) a alineatului (1) al articolului VII din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, prin derogare de la prevederile art. 4 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, precum și cu modificările și completările aduse prin prezenta lege, prevederile art. I punctele 34-36, 38-40, 43, 44, 46, 97, 98, 100, 102-107, 109-111, 118 referitor la art. 154 alin. (1) lit. d) și r), precum și punctele 121, 123, 124, 126-129, 138-141 se aplică începând cu veniturile aferente lunii următoare publicării în Monitorul Oficial al României, Partea I, a prezentei legi.
-
 > (la 01-01-2018, Litera r^1) din Alineatul (2) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 21, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
 
 > (la 24-12-2020, Prima teză a alineatului (3) din Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 35, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
-> Conform literei c) a alineatului (1) al articolului VII din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, prin derogare de la prevederile art. 4 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, precum și cu modificările și completările aduse prin prezenta lege, prevederile art. I punctele 34-36, 38-40, 43, 44, 46, 97, 98, 100, 102-107, 109-111, 118 referitor la art. 154 alin. (1) lit. d) și r), precum și punctele 121, 123, 124, 126-129, 138-141 se aplică începând cu veniturile aferente lunii următoare publicării în Monitorul Oficial al României, Partea I, a prezentei legi.
-
 > (la 01-01-2024, Litera a^1), Articolul 76, Capitolul III, Titlul IV a fost modificată de Punctul 53., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
-
-> Potrivit alin. (2) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 53 al art. LIII se aplică începând cu veniturile aferente lunii ianuarie 2024.
 
 > (la 01-01-2023, Litera b) din Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 34, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
-> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 34 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
-
 > (la 01-01-2023, Litera g) din Alineatul (3) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 4, Articolul LII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 09 decembrie 2022, cu modificările aduse prin RECTIFICAREA nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1245 din 22 decembrie 2022 )
 
-> Potrivit literei a) a articolului LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 09 decembrie 2022, modificarea literei g) a alineatului (3) al articolului 76 intră în vigoare la data de 1 ianuarie 2023 și se aplică începând cu veniturile aferente lunii ianuarie 2023.
-
 > (la 29-12-2018, Litera h) din Alineatul (3) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 2, Articolul 66, Capitolul III din ORDONANȚA DE URGENȚĂ nr. 114 din 28 decembrie 2018, publicată în MONITORUL OFICIAL nr. 1116 din 29 decembrie 2018 )
-
-> Potrivit lit. b), alin. (1) al art. 67 din ORDONANȚA DE URGENȚĂ nr. 114 din 28 decembrie 2018, publicată în MONITORUL OFICIAL nr. 1116 din 29 decembrie 2018, prevederile modificatoare de la pct. 1, 2, 4, 5, 10, 12-16, 18, 20 și 22 ale art. 66, se aplică începând cu veniturile aferente lunii ianuarie 2019.
 
 > (la 29-12-2018, Alineatul (3) din Articolul 76 , Capitolul III , Titlul IV a fost completat de Punctul 3, Articolul 66, Capitolul III din ORDONANȚA DE URGENȚĂ nr. 114 din 28 decembrie 2018, publicată în MONITORUL OFICIAL nr. 1116 din 29 decembrie 2018 )
 
@@ -176,11 +162,7 @@ j) diferența favorabilă dintre dobânda preferențială stabilită prin negoci
 
 > (la 01-01-2023, Litera a) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 35, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
-> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 35 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
-
 > (la 01-01-2023, Litera h) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 36, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
-
-> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 36 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
 
 > Decizie de respingere: HP nr. 74/2021, publicată în Monitorul Oficial nr. 1174 din 13 decembrie 2021.
 
@@ -188,39 +170,23 @@ j) diferența favorabilă dintre dobânda preferențială stabilită prin negoci
 
 > (la 01-01-2024, Litera s), Alineatul (4), Articolul 76, Capitolul III, Titlul IV a fost abrogată de Punctul 54., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
-> Potrivit alin. (2) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 54 al art. LIII referitoare la dispozițiile art. 76 alin. (4) litera s), se aplică începând cu veniturile aferente lunii ianuarie 2024.
-
 > (la 01-01-2023, Litera ș) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost abrogată de Punctul 37, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
-
-> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 37 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
 
 > (la 01-01-2023, Litera t) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost abrogată de Punctul 37, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
-> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 37 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
-
 > (la 24-12-2020, Alineatul (4) din Articolul 76 , Capitolul III , Titlul IV a fost completat de Punctul 38, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
-
-> Conform literei c) a alineatului (1) al articolului VII din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, prin derogare de la prevederile art. 4 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, precum și cu modificările și completările aduse prin prezenta lege, prevederile art. I punctele 34-36, 38-40, 43, 44, 46, 97, 98, 100, 102-107, 109-111, 118 referitor la art. 154 alin. (1) lit. d) și r), precum și punctele 121, 123, 124, 126-129, 138-141 se aplică începând cu veniturile aferente lunii următoare publicării în Monitorul Oficial al României, Partea I, a prezentei legi.
 
 > (la 24-12-2020, Litera u) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 39, Articolul I din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020 )
 
-> Conform literei c) a alineatului (1) al articolului VII din LEGEA nr. 296 din 18 decembrie 2020, publicată în MONITORUL OFICIAL nr. 1269 din 21 decembrie 2020, prin derogare de la prevederile art. 4 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, precum și cu modificările și completările aduse prin prezenta lege, prevederile art. I punctele 34-36, 38-40, 43, 44, 46, 97, 98, 100, 102-107, 109-111, 118 referitor la art. 154 alin. (1) lit. d) și r), precum și punctele 121, 123, 124, 126-129, 138-141 se aplică începând cu veniturile aferente lunii următoare publicării în Monitorul Oficial al României, Partea I, a prezentei legi.
-
 > (la 01-01-2023, Litera v) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost abrogată de Punctul 37, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
-> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 37 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
-
 > (la 01-01-2023, Litera w) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost abrogată de Punctul 37, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
-
-> Potrivit literei d) a articolului IX din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, prevederile pct. 37 al art. I se aplică începând cu veniturile aferente lunii ianuarie 2023.
 
 > (la 18-07-2022, Litera y) din Alineatul (4) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 38, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
 > (la 01-01-2024, Litera x), Alineatul (4), Articolul 76, Capitolul III, Titlul IV a fost abrogată de Punctul 54., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > (la 01-01-2024, Litera d), Alineatul (4^1), Articolul 76, Capitolul III, Titlul IV a fost modificată de Punctul 12., Articolul III, Capitolul II din LEGEA nr. 296 din 26 octombrie 2023, publicată în MONITORUL OFICIAL nr. 977 din 27 octombrie 2023 )
-
-> Conform alineatului (2) al art. VII din LEGEA nr. 296 din 26 octombrie 2023, publicată în MONITORUL OFICIAL nr. 977 din 27 octombrie 2023, prevederile pct. 12 ale art. III se aplică începând cu veniturile aferente lunii ianuarie 2024.
 
 > (la 01-03-2026, Litera e) , Alineatul (4^1) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 29. , Articolul 6 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026 )
 
@@ -232,17 +198,11 @@ j) diferența favorabilă dintre dobânda preferențială stabilită prin negoci
 
 > (la 01-01-2024, Litera g), Alineatul (4^1), Articolul 76, Capitolul III, Titlul IV a fost abrogată de Punctul 55., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
-> Potrivit alin. (2) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 55 al art. LIII se aplică începând cu veniturile aferente lunii ianuarie 2024.
-
 > (la 01-01-2024, Litera h), Alineatul (4^1), Articolul 76, Capitolul III, Titlul IV a fost modificată de Punctul 56., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
-> Potrivit alin. (2) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 56 al art. LIII se aplică începând cu veniturile aferente lunii ianuarie 2024.
-
 > (la 01-01-2024, Alineatul (4^1), Articolul 76, Capitolul III, Titlul IV a fost completat de Punctul 57., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > (la 01-01-2024, Alineatul (4^1), Articolul 76, Capitolul III, Titlul IV a fost completat de Punctul 57., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
-
-> Potrivit alin. (2) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 57 al art. LIII se aplică începând cu veniturile aferente lunii ianuarie 2024.
 
 > (la 01-01-2023, Articolul 76 , Capitolul III , Titlul IV a fost completat de Punctul 39, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, cu modificările aduse de pct. 1 al art. LIV, Cap. II din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 9 decembrie 2022 )
 
@@ -280,5 +240,3 @@ j) diferența favorabilă dintre dobânda preferențială stabilită prin negoci
 > (la 01-01-2024, Articolul 76, Capitolul III, Titlul IV a fost completat de Punctul 59., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > (la 01-01-2024, Articolul 76, Capitolul III, Titlul IV a fost completat de Punctul 59., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
-
-> Potrivit alin. (2) al art. LVII din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023, prevederile pct. 59 al art. LIII se aplică începând cu veniturile aferente lunii ianuarie 2024.

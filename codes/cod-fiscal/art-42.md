@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "42"
 path: ["Titlul II","Capitolul IV"]
-since: "2026-02-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/306994"
+since: "2026-05-08"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/309361"
 ---
 
 # Articolul 42 - Depunerea declarației de impozit pe profit
@@ -31,7 +31,5 @@ source: "https://legislatie.just.ro/Public/DetaliiDocument/306994"
 > (la 01-01-2024, Alineatul (4), Articolul 42, Capitolul IV, Titlul II a fost modificat de Punctul 21., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > (la 09-12-2022, Articolul 42 din Capitolul IV , Titlul II a fost completat de Punctul 1, Articolul LII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 09 decembrie 2022 )
-
-> Conform articolului LX, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 09 decembrie 2022, în cazul în care impozitul pe profit/impozitul pe veniturile microîntreprinderilor datorat pentru anul 2021 se rectifică în sensul diminuării, prevederile art. LII pct. 1 și 2 se aplică indiferent de data rectificării acestor impozite.
 
 > (la 03-02-2022, Articolul 42 din Capitolul IV , Titlul II a fost completat de Punctul 3, Articolul II din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022 )

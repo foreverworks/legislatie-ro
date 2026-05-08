@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "69"
 path: ["Titlul IV","Capitolul II"]
-since: "2026-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/305351"
+since: "2026-05-08"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/309361"
 ---
 
 # Articolul 69 - Stabilirea venitului net anual pe baza normelor de venit
@@ -38,8 +38,6 @@ b) publicarea acestora, anual, în cursul trimestrului IV al anului anterior cel
 > (la 23-03-2018, Alineatul (6) din Articolul 69 , Capitolul II , Titlul IV a fost modificat de Punctul 9, Articolul I din ORDONANȚA DE URGENȚĂ nr. 18 din 15 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
 
 > (la 01-01-2025, Alineatul (9) , Articolul 69 , Capitolul II , Titlul IV a fost modificat de Punctul 1. , Articolul I din ORDONANȚA DE URGENȚĂ nr. 128 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024 )
-
-> Potrivit alineatului (2) al articolului II din ORDONANȚA DE URGENȚĂ nr. 128 din 7 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1125 din 11 noiembrie 2024, prevederile art. I pct. 1-4, 6-10, 12-17, 18 referitoare la dispozițiile art. 133 alin. (30) și pct. 19-24 se aplică începând cu veniturile aferente anului 2025.
 
 > (la 23-03-2018, Articolul 69 din Capitolul II , Titlul IV a fost completat de Punctul 10, Articolul I din ORDONANȚA DE URGENȚĂ nr. 18 din 15 martie 2018, publicată în MONITORUL OFICIAL nr. 260 din 23 martie 2018 )
 

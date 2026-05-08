@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "25"
 path: ["Titlul II","Capitolul II"]
-since: "2026-02-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/306994"
+since: "2026-05-08"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/309361"
 ---
 
 # Articolul 25 - Cheltuieli
@@ -141,13 +141,6 @@ c) abrogată.
 
 > (la 03-02-2022, Litera i) din Alineatul (4) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Punctul 1, Articolul II din ORDONANȚA nr. 11 din 31 ianuarie 2022, publicată în MONITORUL OFICIAL nr. 97 din 31 ianuarie 2022 )
 
-> Reproducem mai jos prevederile art. LX din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023:
-> Articolul LX
-> (1) Prin derogare de la prevederile art. 25 alin. (4) lit. i) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, în cazul operatorilor economici, așa cum sunt definiți de Ordonanța Guvernului nr. 26/2013 privind întărirea disciplinei financiare la nivelul unor operatori economici la care statul sau unitățile administrativ-teritoriale sunt acționari unici ori majoritari sau dețin direct ori indirect o participație majoritară, aprobată cu completări prin Legea nr. 47/2014, cu modificările și completările ulterioare, cheltuielile de sponsorizare și/sau mecenat sunt cheltuieli nedeductibile pentru determinarea rezultatului fiscal, iar sumele respective se scad din impozitul pe profit datorat la nivelul valorii minime dintre următoarele:
-> a) valoarea calculată prin aplicarea a 0,15% la cifra de afaceri; pentru situațiile în care reglementările contabile aplicabile nu definesc indicatorul cifra de afaceri, această limită se determină potrivit normelor;
-> b) valoarea reprezentând 20% din impozitul pe profit datorat.
-> (2) În cazul sponsorizărilor efectuate către entități persoane juridice fără scop lucrativ, inclusiv unități de cult, sumele aferente acestora se scad din impozitul pe profit datorat, în limitele prevăzute de prezenta literă, doar dacă beneficiarul sponsorizării este înscris, la data încheierii contractului, în Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale, potrivit art. 25 alin. (4^1) din Legea nr. 227/2015, cu modificările și completările ulterioare.
-
 > (la 01-01-2024, Litera i^1), Alineatul (4), Articolul 25, Capitolul II, Titlul II a fost abrogată de Punctul 7., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
 > (la 01-01-2024, Litera i^2), Alineatul (4), Articolul 25, Capitolul II, Titlul II a fost abrogată de Punctul 7., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
@@ -165,13 +158,6 @@ c) abrogată.
 > (la 01-01-2025, Alineatul (4) , Articolul 25 , Capitolul II , Titlul II a fost completat de Punctul 4. , Articolul I din LEGEA nr. 290 din 20 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1163 din 21 noiembrie 2024 )
 
 > (la 04-04-2020, Alineatul (4^1) din Articolul 25 , Capitolul II , Titlul II a fost modificat de Punctul 3, Articolul II din LEGEA nr. 32 din 31 martie 2020, publicată în MONITORUL OFICIAL nr. 271 din 01 aprilie 2020 )
-
-> Reproducem mai jos prevederile art. LX din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023:
-> Articolul LX
-> (1) Prin derogare de la prevederile art. 25 alin. (4) lit. i) din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare, în cazul operatorilor economici, așa cum sunt definiți de Ordonanța Guvernului nr. 26/2013 privind întărirea disciplinei financiare la nivelul unor operatori economici la care statul sau unitățile administrativ-teritoriale sunt acționari unici ori majoritari sau dețin direct ori indirect o participație majoritară, aprobată cu completări prin Legea nr. 47/2014, cu modificările și completările ulterioare, cheltuielile de sponsorizare și/sau mecenat sunt cheltuieli nedeductibile pentru determinarea rezultatului fiscal, iar sumele respective se scad din impozitul pe profit datorat la nivelul valorii minime dintre următoarele:
-> a) valoarea calculată prin aplicarea a 0,15% la cifra de afaceri; pentru situațiile în care reglementările contabile aplicabile nu definesc indicatorul cifra de afaceri, această limită se determină potrivit normelor;
-> b) valoarea reprezentând 20% din impozitul pe profit datorat.
-> (2) În cazul sponsorizărilor efectuate către entități persoane juridice fără scop lucrativ, inclusiv unități de cult, sumele aferente acestora se scad din impozitul pe profit datorat, în limitele prevăzute de prezenta literă, doar dacă beneficiarul sponsorizării este înscris, la data încheierii contractului, în Registrul entităților/unităților de cult pentru care se acordă deduceri fiscale, potrivit art. 25 alin. (4^1) din Legea nr. 227/2015, cu modificările și completările ulterioare.
 
 > (la 15-03-2025, Litera b^1) , Alineatul (6) , Articolul 25 , Capitolul II , Titlul II a fost modificată de Articolul III din LEGEA nr. 14 din 12 martie 2025, publicată în MONITORUL OFICIAL nr. 218 din 12 martie 2025 )
 
