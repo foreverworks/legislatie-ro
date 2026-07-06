@@ -2,14 +2,14 @@
 code: "cod-penal"
 title: "Codul penal"
 act: "Legea nr. 286/2009"
-consolidation: "2026-04-26"
-document_id: 309216
-source: "https://legislatie.just.ro/Public/DetaliiDocument/309216"
+consolidation: "2026-07-06"
+document_id: 311679
+source: "https://legislatie.just.ro/Public/DetaliiDocument/311679"
 ---
 
 # Codul penal
 
-Legea nr. 286/2009, consolidated form in force from 2026-04-26. Source: https://legislatie.just.ro/Public/DetaliiDocument/309216
+Legea nr. 286/2009, consolidated form in force from 2026-07-06. Source: https://legislatie.just.ro/Public/DetaliiDocument/311679
 
 - [Articolul 1 - Legalitatea incriminării](art-1.md)
 - [Articolul 2 - Legalitatea sancțiunilor de drept penal](art-2.md)
@@ -388,6 +388,7 @@ Legea nr. 286/2009, consolidated form in force from 2026-04-26. Source: https://
 - [Articolul 363 - Perturbarea funcționării sistemelor informatice](art-363.md)
 - [Articolul 364 - Transferul neautorizat de date informatice](art-364.md)
 - [Articolul 365 - Operațiuni ilegale cu dispozitive sau programe informatice](art-365.md)
+- [Articolul 365^1 - Cauză de înlăturare a caracterului penal](art-365_1.md)
 - [Articolul 366 - Sancționarea tentativei](art-366.md)
 - [Articolul 367 - Constituirea unui grup infracțional organizat](art-367.md)
 - [Articolul 368 - Instigarea publică](art-368.md)
