@@ -2,14 +2,14 @@
 code: "cod-procedura-fiscala"
 title: "Codul de procedură fiscală"
 act: "Legea nr. 207/2015"
-consolidation: "2026-05-08"
-document_id: 309359
-source: "https://legislatie.just.ro/Public/DetaliiDocument/309359"
+consolidation: "2026-08-08"
+document_id: 170007
+source: "https://legislatie.just.ro/Public/DetaliiDocument/170007"
 ---
 
 # Codul de procedură fiscală
 
-Legea nr. 207/2015, consolidated form in force from 2026-05-08. Source: https://legislatie.just.ro/Public/DetaliiDocument/309359
+Legea nr. 207/2015, consolidated form in force from 2026-08-08. Source: https://legislatie.just.ro/Public/DetaliiDocument/170007
 
 - [Articolul 1 - Definiții](art-1.md)
 - [Articolul 2 - Obiectul și sfera de aplicare a Codului de procedură fiscală](art-2.md)
@@ -188,7 +188,7 @@ Legea nr. 207/2015, consolidated form in force from 2026-05-08. Source: https://
 - [Articolul 163 - Dispoziții privind efectuarea plății](art-163.md)
 - [Articolul 164 - Dispoziții privind corectarea erorilor din documentele de plată](art-164.md)
 - [Articolul 165 - Ordinea stingerii obligațiilor fiscale](art-165.md)
-- [Articolul 166 - Reguli speciale privind stingerea creanțelor fiscale prin plată sau compensare](art-166.md)
+- [Articolul 166 - Reguli speciale privind stingerea creanțelor fiscale](art-166.md)
 - [Articolul 166^1 - Reguli speciale privind stingerea creanțelor fără plată](art-166_1.md)
 - [Articolul 167 - Compensarea](art-167.md)
 - [Articolul 168 - Restituiri de sume](art-168.md)

@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "26"
 path: ["Titlul II","Capitolul II"]
-since: "2019-06-16"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/214496"
+since: "2026-08-08"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/170007"
 ---
 
 # Articolul 26 - Dispoziții speciale privind stabilirea răspunderii
@@ -27,5 +27,7 @@ a) prin ordin al președintelui A.N.A.F., în cazul creanțelor fiscale administ
 b) prin ordin al ministrului dezvoltării regionale și administrației publice, cu avizul Ministerului Finanțelor Publice, în cazul creanțelor fiscale administrate de organele fiscale locale.
 
 ## Note
+
+> A se vedea ORDINUL nr. 1.163 din 29 septembrie 2026 pentru aprobarea Procedurii de atragere a răspunderii solidare reglementată de dispozițiile art. 25 și 26 din Legea nr. 207/2015 privind Codul de procedură fiscală publicat în MONITORUL OFICIAL nr. 859 din 14 octombrie 2026.
 
 > (la 01-01-2016, Lit. b) a alin. (9) al art. 26 a fost modificată de pct. 2 al art. III din ORDONANȚA DE URGENȚĂ nr. 50 din 27 octombrie 2015, publicată în MONITORUL OFICIAL nr. 817 din 3 noiembrie 2015, prin modificarea unei sintagme. )

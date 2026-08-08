@@ -3,8 +3,8 @@ code: "cod-procedura-fiscala"
 kind: "article"
 article: "92"
 path: ["Titlul IV"]
-since: "2025-12-18"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/304520"
+since: "2026-08-08"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/170007"
 ---
 
 # Articolul 92 - Registrul contribuabililor/plătitorilor inactivi/reactivați
@@ -74,6 +74,8 @@ e) alte mențiuni.
 > (la 18-12-2025, Alineatul (8) , Articolul 92 , Titlul IV a fost modificat de Punctul 6. , Articolul I din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 )
 
 > (la 03-09-2021, Articolul 92 din Titlul IV a fost completat de Punctul 12, Articolul I din ORDONANȚA nr. 11 din 30 august 2021, publicată în MONITORUL OFICIAL nr. 832 din 31 august 2021 )
+
+> A se vedea ORDINUL nr. 1.636 din 25 noiembrie 2026 pentru aprobarea procedurilor de aplicare a art. 92 din Codul de procedură fiscală, precum și pentru aprobarea modelului și conținutului unor formulare, publicat în MONITORUL OFICIAL nr. 991 din 27 noiembrie 2026.
 
 > Articolul VII și VIII din LEGEA nr. 239 din 15 decembrie 2025, publicată în MONITORUL OFICIAL nr. 1160 din 15 decembrie 2025 prevăd:
 > Articolul VII
