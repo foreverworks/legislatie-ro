@@ -3,8 +3,8 @@ code: "cod-administrativ"
 kind: "annex"
 article: "Anexa nr. 5^1"
 path: []
-since: "2024-11-17"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/290675"
+since: "2026-08-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/312619"
 ---
 
 # Anexa nr. 5^1
@@ -164,7 +164,7 @@ Echivalarea funcțiilor publice specifice cu funcții publice generale din cadru
 | 19. | Administrația publică locală | Director executiv | Conducere | Clasa I, studii universitare de licență absolvite cu diplomă de licență sau echivalentă în științe juridice, administrative sau politice și studii universitare de master absolvite cu diplomă în domeniul administrației publice, managementului sau în specialitatea studiilor necesare ocupării funcției publice sau cu diplomă echivalentă conform prevederilor art. 57 alin. (2) din Legea învățământului superior nr. 199/2023 | Conform prevederilor art. 468 alin. (2) lit. b) din prezentul cod | Secretar general al orașului |
 | 19. | Administrația publică locală | Șef serviciu | Conducere | Clasa I, studii universitare de licență absolvite cu diplomă de licență sau echivalentă în științe juridice, administrative sau politice și studii universitare de master absolvite cu diplomă în domeniul administrației publice, managementului sau în specialitatea studiilor necesare ocupării funcției publice sau cu diplomă echivalentă conform prevederilor art. 57 alin. (2) din Legea învățământului superior nr. 199/2023 | Conform prevederilor art. 468 alin. (2) lit. a) din prezentul cod | Secretar general de comună |
 | 19. | Administrația publică locală | Cu funcțiile publice de execuție de clasa I, grad profesional debutant | Execuție | Clasa I, studii universitare de licență absolvite cu diplomă de licență sau echivalentă |  | Polițist local, clasa I, grad profesional debutant |
-| 19. | Administrația publică locală | Consilier, expert, cu funcțiile publice de execuție de clasa I, grad profesional asistent | Execuție | Clasa I, studii universitare de licență absolvite cu diplomă de licență sau echivalentă | Conform prevederilor art. 468 alin. (1) lit. a) din prezentul cod | Polițist local, clasa I, grad profesional asistent |
+| 19. | Administrația publică locală | Consilier, cu funcțiile publice de execuție de clasa I, grad profesional asistent | Execuție | Clasa I, studii universitare de licență absolvite cu diplomă de licență sau echivalentă | Conform prevederilor art. 468 alin. (1) lit. a) din prezentul cod | Polițist local, clasa I, grad profesional asistent |
 | 19. | Administrația publică locală | Cu funcțiile publice de execuție de clasa I, grad profesional principal | Execuție | Clasa I, studii universitare de licență absolvite cu diplomă de licență sau echivalentă | Conform prevederilor art. 468 alin. (1) lit. b) din prezentul cod | Polițist local, clasa I, grad profesional principal |
 | 19. | Administrația publică locală | Cu funcțiile publice de execuție de clasa I, grad profesional superior | Execuție | Clasa I, studii universitare de licență absolvite cu diplomă de licență sau echivalentă | Conform prevederilor art. 468 alin. (1) lit. c) din prezentul cod | Polițist local, clasa I, grad profesional superior |
 |  |  | Referent de specialitate, clasa a II-a, grad profesional debutant |  | Clasa a II-a, studii superioare de scurtă durată, absolvite cu diplomă în perioada anterioară aplicării celor trei cicluri tip Bologna |  | Polițist local, clasa a II-a, grad profesional debutant |
@@ -228,4 +228,4 @@ Echivalarea funcțiilor publice specifice, prevăzute în prezenta anexă, cu fu
 
 ## Note
 
-> (la 17-11-2024, Anexa nr. 5^1 a fost modificată de Punctul 5. , Articolul X din LEGEA nr. 283 din 13 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1139 din 14 noiembrie 2024 )
+> (la 09-08-2026, Anexa nr. 5^1 a fost modificată de Punctul 31. , Articolul I din LEGEA nr. 165 din 5 august 2026, publicată în MONITORUL OFICIAL nr. 651 din 6 august 2026 )

@@ -3,8 +3,8 @@ code: "cod-administrativ"
 kind: "annex"
 article: "Anexa nr. 5"
 path: []
-since: "2026-02-25"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/306995"
+since: "2026-08-09"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/312619"
 ---
 
 # Anexa nr. 5
@@ -30,7 +30,7 @@ B. Funcții publice de conducere
 7. șef serviciu;
 8. Abrogat.
 C. Funcții publice de execuție
-1. consilier, consilier juridic, auditor, expert, inspector, consilier achiziții publice;
+1. consilier, consilier juridic, auditor, inspector, consilier achiziții publice;
 2. referent de specialitate;
 3. referent.
 II. Funcții publice specifice
@@ -120,6 +120,8 @@ Funcțiile publice specifice, altele decât cele prevăzute la pct. II, se pot s
 > (la 01-11-2023, Punctul 8., Litera B., Punctul I., Anexa nr. 5 a fost abrogat de Alineatul (1), Articolul XVIII, Sectiunea 1, Capitolul III din LEGEA nr. 296 din 26 octombrie 2023, publicată în MONITORUL OFICIAL nr. 977 din 27 octombrie 2023 )
 
 > A se vedea Nota de la articolul 63 și articolul 390, alineatul (1) din prezentul act normativ.
+
+> (la 09-08-2026, Punctul 1. , Litera C. , Punctul I. , Anexa nr. 5 a fost modificat de Punctul 30. , Articolul I din LEGEA nr. 165 din 5 august 2026, publicată în MONITORUL OFICIAL nr. 651 din 6 august 2026 )
 
 > (la 17-11-2024, Punctul 11. , Litera A. , Punctul II. , Anexa nr. 5 a fost abrogat de Punctul 4. , Articolul X din LEGEA nr. 283 din 13 noiembrie 2024, publicată în MONITORUL OFICIAL nr. 1139 din 14 noiembrie 2024 )
 

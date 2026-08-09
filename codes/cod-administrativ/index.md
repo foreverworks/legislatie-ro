@@ -2,14 +2,14 @@
 code: "cod-administrativ"
 title: "Codul administrativ"
 act: "OUG nr. 57/2019"
-consolidation: "2026-07-06"
-document_id: 311681
-source: "https://legislatie.just.ro/Public/DetaliiDocument/311681"
+consolidation: "2026-08-09"
+document_id: 312619
+source: "https://legislatie.just.ro/Public/DetaliiDocument/312619"
 ---
 
 # Codul administrativ
 
-OUG nr. 57/2019, consolidated form in force from 2026-07-06. Source: https://legislatie.just.ro/Public/DetaliiDocument/311681
+OUG nr. 57/2019, consolidated form in force from 2026-08-09. Source: https://legislatie.just.ro/Public/DetaliiDocument/312619
 
 - [Articolul 1 - Obiectul de reglementare](art-1.md)
 - [Articolul 2 - Autoritățile administrației publice centrale](art-2.md)
@@ -615,11 +615,16 @@ OUG nr. 57/2019, consolidated form in force from 2026-07-06. Source: https://leg
 - [Articolul 547 - Salarizarea personalului din cadrul cabinetului și cancelariei](art-547.md)
 - [Articolul 548 - Numirea și eliberarea personalului din cadrul cabinetului și cancelariei](art-548.md)
 - [Articolul 549 - Drepturi și obligații ale personalului contractual în conformitate cu legislația muncii](art-549.md)
-- [Articolul 550 - Depunerea declarațiilor de avere și de interese](art-550.md)
+- [Articolul 549^1 - Îndatoririle personalului contractual](art-549_1.md)
+- [Articolul 550 - Regimul incompatibilităților și conflictelor de interese în cazul personalului contractual](art-550.md)
 - [Articolul 551 - Alte drepturi și obligații specifice personalului contractual](art-551.md)
 - [Articolul 552 - Salarizarea personalului contractual](art-552.md)
 - [Articolul 553 - Tipurile de răspundere a personalului contractual](art-553.md)
+- [Articolul 553^1 - Răspunderea personalului contractual în solidar cu autoritatea sau instituția publică](art-553_1.md)
+- [Articolul 553^2 - Răspunderea administrativ-disciplinară a personalului contractual](art-553_2.md)
+- [Articolul 553^3 - Alte dispoziții privind răspunderea personalului contractual](art-553_3.md)
 - [Articolul 554 - Încadrarea și promovarea personalului contractual](art-554.md)
+- [Articolul 554^1 - Încadrarea, promovarea și evaluarea performanțelor personalului contractual de specialitate](art-554_1.md)
 - [Articolul 555 - Exercitarea cu caracter temporar a unei funcții de conducere de către personalul contractual](art-555.md)
 - [Articolul 556 - Soluționarea contestațiilor în legătură cu stabilirea unor drepturi ale personalului contractual](art-556.md)
 - [Articolul 557 - Gestiunea curentă a personalului contractual și a funcțiilor exercitate de acesta](art-557.md)
@@ -719,3 +724,5 @@ OUG nr. 57/2019, consolidated form in force from 2026-07-06. Source: https://leg
 - [Anexa nr. 9](anexa-nr-9.md)
 - [Anexa nr. 10](anexa-nr-10.md)
 - [Anexa nr. 11](anexa-nr-11.md)
+- [Anexa nr. 12](anexa-nr-12.md)
+- [Anexa nr. 13](anexa-nr-13.md)
