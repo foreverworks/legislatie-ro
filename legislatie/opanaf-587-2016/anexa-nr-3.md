@@ -3,8 +3,8 @@ code: "opanaf-587-2016"
 kind: "annex"
 article: "Anexa nr. 3"
 path: []
-since: "2026-05-15"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/309395"
+since: "2026-09-11"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/175662"
 ---
 
 # Anexa nr. 3
@@ -128,7 +128,8 @@ Nomenclatorul obligațiilor de plată la bugetul de stat
 | 114. | Accize pentru tutunuri pentru mestecat și tutunuri pentru uz nazal | art. 439 alin. (2) lit. g) și art. 446 din Legea nr. 227/2015 privind Codul fiscal, cu modificările și completările ulterioare |
 | 115. | Contribuție trimestrială temporară de solidaritate | art. 19 din Ordonanța de urgență a Guvernului nr. 77/2011 privind stabilirea unor contribuții pentru finanțarea unor cheltuieli în domeniul sănătății, aprobată prin Legea nr. 184/2015, cu modificările și completările ulterioare |
 | 116. | Contribuție de solidaritate | Ordonanța de urgență a Guvernului nr. 24/2026 privind reducerea temporară a nivelului accizei aplicabil motorinei și instituirea contribuției de solidaritate asupra veniturilor din comercializarea țițeiului și a produselor energetice obținute din prelucrarea țițeiului extras de pe teritoriul României, precum și pentru modificarea și completarea Ordonanței de urgență a Guvernului nr. 19/2026 privind declararea situației de criză pe piața țițeiului și/sau a produselor petroliere, respectiv benzină și motorină, și pentru instituirea unor măsuri de protejare a economiei și populației pe durata situației de criză, precum și pentru modificarea Ordonanței de urgență a Guvernului nr. 12/2026 privind măsurile aplicabile clienților casnici din piața de gaze naturale în perioada 1 aprilie 2026-31 martie 2027 |
+| 117 | Contribuție pe venituri excepționale | Legea nr. 162/2026 privind declararea situației de criză pe piața țițeiului și/sau a produselor petroliere, reducerea temporară a nivelului accizei la motorină, instituirea contribuției de solidaritate, precum și pentru stabilirea unor măsuri de protecție a economiei, populației și de funcționare a pieței energiei |
 
 ## Note
 
-> (la 15-05-2026, Anexa nr. 3 a fost completată de Punctul 1. , Articolul I din ORDINUL nr. 602 din 12 mai 2026, publicat în MONITORUL OFICIAL nr. 416 din 15 mai 2026 )
+> (la 11-09-2026, Anexa nr. 3 a fost modificată de Punctul 1. , Articolul I din ORDINUL nr. 1.075 din 9 septembrie 2026, publicat în MONITORUL OFICIAL nr. 772 din 11 septembrie 2026 )
