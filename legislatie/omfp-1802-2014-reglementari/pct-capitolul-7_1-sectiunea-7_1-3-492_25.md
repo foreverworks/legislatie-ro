@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "492^25"
 path: ["Capitolul 7^1","Secțiunea 7^1.3"]
-since: "2024-01-26"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/269988"
+since: "2026-10-13"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/314289"
 ---
 
 # Capitolul 7^1, Secțiunea 7^1.3, punctul 492^25
@@ -19,7 +19,25 @@ a) raportul administratorilor al societății-mamă scutite conține toate infor
 b) dacă societatea-mamă este stabilită într-o țară terță, raportarea sa consolidată privind durabilitatea și opinia de asigurare exprimată de una sau mai multe persoane sau firme autorizate să emită o opinie cu privire la asigurarea raportării privind durabilitatea în temeiul dreptului intern aplicabil societății-mamă se publică în conformitate cu secțiunea 9.1 și cu legislația în vigoare;
 c) în cazul în care societatea-mamă este stabilită într-o țară terță, informațiile prevăzute la art. 8 din Regulamentul (UE) 2020/852, care reglementează activitățile desfășurate de filiala stabilită în Uniune care este scutită de obligația de raportare privind durabilitatea în temeiul pct. 492^18, sunt incluse în raportul administratorilor al societății-mamă scutite sau în raportarea consolidată privind durabilitatea efectuată de societatea-mamă stabilită într-o țară terță.
 (4) În cazul societății-mamă scutite conform prezentului punct, raportul consolidat al administratorilor sau, după caz, raportul consolidat privind durabilitatea al societății-mamă se publică în limba română. Orice traducere necertificată include o declarație în acest sens.
+(5) Scutirea prevăzută la prezentul punct se aplică și entităților de interes public care sunt supuse cerințelor prezentei secțiuni.
+(6) O entitate de interes public care îndeplinește condițiile pentru a fi scutită, dar alege să nu beneficieze de scutire efectuează raportarea privind durabilitatea în conformitate cu standardele complete, fără a putea folosi standardele de raportare voluntară.
+(7) Prin derogare de la pct. 492^19, în cazul în care componența grupului s-a modificat în cursul exercițiului financiar ca urmare a achizițiilor sau a fuziunilor de entități, societatea-mamă poate decide să nu includă în raportul consolidat al administratorilor aferent exercițiului financiar respectiv informațiile menționate la pct. 492^19 cu privire la entitățile care fac obiectul unei achiziții sau al unei fuziuni.
+(8) Prin derogare de la pct. 492^19, societatea-mamă poate decide să nu includă în raportul consolidat al administratorilor informațiile menționate la pct. 492^19 cu privire la orice filială care iese din grup în cursul exercițiului financiar.
+(9) O societate-mamă care exercită opțiunile menționate la alin. (7) sau (8) indică orice eveniment semnificativ care a afectat filiala în cursul exercițiului financiar și care are un efect asupra impacturilor, riscurilor sau oportunităților grupului în materie de durabilitate.
+(10) Excepțiile prevăzute la alin. (7) și (8) se aplică numai societății-mamă care trebuie să raporteze la nivel consolidat. Aceasta poate decide dacă să includă în raportul consolidat al administratorilor, respectiv să excludă din acesta societățile menționate la alin. (7), respectiv alin. (8).
 
 ## Note
+
+> (la 13-10-2026, Punctul 492^25. , Sectiunea 7^1.3 , Capitolul 7^1 a fost completat de Punctul 13. , Articolul I din ORDINUL nr. 1.281 din 24 septembrie 2026, publicat în MONITORUL OFICIAL nr. 858 din 13 octombrie 2026 )
+
+> (la 13-10-2026, Punctul 492^25. , Sectiunea 7^1.3 , Capitolul 7^1 a fost completat de Punctul 13. , Articolul I din ORDINUL nr. 1.281 din 24 septembrie 2026, publicat în MONITORUL OFICIAL nr. 858 din 13 octombrie 2026 )
+
+> (la 13-10-2026, Punctul 492^25. , Sectiunea 7^1.3 , Capitolul 7^1 a fost completat de Punctul 13. , Articolul I din ORDINUL nr. 1.281 din 24 septembrie 2026, publicat în MONITORUL OFICIAL nr. 858 din 13 octombrie 2026 )
+
+> (la 13-10-2026, Punctul 492^25. , Sectiunea 7^1.3 , Capitolul 7^1 a fost completat de Punctul 13. , Articolul I din ORDINUL nr. 1.281 din 24 septembrie 2026, publicat în MONITORUL OFICIAL nr. 858 din 13 octombrie 2026 )
+
+> (la 13-10-2026, Punctul 492^25. , Sectiunea 7^1.3 , Capitolul 7^1 a fost completat de Punctul 13. , Articolul I din ORDINUL nr. 1.281 din 24 septembrie 2026, publicat în MONITORUL OFICIAL nr. 858 din 13 octombrie 2026 )
+
+> (la 13-10-2026, Punctul 492^25. , Sectiunea 7^1.3 , Capitolul 7^1 a fost completat de Punctul 13. , Articolul I din ORDINUL nr. 1.281 din 24 septembrie 2026, publicat în MONITORUL OFICIAL nr. 858 din 13 octombrie 2026 )
 
 > (la 26-01-2024, Secțiunea 7^1.3, Capitolul 7^1 a fost completată de Punctul 4., Articolul I din ORDINUL nr. 85 din 12 ianuarie 2024, publicat în MONITORUL OFICIAL nr. 75 din 26 ianuarie 2024 )

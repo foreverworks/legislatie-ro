@@ -3,8 +3,8 @@ code: "omfp-1802-2014-reglementari"
 kind: "point"
 article: "9"
 path: ["Capitolul 1","Secțiunea 1.3"]
-since: "2024-08-23"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/287160"
+since: "2026-10-13"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/314289"
 ---
 
 # Capitolul 1, Secțiunea 1.3, punctul 9
@@ -44,21 +44,19 @@ c) numărul mediu de salariați în cursul exercițiului financiar: 50.
 
 > (la 09-07-2015, Alin. (4) al pct. 9 a fost modificat de alin. (1) al art. 8 din ORDINUL nr. 773 din 1 iulie 2015, publicat în MONITORUL OFICIAL nr. 509 din 9 iulie 2015. )
 
-> Reproducem mai jos prevederile art. II din ORDINUL nr. 85 din 12 ianuarie 2024, publicat în MONITORUL OFICIAL nr. 75 din 26 ianuarie 2024:
+> Articolul II din ORDINUL nr. 85 din 12 ianuarie 2024, publicat în MONITORUL OFICIAL nr. 75 din 26 ianuarie 2024, cu modificările aduse prin ORDINUL nr. 1.281 din 24 septembrie 2026, publicat în MONITORUL OFICIAL nr. 858 din 13 octombrie 2026, prevede:
 > Articolul II
-> (1) Modificările și completările prevăzute la articolul I se aplică pentru exercițiile financiare care încep la următoarea dată:
-> a) 1 ianuarie 2024:
+> (1) Modificările și completările prevăzute la art. I se aplică pentru exercițiile financiare care încep la următoarea dată:
+> a) între 1 ianuarie 2024 și 31 decembrie 2026:
 > (i) de către entitățile de interes public care depășesc, la data bilanțului, criteriile prevăzute la pct. 9 alin. (4) din reglementările contabile aprobate prin Ordinul ministrului finanțelor publice nr. 1.802/2014, cu modificările și completările ulterioare, precum și numărul mediu de 500 de salariați în cursul exercițiului financiar;
 > (ii) de către entitățile de interes public, care sunt societăți-mamă ale unui grup mare, care depășesc, la data bilanțului, pe bază consolidată, numărul mediu de 500 de salariați în cursul exercițiului financiar;
-> b) 1 ianuarie 2025:
-> (i) de către entitățile care depășesc criteriile prevăzute la pct. 9 alin. (4) din reglementările contabile aprobate prin Ordinul ministrului finanțelor publice nr. 1.802/2014, cu modificările și completările ulterioare, altele decât entitățile menționate la lit. a) pct. (i);
-> (ii) de către entitățile care sunt societăți-mamă ale unui grup mare, altele decât cele menționate la lit. a) pct. (ii);
+> b) 1 ianuarie 2027:
+> (i) de către entitățile care, la data bilanțului, depășesc o cifră de afaceri netă de 2.250.000.000 lei și un număr mediu de 1.000 de salariați în cursul exercițiului financiar;
+> (ii) de către entitățile care sunt societăți-mamă ale unui grup care, la data bilanțului, depășește, pe bază consolidată, o cifră de afaceri netă de 2.250.000.000 lei și un număr mediu de 1.000 de salariați în cursul exercițiului financiar;
 > c) 1 ianuarie 2028, de către entitățile prevăzute la secțiunea 7^2.1 din reglementările contabile aprobate prin Ordinul ministrului finanțelor publice nr. 1.802/2014, cu modificările și completările ulterioare.
-> (2) Prin excepție de la prevederile alin. (1), entitățile care au ales un exercițiu financiar diferit de anul calendaristic aplică prevederile prezentului articol de la începutul primului exercițiu financiar ales, care începe ulterior următoarei date:
-> a) 1 ianuarie 2024:
-> (i) de către entitățile de interes public care depășesc, la data bilanțului, criteriile prevăzute la pct. 9 alin. (4) din reglementările contabile aprobate prin Ordinul ministrului finanțelor publice nr. 1.802/2014, cu modificările și completările ulterioare, precum și numărul mediu de 500 de salariați în cursul exercițiului financiar;
-> (ii) de către entitățile de interes public, care sunt societăți-mamă ale unui grup mare, care depășesc, la data bilanțului, pe bază consolidată, numărul mediu de 500 de salariați în cursul exercițiului financiar;
-> b) 1 ianuarie 2025:
-> (i) de către entitățile care depășesc criteriile prevăzute la pct. 9 alin. (4) din reglementările contabile aprobate prin Ordinul ministrului finanțelor publice nr. 1.802/2014, cu modificările și completările ulterioare, altele decât entitățile menționate la lit. a) pct. (i);
-> (ii) de către entitățile care sunt societăți-mamă ale unui grup mare, altele decât cele menționate la lit. a) pct. (ii);
-> c) 1 ianuarie 2028, de către entitățile prevăzute la secțiunea 7^2.1 din reglementările contabile aprobate prin Ordinul ministrului finanțelor publice nr. 1.802/2014, cu modificările și completările ulterioare.
+> (2) Prin excepție de la prevederile alin. (1), entitățile care au ales un exercițiu financiar diferit de anul calendaristic aplică prevederile art. I de la începutul primului exercițiu financiar ales, care începe ulterior următoarei date:
+> a) 1 ianuarie 2027, de către entitățile prevăzute la alin. (1) lit. b);
+> b) 1 ianuarie 2028, de către entitățile prevăzute la alin. (1) lit. c).
+> (3) Prin derogare de la prevederile alin. (1) lit. a), sunt scutite de la respectarea măsurilor necesare pentru a se conforma cap. 7^1 din reglementările contabile aprobate prin Ordinul ministrului finanțelor publice nr. 1.802/2014, cu modificările și completările ulterioare, entitățile care nu depășesc o cifră de afaceri netă de 2.250.000.000 lei sau un număr mediu de 1.000 de salariați în cursul exercițiului financiar, pe bază consolidată, după caz, pentru exercițiile financiare care încep între 1 ianuarie 2025 și 31 decembrie 2026.
+> (4) Scutirea prevăzută la alin. (3) nu se aplică entităților prevăzute la cap. 7^2 din reglementările contabile aprobate prin Ordinul ministrului finanțelor publice nr. 1.802/2014, cu modificările și completările ulterioare.
+> (5) Opțiunea prevăzută la alin. (3) poate fi exercitată doar pentru exercițiile financiare menționate la acel alineat.
