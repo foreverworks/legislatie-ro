@@ -2,14 +2,14 @@
 code: "cod-penal"
 title: "Codul penal"
 act: "Legea nr. 286/2009"
-consolidation: "2026-07-23"
-document_id: 311787
-source: "https://legislatie.just.ro/Public/DetaliiDocument/311787"
+consolidation: "2026-10-18"
+document_id: 109855
+source: "https://legislatie.just.ro/Public/DetaliiDocument/109855"
 ---
 
 # Codul penal
 
-Legea nr. 286/2009, consolidated form in force from 2026-07-23. Source: https://legislatie.just.ro/Public/DetaliiDocument/311787
+Legea nr. 286/2009, consolidated form in force from 2026-10-18. Source: https://legislatie.just.ro/Public/DetaliiDocument/109855
 
 - [Articolul 1 - Legalitatea incriminării](art-1.md)
 - [Articolul 2 - Legalitatea sancțiunilor de drept penal](art-2.md)
@@ -397,7 +397,7 @@ Legea nr. 286/2009, consolidated form in force from 2026-07-23. Source: https://
 - [Articolul 371 - Tulburarea ordinii și liniștii publice](art-371.md)
 - [Articolul 372 - Portul sau folosirea fără drept de obiecte periculoase](art-372.md)
 - [Articolul 373 - Împiedicarea desfășurării unei adunări publice](art-373.md)
-- [Articolul 374 - Pornografia infantilă](art-374.md)
+- [Articolul 374 - Operațiuni cu materiale ce conțin abuzuri sexuale asupra minorilor](art-374.md)
 - [Articolul 375 - Ultrajul contra bunelor moravuri](art-375.md)
 - [Articolul 376 - Bigamia](art-376.md)
 - [Articolul 377 - Incestul](art-377.md)
