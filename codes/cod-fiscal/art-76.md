@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "76"
 path: ["Titlul IV","Capitolul III"]
-since: "2026-05-08"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/309361"
+since: "2026-10-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/314311"
 ---
 
 # Articolul 76 - Definirea veniturilor din salarii și asimilate salariilor
@@ -150,6 +150,10 @@ j) diferența favorabilă dintre dobânda preferențială stabilită prin negoci
 
 > (la 01-01-2024, Litera a^1), Articolul 76, Capitolul III, Titlul IV a fost modificată de Punctul 53., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
+> Începând cu data de 01-01-2027, potrivit pct. 3 al art. 19 coroborat cu art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, la articolul 76 alineatul (3), litera a^1) se modifică și va avea următorul cuprins:
+> a^1) veniturile prevăzute la alin. (4^1) lit. d)-f) și h)-k), pentru partea care depășește limitele prevăzute la alin. (4^1);
+> Conform art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, prin derogare de la prevederile art. 4 din Legea nr. 227/2015, cu modificările și completările ulterioare, prevederile art. 19 din Legea 202/2026 intră în vigoare la data de 1 ianuarie a anului următor publicării acesteia în Monitorul Oficial al României, Partea I, și se aplică contribuțiilor plătite și veniturilor realizate din conturile de economii și de investiții începând cu aceeași dată.
+
 > (la 01-01-2023, Litera b) din Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 34, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022 )
 
 > (la 01-01-2023, Litera g) din Alineatul (3) , Articolul 76 , Capitolul III , Titlul IV a fost modificată de Punctul 4, Articolul LII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 09 decembrie 2022, cu modificările aduse prin RECTIFICAREA nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1245 din 22 decembrie 2022 )
@@ -204,6 +208,10 @@ j) diferența favorabilă dintre dobânda preferențială stabilită prin negoci
 
 > (la 01-01-2024, Alineatul (4^1), Articolul 76, Capitolul III, Titlul IV a fost completat de Punctul 57., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
+> Începând cu data de 01-01-2027, potrivit pct. 4 al art. 19 coroborat cu art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, la articolul 76 alineatul (4^1), după litera j) se introduce o nouă literă, lit. k), cu următorul cuprins:
+> k) contribuțiile în conturile de economii și de investiții CEI-D, potrivit legii, suportate de angajator pentru angajații proprii, la locul unde se află funcția de bază, astfel cum este prevăzut în contractul de muncă sau în regulamentul intern;
+> Conform art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, prin derogare de la prevederile art. 4 din Legea nr. 227/2015, cu modificările și completările ulterioare, prevederile art. 19 din Legea 202/2026 intră în vigoare la data de 1 ianuarie a anului următor publicării acesteia în Monitorul Oficial al României, Partea I, și se aplică contribuțiilor plătite și veniturilor realizate din conturile de economii și de investiții începând cu aceeași dată.
+
 > (la 01-01-2023, Articolul 76 , Capitolul III , Titlul IV a fost completat de Punctul 39, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, cu modificările aduse de pct. 1 al art. LIV, Cap. II din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 9 decembrie 2022 )
 
 > (la 01-01-2023, Articolul 76 , Capitolul III , Titlul IV a fost completat de Punctul 39, Articolul I din ORDONANȚA nr. 16 din 15 iulie 2022, publicată în MONITORUL OFICIAL nr. 716 din 15 iulie 2022, astfel cum a fost modificat de pct. 1 al art. LIV, Cap. II din ORDONANȚA DE URGENȚĂ nr. 168 din 8 decembrie 2022, publicată în MONITORUL OFICIAL nr. 1186 din 9 decembrie 2022 )
@@ -239,4 +247,12 @@ j) diferența favorabilă dintre dobânda preferențială stabilită prin negoci
 
 > (la 01-01-2024, Articolul 76, Capitolul III, Titlul IV a fost completat de Punctul 59., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
+> Începând cu data de 01-01-2027, potrivit pct. 5 al art. 19 coroborat cu art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, la articolul 76, după alineatul (13) se introduce un nou alineat, alin. (13^1), cu următorul cuprins:
+> (13^1) Sumele reprezentând contribuții efectuate în conturile de economii și de investiții CEI-D potrivit legii, suportate de angajator pentru angajații proprii, în condițiile alin. (4^1) lit. k), se consideră venituri aferente lunii în care s-a efectuat plata.
+> Conform art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, prin derogare de la prevederile art. 4 din Legea nr. 227/2015, cu modificările și completările ulterioare, prevederile art. 19 din Legea 202/2026 intră în vigoare la data de 1 ianuarie a anului următor publicării acesteia în Monitorul Oficial al României, Partea I, și se aplică contribuțiilor plătite și veniturilor realizate din conturile de economii și de investiții începând cu aceeași dată.
+
 > (la 01-01-2024, Articolul 76, Capitolul III, Titlul IV a fost completat de Punctul 59., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
+
+> Începând cu data de 01-01-2027, potrivit pct. 6 al art. 19 coroborat cu art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, la articolul 76, alineatul (14) se modifică și va avea următorul cuprins:
+> (14) Impozitul datorat în cazul sumelor prevăzute la alin. (8)-(13^1) se calculează și se reține prin cumularea cu veniturile din salarii și asimilate salariilor aferente lunii în care se consideră venit, iar plata impozitului la bugetul de stat se efectuează lunar sau trimestrial, potrivit prevederilor art. 80 și 82, după caz.
+> Conform art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, prin derogare de la prevederile art. 4 din Legea nr. 227/2015, cu modificările și completările ulterioare, prevederile art. 19 din Legea 202/2026 intră în vigoare la data de 1 ianuarie a anului următor publicării acesteia în Monitorul Oficial al României, Partea I, și se aplică contribuțiilor plătite și veniturilor realizate din conturile de economii și de investiții începând cu aceeași dată.

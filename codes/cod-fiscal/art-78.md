@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "78"
 path: ["Titlul IV","Capitolul III"]
-since: "2026-05-08"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/309361"
+since: "2026-10-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/314311"
 ---
 
 # Articolul 78 - Determinarea impozitului pe veniturile din salarii și asimilate salariilor
@@ -61,6 +61,10 @@ b) plătitorilor de venituri rezidenți fiscali români, când avantajele în ba
 > (la 01-03-2026, Litera a) a alineatului (2) , Articolul 78 , Capitolul III , Titlul IV a fost completată de Punctul 34. , Articolul 6 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026 )
 
 > Potrivit alin. (8) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, prevederile art. 6 pct. 34 se aplică începând cu veniturile aferente lunii martie 2026. Totodată conform alin. (11) al art. 10 din ORDONANȚA DE URGENȚĂ nr. 8 din 24 februarie 2026, publicată în MONITORUL OFICIAL nr. 147 din 25 februarie 2026, prevederile art. 6 pct. 34 se aplică începând cu veniturile aferente lunii martie 2026 pentru acțiunile, obligațiunile și/sau titlurile de participare emise de organisme de plasament colectiv în valori mobiliare tranzacționabile, Exchange Traded Fund - ETF, definite potrivit legislației în materie, plătite și decontate începând cu data de 1 martie 2026.
+
+> Începând cu data de 01-01-2027, potrivit pct. 7 al art. 19 coroborat cu art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, la articolul 78 alineatul (2) litera a), după punctul (vi) se introduce un nou punct, pct. (vii), cu următorul cuprins:
+> (vii) contribuțiile în conturile de economii și de investiții CEID suportate de angajați, potrivit legii. Sumele se deduc din veniturile lunii în care s-a efectuat plata contribuțiilor, pe baza documentelor justificative eliberate de către administratorii de conturi de economii și de investiții CEI-D, prevăzuți de lege, indiferent de numărul acestora. Documentul justificativ cuprinde cel puțin următoarele elemente: datele de identificare ale persoanei fizice, data decontării tranzacției, valoarea contribuției, precum și tipul de cont. În situația în care angajatul se mută în cursul lunii la un alt angajator unde obține venituri din salarii la funcția de bază, deducerea contribuțiilor la acesta pentru luna curentă se poate efectua în baza documentelor justificative eliberate de către angajatorul anterior privind cuantumul deducerilor acordate pentru aceeași lună până la momentul mutării.
+> Conform art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, prin derogare de la prevederile art. 4 din Legea nr. 227/2015, cu modificările și completările ulterioare, prevederile art. 19 din Legea 202/2026 intră în vigoare la data de 1 ianuarie a anului următor publicării acesteia în Monitorul Oficial al României, Partea I, și se aplică contribuțiilor plătite și veniturilor realizate din conturile de economii și de investiții începând cu aceeași dată.
 
 > (la 01-01-2018, Litera b) din Alineatul (2) , Articolul 78 , Capitolul III , Titlul IV a fost modificată de Punctul 23, Articolul I din ORDONANȚA DE URGENȚĂ nr. 79 din 8 noiembrie 2017, publicată în MONITORUL OFICIAL nr. 885 din 10 noiembrie 2017 )
 

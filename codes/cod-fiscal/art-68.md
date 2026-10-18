@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "68"
 path: ["Titlul IV","Capitolul II"]
-since: "2026-05-08"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/309361"
+since: "2026-10-18"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/314311"
 ---
 
 # Articolul 68 - Reguli generale de stabilire a venitului net anual din activități independente, determinat în sistem real, pe baza datelor din contabilitate
@@ -110,6 +110,10 @@ c) în venitul brut al activității care urmează să se transforme/schimbe se 
 > (la 09-11-2020, Alineatul (4^1) din Articolul 68 , Capitolul II , Titlul IV a fost modificat de Punctul 7, ARTICOLUL UNIC din LEGEA nr. 239 din 6 noiembrie 2020, publicată în MONITORUL OFICIAL nr. 1041 din 06 noiembrie 2020 )
 
 > (la 26-10-2020, Articolul 68 din Capitolul II , Titlul IV a fost completat de Punctul 1, Articolul 20, Capitolul III din ORDONANȚA DE URGENȚĂ nr. 181 din 22 octombrie 2020, publicată în MONITORUL OFICIAL nr. 988 din 26 octombrie 2020 )
+
+> Începând cu data de 01-01-2027, potrivit pct. 2 al art. 19 coroborat cu art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, la articolul 68, după alineatul (4^2) se introduce un nou alineat, alin. (4^3), cu următorul cuprins:
+> (4^3) Sunt cheltuieli deductibile cheltuielile reprezentând contribuții efectuate în conturile de economii și de investiții CEID, potrivit legii, plătite de către contribuabil, indiferent dacă activitatea se desfășoară individual sau într-o formă de asociere.
+> Conform art. 20 din LEGEA nr. 202 din 15 octombrie 2026, publicată în MONITORUL OFICIAL nr. 865 din 15 octombrie 2026, prin derogare de la prevederile art. 4 din Legea nr. 227/2015, cu modificările și completările ulterioare, prevederile art. 19 din Legea 202/2026 intră în vigoare la data de 1 ianuarie a anului următor publicării acesteia în Monitorul Oficial al României, Partea I, și se aplică contribuțiilor plătite și veniturilor realizate din conturile de economii și de investiții începând cu aceeași dată.
 
 > (la 01-01-2024, Litera a), Alineatul (5), Articolul 68, Capitolul II, Titlul IV a fost modificată de Punctul 46., Articolul LIII, Capitolul II din ORDONANȚA DE URGENȚĂ nr. 115 din 14 decembrie 2023, publicată în MONITORUL OFICIAL nr. 1139 din 15 decembrie 2023 )
 
