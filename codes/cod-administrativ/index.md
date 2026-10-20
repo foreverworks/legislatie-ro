@@ -2,14 +2,14 @@
 code: "cod-administrativ"
 title: "Codul administrativ"
 act: "OUG nr. 57/2019"
-consolidation: "2026-09-12"
-document_id: 314108
-source: "https://legislatie.just.ro/Public/DetaliiDocument/314108"
+consolidation: "2026-10-20"
+document_id: 314337
+source: "https://legislatie.just.ro/Public/DetaliiDocument/314337"
 ---
 
 # Codul administrativ
 
-OUG nr. 57/2019, consolidated form in force from 2026-09-12. Source: https://legislatie.just.ro/Public/DetaliiDocument/314108
+OUG nr. 57/2019, consolidated form in force from 2026-10-20. Source: https://legislatie.just.ro/Public/DetaliiDocument/314337
 
 - [Articolul 1 - Obiectul de reglementare](art-1.md)
 - [Articolul 2 - Autoritățile administrației publice centrale](art-2.md)
