@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "8"
 path: ["Titlul I","Capitolul III"]
-since: "2016-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/171769"
+since: "2026-10-25"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/171282"
 ---
 
 # Articolul 8 - Definiția sediului permanent
@@ -27,3 +27,13 @@ b) persoana menține în România un stoc de produse sau bunuri din care livreaz
 (7) Un nerezident nu se consideră că are un sediu permanent în România numai dacă acesta controlează sau este controlat de un rezident ori de o persoană ce desfășoară o activitate în România prin intermediul unui sediu permanent sau altfel.
 (8) Persoanele juridice române, persoanele fizice rezidente, precum și persoanele juridice străine care desfășoară activitate în România printr-un sediu permanent/sediu permanent desemnat, beneficiare ale unor prestări de servicii de natura activităților de lucrări de construcții, montaj, supraveghere, consultanță, asistență tehnică și orice alte activități, executate de persoane juridice străine sau fizice nerezidente pe teritoriul României, au obligația să înregistreze contractele încheiate cu acești parteneri la organele fiscale competente, potrivit procedurii instituite prin ordin al președintelui A.N.A.F. Contractele încheiate pentru activități desfășurate în afara teritoriului României nu fac obiectul înregistrării potrivit prezentelor dispoziții. Pentru încadrarea ca sediu permanent a unui șantier de construcții sau a unui proiect de construcție, ansamblu ori montaj sau a activităților de supraveghere legate de acestea și a altor activități similare se vor avea în vedere data de începere a activității din contractele încheiate sau orice alte informații ce probează începerea activității. Perioadele consumate pentru realizarea unor contracte conexe care sunt legate în mod direct cu primul contract ce a fost executat se adaugă la perioada care s-a consumat la realizarea contractului de bază.
 (9) În înțelesul prezentului cod, sediul permanent al unei persoane fizice se consideră a fi baza fixă.
+
+## Note
+
+> Începând cu data de 01-01-2027, potrivit art. I coroborat cu art. II din LEGEA nr. 213 din 12 noiembrie 2026, publicată în MONITORUL OFICIAL nr. 945 din 12 noiembrie 2026, la articolul 8 alineatul (5), litera a) se modifică și va avea următorul cuprins:
+> a) persoana este autorizată și exercită în România autoritatea de a încheia contracte sau are în mod curent rolul principal în procesul de încheiere a contractelor care se semnează în mod obișnuit, fără modificări semnificative din partea societății nerezidente, iar aceste contracte sunt:
+> (i) în numele societății nerezidente; sau
+> (ii) pentru a transfera dreptul de proprietate sau pentru a acorda dreptul de utilizare a unor proprietăți deținute de către acea societate sau pe care acea societate are dreptul de a le utiliza; sau
+> (iii) pentru prestarea unor servicii de către acea societate nerezidentă,
+> cu excepția cazurilor în care activitățile respective sunt limitate la cele prevăzute la alin. (4) lit. a)-f).
+> Expresia «încheie contracte» vizează situațiile în care un contract este încheiat fără nicio negociere activă a termenilor acelui contract sau este încheiat în România, conform legii, chiar dacă acel contract este semnat în afara României. O persoană care negociază în România toate elementele și detaliile unui contract care angajează compania nerezidentă se consideră că a încheiat contractul în România, chiar dacă acel contract este semnat de o altă persoană în afara României;
