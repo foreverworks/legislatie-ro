@@ -1,0 +1,49 @@
+// Publishes the dataset: the two Parquet files and the card, in one Hugging Face commit, then
+// tags that revision with the GitHub commit it was built from.
+//
+//   HF_TOKEN=... GIT_SHA=... node src/upload.ts <dir with articles.parquet and embeddings-bge-m3.parquet>
+
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+import { pathToFileURL } from "node:url";
+import { createRepo, repoExists, uploadFiles } from "@huggingface/hub";
+
+export const DATASET = "foreverworks/legislatie-ro";
+const HUB = "https://huggingface.co";
+
+const dir = process.argv[2] ?? "out";
+const accessToken = process.env.HF_TOKEN;
+const gitSha = process.env.GIT_SHA;
+if (!accessToken) throw new Error("HF_TOKEN is not set");
+if (!gitSha || !/^[0-9a-f]{40}$/.test(gitSha)) throw new Error("GIT_SHA must be the 40-hex commit the files were built from");
+
+const repo = { type: "dataset" as const, name: DATASET };
+if (!(await repoExists({ repo, accessToken }))) {
+  await createRepo({ repo, accessToken, visibility: "public", license: "cc-by-4.0" });
+  console.log(`created ${DATASET}`);
+}
+
+const card = readFileSync(new URL("../dataset/README.md", import.meta.url), "utf8").replaceAll("{{GIT_SHA}}", gitSha);
+const result = await uploadFiles({
+  repo,
+  accessToken,
+  commitTitle: `Build from foreverworks/legislatie-ro@${gitSha.slice(0, 12)}`,
+  commitDescription: `https://github.com/foreverworks/legislatie-ro/commit/${gitSha}`,
+  files: [
+    { path: "README.md", content: new Blob([card]) },
+    { path: "articles.parquet", content: pathToFileURL(join(dir, "articles.parquet")) },
+    { path: "embeddings-bge-m3.parquet", content: pathToFileURL(join(dir, "embeddings-bge-m3.parquet")) },
+  ],
+});
+// No commit means nothing changed since the last upload; the tag below still names this build.
+const revision = result?.commit.oid ?? "main";
+console.log(result ? `uploaded ${result.commit.url}` : "no change on the Hub");
+
+const tag = await fetch(`${HUB}/api/datasets/${DATASET}/tag/${revision}`, {
+  method: "POST",
+  headers: { authorization: `Bearer ${accessToken}`, "content-type": "application/json" },
+  body: JSON.stringify({ tag: gitSha, message: `foreverworks/legislatie-ro@${gitSha}` }),
+});
+if (tag.ok) console.log(`tagged ${revision} as ${gitSha}`);
+else if (tag.status === 409) console.log(`tag ${gitSha} already exists`);
+else throw new Error(`tagging failed: HTTP ${tag.status} ${await tag.text()}`);

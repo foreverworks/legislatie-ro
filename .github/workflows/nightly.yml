@@ -1,0 +1,70 @@
+name: nightly
+
+# Every night: new consolidations from the portal become commits, then the Hugging Face dataset is
+# rebuilt from the repository. A push to main rebuilds the dataset too. Nothing else runs this:
+# no pull_request trigger, so a fork never sees the secrets.
+on:
+  schedule:
+    - cron: "17 1 * * *"
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nightly
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.repository == 'foreverworks/legislatie-ro'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      MODEL_CACHE: /home/runner/.cache/bge-m3
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm run check
+
+      - name: Commit new consolidations
+        env:
+          LEGISLATIE_BASE_URL: ${{ secrets.LEGISLATIE_PROXY_URL }}
+          LEGISLATIE_PROXY_TOKEN: ${{ secrets.LEGISLATIE_PROXY_TOKEN }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          node src/sync.ts
+          git push origin HEAD:main
+
+      - id: data
+        run: echo "present=$(ls codes/*/index.md >/dev/null 2>&1 && echo yes || echo no)" >> "$GITHUB_OUTPUT"
+
+      - if: steps.data.outputs.present == 'yes'
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: /home/runner/.cache/bge-m3
+          key: bge-m3-xenova-fp32
+
+      - if: steps.data.outputs.present == 'yes'
+        run: npm run export
+
+      - if: steps.data.outputs.present == 'yes'
+        env:
+          EMBED_BUDGET_SECONDS: "14400"
+        run: npm run embed
+
+      - if: steps.data.outputs.present == 'yes'
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+        run: GIT_SHA="$(git rev-parse HEAD)" npm run upload
