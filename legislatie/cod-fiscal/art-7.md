@@ -3,8 +3,8 @@ code: "cod-fiscal"
 kind: "article"
 article: "7"
 path: ["Titlul I","Capitolul III"]
-since: "2021-01-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/234680"
+since: "2026-12-11"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/171282"
 ---
 
 # Articolul 7 - Definiții ale termenilor comuni
@@ -118,6 +118,8 @@ e) pentru mijloacele fixe amortizabile clasificate ca active biologice, valoarea
 48. unitate locală de cult - unitate cu personalitate juridică, parte componentă a structurii organizatorice locale a unui cult religios, potrivit legii și statutelor/codurilor canonice proprii, care obține venituri, în conformitate cu legea de organizare și funcționare, și conduce contabilitatea în partidă simplă, în conformitate cu reglementările contabile aplicabile.
 
 ## Note
+
+> Decizie de respingere: HP nr. 121/2026, publicată în Monitorul Oficial nr. 1010 din 9 decembrie 2026.
 
 > (la 14-10-2019, Punctul 15. din Articolul 7 , Capitolul III , Titlul I a fost modificat de Articolul II din LEGEA nr. 179 din 10 octombrie 2019, publicată în MONITORUL OFICIAL nr. 829 din 11 octombrie 2019 )
 
