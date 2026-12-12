@@ -153,18 +153,20 @@ if (vectors === undefined) {
 
   const baseline: Baseline = { questions: fingerprint(jsonl), vector: now.vector, ...(now.rerank ? { rerank: now.rerank } : {}), ranks };
   const text = `${JSON.stringify(baseline, null, 2)}\n`;
+  // Where the Workers AI credentials live only in CI, a good run's log is where a new baseline comes from.
+  const offer = (why: string) =>
+    console.log(`FAILED: ${why}; if this build is good, commit this as golden/baseline.json:\n::group::golden/baseline.json\n${text}::endgroup::`);
   if (writeBaseline) {
     writeFileSync(BASELINE, text);
     console.log(`wrote ${BASELINE.pathname}`);
   } else if (!existsSync(BASELINE)) {
-    // Where the Workers AI credentials live only in CI, the first good run's log is where the baseline comes from.
     failed++;
-    console.log(`FAILED: no golden/baseline.json; if this build is good, commit this as golden/baseline.json:\n::group::golden/baseline.json\n${text}::endgroup::`);
+    offer("no golden/baseline.json");
   } else {
     const b = JSON.parse(readFileSync(BASELINE, "utf8")) as Baseline;
     if (b.questions !== fingerprint(jsonl)) {
       failed++;
-      console.log("FAILED: golden/baseline.json was measured on another question set; measure again with --rerank --write-baseline");
+      offer("golden/baseline.json was measured on another question set");
     } else {
       for (const line of moved(ranks, b.ranks)) console.log(`moved: ${line}`);
       const drops = [
