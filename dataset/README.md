@@ -52,12 +52,15 @@ legislative nature and their official translations.
 
 | Column | Type | Meaning |
 |---|---|---|
-| `code` | string | The code's slug, e.g. `cod-fiscal` |
-| `article` | string | The article's number as the act writes it, e.g. `291` or `6^1` |
-| `path` | list of string | The article's place in the act, outermost first (title, chapter, section) |
+| `code` | string | The code's key, e.g. `cod-fiscal` |
+| `kind` | string | `article`, `point` (a numbered point of a set of norms) or `annex` |
+| `article` | string | The unit's reference: an article's number (`291`, `6^1`), a point's (`37`), an annex's label |
+| `path` | list of string | The unit's place in the act, outermost first (title, chapter, section) |
 | `valid_from` | date | The day this version came into force |
 | `valid_to` | date, null | The day the next version (or the repeal) came into force; null while in force |
-| `text` | string | The article's text as Markdown, its heading first |
+| `title` | string | The title line, e.g. `Articolul 291 - Cotele` |
+| `text` | string | The title line, a blank line, then the text as the portal gives it |
+| `notes` | list of string | The portal's notes on the unit: amendments, reproduced texts |
 | `sha256` | string | SHA-256 of `text` (UTF-8), the key into the embeddings |
 | `source_url` | string | The portal page of the consolidation that gave the article this text |
 | `git_commit` | string | The commit of the source repository that wrote this version |
@@ -74,7 +77,7 @@ legislative nature and their official translations.
 
 Texts up to 2,000 characters are embedded whole. Longer ones are cut at paragraph breaks into
 pieces of at most 2,000 characters, and each piece after the first is embedded with the article's
-heading line in front of it. The model is [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (its
+title line in front of it. The model is [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (its
 ONNX export [Xenova/bge-m3](https://huggingface.co/Xenova/bge-m3), fp32), dense output, CLS
 pooling, L2-normalised. Embed a question the same way and compare with a dot product.
 

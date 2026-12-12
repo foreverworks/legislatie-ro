@@ -17,40 +17,54 @@ României is authentic.
 ## Layout
 
 ```
-codes/<code>/index.md     the act, the consolidation the files hold, and its table of contents
-codes/<code>/art-<n>.md   one article: front matter, then its text as Markdown
-src/                      sync, export to Parquet, embeddings, upload
-dataset/README.md         the Hugging Face dataset card
-worker/                   the egress proxy the nightly run reaches the portal through
+codes/<code>/index.md       the act, the consolidation the files hold, and its table of contents
+codes/<code>/art-<n>.md     an article
+codes/<code>/pct-<..>-<n>.md  a numbered point of a set of norms, named by its title, chapter and section
+codes/<code>/anexa-<n>.md   an annex
+src/                        sync, export to Parquet, embeddings, upload
+dataset/README.md           the Hugging Face dataset card
+worker/                     the egress proxy the nightly run reaches the portal through
+.mcps-ref                   the foreverworks/mcps commit whose legislatie parser the sync uses
 ```
 
-An article file:
+A unit file:
 
 ```markdown
 ---
-code: "cod-fiscal"
-article: "291"
-path: ["Titlul VII - Taxa pe valoarea adăugată", "Capitolul VIII - Cotele"]
-since: "2025-08-01"
-source: "https://legislatie.just.ro/Public/DetaliiDocument/..."
+code: "cod-muncii"
+kind: "article"
+article: "37"
+path: ["Titlul II","Capitolul II"]
+since: "2017-08-07"
+source: "https://legislatie.just.ro/Public/DetaliiDocument/191867"
 ---
 
-**Articolul 291** - Cotele
+# Articolul 37
 
-(1) ...
+Drepturile și obligațiile privind relațiile de muncă dintre angajator și salariat se stabilesc ...
+
+## Note
+
+> (la 07-08-2017, Articolul 37 ... a fost modificat de ...)
 ```
 
-`since` is the day the consolidation that gave the article this text came into force. Front matter
-holds only what changes with the text, so a consolidation's commit touches exactly the articles it
-amended. Values are JSON, which every YAML reader also reads.
+`since` is the day the consolidation that gave the unit this text came into force, and `source`
+is that consolidation's page. Front matter holds only what changes with the unit, so a
+consolidation's commit touches exactly the units it amended. Values are JSON, which every YAML
+reader also reads. The text is the portal's, one line per paragraph, nested items indented; the
+portal's notes on the unit (amendments, reproduced texts) follow under "Note".
+
+The Constitution has no consolidations on the portal, only its republished form; it is one commit
+dated with the act's own date.
 
 ## The nightly run
 
 `.github/workflows/nightly.yml`, on GitHub's hosted runners:
 
-1. `src/sync.ts` asks the portal for consolidations newer than each code's `index.md` and commits
-   each one, oldest first.
-2. `src/export.ts` reads the history of `codes/` into `articles.parquet`, one row per article
+1. `src/sync.ts` reads each code's list of consolidations and commits those newer than its
+   `index.md`, oldest first across all codes, with the legislatie server's own portal client and
+   parser (foreverworks/mcps, `servers/legislatie`, built at `.mcps-ref`).
+2. `src/export.ts` reads the history of `codes/` into `articles.parquet`, one row per unit
    version with `valid_from` and `valid_to`.
 3. `src/embed.ts` embeds the texts the previous dataset did not have, on the runner's CPU with
    BGE-M3 (ONNX, fp32), and copies every other vector from the previous dataset.

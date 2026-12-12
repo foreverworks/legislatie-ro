@@ -13,12 +13,12 @@ export interface Version {
   commit: string;
 }
 
-const ARTICLE = /^codes\/[^/]+\/art-[^/]+\.md$/;
+const UNIT = /^codes\/[^/]+\/(?:art|pct|anexa)-[^/]+\.md$/;
 const ZERO = /^0+$/;
 
 /**
  * Reads `git log --reverse --no-renames --raw --no-abbrev --date=short --format=%x01%H%x09%ad`.
- * Only article files count; index.md and anything else outside codes/<code>/art-*.md is skipped.
+ * Only unit files count (art-, pct-, anexa-); index.md and anything else is skipped.
  */
 export function parseRawLog(log: string): Commit[] {
   const commits: Commit[] = [];
@@ -32,7 +32,7 @@ export function parseRawLog(log: string): Commit[] {
       const [meta, path] = line.split("\t");
       const fields = meta!.split(" ");
       const status = fields[4]!.charAt(0);
-      if (!path || !ARTICLE.test(path)) continue;
+      if (!path || !UNIT.test(path)) continue;
       if (status !== "A" && status !== "M" && status !== "D") throw new Error(`unexpected status ${status} for ${path}`);
       const blob = status === "D" ? fields[2]! : fields[3]!;
       if (ZERO.test(blob)) throw new Error(`no blob for ${path}`);

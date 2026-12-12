@@ -5,7 +5,7 @@ import { execFileSync, spawn } from "node:child_process";
 import { mkdirSync } from "node:fs";
 import { dirname } from "node:path";
 import { DuckDBInstance, listValue, VARCHAR, LIST } from "@duckdb/node-api";
-import { readArticle } from "./format.ts";
+import { content, readUnit } from "./format.ts";
 import { parseRawLog, versions, type Version } from "./history.ts";
 import { sha256 } from "./chunks.ts";
 
@@ -46,19 +46,23 @@ mkdirSync(dirname(out), { recursive: true });
 const db = await DuckDBInstance.create(":memory:");
 const con = await db.connect();
 await con.run(`create table articles (
-  code varchar, article varchar, path varchar[], valid_from varchar, valid_to varchar,
-  text varchar, sha256 varchar, source_url varchar, git_commit varchar, file varchar)`);
+  code varchar, kind varchar, article varchar, path varchar[], valid_from varchar, valid_to varchar,
+  title varchar, text varchar, notes varchar[], sha256 varchar, source_url varchar, git_commit varchar, file varchar)`);
 const app = await con.createAppender("articles");
 for (const v of all) {
-  const a = readArticle(blobs.get(v.blob)!);
+  const a = readUnit(blobs.get(v.blob)!);
+  const text = content(a);
   app.appendVarchar(a.code);
+  app.appendVarchar(a.kind);
   app.appendVarchar(a.article);
   app.appendList(listValue(a.path), LIST(VARCHAR));
   app.appendVarchar(v.validFrom);
   if (v.validTo === null) app.appendNull();
   else app.appendVarchar(v.validTo);
-  app.appendVarchar(a.text);
-  app.appendVarchar(sha256(a.text));
+  app.appendVarchar(a.title);
+  app.appendVarchar(text);
+  app.appendList(listValue(a.notes), LIST(VARCHAR));
+  app.appendVarchar(sha256(text));
   app.appendVarchar(a.source);
   app.appendVarchar(v.commit);
   app.appendVarchar(v.path);
@@ -66,8 +70,8 @@ for (const v of all) {
 }
 app.closeSync();
 await con.run(`copy (
-    select code, article, path, valid_from::date as valid_from, valid_to::date as valid_to, text, sha256, source_url, git_commit
+    select code, kind, article, path, valid_from::date as valid_from, valid_to::date as valid_to, title, text, notes, sha256, source_url, git_commit
     from articles order by code, file, valid_from)
   to '${out.replace(/'/g, "''")}' (format parquet, compression zstd, row_group_size 20000)`);
 const [row] = (await con.runAndReadAll("select count(*)::int as n, count(*) filter (where valid_to is null)::int as current from articles")).getRowObjectsJS();
-console.log(`wrote ${out}: ${row!.n} article versions, ${row!.current} in force`);
+console.log(`wrote ${out}: ${row!.n} unit versions, ${row!.current} in force`);

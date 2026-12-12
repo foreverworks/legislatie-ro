@@ -1,26 +1,34 @@
-// The mirror's file format: one Markdown file per article, with front matter.
+// The mirror's file format: one Markdown file per unit of an act (an article, a numbered point of
+// a set of norms, an annex), with front matter.
 //
-// Front matter holds only what changes when the article's text changes, so a commit for a new
-// consolidation touches exactly the articles it amended and `git log -p` on one file is that
-// article's amendment history. What changes with every consolidation (its date, its document id)
-// lives in the code's index.md.
+// Front matter holds only what changes when the unit's text changes, so a commit for a new
+// consolidation touches exactly the units it amended and `git log -p` on one file is that unit's
+// amendment history. What changes with every consolidation (its date, its document id) lives in
+// the code's index.md.
 //
 // Every front matter value is written as JSON, which is also valid YAML: any YAML reader reads
 // the files, and this module reads them back without a YAML dependency.
 
-export interface Article {
-  /** The code's slug, its folder under codes/, e.g. "cod-fiscal". */
+export type Kind = "article" | "point" | "annex";
+
+export interface Unit {
+  /** The code's key, its folder under codes/, e.g. "cod-fiscal". */
   code: string;
-  /** The article's number as the act writes it, e.g. "291" or "6^1". */
+  kind: Kind;
+  /** The unit's own reference: an article's number ("291", "6^1"), a point's ("37"), an annex's label ("Anexa nr. 1"). */
   article: string;
-  /** The article's place in the act, outermost first, e.g. ["Titlul VII - Taxa pe valoarea adăugată", "Capitolul VIII - Cotele"]. */
+  /** The unit's place in the act, outermost first, e.g. ["Titlul VII", "Capitolul VIII"]. */
   path: string[];
-  /** The in-force date (YYYY-MM-DD) of the consolidation that gave the article this text. */
+  /** The in-force date (YYYY-MM-DD) of the consolidation that gave the unit this text. */
   since: string;
-  /** The portal page of the consolidation that gave the article this text. */
+  /** The portal page of the consolidation that gave the unit this text. */
   source: string;
-  /** The article's text as Markdown, its heading line first. */
+  /** The title line: "Articolul 291 - Cotele", "Punctul 37.", "Anexa nr. 1 - ...". */
+  title: string;
+  /** The text, as the portal gives it: one line per paragraph, nested items indented. */
   text: string;
+  /** The portal's notes on the unit: amendments, and texts it reproduces. */
+  notes: string[];
 }
 
 export interface CodeIndex {
@@ -33,21 +41,31 @@ export interface CodeIndex {
   /** The portal's document id of that consolidation. */
   documentId: number;
   source: string;
-  /** The articles in the act's order, for the table of contents. */
-  articles: Array<{ article: string; path: string[]; heading: string }>;
+  /** The units in the act's order, for the table of contents. */
+  units: Array<{ file: string; title: string }>;
 }
 
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
+const NOTES = "## Note";
 
-/** The file name of an article: "6^1" becomes "art-6_1.md". Numbers keep their own order in index.md. */
-export function articleFile(article: string): string {
-  const safe = article.trim().replace(/\^/g, "_").replace(/[^0-9A-Za-z_.-]+/g, "-");
-  if (safe === "" || safe.startsWith(".")) throw new Error(`article number cannot name a file: ${JSON.stringify(article)}`);
-  return `art-${safe}.md`;
+/** Lowercase ASCII words joined by "-": "Secţiunea a 3-a" becomes "sectiunea-a-3-a". */
+export function slug(s: string): string {
+  return s
+    .normalize("NFD")
+    .replace(/[̀-ͯ]/g, "")
+    .toLowerCase()
+    .replace(/\^/g, "_")
+    .replace(/[^0-9a-z_]+/g, "-")
+    .replace(/^-+|-+$/g, "");
 }
 
-export function articlePath(code: string, article: string): string {
-  return `codes/${code}/${articleFile(article)}`;
+/** The unit's file name: art-291.md, art-6_1.md, pct-titlul-iv-capitolul-xi-37.md, anexa-nr-1.md. */
+export function unitFile(u: Pick<Unit, "kind" | "article" | "path">): string {
+  const ref = slug(u.article);
+  if (ref === "") throw new Error(`a ${u.kind} without a reference cannot name a file`);
+  if (u.kind === "article") return `art-${ref}.md`;
+  if (u.kind === "annex") return `${ref.startsWith("anexa") ? "" : "anexa-"}${ref}.md`;
+  return `pct-${[...u.path.map(slug), ref].filter((p) => p !== "").join("-")}.md`;
 }
 
 function frontMatter(fields: Array<[string, unknown]>): string {
@@ -56,18 +74,28 @@ function frontMatter(fields: Array<[string, unknown]>): string {
 
 /** Normalises text the same way everywhere, so a hash or a diff never sees a line-ending change. */
 export function normaliseText(text: string): string {
-  return text.replace(/\r\n?/g, "\n").replace(/[ \t]+$/gm, "").replace(/\n{3,}/g, "\n\n").trim();
+  return text.replace(/\r\n?/g, "\n").replace(/[ \t]+$/gm, "").replace(/\n{3,}/g, "\n\n").replace(/^\n+|\s+$/g, "");
 }
 
-export function writeArticle(a: Article): string {
-  if (!DATE.test(a.since)) throw new Error(`since is not a date: ${a.since}`);
+/** What a unit says, as one string: its title line, then its text. This is what is hashed and embedded. */
+export function content(u: Pick<Unit, "title" | "text">): string {
+  return `${u.title}\n\n${normaliseText(u.text)}`;
+}
+
+export function writeUnit(u: Unit): string {
+  if (!DATE.test(u.since)) throw new Error(`since is not a date: ${u.since}`);
+  if (u.title.includes("\n")) throw new Error("a title is one line");
+  const notes = u.notes.map(normaliseText).filter((n) => n !== "");
+  const body = [`# ${u.title}`, normaliseText(u.text)];
+  if (notes.length > 0) body.push(NOTES, ...notes.map((n) => n.split("\n").map((l) => (l === "" ? ">" : `> ${l}`)).join("\n")));
   return frontMatter([
-    ["code", a.code],
-    ["article", a.article],
-    ["path", a.path],
-    ["since", a.since],
-    ["source", a.source],
-  ]) + "\n\n" + normaliseText(a.text) + "\n";
+    ["code", u.code],
+    ["kind", u.kind],
+    ["article", u.article],
+    ["path", u.path],
+    ["since", u.since],
+    ["source", u.source],
+  ]) + "\n\n" + body.join("\n\n") + "\n";
 }
 
 function readFrontMatter(file: string): { fields: Record<string, unknown>; body: string } {
@@ -88,24 +116,33 @@ function str(fields: Record<string, unknown>, key: string): string {
   return v;
 }
 
-export function readArticle(file: string): Article {
+export function readUnit(file: string): Unit {
   const { fields, body } = readFrontMatter(file);
   const path = fields.path;
   if (!Array.isArray(path) || !path.every((p) => typeof p === "string")) throw new Error("path is not a list of strings");
+  const kind = str(fields, "kind");
+  if (kind !== "article" && kind !== "point" && kind !== "annex") throw new Error(`unknown kind ${kind}`);
+  const titleEnd = body.indexOf("\n");
+  if (!body.startsWith("# ") || titleEnd < 0) throw new Error("no title line");
+  const rest = body.slice(titleEnd + 1);
+  const at = rest.lastIndexOf(`\n${NOTES}\n`);
+  const text = at < 0 ? rest : rest.slice(0, at);
+  const notes = at < 0 ? [] : rest.slice(at + NOTES.length + 2).split(/\n\n(?=> |>$)/m).map((n) => n.split("\n").map((l) => l.replace(/^> ?/, "")).join("\n"));
   return {
     code: str(fields, "code"),
+    kind,
     article: str(fields, "article"),
     path,
     since: str(fields, "since"),
     source: str(fields, "source"),
-    text: normaliseText(body),
+    title: body.slice(2, titleEnd),
+    text: normaliseText(text),
+    notes: notes.map(normaliseText).filter((n) => n !== ""),
   };
 }
 
 export function writeIndex(ix: CodeIndex): string {
-  const toc = ix.articles
-    .map((a) => `- [Art. ${a.article}](${articleFile(a.article)})${a.heading ? ` ${a.heading}` : ""}`)
-    .join("\n");
+  const toc = ix.units.map((u) => `- [${u.title}](${u.file})`).join("\n");
   return frontMatter([
     ["code", ix.code],
     ["title", ix.title],
@@ -113,10 +150,10 @@ export function writeIndex(ix: CodeIndex): string {
     ["consolidation", ix.consolidation],
     ["document_id", ix.documentId],
     ["source", ix.source],
-  ]) + `\n\n# ${ix.title}\n\nConsolidated form in force from ${ix.consolidation}. Source: ${ix.source}\n\n${toc}\n`;
+  ]) + `\n\n# ${ix.title}\n\n${ix.act}, consolidated form in force from ${ix.consolidation}. Source: ${ix.source}\n\n${toc}\n`;
 }
 
-export function readIndex(file: string): Omit<CodeIndex, "articles"> {
+export function readIndex(file: string): Omit<CodeIndex, "units"> {
   const { fields } = readFrontMatter(file);
   const documentId = fields.document_id;
   if (typeof documentId !== "number") throw new Error("document_id is not a number");

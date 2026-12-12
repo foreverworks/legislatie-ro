@@ -14,7 +14,7 @@ import { chunk, type Chunk } from "./chunks.ts";
 export const MODEL = "BAAI/bge-m3";
 const ONNX_MODEL = "Xenova/bge-m3";
 const DIM = 1024;
-const BATCH = 8;
+const BATCH = 16;
 
 const [articles, out, cache] = process.argv.slice(2);
 if (!articles || !out) throw new Error("usage: node src/embed.ts <articles.parquet> <out.parquet> [cache]");
@@ -54,34 +54,39 @@ if (chunks.length > 0) {
   });
   const app = await con.createAppender("vectors");
   const started = Date.now();
-  // Only whole texts are written, so a text is either fully embedded or left for the next run.
-  let pending: Array<{ c: Chunk; v: number[] }> = [];
+  // Batches of similar length waste little on padding. A text cut short by the budget loses its
+  // chunks below, so a text is either fully embedded or left whole for the next run.
+  const byLength = [...chunks].sort((a, b) => a.input.length - b.input.length);
   let embedded = 0;
-  for (let i = 0; i < chunks.length; i += BATCH) {
-    const batch = chunks.slice(i, i + BATCH);
+  for (let i = 0; i < byLength.length; i += BATCH) {
+    const batch = byLength.slice(i, i + BATCH);
     const result = await embed(batch.map((c) => c.input), { pooling: "cls", normalize: true });
     const flat = result.data as Float32Array;
-    batch.forEach((c, j) => pending.push({ c, v: Array.from(flat.subarray(j * DIM, (j + 1) * DIM)) }));
-    const next = chunks[i + BATCH];
-    const ready = pending.filter((p) => p.c.sha256 !== next?.sha256);
-    for (const { c, v } of ready) {
+    batch.forEach((c, j) => {
       app.appendVarchar(`${c.sha256}:${c.index}`);
       app.appendVarchar(c.sha256);
       app.appendInteger(c.index);
       app.appendInteger(c.start);
       app.appendInteger(c.end);
-      app.appendArray(arrayValue(v), ARRAY(FLOAT, DIM));
+      app.appendArray(arrayValue(Array.from(flat.subarray(j * DIM, (j + 1) * DIM))), ARRAY(FLOAT, DIM));
       app.endRow();
-    }
-    embedded += ready.length;
-    pending = pending.filter((p) => p.c.sha256 === next?.sha256);
-    if (i % (BATCH * 50) === 0) console.log(`${embedded}/${chunks.length} chunks, ${Math.round((Date.now() - started) / 1000)} s`);
-    if (Date.now() - started > budgetMs && pending.length === 0) {
+    });
+    embedded += batch.length;
+    if ((i / BATCH) % 50 === 0) console.log(`${embedded}/${chunks.length} chunks, ${Math.round((Date.now() - started) / 1000)} s`);
+    if (Date.now() - started > budgetMs) {
       console.log(`budget reached after ${embedded} chunks; the rest waits for the next run`);
       break;
     }
   }
   app.closeSync();
+  const expected = new Map<string, number>();
+  for (const c of chunks) expected.set(c.sha256, (expected.get(c.sha256) ?? 0) + 1);
+  await con.run(`create temp table expected (sha256 varchar, n integer)`);
+  const ex = await con.createAppender("expected");
+  for (const [sha, n] of expected) { ex.appendVarchar(sha); ex.appendInteger(n); ex.endRow(); }
+  ex.closeSync();
+  await con.run(`delete from vectors where sha256 in (
+    select e.sha256 from expected e join (select sha256, count(*) as n from vectors group by sha256) v using (sha256) where v.n < e.n)`);
 }
 
 // Keep only vectors of texts the articles still hold, in a stable order.
