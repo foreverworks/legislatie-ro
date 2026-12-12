@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { type Question, fingerprint, measures, moved, parseQuestions, rankOf, regressions, reranked } from "../src/golden.ts";
+import { type Question, clashes, fingerprint, measures, moved, parseQuestions, rankOf, regressions, reranked, unitNames } from "../src/golden.ts";
 
 const q = (over: Partial<Question> = {}): Question => ({
   id: "q01", question: "Care este cota standard de TVA?", code: "cod-fiscal", article: "291", also: [], style: "direct", heading: "Cotele", ...over,
@@ -81,5 +81,25 @@ describe("moved", () => {
 describe("fingerprint", () => {
   it("changes with the file's bytes", () => {
     expect(fingerprint("a")).not.toBe(fingerprint("b"));
+  });
+});
+
+describe("unitNames", () => {
+  const part = (file: string, code: string, article: string, path: string[] = []) => ({ file, code, article, path });
+
+  it("keeps the bare number where the code gives it to one file, and adds the divisions where it repeats", () => {
+    const names = unitNames([
+      part("cod-fiscal/art-291.md", "cod-fiscal", "291", ["Titlul VII"]),
+      part("norme/a-171.md", "norme-cod-fiscal", "171", ["Titlul VIII", "Capitolul III", "Secțiunea 1"]),
+      part("norme/b-171.md", "norme-cod-fiscal", "171", ["Titlul IX", "Capitolul XI", "Secțiunea a 2-a"]),
+    ]);
+    expect(names.get("cod-fiscal/art-291.md")).toEqual({ code: "cod-fiscal", article: "291" });
+    expect(names.get("norme/a-171.md")).toEqual({ code: "norme-cod-fiscal", article: "Titlul VIII, Capitolul III, Secțiunea 1, 171" });
+    expect(clashes(names)).toEqual([]);
+  });
+
+  it("reports a name that still names two files", () => {
+    const names = unitNames([part("x/a.md", "norme-cod-fiscal", "5", ["Titlul I"]), part("x/b.md", "norme-cod-fiscal", "5", ["Titlul I"])]);
+    expect(clashes(names)).toEqual([{ name: "norme-cod-fiscal Titlul I, 5", files: ["x/a.md", "x/b.md"] }]);
   });
 });

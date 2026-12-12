@@ -60,6 +60,43 @@ export function parseQuestions(jsonl: string): Question[] {
   return out;
 }
 
+/** One file of the dataset in force: a code's article or point, and the divisions above it. */
+export interface Part {
+  file: string;
+  code: string;
+  article: string;
+  path: readonly string[];
+}
+
+/**
+ * Each file's name in the golden questions: its code and number, or, where the code gives that number to
+ * several files (the fiscal norms number their points again in every title), the divisions and the number,
+ * "Titlul VIII, Capitolul III, Secțiunea 1, 171". A bare number that names several files would count a hit
+ * on an unrelated point.
+ */
+export function unitNames(parts: readonly Part[]): Map<string, Unit> {
+  const files = new Map<string, Set<string>>();
+  for (const p of parts) {
+    const key = `${p.code} ${p.article}`;
+    if (!files.has(key)) files.set(key, new Set());
+    files.get(key)!.add(p.file);
+  }
+  return new Map(parts.map((p) => [p.file, {
+    code: p.code,
+    article: files.get(`${p.code} ${p.article}`)!.size > 1 ? [...p.path, p.article].join(", ") : p.article,
+  }]));
+}
+
+/** The names that still name more than one file, each with its files: no question can be scored on them. */
+export function clashes(names: ReadonlyMap<string, Unit>): Array<{ name: string; files: string[] }> {
+  const by = new Map<string, string[]>();
+  for (const [file, u] of names) {
+    const name = `${u.code} ${u.article}`;
+    by.set(name, [...(by.get(name) ?? []), file]);
+  }
+  return [...by].filter(([, files]) => files.length > 1).map(([name, files]) => ({ name, files: files.sort() }));
+}
+
 /** The articles a question accepts as its answer. */
 export const answers = (q: Question): Unit[] => [{ code: q.code, article: q.article }, ...q.also];
 

@@ -21,7 +21,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 import { DuckDBInstance } from "@duckdb/node-api";
 import { chunkInput, sha256 } from "./chunks.ts";
-import { type Baseline, type Measures, type Question, type Ranks, answers, fingerprint, measures, moved, parseQuestions, rankOf, regressions, reranked } from "./golden.ts";
+import { type Baseline, type Measures, type Part, type Question, type Ranks, answers, clashes, fingerprint, measures, moved, parseQuestions, rankOf, regressions, reranked, unitNames } from "./golden.ts";
 import { DIM, RERANK_MODEL, WORKERS_AI_MODEL, embedAll, rerank } from "./workers-ai.ts";
 
 const args = process.argv.slice(2);
@@ -50,18 +50,26 @@ let failed = count!.in_force > 0 ? 0 : 1;
 // Every chunk in force, once, so each question is a scan of memory and not of the Hub. A unit is a
 // file: the fiscal norms number their points again in every title, so code and number are not unique.
 await con.run(`create table units as
-  select a.file, a.code, a.article, a.text, e.chunk, e."start", e."end", e.vector::float[${DIM}] as vector
+  select a.file, a.code, a.article, a.path, a.text, e.chunk, e."start", e."end", e.vector::float[${DIM}] as vector
   from ${file("embeddings-bge-m3.parquet")} e join ${file("articles.parquet")} a using (sha256)
   where a.valid_to is null`);
 
 const jsonl = readFileSync(QUESTIONS, "utf8");
 const questions = parseQuestions(jsonl);
-const inForce = new Set((await rows<{ u: string }>("select distinct code || ' ' || article as u from units")).map((r) => r.u));
+const names = unitNames(await rows<Part>("select distinct file, code, article, path from units"));
+// A name that still names several files (the dataset keeps some annexes and lettered points that way) fails
+// only when a question expects it.
+const clashing = new Map(clashes(names).map((c) => [c.name, c.files]));
+const inForce = new Set([...names.values()].map((u) => `${u.code} ${u.article}`));
 for (const q of questions) {
   for (const u of answers(q)) {
-    if (!inForce.has(`${u.code} ${u.article}`)) {
+    const files = clashing.get(`${u.code} ${u.article}`);
+    if (files) {
       failed++;
-      console.log(`FAILED: ${q.id} expects ${u.code} art. ${u.article}, which is not in force in the dataset`);
+      console.log(`FAILED: ${q.id} expects ${u.code} ${u.article}, which names ${files.length} files (${files.join(", ")})`);
+    } else if (!inForce.has(`${u.code} ${u.article}`)) {
+      failed++;
+      console.log(`FAILED: ${q.id} expects ${u.code} ${u.article}, which is not in force in the dataset (a number the code repeats takes its divisions: see unitNames)`);
     }
   }
 }
@@ -93,12 +101,12 @@ interface Candidate {
 }
 
 async function candidates(vector: number[]): Promise<Candidate[]> {
-  const found = await rows<{ code: string; article: string; score: number; text: string; chunk: number; start: number; end: number }>(`
-    select any_value(code) as code, any_value(article) as article, max(s) as score, any_value(text) as text,
+  const found = await rows<{ file: string; score: number; text: string; chunk: number; start: number; end: number }>(`
+    select file, max(s) as score, any_value(text) as text,
            arg_max(chunk, s) as chunk, arg_max("start", s) as "start", arg_max("end", s) as "end"
     from (select *, array_cosine_similarity(vector, [${vector.join(",")}]::float[${DIM}]) as s from units)
     group by file order by score desc limit ${CANDIDATES}`);
-  return found.map((f) => ({ code: f.code, article: f.article, score: Math.round(f.score * 10_000) / 10_000, passage: chunkInput(f.text, f.chunk, f.start, f.end) }));
+  return found.map((f) => ({ ...names.get(f.file)!, score: Math.round(f.score * 10_000) / 10_000, passage: chunkInput(f.text, f.chunk, f.start, f.end) }));
 }
 
 /** Runs fn over items, a few at a time, keeping their order. */
