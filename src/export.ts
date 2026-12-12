@@ -70,7 +70,7 @@ for (const v of all) {
 }
 app.closeSync();
 await con.run(`copy (
-    select code, kind, article, path, valid_from::date as valid_from, valid_to::date as valid_to, title, text, notes, sha256, source_url, git_commit
+    select code, kind, article, path, valid_from::date as valid_from, valid_to::date as valid_to, title, text, notes, sha256, source_url, git_commit, file
     from articles order by code, file, valid_from)
   to '${out.replace(/'/g, "''")}' (format parquet, compression zstd, row_group_size 20000)`);
 const [row] = (await con.runAndReadAll("select count(*)::int as n, count(*) filter (where valid_to is null)::int as current from articles")).getRowObjectsJS();

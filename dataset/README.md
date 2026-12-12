@@ -64,6 +64,7 @@ legislative nature and their official translations.
 | `sha256` | string | SHA-256 of `text` (UTF-8), the key into the embeddings |
 | `source_url` | string | The portal page of the consolidation that gave the article this text |
 | `git_commit` | string | The commit of the source repository that wrote this version |
+| `file` | string | The unit's file in the source repository, e.g. `codes/cod-fiscal/art-291.md`: a stable id for the unit across its versions |
 
 ### `embeddings-bge-m3.parquet`
 
