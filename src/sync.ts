@@ -141,6 +141,7 @@ const todo = pending(lists);
 console.log(`${todo.length} consolidations to commit`);
 let done = 0;
 const refused: string[] = [];
+const hollow: string[] = [];
 for (const p of todo) {
   if (Date.now() - started > budgetMs) {
     console.log(`budget reached; ${todo.length - done} consolidations wait for the next run`);
@@ -158,6 +159,14 @@ for (const p of todo) {
     console.log(`REFUSED ${refused.at(-1)}`);
     continue;
   }
+  if (doc.articles.length === 0 && doc.points.length === 0 && doc.annexes.length === 0) {
+    // The portal lists some consolidations with only their header and no text (cod-procedura-penala
+    // 2017-03-02, document 186645). There is nothing to commit; the next consolidation carries the
+    // changes, and while this one is the newest, the next run asks for it again.
+    hollow.push(`${p.code} ${p.date} (document ${p.docId})`);
+    console.log(`HOLLOW ${hollow.at(-1)}: the portal's page has no text; skipped`);
+    continue;
+  }
   if (doc.form.kind === "consolidated" && doc.form.consolidatedOn !== p.date) {
     console.log(`${p.code}: document ${p.docId} says ${doc.form.consolidatedOn}, its list said ${p.date}; using the list's date`);
   }
@@ -166,6 +175,7 @@ for (const p of todo) {
   console.log(`${p.code} ${p.date} (document ${p.docId}): ${r.changed} changed, ${r.removed} removed, ${r.units} units [${done}/${todo.length}]`);
 }
 
+if (hollow.length > 0) console.log(`${hollow.length} consolidations published without text, skipped:\n${hollow.join("\n")}`);
 if (refused.length > 0) {
   console.log(`${refused.length} consolidations the parser refused, left out:\n${refused.join("\n")}`);
   process.exitCode = 2;
