@@ -3,6 +3,7 @@
 //
 //   HF_TOKEN=... GIT_SHA=... node src/upload.ts <dir with articles.parquet and embeddings-bge-m3.parquet>
 
+import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
@@ -24,7 +25,25 @@ if (!(await repoExists({ repo, accessToken }))) {
 }
 
 const card = readFileSync(new URL("../dataset/README.md", import.meta.url), "utf8").replaceAll("{{GIT_SHA}}", gitSha);
-const result = await uploadFiles({
+const sha256 = (path: string) => createHash("sha256").update(readFileSync(path)).digest("hex");
+
+/**
+ * Whether the Hub's main already holds these exact files. The Hub makes a new, empty revision for an
+ * upload of identical files, and every new revision wakes the dataset's readers, so an unchanged
+ * build is not uploaded.
+ */
+async function unchanged(): Promise<boolean> {
+  const tree = await fetch(`${HUB}/api/datasets/${DATASET}/tree/main`, { headers: { authorization: `Bearer ${accessToken}` } });
+  if (!tree.ok) return false;
+  const onHub = new Map(((await tree.json()) as Array<{ path: string; lfs?: { oid: string } }>).map((f) => [f.path, f.lfs?.oid]));
+  for (const name of ["articles.parquet", "embeddings-bge-m3.parquet"]) {
+    if (onHub.get(name) !== sha256(join(dir, name))) return false;
+  }
+  const hubCard = await fetch(`${HUB}/datasets/${DATASET}/raw/main/README.md`, { headers: { authorization: `Bearer ${accessToken}` } });
+  return hubCard.ok && (await hubCard.text()) === card;
+}
+
+const result = (await unchanged()) ? undefined : await uploadFiles({
   repo,
   accessToken,
   commitTitle: `Build from foreverworks/legislatie-ro@${gitSha.slice(0, 12)}`,
