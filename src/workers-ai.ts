@@ -50,7 +50,9 @@ async function run(texts: string[], c: { account: string; token: string }): Prom
       });
       const body = await res.json().catch(() => ({ success: false, errors: [`HTTP ${res.status}, not JSON`] }));
       // A refused token or a bad request does not get better by asking again.
-      if (res.status === 400 || res.status === 401 || res.status === 403) throw Object.assign(new Error(`Workers AI HTTP ${res.status}: ${JSON.stringify(body).slice(0, 300)}`), { final: true });
+      // Nor does the account's daily allocation, which resets at 00:00 UTC.
+      const spent = res.status === 429 && /daily .*allocation/i.test(JSON.stringify(body));
+      if (spent || res.status === 400 || res.status === 401 || res.status === 403) throw Object.assign(new Error(`Workers AI HTTP ${res.status}: ${JSON.stringify(body).slice(0, 300)}`), { final: true });
       if (!res.ok) throw new Error(`Workers AI HTTP ${res.status}: ${JSON.stringify(body).slice(0, 300)}`);
       return vectorsOf(body, texts.length);
     } catch (e) {
