@@ -4,21 +4,17 @@
 //
 //   node src/embed.ts <articles.parquet> <out.parquet> [cache.parquet | hf://datasets/...]
 //
-// EMBED_THREADS sets the CPU threads (default: all); EMBED_BUDGET_SECONDS stops embedding new
-// texts after that long and writes what it has, so a long backfill can finish over several runs.
+// The vectors come from Workers AI (src/workers-ai.ts: CLOUDFLARE_ACCOUNT_ID, CLOUDFLARE_API_TOKEN).
+// EMBED_BUDGET_SECONDS stops embedding new texts after that long and writes what it has.
 
-import { availableParallelism } from "node:os";
 import { DuckDBInstance, arrayValue, ARRAY, FLOAT } from "@duckdb/node-api";
 import { chunk, type Chunk } from "./chunks.ts";
+import { DIM, embedAll } from "./workers-ai.ts";
 
 export const MODEL = "BAAI/bge-m3";
-const ONNX_MODEL = "Xenova/bge-m3";
-const DIM = 1024;
-const BATCH = 16;
 
 const [articles, out, cache] = process.argv.slice(2);
 if (!articles || !out) throw new Error("usage: node src/embed.ts <articles.parquet> <out.parquet> [cache]");
-const threads = Number(process.env.EMBED_THREADS ?? availableParallelism());
 const budgetMs = Number(process.env.EMBED_BUDGET_SECONDS ?? "Infinity") * 1000;
 const sql = (s: string) => `'${s.replace(/'/g, "''")}'`;
 
@@ -43,41 +39,40 @@ const todo = await rows<{ sha256: string; text: string }>(`
   select sha256, any_value(text) as text from read_parquet(${sql(articles)})
   where sha256 not in (select sha256 from vectors) group by sha256 order by sha256`);
 const chunks: Chunk[] = todo.flatMap((t) => chunk(t.text));
-console.log(`${cached} texts cached, ${todo.length} to embed in ${chunks.length} chunks, ${threads} threads`);
+console.log(`${cached} texts cached, ${todo.length} to embed in ${chunks.length} chunks`);
 
 if (chunks.length > 0) {
-  const { pipeline, env } = await import("@huggingface/transformers");
-  if (process.env.MODEL_CACHE) env.cacheDir = process.env.MODEL_CACHE;
-  const embed = await pipeline("feature-extraction", ONNX_MODEL, {
-    dtype: "fp32",
-    session_options: { intraOpNumThreads: threads, interOpNumThreads: 1 },
-  });
   const app = await con.createAppender("vectors");
   const started = Date.now();
-  // Batches of similar length waste little on padding. A text cut short by the budget loses its
-  // chunks below, so a text is either fully embedded or left whole for the next run.
-  const byLength = [...chunks].sort((a, b) => a.input.length - b.input.length);
+  // A text cut short by the budget loses its chunks below, so a text is either fully embedded or
+  // left whole for the next run.
   let embedded = 0;
-  for (let i = 0; i < byLength.length; i += BATCH) {
-    const batch = byLength.slice(i, i + BATCH);
-    const result = await embed(batch.map((c) => c.input), { pooling: "cls", normalize: true });
-    const flat = result.data as Float32Array;
-    batch.forEach((c, j) => {
-      app.appendVarchar(`${c.sha256}:${c.index}`);
-      app.appendVarchar(c.sha256);
-      app.appendInteger(c.index);
-      app.appendInteger(c.start);
-      app.appendInteger(c.end);
-      app.appendArray(arrayValue(Array.from(flat.subarray(j * DIM, (j + 1) * DIM))), ARRAY(FLOAT, DIM));
-      app.endRow();
-    });
-    embedded += batch.length;
-    if ((i / BATCH) % 50 === 0) console.log(`${embedded}/${chunks.length} chunks, ${Math.round((Date.now() - started) / 1000)} s`);
-    if (Date.now() - started > budgetMs) {
+  let reported = 0;
+  await embedAll(
+    chunks.map((c) => c.input),
+    (from, vectors) => {
+      vectors.forEach((v, j) => {
+        const c = chunks[from + j]!;
+        app.appendVarchar(`${c.sha256}:${c.index}`);
+        app.appendVarchar(c.sha256);
+        app.appendInteger(c.index);
+        app.appendInteger(c.start);
+        app.appendInteger(c.end);
+        app.appendArray(arrayValue(Array.from(v)), ARRAY(FLOAT, DIM));
+        app.endRow();
+      });
+      embedded += vectors.length;
+      if (embedded - reported >= 1000 || embedded === chunks.length) {
+        reported = embedded;
+        console.log(`${embedded}/${chunks.length} chunks, ${Math.round((Date.now() - started) / 1000)} s`);
+      }
+    },
+    () => {
+      if (Date.now() - started <= budgetMs) return false;
       console.log(`budget reached after ${embedded} chunks; the rest waits for the next run`);
-      break;
-    }
-  }
+      return true;
+    },
+  );
   app.closeSync();
   const expected = new Map<string, number>();
   for (const c of chunks) expected.set(c.sha256, (expected.get(c.sha256) ?? 0) + 1);

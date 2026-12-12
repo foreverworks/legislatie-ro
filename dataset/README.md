@@ -78,9 +78,9 @@ legislative nature and their official translations.
 
 Texts up to 2,000 characters are embedded whole. Longer ones are cut at paragraph breaks into
 pieces of at most 2,000 characters, and each piece after the first is embedded with the article's
-title line in front of it. The model is [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) (its
-ONNX export [Xenova/bge-m3](https://huggingface.co/Xenova/bge-m3), fp32), dense output, CLS
-pooling, L2-normalised. Embed a question the same way and compare with a dot product.
+title line in front of it. The model is [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3), run as
+Cloudflare Workers AI's `@cf/baai/bge-m3`: dense output (CLS pooling), L2-normalised. Embed a
+question with BGE-M3 the same way and compare with a dot product.
 
 ## Querying
 

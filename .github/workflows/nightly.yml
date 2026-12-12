@@ -25,8 +25,6 @@ jobs:
     if: github.repository == 'foreverworks/legislatie-ro'
     runs-on: ubuntu-latest
     timeout-minutes: 340
-    env:
-      MODEL_CACHE: /home/runner/.cache/bge-m3
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -67,17 +65,13 @@ jobs:
         run: echo "present=$(ls codes/*/index.md >/dev/null 2>&1 && echo yes || echo no)" >> "$GITHUB_OUTPUT"
 
       - if: steps.data.outputs.present == 'yes'
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        with:
-          path: /home/runner/.cache/bge-m3
-          key: bge-m3-xenova-fp32
-
-      - if: steps.data.outputs.present == 'yes'
         run: npm run export
 
       - if: steps.data.outputs.present == 'yes'
         env:
-          EMBED_BUDGET_SECONDS: "7200"
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          EMBED_BUDGET_SECONDS: "3600"
         run: npm run embed
 
       - if: steps.data.outputs.present == 'yes'

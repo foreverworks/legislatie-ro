@@ -66,8 +66,9 @@ dated with the act's own date.
    parser (foreverworks/mcps, `servers/legislatie`, built at `.mcps-ref`).
 2. `src/export.ts` reads the history of `codes/` into `articles.parquet`, one row per unit
    version with `valid_from` and `valid_to`.
-3. `src/embed.ts` embeds the texts the previous dataset did not have, on the runner's CPU with
-   BGE-M3 (ONNX, fp32), and copies every other vector from the previous dataset.
+3. `src/embed.ts` embeds the texts the previous dataset did not have with BGE-M3 on Cloudflare
+   Workers AI (`@cf/baai/bge-m3`, `src/workers-ai.ts`), and copies every other vector from the
+   previous dataset.
 4. `src/upload.ts` publishes both files and the card in one Hugging Face commit and tags it with
    the Git commit it was built from.
 
