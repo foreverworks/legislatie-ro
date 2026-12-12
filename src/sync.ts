@@ -9,6 +9,7 @@
 //   LEGISLATIE_PARSER_DIR   the built servers/legislatie (default vendor/mcps/servers/legislatie)
 //   SYNC_CODES              only these codes, comma separated (default: all)
 //   SYNC_BUDGET_SECONDS     stop starting new consolidations after this long (default: no limit)
+//   SYNC_HTML_CACHE         keep fetched pages in this folder and read them from it (a backfill's reruns)
 
 import { execFileSync } from "node:child_process";
 import { existsSync, mkdirSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from "node:fs";
@@ -48,9 +49,40 @@ async function probe(): Promise<void> {
   console.log("egress Worker:", JSON.stringify(await where.json()));
 }
 
+const htmlCache = process.env.SYNC_HTML_CACHE || undefined;
+const ATTEMPTS = 4;
+
+/** The portal client retries its own HTTP errors; a page that times out whole gets a few more tries here. */
+async function fetchPage(docId: number): Promise<string> {
+  for (let attempt = 1; ; attempt++) {
+    try {
+      return (await portal.page(docId)).html;
+    } catch (e) {
+      if (attempt >= ATTEMPTS || refusal(e) !== undefined) throw e;
+      console.log(`document ${docId}: ${e instanceof Error ? e.message : String(e)}; trying again (${attempt}/${ATTEMPTS - 1})`);
+      await new Promise((r) => setTimeout(r, 30_000 * attempt));
+    }
+  }
+}
+
 async function read(docId: number): Promise<ParsedDocument> {
-  const { html } = await portal.page(docId);
+  const cached = htmlCache ? join(htmlCache, `${docId}.html`) : undefined;
+  let html: string;
+  if (cached && existsSync(cached)) html = readFileSync(cached, "utf8");
+  else {
+    html = await fetchPage(docId);
+    if (cached) {
+      mkdirSync(htmlCache!, { recursive: true });
+      writeFileSync(cached, html);
+    }
+  }
   return parseDocument(html, docId);
+}
+
+/** The parser's own refusal of a page (it calls it drift), as opposed to a failure to reach the portal. */
+function refusal(e: unknown): string | undefined {
+  const error = (e as { error?: { kind?: string; message?: string } } | null)?.error;
+  return error?.kind === "drift" ? error.message : undefined;
 }
 
 function git(args: string[], date?: string): string {
@@ -108,17 +140,33 @@ for (const code of codes) {
 const todo = pending(lists);
 console.log(`${todo.length} consolidations to commit`);
 let done = 0;
+const refused: string[] = [];
 for (const p of todo) {
   if (Date.now() - started > budgetMs) {
     console.log(`budget reached; ${todo.length - done} consolidations wait for the next run`);
     break;
   }
   const code = codes.find((c) => c.key === p.code)!;
-  const doc = newest.get(p.docId) ?? (await read(p.docId));
+  let doc: ParsedDocument;
+  try {
+    doc = newest.get(p.docId) ?? (await read(p.docId));
+  } catch (e) {
+    const why = refusal(e);
+    if (why === undefined) throw e;
+    // One consolidation the parser cannot read is left out; the next one carries its changes.
+    refused.push(`${p.code} ${p.date} (document ${p.docId}): ${why}`);
+    console.log(`REFUSED ${refused.at(-1)}`);
+    continue;
+  }
   if (doc.form.kind === "consolidated" && doc.form.consolidatedOn !== p.date) {
     console.log(`${p.code}: document ${p.docId} says ${doc.form.consolidatedOn}, its list said ${p.date}; using the list's date`);
   }
   const r = commit(code, doc, p.date);
   done++;
   console.log(`${p.code} ${p.date} (document ${p.docId}): ${r.changed} changed, ${r.removed} removed, ${r.units} units [${done}/${todo.length}]`);
+}
+
+if (refused.length > 0) {
+  console.log(`${refused.length} consolidations the parser refused, left out:\n${refused.join("\n")}`);
+  process.exitCode = 2;
 }

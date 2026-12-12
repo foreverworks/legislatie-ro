@@ -1,11 +1,15 @@
 name: nightly
 
 # Every night: new consolidations from the portal become commits, then the Hugging Face dataset is
-# rebuilt from the repository. A push to main rebuilds the dataset too. Nothing else runs this:
-# no pull_request trigger, so a fork never sees the secrets.
+# rebuilt from the repository. A push to main rebuilds the dataset too. The fleet's workflow clock
+# dispatches it at 03:17 Bucharest time (GitHub's own cron runs hours late); the cron below is
+# only the fallback. No pull_request trigger, so a fork never sees the secrets. A run fails when
+# the Worker or the portal cannot be reached, or the parser refuses a consolidation; only a night
+# with nothing new on the portal passes green without a commit.
 on:
+  workflow_dispatch:
   schedule:
-    - cron: "17 1 * * *"
+    - cron: "47 5 * * *"
   push:
     branches: [main]
 
