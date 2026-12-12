@@ -9,7 +9,7 @@
 {"id": "q09", "question": "Cum se pedepsește înșelăciunea?", "code": "cod-penal", "article": "244", "also": [], "style": "direct", "heading": "Înșelăciunea"}
 {"id": "q10", "question": "Care este termenul de apel?", "code": "cod-procedura-civila", "article": "468", "also": [], "style": "direct", "heading": "Termenul de apel"}
 {"id": "q11", "question": "Ce garantează Constituția salariaților în privința salariului minim și a repausului săptămânal?", "code": "constitutia", "article": "41", "also": [], "style": "paraphrase", "heading": "Munca și protecția socială a muncii"}
-{"id": "q12", "question": "Până când este considerat nevinovat cel acuzat de o infracțiune?", "code": "cod-procedura-penala", "article": "4", "also": [], "style": "paraphrase", "heading": "Prezumția de nevinovăție"}
+{"id": "q12", "question": "Până când este considerat nevinovat cel acuzat de o infracțiune?", "code": "cod-procedura-penala", "article": "4", "also": [{"code": "constitutia", "article": "23"}], "style": "paraphrase", "heading": "Prezumția de nevinovăție"}
 {"id": "q13", "question": "Am câștigat procesul; pot cere de la cealaltă parte cheltuielile pe care le-am avut cu judecata?", "code": "cod-procedura-civila", "article": "453", "also": [], "style": "situation", "heading": "Acordarea cheltuielilor de judecată"}
 {"id": "q14", "question": "Dacă proprietarul nu repară la timp defectele apartamentului închiriat, pot plăti o chirie mai mică?", "code": "cod-civil", "article": "1791", "also": [], "style": "paraphrase", "heading": "Efectele garanției contra viciilor"}
 {"id": "q15", "question": "Care este termenul general de prescripție extinctivă în dreptul civil?", "code": "cod-civil", "article": "2517", "also": [], "style": "direct", "heading": "Termenul general de 3 ani"}
