@@ -27,7 +27,16 @@ console.log(count);
 let failed = (count as { in_force: number }).in_force > 0 ? 0 : 1;
 
 for (const c of CHECKS) {
-  const q = Array.from(await embedOne(c.question));
+  let q: number[];
+  try {
+    q = Array.from(await embedOne(c.question));
+  } catch (e) {
+    // The account's daily Workers AI allocation is a billing limit, not a fault of the dataset:
+    // say so where the run's summary shows it, and leave the ranking for the next run.
+    if (!/daily .*allocation/i.test(String(e))) throw e;
+    console.log(`::warning::Workers AI's daily allocation is spent; the ranking checks wait for the next run`);
+    break;
+  }
   const top = (await rows(`
     select a.code, a.article, round(max(array_cosine_similarity(e.vector::float[1024], [${q.join(",")}]::float[1024])), 4) as score
     from ${file("embeddings-bge-m3.parquet")} e join ${file("articles.parquet")} a using (sha256)

@@ -78,3 +78,10 @@ jobs:
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: GIT_SHA="$(git rev-parse HEAD)" npm run upload
+
+      - if: steps.data.outputs.present == 'yes'
+        name: Verify the published dataset, as a reader would
+        env:
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: node src/verify.ts
