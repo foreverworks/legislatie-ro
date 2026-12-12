@@ -41,13 +41,13 @@ describe("unitsOf", () => {
   it("reads a cedilla consolidation the same as a comma one, file names included", () => {
     const comma: ParsedDocument = {
       ...doc,
-      articles: [{ number: "2", label: "Articolul 2", heading: "Legalitatea", text: "Procesul penal se desfășoară potrivit dispozițiilor legii.", notes: ["Modificat de Legea nr. 255/2013."], path: ["Partea generală", "Titlul I"] }],
+      articles: [{ number: "2", label: "Articolul 2", heading: "Legalitatea", text: "Procesul penal se desfășoară potrivit dispozițiilor legii - art. 2.", notes: ["Modificat de Legea nr. 255/2013."], path: ["Partea generală", "Titlul I"] }],
       points: [{ kind: "point", number: "4", label: "4.", text: "Țara.", notes: [], path: ["Secțiunea 1"] }],
       annexes: [],
     };
     const cedilla: ParsedDocument = {
       ...comma,
-      articles: [{ number: "2", label: "Articolul 2", heading: "Legalitatea", text: "Procesul penal se desfăşoară potrivit dispoziţiilor legii.", notes: ["Modificat de Legea nr. 255/2013."], path: ["Partea generală", "Titlul I"] }],
+      articles: [{ number: "2", label: "Articolul 2", heading: "Legalitatea", text: "  Procesul penal se desfăşoară potrivit dispoziţiilor legii – art. 2.", notes: ["    Modificat de Legea nr. 255/2013."], path: ["Partea generală", "Titlul I"] }],
       points: [{ kind: "point", number: "4", label: "4.", text: "Ţara.", notes: [], path: ["Secţiunea 1"] }],
     };
     const source = "https://legislatie.just.ro/Public/DetaliiDocument/7";

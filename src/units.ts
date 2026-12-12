@@ -16,15 +16,21 @@ export interface ParsedDocument {
 
 type Draft = Omit<Unit, "since">;
 
-const CEDILLA: Readonly<Record<string, string>> = { "Ş": "Ș", "ş": "ș", "Ţ": "Ț", "ţ": "ț", " ": " " };
+const SAME: Readonly<Record<string, string>> = { "Ş": "Ș", "ş": "ș", "Ţ": "Ț", "ţ": "ț", " ": " ", "–": "-", "—": "-" };
 
 /**
  * The portal writes ș and ț with a comma in some consolidations and with a cedilla (ş, ţ) in
- * others, and sometimes a no-break space for a space, so an unamended article would look
- * amended. The mirror keeps the correct Romanian letters, with the comma, and plain spaces.
+ * others, a no-break space for a space, an en or em dash for a hyphen, so an unamended article
+ * would look amended. The mirror keeps the correct Romanian letters, with the comma, plain
+ * spaces and plain hyphens.
  */
 export function romanianLetters(s: string): string {
-  return s.replace(/[ŞşŢţ ]/g, (c) => CEDILLA[c] ?? c);
+  return s.replace(/[ŞşŢţ –—]/g, (c) => SAME[c] ?? c);
+}
+
+/** Also drops the indentation some consolidations give a line: it carries no meaning, and in Markdown it would make a code block. */
+function bodyText(s: string): string {
+  return romanianLetters(s).replace(/^[ \t]+/gm, "");
 }
 
 function lettersOf(d: Draft): Draft {
@@ -32,8 +38,8 @@ function lettersOf(d: Draft): Draft {
     ...d,
     path: d.path.map(romanianLetters),
     title: romanianLetters(d.title),
-    text: romanianLetters(d.text),
-    notes: d.notes.map(romanianLetters),
+    text: bodyText(d.text),
+    notes: d.notes.map(bodyText),
   };
 }
 
