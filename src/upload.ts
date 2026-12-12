@@ -4,7 +4,7 @@
 //   HF_TOKEN=... GIT_SHA=... node src/upload.ts <dir with articles.parquet and embeddings-bge-m3.parquet>
 
 import { createHash } from "node:crypto";
-import { readFileSync } from "node:fs";
+import { appendFileSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { createRepo, repoExists, uploadFiles } from "@huggingface/hub";
@@ -57,6 +57,8 @@ const result = (await unchanged()) ? undefined : await uploadFiles({
 // No commit means nothing changed since the last upload; the tag below still names this build.
 const revision = result?.commit.oid ?? "main";
 console.log(result ? `uploaded ${result.commit.url}` : "no change on the Hub");
+// The nightly run reranks the golden questions only when the published dataset changed.
+if (process.env.GITHUB_OUTPUT) appendFileSync(process.env.GITHUB_OUTPUT, `changed=${result ? "true" : "false"}\n`);
 
 const tag = await fetch(`${HUB}/api/datasets/${DATASET}/tag/${revision}`, {
   method: "POST",

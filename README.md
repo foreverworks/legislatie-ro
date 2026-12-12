@@ -71,6 +71,28 @@ dated with the act's own date.
    previous dataset.
 4. `src/upload.ts` publishes both files and the card in one Hugging Face commit and tags it with
    the Git commit it was built from.
+5. `src/verify.ts` reads the published dataset as a reader would and asks it the golden questions
+   (below).
+
+## The golden questions
+
+`golden/questions.jsonl` holds about 50 questions in Romanian, each with the article that answers
+it (and any other article that answers it just as well): direct ones that use the article's own
+words, paraphrases that avoid them, and everyday situations. The run measures where that article
+ranks, in two stages:
+
+- **vector**: each question's BGE-M3 vector against every chunk in force, articles ranked by their
+  best chunk. The questions' vectors are cached between runs, so an unchanged set embeds nothing.
+- **rerank**: the first 20 articles reordered by Workers AI's relevance model
+  (`@cf/cloudflare/clef-flash`), which reads the question with each article's best chunk. It runs
+  only when the dataset on the Hub changed or a push changed the questions or the measuring code,
+  because the model reads every candidate's text on every call (about 11,000 tokens a question).
+
+Each stage gives hit@1, hit@3 and MRR@10. `golden/baseline.json` holds the measures and every
+question's rank from a good build; a measure that falls by more than one question's worth fails the
+run, and every question that moved is printed. After a change to the questions, measure again with
+`node src/verify.ts --rerank --write-baseline` and commit the new baseline. Retrieval here uses the
+vectors alone; a search engine that also matches full text ranks somewhat differently.
 
 The portal does not answer GitHub's runners, so the run reaches it through `worker/`, a Cloudflare
 Worker placed in Frankfurt that forwards only the portal's document pages and its public SOAP
@@ -84,7 +106,7 @@ Node 26 runs the TypeScript directly.
 npm ci
 npm run check
 npm run export && npm run embed     # builds out/ from this checkout
-node src/verify.ts out              # counts articles, ranks a question against the embeddings
+node src/verify.ts out --rerank     # counts articles, asks the golden questions (Workers AI credentials)
 ```
 
 ## License

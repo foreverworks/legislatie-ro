@@ -40,6 +40,13 @@ function windows(text: string, from: number, max: number): Array<[number, number
   return out;
 }
 
+/** The text a chunk embedded: its window of the article, after the article's heading line from the second window on. */
+export function chunkInput(text: string, index: number, start: number, end: number): string {
+  const firstBreak = text.indexOf("\n");
+  const heading = firstBreak > 0 && firstBreak < 300 ? text.slice(0, firstBreak) : "";
+  return index === 0 || heading === "" ? text.slice(start, end) : `${heading}\n${text.slice(start, end)}`;
+}
+
 export function chunk(text: string, max = MAX_CHARS): Chunk[] {
   const hash = sha256(text);
   if (text.length <= max) return [{ sha256: hash, index: 0, start: 0, end: text.length, input: text }];
@@ -50,6 +57,6 @@ export function chunk(text: string, max = MAX_CHARS): Chunk[] {
     index,
     start,
     end,
-    input: index === 0 || heading === "" ? text.slice(start, end) : `${heading}\n${text.slice(start, end)}`,
+    input: chunkInput(text, index, start, end),
   }));
 }

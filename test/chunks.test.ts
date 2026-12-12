@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { chunk, sha256 } from "../src/chunks.ts";
+import { chunk, chunkInput, sha256 } from "../src/chunks.ts";
 
 describe("chunk", () => {
   it("keeps a short text whole", () => {
@@ -25,5 +25,14 @@ describe("chunk", () => {
   it("cuts a text with no breaks hard", () => {
     const chunks = chunk("x".repeat(4500), 2000);
     expect(chunks.map((c) => [c.start, c.end])).toEqual([[0, 2000], [2000, 4000], [4000, 4500]]);
+  });
+});
+
+describe("chunkInput", () => {
+  it("rebuilds every chunk's input from the article and the chunk's offsets", () => {
+    const text = `# Articolul 1 - Titlu\n\n${"Un alineat destul de lung. ".repeat(40)}\n\n${"Al doilea alineat, tot lung. ".repeat(40)}`;
+    const chunks = chunk(text, 600);
+    expect(chunks.length).toBeGreaterThan(1);
+    for (const c of chunks) expect(chunkInput(text, c.index, c.start, c.end)).toBe(c.input);
   });
 });

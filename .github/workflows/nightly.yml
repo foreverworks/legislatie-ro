@@ -75,13 +75,37 @@ jobs:
         run: npm run embed
 
       - if: steps.data.outputs.present == 'yes'
+        id: upload
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: GIT_SHA="$(git rev-parse HEAD)" npm run upload
 
+      # The reranker reads every candidate's text on every call, so the golden questions are reranked
+      # only when there is something new to measure: a new dataset on the Hub, or a push that changed
+      # the questions, the baseline or the code that measures them.
       - if: steps.data.outputs.present == 'yes'
-        name: Verify the published dataset, as a reader would
+        id: golden
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          changed=false
+          if [ "${{ github.event_name }}" = push ] && ! git cat-file -e "${BEFORE}^{commit}" 2>/dev/null; then changed=true
+          elif [ "${{ github.event_name }}" = push ] && [ -n "$(git diff --name-only "$BEFORE" HEAD -- golden src/golden.ts src/verify.ts src/workers-ai.ts)" ]; then changed=true
+          fi
+          echo "changed=$changed" >> "$GITHUB_OUTPUT"
+
+      # The questions' vectors, kept between runs: an unchanged set embeds nothing.
+      - if: steps.data.outputs.present == 'yes'
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: .cache/golden-vectors.json
+          key: golden-vectors-${{ hashFiles('golden/questions.jsonl') }}
+          restore-keys: golden-vectors-
+
+      - if: steps.data.outputs.present == 'yes'
+        name: Verify the published dataset with the golden questions, as a reader would
         env:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          RERANK: ${{ steps.upload.outputs.changed == 'true' || steps.golden.outputs.changed == 'true' }}
         run: node src/verify.ts
