@@ -16,9 +16,30 @@ export interface ParsedDocument {
 
 type Draft = Omit<Unit, "since">;
 
+const CEDILLA: Readonly<Record<string, string>> = { "Ş": "Ș", "ş": "ș", "Ţ": "Ț", "ţ": "ț", " ": " " };
+
+/**
+ * The portal writes ș and ț with a comma in some consolidations and with a cedilla (ş, ţ) in
+ * others, and sometimes a no-break space for a space, so an unamended article would look
+ * amended. The mirror keeps the correct Romanian letters, with the comma, and plain spaces.
+ */
+export function romanianLetters(s: string): string {
+  return s.replace(/[ŞşŢţ ]/g, (c) => CEDILLA[c] ?? c);
+}
+
+function lettersOf(d: Draft): Draft {
+  return {
+    ...d,
+    path: d.path.map(romanianLetters),
+    title: romanianLetters(d.title),
+    text: romanianLetters(d.text),
+    notes: d.notes.map(romanianLetters),
+  };
+}
+
 /** The units of a consolidation, in the act's order, each with the file it goes to. */
 export function unitsOf(doc: ParsedDocument, code: string, source: string): Array<{ file: string; unit: Draft }> {
-  const drafts: Draft[] = [
+  const asWritten: Draft[] = [
     ...doc.articles.map((a): Draft => ({
       code, kind: "article", article: a.number, path: [...a.path], source,
       title: a.heading ? `${a.label} - ${a.heading}` : a.label, text: a.text, notes: [...a.notes],
@@ -33,6 +54,7 @@ export function unitsOf(doc: ParsedDocument, code: string, source: string): Arra
       title: a.name ? `${a.label.trim()} - ${a.name.replace(/\s+/g, " ").trim()}` : a.label.trim(), text: a.text, notes: [...a.notes],
     })),
   ];
+  const drafts = asWritten.map(lettersOf);
   // Two units that would share a file (a repeated number) keep their order: the second gets -2.
   const seen = new Map<string, number>();
   return drafts.map((unit) => {
