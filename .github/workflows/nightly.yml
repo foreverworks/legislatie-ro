@@ -57,8 +57,13 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           status=0
           node src/sync.ts || status=$?
-          # What was committed before a failure is kept: the next run starts after it.
-          git push origin HEAD:main
+          # What was committed before a failure is kept: the next run starts after it. Main may have moved
+          # during the run (a push of the golden questions): push only new commits, rebased onto it.
+          git fetch -q origin main
+          if [ -n "$(git rev-list origin/main..HEAD)" ]; then
+            git pull -q --rebase origin main
+            git push origin HEAD:main
+          fi
           exit "$status"
 
       - id: data
