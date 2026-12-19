@@ -1,0 +1,168 @@
+---
+kind: "formular"
+title: "D112: versiunile formularului"
+source: "https://static.anaf.ro/static/10/Anaf/Declaratii_R/112.html"
+version: ""
+file_url: "https://static.anaf.ro/static/10/Anaf/Declaratii_R/112.html"
+file: null
+file_sha256: "1645a5ed3b0b10c8599898907744497355b050b4c61b5468e4217de774af2353"
+last_modified: "2026-11-03"
+observed_at: "2026-12-19"
+---
+
+# D112: versiunile formularului
+
+Declarație privind obligațiile de plată a contribuțiilor sociale, impozitului pe venit și evidența nominală a persoanelor asigurate. Versiunile publicate de ANAF, cea mai nouă prima, așa cum le listează https://static.anaf.ro/static/10/Anaf/Declaratii_R/112.html
+
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate conform Ordinului comun nr. 605/95/928/2314 al presedintelui ANAF/CNPP/CNASS/ANOFM din 2026 , valabil începând cu luna de raportare 07/2026 - publicat în data de 03.08.2026 soft A actualizat în data de 07.09.2026 soft J* Anexa validări actualizat în data de 07.09.2026 Schema XSD
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2026_0726_070926.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_03112026.zip
+  - Anexa validări: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_D112_0726_070926.pdf
+  - Schema XSD: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_0726_140826.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate conform Ordinului comun nr. 2066/248/1377/3103 al presedintelui ANAF/CNPP/CNASS/ANOFM din 2026 , valabil începând cu luna de raportare 01/2026 - publicat în data de 30.03.2026 soft A actualizat în data de 25.05.2026 soft J* Anexa validări Schema XSD
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2026_0126_250526.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_05082026.zip
+  - Anexa validări: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_D112_0126_300326.pdf
+  - Schema XSD: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_06082026.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate conform Ordinului comun nr. 2066/248/1377/3103 al presedintelui ANAF/CNPP/CNASS/ANOFM din 2025 , valabil începând cu luna de raportare 08/2025 - publicat în data de 01.09.2025 soft A actualizat în data de 19.11.2025 soft J* actualizat în data de 03.02.2026 Anexa validări actualizat în data de 08.10.2025 Schema XSD
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2025_0825_191125.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112Validator_03022026.zip
+  - Anexa validări: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_D112_0825_081025.pdf
+  - Schema XSD: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_10102024.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate conform Ordinului comun nr. 299/455/435/729 al presedintelui ANAF/CNPP/CNASS/ANOFM din 13.03.2025, valabil începând cu luna de raportare 01/2025 - publicat în data de 21.03.2025 soft A actualizat în data de 12.05.2025 soft J* actualizat în data de 14.07.2025 Anexa validări actualizat în data de 25.03.2025 Schema XSD actualizat în data de 17.02.2025
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2025_0125_120525.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_14072025.zip
+  - Anexa validări: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_D112_0125_250325.pdf
+  - Schema XSD: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_10102024.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate conform Ordinului comun nr. 6330/1587/1630/3121 al ANAF/CNPP/CNASS/ANOFM din 08.10.2024, valabil începând cu luna de raportare 09/2024 - publicat în data de 10.10.2024 soft A actualizat în data de 17.12.2024 soft J* actualizat în data de 26.11.2024 Anexa validări actualizat în data de 01.11.2024 Schema XSD actualizat în data de 10.10.2024
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2024_0924_171224.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_26112024.zip
+  - Anexa validări: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_D112_0924_011124.pdf
+  - Schema XSD: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_10102024.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate conform Ordinului comun nr. 3796/910/1216/2520 al ANAF/CNPP/CNASS/ANOFM din 2024, valabil începând cu luna de raportare 07/2024 - publicat în data de 05.08.2024 soft A actualizat în data de 27.08.2024 soft J* actualizat în data de 23.08.2024 Anexa validări actualizat în data de 08.08.2024 Schema XSD
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2024_0724_270824.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_20240823.zip
+  - Anexa validări: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_D112_0724_080824.pdf
+  - Schema XSD: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_13122023.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate conform Ordinului comun nr. 723/31/474/1264 al ANAF/CNPP/CNASS/ANOFM din 22.04.2024, valabil începând cu luna de raportare 04/2024 - publicat în data de 15.05.2024 soft A actualizat în data de 22.07.2024 soft J* Anexa validări Schema XSD
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2024_0424_220724.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_16052024.zip
+  - Anexa validări: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_D112_0424_150524.pdf
+  - Schema XSD: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_13122023.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate conform Ordinului comun nr. 1994/880/1181/4594 al ANAF/CNPP/CNASS/ANOFM din 11.12.2023, valabil începând cu luna de raportare 01/2024 - publicat în data de 13.02.2024 soft A actualizat în data de 12.06.2024 soft J* actualizat în data de 19.04.2024 Anexa validări actualizat în data de 14.02.2024 Schema XSD
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2024_0124_120624.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_19042024.zip
+  - Anexa validări: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_D112_0124_140224.pdf
+  - Schema XSD: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_13122023.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate conform Ordinului comun nr. 1994/880/1181/4594 al ANAF/CNPP/CNASS/ANOFM din 11.12.2023, valabil începând cu luna de raportare 01/2024 - publicat în data de 13.02.2024 soft A actualizat în data de 12.06.2024 soft J* actualizat în data de 19.04.2024 Anexa validări actualizat în data de 14.02.2024 Schema XSD
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2024_0124_120624.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_19042024.zip
+  - Anexa validări: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_D112_0124_140224.pdf
+  - Schema XSD: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_13122023.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate conform Ordinului comun nr. 1994/880/1181/4594 al ANAF/CNPP/CNASS/ANOFM din 11.12.2023, valabil începând cu luna de raportare 11/2023 - publicat în data de 13.12.2023 soft A actualizat în data de 25.01.2024 soft J* actualizat în data de 19.12.2023 Anexa validări actualizat în data de 13.12.2023 Schema XSD
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2023_1123_250124.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_19122023.zip
+  - Anexa validări: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_D112_1123_121223.pdf
+  - Schema XSD: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_13122023.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate conform Ordinului comun nr. 165/7/1272/456 al ANAF/CNPP/CNASS/ANOFM din 10.02.2023, valabil începând cu luna de raportare 01/2023 - publicat în data de 15.02.2023 soft A actualizat în data de 14.11.2023 soft J* actualizat în data de 29.11.2023 Anexa validări actualizat în data de 31.10.2023 Schema XSD
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2023_1023_141123.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_29112023.zip
+  - Anexa validări: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_D112_1023_311023.pdf
+  - Schema XSD: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_15022023.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate conform Ordinului comun nr. 1667/2194/772/4079 al ANAF/CNPP/CNASS/ANOFM din 16.09.2022, valabil începând cu luna de raportare 08/2022 - publicat în data de 21.09.2022 soft A actualizat în data de 15.12.2022 soft J* actualizat în data de 17.10.2022 Anexa validări actualizat în data de 22.11.2022 Schema XSD
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2022_0822_151222.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_17102022.zip
+  - Anexa validări: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_D112_0822_191022.pdf
+  - Schema XSD: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_04102022.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate - conform Ordinului comun nr. 1580/1098/22220 al MFP/MMSS/MS din 07.2022, valabil pentru lunile de raportare 06/2022 - publicat în data de 18.07.2022 soft A actualizat în data de 23.08.2022 soft J* actualizat în data de 16.08.2022 Anexa validări actualizat în data de 23.08.2022 Schema XSD
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2022_0622M_230822.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_12082022.zip
+  - Anexa validări: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_D112_0622M_230822.pdf
+  - Schema XSD: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_18072022.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate - conform Ordinului comun nr. 152/153/375 al MFP/MMSS/MS din 02.2022, valabil pentru lunile de raportare 01-05/2022 - publicat în data de 18.02.2022 soft A actualizat în data de 24.06.2022 soft J* publicat în data de 24.06.2022 Anexa validări publicat în data de 24.06.2022 Schema XSD publicat în data de 18.02.2022
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2022_0122_240622.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_24062022.zip
+  - Anexa: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_D112_0122_240622.pdf
+  - Schema XSD: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_18022022.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate - conform Ordinului comun nr. 203/207/188 al MFP/MMJS/MS din 02.2021, valabil începând cu luna de raportare 01/2021 - publicat în data de 20.02.2021 soft A actualizat în data de 05.01.2022 soft J* actualizat în data de 28.05.2021 Anexa validări actualizat în data de 05.01.2022 Schema XSD
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2021_0121_050122.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_28052021.zip
+  - Anexa: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_D112_0121_050122.pdf
+  - Schema XSD: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_20022021.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate - conform Ordinului comun nr. 2814/1536/1806 al MFP/MMJS/MS, publicat în M.Of.1005/ 29.10.2020, valabil începând cu luna de raportare 10/2020 - publicat în data de 04.11.2020 soft A actualizat în data de 18.01.2021 soft J* actualizat în data de 10.12.2020 Anexa validări actualizat în data de 09.12.2020 Schema XSD
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2020_1020_180121.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_10122020.zip
+  - Anexa: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_D112_1020_091220.pdf
+  - Schema XSD: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_05112020.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate - conform Ordinului comun nr. 1942/979/819 al MFP/MMJS/MS, publicat în M.Of.426/ 21.05.2020, valabil începând cu 01.04.2020 - publicat în data de 22.05.2020 soft A actualizat în data de 18.01.2021 soft J* actualizat în data de 22.09.2020 Anexa validări actualizat în data de 04.06.2020 Schema XSD
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2020_0420_180121.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_22092020.zip
+  - Anexa: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_D112_0420_040620.pdf
+  - Schema XSD: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_22052020.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate - conform Ordinului comun din 01.10.2019 nr. 3063/1376/1430/2019, valabil începând cu 01.01.2020 - publicat în data de 28.01.2020 soft A actualizat în data de 08.10.2020 soft J* actualizat în data de 06.02.2020 Anexa validări actualizat în data de 04.02.2020 Schema XSD actualizat în data de 06.02.2020
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2020_0120_081020.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_06022020.zip
+  - Anexa: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_D112_2020_040220.pdf
+  - Schema: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_06022020.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate - conform Ordinului comun din 01.10.2019 nr. 3063/1376/1430/2019, valabil începând cu 01.07.2019 - publicat în data de 05.11.2019 soft A actualizat în data de 12.02.2020 soft J* actualizat în data de 17.12.2019 Anexa validări actualizat în data de 13.12.2019 Schema XSD
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2019_07_12022020.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_171219.zip
+  - Anexa: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_D112_0719_121219.pdf
+  - Schema: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_19092019.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate - conform Ordinului comun din 23.05.2019 al ministrului finanţelor publice nr. 2165 , ministrului muncii şi justiţiei sociale nr. 837 şi al ministrului sănătăţii nr. 743, valabil începând cu 01.04.2019 - publicat în data de 30.05.2019 soft A actualizat în data de 10.08.2020 soft J* actualizat în data de 26.06.2019 Anexa validări actualizat în data de 20.06.2019 Schema XSD actualizat în data de 10.06.2019
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2019_04_10082020.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_26062019.zip
+  - Anexa: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_D112_2019_190619.pdf
+  - Schema: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_10062019.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate - conform Ordinului comun al ministrului finanţelor publice nr.611/2019, ministrului muncii şi justiţiei sociale nr.138/2019 şi al ministrului sănătăţii nr. 127/2019, valabil începând cu 01.01.2019 - publicat în data de 18.02.2019 soft A actualizat în data de 10.08.2020 soft J* actualizat în data de 09.05.2019 Anexa validări actualizat în data de 16.04.2019 Schema XSD actualizat în data de 15.03.2019
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2019_01_10082020.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_09052019.zip
+  - Anexa: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_D112_2019_160419.pdf
+  - Schema: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_21022019.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate - conform Ordinului comun al ministrului finanţelor publice nr.1931/2018, ministrului muncii, familiei, protecţiei sociale şi persoanelor vârstnice nr.1615/2018 şi al ministrului sănătăţii nr. 598/2018, valabil începând cu iunie 2018 - publicat în data de 18.07.2018 . soft A actualizat în data de 20.01.2020 soft J* actualizat în data de 18.10.2018 Anexa validări actualizat în data de 05.12.2018 Schema XSD
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2018_200120.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_18102018.zip
+  - Anexa: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_D112_2018_051218.pdf
+  - Schema: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_23052018.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate - conform Ordinului comun al ministrului finanţelor publice nr.1931/2018, ministrului muncii, familiei, protecţiei sociale şi persoanelor vârstnice nr.1615/2018 şi al ministrului sănătăţii nr. 598/2018, valabil începând cu aprilie 2018 - publicat în data de 22.05.2018 . soft A actualizat în data de 13.06.2018 soft J* actualizat în data de 13.06.2018 Anexa validări actualizat în data de 13.06.2018 Schema XSD
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_13062018.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_13062018.zip
+  - Anexa: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_dunica_A603_2018_130618.pdf
+  - Schema: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_23052018.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate - conform Ordinului comun al ministrului finanţelor publice nr.1209/2018, ministrului muncii, familiei, protecţiei sociale şi persoanelor vârstnice nr.1582/2017 şi al ministrului sănătăţii nr. 999/2018, valabil începând cu ianuarie 2018 - publicat în data de 14.02.2018 . soft A actualizat în data de 03.05.2018 soft J* actualizat în data de 12.04.2018 Anexa validări actualizat în data de 13.03.2018 Schema XSD
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_030518.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_12042018.zip
+  - Anexa: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_dunica_A407_2018_120318.pdf
+  - Schema: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_14022018.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate - conform Ordinului comun al ministrului finanţelor publice nr.1024/2017, ministrului muncii, familiei, protecţiei sociale şi persoanelor vârstnice nr.1582/2017 şi al ministrului sănătăţii nr. 934/2017, valabil începând cu 10/2017 - publicat în data de 25.10.2017 . soft A actualizat în data de 08.11.2017 soft J* actualizat în data de 13.12.2017 Anexa validări actualizat în data de 17.11.2017 Schema XSD
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_081117.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_13122017.zip
+  - Anexa: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_dunica_A407_2017_171117.pdf
+  - Schema: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_24102017.xsd
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate - conform Ordinului comun al ministrului finanţelor publice nr.1977/ 09.12.2013, ministrului muncii, familiei, protecţiei sociale şi persoanelor varstnice nr.2757/ 23.12.2013 şi al ministrului sănătăţii nr. 1580/ 23.12.2013, valabil începand cu 01/2017 - publicat în data de 31.01.2017 soft A actualizat în data de 21.11.2022 soft J* actualizat în data de 30.08.2017 Anexa validări actualizat în data de 28.08.2017 Schema XSD 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate - conform Ordinului comun al ministrului finanţelor publice nr.1977/ 09.12.2013, ministrului muncii, familiei, protecţiei sociale şi persoanelor varstnice nr.2757/ 23.12.2013 şi al ministrului sănătăţii nr. 1580/ 23.12.2013, valabil începand cu 01/2016- publicat în data de 27.01.2016 soft A actualizat în data de 13.01.2017 soft J* actualizat în data de 13.01.2017 Anexa validări actualizat în data de 13.01.2017
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_XML_2017_211122.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_30082017.zip
+  - Anexa: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_dunica_A407_2017_280817.pdf
+  - Schema: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_28022014.xsd
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_2016_130117.pdf
+  - soft J*: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_13012017.zip
+  - Anexa: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_dunica_A405_2016_130117.pdf
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate - conform Ordinului comun al ministrului finanţelor publice nr.1977/ 09.12.2013, ministrului muncii, familiei, protecţiei sociale şi persoanelor varstnice nr.2757/ 23.12.2013 şi al ministrului sănătăţii nr. 1580/ 23.12.2013, valabil începand cu 01/2015 - publicat în data de 23.01.2015 soft A actualizat în data de 19.08.2015 Schema XSD Anexa validări actualizat în data de 19.08.2015
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_2015_v308_190815.pdf
+  - Schema XSD: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_28022014.xsd
+  - Anexa: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_dunica_A308_2015_190815.pdf
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate - conform Ordinului comun al ministrului finanţelor publice nr.1977/ 09.12.2013, ministrului muncii, familiei, protecţiei sociale şi persoanelor varstnice nr.2757/ 23.12.2013 şi al ministrului sănătăţii nr. 1580/ 23.12.2013, valabil incepand cu 01/2014 - actualizat în data de 04.12.2014 soft A Schema XSD Anexa validări Pentru mai multe informaţii click AICI
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_2014_v304_041214.pdf
+  - Schema XSD: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/d112_28022014.xsd
+  - Anexa: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_dunica_A304_2014_031214.pdf
+  - AICI: https://static.anaf.ro/static/10/Anaf/declunica/Declaratiaunica_2014.htm
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate - conform Ordinului comun al ministrului finanţelor publice, ministrului muncii, familiei şi protecţiei sociale şi al ministrului sănătăţii nr. 1045 - (valabilă pentru anul 2013) actualizată în data de 19.09.2013 soft A Anexa validări Pentru mai multe informaţii click AICI
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_v2010_an2013_190913.pdf
+  - Anexa: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/structura_dunica_A209_2013_190613.pdf
+  - AICI: https://static.anaf.ro/static/10/Anaf/declunica/Declaratiaunica_2014.htm
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate - conform Ordinului comun al ministrului finanţelor publice, ministrului muncii, familiei şi protecţiei sociale şi al ministrului sănătăţii nr. 1045 - (valabilă începand cu ianuarie 2012) actualizată în data de 20.09.2012 soft A Pentru mai multe informaţii click AICI
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_v206_200912.pdf
+  - AICI: https://static.anaf.ro/static/10/Anaf/declunica/Declaratiaunica.htm
+- 112 - Declaraţia privind obligaţiile de plată a contribuţiilor sociale, impozitului pe venit şi evidenţa nominală a persoanelor asigurate - conform Hotărârii Guvernului Romaniei nr. 1397/2010 - (valabilă începand cu ianuarie 2011) actualizat ă în data de 30.11.2011 soft A Pentru mai multe informaţii click AICI
+  - soft A: https://static.anaf.ro/static/10/Anaf/Declaratii_R/AplicatiiDec/D112_nr14_30112011.pdf
+  - AICI: https://static.anaf.ro/static/10/Anaf/declunica/Declaratiaunica.htm

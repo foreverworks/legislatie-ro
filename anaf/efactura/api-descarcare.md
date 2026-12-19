@@ -1,0 +1,102 @@
+---
+kind: "api"
+title: "RO e-Factura API: descărcarea unui răspuns (descarcare)"
+source: "https://mfinante.gov.ro/ro/web/efactura/informatii-tehnice"
+version: ""
+file_url: "https://mfinante.gov.ro/static/10/eFactura/descarcare.html"
+file: null
+file_sha256: "fe56d5ecb6a073b5a7eed70a8c17b59d59e23ccd0326f727af3b7658083d2eb8"
+last_modified: "2021-11-02"
+observed_at: "2026-12-19"
+---
+
+# RO e-Factura API: descărcarea unui răspuns (descarcare)
+
+openapi: 3.0.1
+info:
+  title: eFactura
+  description: Serviciu de descarcare al facturii
+  version: 1.0
+tags:
+  -
+    name: eFacturaDownload
+    description: Descarcare factura API
+paths:
+  /descarcare:
+    get:
+      tags:
+        - eFacturaDownload
+      operationId: getDescarcare
+      parameters:
+        -
+          name: id
+          in: query
+          description: Specifica indexul de descarcare al facturii
+          required: true
+          schema:
+            type: string
+          example: 1
+      responses:
+        200:
+          description: Operatie realizata cu succes
+          content:
+            */*:
+              schema:
+                type: string
+              examples:
+                factura a fost descarcata cu succes:
+                  summary: descarcare cu succes
+                  description: factura a fost descarcata cu succes
+                  value: fisier cu extensia zip. ex: 123.zip
+                id-ul furnizat nu este valid:
+                  summary: id invalid
+                  description: id-ul furnizat nu este valid
+                  value:
+                    eroare: Id descarcare introdus= 123a nu este un numar intreg
+                    titlu: Descarcare mesaj
+                a fost atinsa limita de apeluri zilnice:
+                  summary: limita apeluri zilnice atinsa
+                  description: a fost atinsa limita de apeluri zilnice
+                  value: {"eroare":"S-au facut deja 10 descarcari de mesaj in cursul zilei","titlu":"Descarcare mesaj"}}
+                nu aveti dreptul sa descarcati factura cu id-ul mentionat in request:
+                  summary: certificat fara drepturi
+                  description: nu aveti dreptul sa descarcati factura cu id-ul mentionat in request
+                  value:
+                    eroare: Nu aveti dreptul sa descarcati acesta factura
+                    titlu: Descarcare mesaj
+                nu exista nici o factura pentru id-ul solicitat:
+                  summary: id fara factura
+                  description: nu exista nici o factura pentru id-ul solicitat
+                  value:
+                    eroare: Pentru id=21 nu exista inregistrata nici o factura
+                    titlu: Descarcare mesaj
+        400:
+          description: Solicitare incorecta
+          content:
+            */*:
+              schema:
+                $ref: #/components/schemas/CustomErrorMessage
+              examples:
+                nu ati completat parametrul standard:
+                  summary: lipsa parametru standard
+                  description: nu ati completat parametrul standard
+                  value:
+                    timestamp: 05-08-2021 12:04:01
+                    status: 400
+                    error: Bad Request
+                    message: Parametrul id este obligatoriu
+components:
+  schemas:
+    CustomErrorMessage:
+      type: object
+      properties:
+        timestamp:
+          type: string
+          format: date-time
+        status:
+          type: integer
+          format: int32
+        error:
+          type: string
+        message:
+          type: string

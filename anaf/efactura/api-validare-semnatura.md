@@ -1,0 +1,73 @@
+---
+kind: "api"
+title: "RO e-Factura API: validarea semnăturii"
+source: "https://mfinante.gov.ro/ro/web/efactura/informatii-tehnice"
+version: ""
+file_url: "https://mfinante.gov.ro/static/10/eFactura/validaresemnatura.html"
+file: null
+file_sha256: "a8173e8628c7efc43fc835404ed5f7080bc45e0ba382f5b523e54010132dd93e"
+last_modified: "2024-09-03"
+observed_at: "2026-12-19"
+---
+
+# RO e-Factura API: validarea semnăturii
+
+openapi: 3.0.1
+info:
+  title: XML Signature Validation API
+  description: API pentru validarea semnăturilor la facturile electronice
+  version: 1.0
+tags:
+  -
+    name: XML Signature Validation
+    description: API pentru validarea semnăturii electronice
+paths:
+  /api/validate/signature:
+    post:
+      tags:
+        - XML Signature Validation
+      summary: Validează semnătura electronică
+      description: Validează o semnătură electronică de tip 'detached' pentru un fișier XML
+      operationId: validateSignature
+      requestBody:
+        content:
+          multipart/form-data:
+            schema:
+              required:
+                - file
+                - signature
+              type: object
+              properties:
+                file:
+                  type: string
+                  description: Fișierul XML care a fost semnat
+                  format: binary
+                signature:
+                  type: string
+                  description: Fișierul semnătură electronică de tip 'detached'
+                  format: binary
+      responses:
+        200:
+          description: Validare / Nevalidare fișiere încărcate
+          content:
+            application/json:
+              schema:
+                type: string
+              examples:
+                Validare fisiere incarcate:
+                  description: Validare fisiere incarcate
+                  value:
+                    msg: Fișierele încărcate au fost validate cu succes, din perspectiva autenticității semnăturii aplicate și a apartenenței acesteia la XML-ul ce reprezintă factura electronică. Documentul factură de tip XML cu semnătura de validare atașată, este considerat document original din perspectiva legislativă și este generat prin intermediul sistemului național RO e-Factura.
+                Nevalidare fisiere incarcate:
+                  description: Nevalidare fisiere incarcate
+                  value:
+                    msg: Fișierele încărcate NU au putut fi validate cu succes, din perspectiva autenticității semnăturii aplicate și a apartenenței acesteia la XML-ul ce reprezintă factura electronică. Documentul factură de tip XML cu semnătura de validare atașată, NU poate fi considerat document original din perspectiva legislativă și NU este generat prin intermediul sistemului național RO e-Factura.
+        400:
+          description: Eroare tehnică validare
+          content:
+            application/json:
+              schema:
+                type: string
+              example:
+                msg: Eroare tehnică: request incorect. Cauza: cel puțin unul din documente NU a fost încărcat sau NU este un fisier de tip XML specific facturii electronice.
+components: {}
